@@ -43,7 +43,6 @@ rhyme class. Thus, `ABAB` and `CDCD` agree fully.
 | `pairwise_f1` | Harmonic mean of precision and recall. It is symmetric under swapping annotators and is most comparable to `evaluation/evaluate.py`. |
 | `pairwise_jaccard` | Same-rhyme intersection over union: `same_same / union_rhyme_pairs`. |
 | `binary_pair_accuracy` | `(same_same + different_different) / all_line_pairs`. This can be inflated by frequent different-rhyme pairs. |
-| `cohen_kappa` | Binary pair agreement corrected for agreement expected from the annotators' marginal decision rates. |
 | `perfect_relation_group_accuracy` | `perfect_relation_groups / groups`. |
 | `disagreements` | Pairs on which the annotators' same/different decisions conflict; also the number of disagreement-file rows. |
 

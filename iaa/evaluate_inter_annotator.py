@@ -94,16 +94,6 @@ def align_rows(rows_1, rows_2, group_column, text_column):
     return aligned, audit
 
 
-def cohen_kappa(yes_yes, yes_no, no_yes, no_no):
-    total = yes_yes + yes_no + no_yes + no_no
-    observed = safe_divide(yes_yes + no_no, total)
-    a1_yes, a2_yes = yes_yes + yes_no, yes_yes + no_yes
-    expected = safe_divide(
-        a1_yes * a2_yes + (total - a1_yes) * (total - a2_yes), total * total
-    )
-    return safe_divide(observed - expected, 1 - expected)
-
-
 def evaluate(aligned, column_1, column_2, text_column):
     yes_yes = yes_no = no_yes = no_no = perfect_groups = 0
     disagreements = []
@@ -161,7 +151,6 @@ def evaluate(aligned, column_1, column_2, text_column):
         "pairwise_f1": safe_divide(2 * precision * recall, precision + recall),
         "pairwise_jaccard": safe_divide(yes_yes, union),
         "binary_pair_accuracy": safe_divide(yes_yes + no_no, total),
-        "cohen_kappa": cohen_kappa(yes_yes, yes_no, no_yes, no_no),
         "perfect_relation_group_accuracy": safe_divide(perfect_groups, len(aligned)),
         "disagreements": len(disagreements),
     }

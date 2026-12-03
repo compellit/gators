@@ -252,12 +252,13 @@ give 58 of 60 (96.7%).
 
 Together, the public test set, the corpus sample and the targeted poems cover
 37 of the 49 stanza types (29 with five or more stanzas). The other 12 are
-rare in the corpus. These are the numbers of corpus stanzas that Gators
-assigns them to (not gold counts: stanzas of these types that Gators misses
-are not counted):
+rare in the corpus. These are the numbers of corpus stanzas that the current
+version of Gators assigns them to, run over the whole corpus (not gold counts:
+stanzas of these types that Gators misses are not counted):
 
 | Stanza type | Corpus stanzas |
 |---|---|
+| `décima_antiga` | 15 |
 | `seguidilla_xitana` | 12 |
 | `copla_arte_menor` | 10 |
 | `cuarteta_asonantada` | 8 |
@@ -265,9 +266,9 @@ are not counted):
 | `ovillejo` | 3 |
 | `endecha_real` | 2 |
 | `seguidilla_chamberga` | 1 |
-| `copla_mixta`, `cuaderna_vía`, `décima_antiga`, `estrofa_alcaica`, `terceto_monorrimo` | 0 |
+| `copla_mixta`, `cuaderna_vía`, `estrofa_alcaica`, `terceto_monorrimo` | 0 |
 
-In all, 39 of the 18,417 stanzas in the corpus (0.2%).
+In all, 54 of the 18,421 stanzas in the corpus (0.3%).
 
 ## Comparing systems
 

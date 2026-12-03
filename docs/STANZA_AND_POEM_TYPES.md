@@ -74,7 +74,7 @@ and which work was preferred where they disagree.
 | `oitava_real` | 8 | 11 | `abababcc` | consonant | subtype of `oitava` |
 | `novena` | 9 | any | any | any |  |
 | `copla_real` | 10 | 8 | 25 schemes, e.g. `aababccdcd` | consonant | refines `décima_antiga` |
-| `décima_antiga` | 10 | 8 | 4 schemes, e.g. `abab111111` | consonant |  |
+| `décima_antiga` | 10 | 8 | two quintillas, which may share rhymes (175 schemes, e.g. `abaabcbccb`) | consonant |  |
 | `espinela` | 10 | 8 | `abbaaccddc` | consonant | refines `décima_antiga` |
 | `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8 or 8-3-8-3-8-3-8-8-8-8 | `aabbcccddc` | consonant |  |
 | `seguidilla_chamberga` | 10 | 7-5-7-5-3-7-3-7-3-7 | `-a-abbccdd` | per rhyme |  |

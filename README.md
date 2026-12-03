@@ -126,7 +126,7 @@ Gators was evaluated on two sets of annotated poems:
   36 stanza types.
 
 Together they cover 37 of the 49 stanza types. The other 12 are rare: in the
-whole corpus, Gators assigns them to 39 of 18,417 stanzas (0.2%).
+whole corpus, Gators assigns them to 54 of 18,421 stanzas (0.3%).
 
 | End to end (Gama normalization and meter) | Rhyme F1 (pairwise) | Stanza type accuracy |
 |---|---|---|

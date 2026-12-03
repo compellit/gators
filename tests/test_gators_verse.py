@@ -1,3 +1,5 @@
+import itertools
+
 import pandas as pd
 import pytest
 
@@ -95,16 +97,26 @@ def test_analyze_text_with_gama_gets_meter_and_stanza_type():
     assert set(results["stanza_type"]) == {"redondilla"}
 
 
-def test_decima_that_is_not_an_espinela_is_a_decima_antiga():
-    # "1" in a pattern (abba111111) means that the line rhymes, with any line.
+def test_decima_antiga_is_two_quintillas_that_may_share_rhymes():
+    # Two quintillas, the second reusing the rhyme -ido: not a copla_real
+    # (four different rhymes), but a décima_antiga.
+    lines = ["Vou camiñando ao luar", "polo camiño esquecido", "sen ninguén a quen amar,",
+             "baixo o ceo a camiñar", "co corazón tan ferido.", "A noite chega silente",
+             "e o vento leva o xemido", "polo bosque, lentamente,", "baixo a lúa transparente,",
+             "como un vello perdido."]
+    results, _, _ = annotate(make_table([(line, 8, "7") for line in lines]))
+    assert "".join(results["rhyme"]) == "abaabcbccb"
+    assert set(results["stanza_type"]) == {"décima_antiga"}
+
+
+def test_two_quatrains_and_a_couplet_are_not_a_decima_antiga():
     lines = ["Vou camiñando ao luar", "polo camiño esquecido", "co corazón tan ferido",
              "sen ninguén a quen amar.", "A noite chega silente", "coa súa negra figura,",
              "chea de fonda tristura,", "baixo a lúa transparente,", "e eu sigo o meu carreiro",
              "como un vello romeiro."]
-    table = make_table([(line, 8, "7") for line in lines])
-    results, _, _ = annotate(table)
+    results, _, _ = annotate(make_table([(line, 8, "7") for line in lines]))
     assert "".join(results["rhyme"]) == "abbacddcee"
-    assert set(results["stanza_type"]) == {"décima_antiga"}
+    assert "décima_antiga" not in set(results["stanza_type"])
 
 
 def test_analyze_keeps_input_syllables_without_stresses():
@@ -134,3 +146,24 @@ def test_pattern_files_refer_only_to_defined_types():
         assert referenced <= stanza_types, (entry["poem_type"], referenced - stanza_types)
         for key in ("parent_type", "refines_type"):
             assert set(relation_targets(entry, key)) <= poem_types, (entry["poem_type"], key)
+
+
+def canonical_scheme(scheme):
+    """Rename the rhyme letters in order of appearance: cdccd -> abaab."""
+    letters = {}
+    for letter in scheme:
+        letters.setdefault(letter, "abcd"[len(letters)] if len(letters) < 4 else "?")
+    return "".join(letters[letter] for letter in scheme)
+
+
+def test_decima_antiga_is_two_quintillas():
+    entries = {entry["stanza_type"]: entry for entry in load_patterns("stanza_patterns.json")}
+    quintillas = entries["quintilla"]["patterns"]
+    expected = set()
+    for first, second in itertools.product(quintillas, repeat=2):
+        # the second quintilla's two rhymes: new or from the first one
+        for a, b in itertools.permutations("abcd", 2):
+            expected.add(canonical_scheme(first + second.translate(str.maketrans("ab", a + b))))
+    decima = set(entries["décima_antiga"]["patterns"])
+    assert decima == expected
+    assert set(entries["copla_real"]["patterns"]) <= decima

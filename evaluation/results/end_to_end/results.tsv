@@ -932,16 +932,16 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	normalized_text	metric
 931	13	3	Aló pó la mañanciña,	l	espinela	Aló pó la mañanciña,	8	2 7	a".lo "po "la ma.Jan".Ti.Ja,	l	i.Ja	i,a	False		abbaaccddc	abbaaccddc	espinela	0.9166666666666667			-			
 932	13	3	Con esta miña gaitiña	l	espinela	Con esta miña gaitiña	8	2 7	koN "es.ta "mi.Ja gaj".ti.Ja	l	i.Ja	i,a	True		abbaaccddc	abbaaccddc	espinela	0.9166666666666667			-			
 933	13	3	As nenas ei d' engañar.	k	espinela	As nenas ei de enganar.	8	2 4 7	as "ne.nas "ej deN.ga".Jar.	k	ar	a	True		abbaaccddc	abbaaccddc	espinela	0.9166666666666667			-			
-934	13	4	Camiño da romeria,	m	espinela	camiño da romeri~a	8	2 7	ka".mi.Jo da Ro".me.rja,	m	e.rja	e,a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-935	13	4	Debaixo d' un-ha figueira,	n	espinela	Debaixo dunha figueira,	8	2 4 7	de".Baj.So "du.Na fi".Gej.ra,	m	ej.ra	e,a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-936	13	4	Canta meniña solteira	n	espinela	Canta meniña solteira	8	1 4 7	"kan.ta me".ni.Ja sOl".tej.ra	m	ej.ra	e,a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-937	13	4	¡Querote! lle repetia...	m	espinela	¡quérote! lle repetía...	8	1 7	¡"ke.ro.te! Le Re.pe".ti.a...	n	i.a	i,a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-938	13	4	Y él c' á gaita respondia	m	espinela	E él coa gaita respondía	8	1 3 7	E "el ko.a "gaj.ta Res.pon".di.a	n	i.a	i,a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-939	13	4	Por á todas envoucar,	ñ	espinela	Por a todas envoucar,	8	3 7	por a "to.Das em.bow".kar,	ñ	ar	a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-940	13	4	Pois ven fixeira en cantar	ñ	espinela	Pois ven fixeira en cantar	8	2 4 7	"pojs "beN fi".Sej.ra eN kan".tar	ñ	ar	a	False		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-941	13	4	Aló po la mañanciña,	o	espinela	Aló po la mañanciña,	8	2 7	a".lo "pO "la ma.Jan".Ti.Ja,	o	i.Ja	i,a	True		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-942	13	4	Con esta miña gaitiña	o	espinela	Con esta miña gaitiña	8	2 7	koN "es.ta "mi.Ja gaj".ti.Ja	o	i.Ja	i,a	True		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
-943	13	4	As nenas ei d' engañar.	ñ	espinela	As nenas ei de enganar.	8	2 4 7	as "ne.nas "ej deN.ga".Jar.	ñ	ar	a	True		aaabbccddc	111111abba	décima_antiga	0.5833333333333334			-			
+934	13	4	Camiño da romeria,	m	espinela	camiño da romeri~a	8	2 7	ka".mi.Jo da Ro".me.rja,	m	e.rja	e,a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+935	13	4	Debaixo d' un-ha figueira,	n	espinela	Debaixo dunha figueira,	8	2 4 7	de".Baj.So "du.Na fi".Gej.ra,	m	ej.ra	e,a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+936	13	4	Canta meniña solteira	n	espinela	Canta meniña solteira	8	1 4 7	"kan.ta me".ni.Ja sOl".tej.ra	m	ej.ra	e,a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+937	13	4	¡Querote! lle repetia...	m	espinela	¡quérote! lle repetía...	8	1 7	¡"ke.ro.te! Le Re.pe".ti.a...	n	i.a	i,a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+938	13	4	Y él c' á gaita respondia	m	espinela	E él coa gaita respondía	8	1 3 7	E "el ko.a "gaj.ta Res.pon".di.a	n	i.a	i,a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+939	13	4	Por á todas envoucar,	ñ	espinela	Por a todas envoucar,	8	3 7	por a "to.Das em.bow".kar,	ñ	ar	a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+940	13	4	Pois ven fixeira en cantar	ñ	espinela	Pois ven fixeira en cantar	8	2 4 7	"pojs "beN fi".Sej.ra eN kan".tar	ñ	ar	a	False		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+941	13	4	Aló po la mañanciña,	o	espinela	Aló po la mañanciña,	8	2 7	a".lo "pO "la ma.Jan".Ti.Ja,	o	i.Ja	i,a	True		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+942	13	4	Con esta miña gaitiña	o	espinela	Con esta miña gaitiña	8	2 7	koN "es.ta "mi.Ja gaj".ti.Ja	o	i.Ja	i,a	True		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
+943	13	4	As nenas ei d' engañar.	ñ	espinela	As nenas ei de enganar.	8	2 4 7	as "ne.nas "ej deN.ga".Jar.	ñ	ar	a	True		aaabbccddc	-a-a-a-a-a	romance	0.26666666666666666			-			
 944	13	5	Elas louquiñas bailaban	p	espinela	Elas louquiñas bailaban	8	1 4 7	"E.las low".ki.Jas baj".la.BaN	p	a.BaN	a,a	False		abbaaccddc	abbaaccddc	espinela	0.9166666666666667			-			
 945	13	5	E por xunta d' el corrian,	q	espinela	E por xunta del corrían,	8	5 7	E por "Sun.ta "del ko".Ri.aN,	q	i.aN	i,a	False		abbaaccddc	abbaaccddc	espinela	0.9166666666666667			-			
 946	13	5	Cegas... cegas que non vian	q	espinela	Cegas... cegas que non vían	8	1 3 7	"TE.Gas... "TE.Gas ke "noN "bi.aN	q	i.aN	i,a	False		abbaaccddc	abbaaccddc	espinela	0.9166666666666667			-			
@@ -1554,216 +1554,216 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	normalized_text	metric
 1553	24	3	Son aguas mui chirlas que causan arroyos	F	serventesio	Son aguas mui chirlas que causan arroyos	12	1 2 4 5 8 11	"soN "a.Gwas "mu.i "tSir.las ke "kaw.saN a".Ro.jos	F	o.jos	o,o	False		abab	abab	serventesio	0.75			Serie de serventesio			
 1554	24	3	E son carantoñas da literatura	E	serventesio	E son carantoñas da literatura	12	2 5 11	E "soN ka.ran".to.Jas da li.tE.ra".tu.ra	E	u.ra	u,a	False	gaita_galega	abab	abab	serventesio	0.75			Serie de serventesio			
 1555	24	3	Paxaros sin pruma con duros cañotos.	F	serventesio	Paxaros sin pruma con duros cañotos.	12	2 5 8 11	pa".Sa.ros "siN "pru.ma koN "du.ros ka".Jo.tos.	F	o.tos	o,o	False	gaita_galega	abab	abab	serventesio	0.75			Serie de serventesio			
-1556	25	1	Oh quen poidera,	a	romancillo	Oh quen poidera,	5	2 4	"O "kEN poj".De.ra,	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1557	25	1	Pillárte soa,	b	romancillo	Pillárte soa,	5	2 4	pi".Lar.te "sO.a,	b	o.a	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1558	25	1	No seo amigo,	0	romancillo	No seo amigo,	5	2 4	no "se.o a".mi.Go,	-	i.Go	i,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1559	25	1	D' escura cova!	b	romancillo	De escura cova!	5	2 4	de es".ku.ra "kO.Ba!	b	o.Ba	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1560	25	1	E como edra,	a	romancillo	e como   edra	5	4	E "ko.mo "e.Dra	a	e.Dra	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1561	25	1	Que cenguidora,	b	romancillo	Que cenguidora,	5	4	ke TeN.gi".Do.ra,	b	o.ra	o,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1562	25	1	Branca coluna,	0	romancillo	Branca coluna,	5	1 4	"braN.ka ko".lu.na,	-	u.na	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1563	25	1	Premente enrosca;	b	romancillo	Premente enrosca;	5	2 4	prE".men.te en".Ros.ka;	b	os.ka	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1564	25	1	Cos brazos dárche,	0	romancillo	Cos brazos dárche,	5	2 4	kos "bra.Tos "dar.tSe,	-	ar.tSe	a,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1565	25	1	Mil tenras voltas;	b	romancillo	Mil tenras voltas;	5	2 4	"mil "tEn.Ras "bOl.tas;	b	ol.tas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1566	25	1	Decirch' o oido,	0	romancillo	Decircha o oído,	5	2 4	de".Tir.tSa o O".i.Do,	-	i.Do	i,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1567	25	1	Mil tenras cousas;	b	romancillo	Mil tenras cousas;	5	2 4	"mil "tEn.Ras "kow.sas;	b	ow.sas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1568	25	1	E o término atopar da esquiva ruta,	0	romancillo	E o término atopar da esquiva ruta,	11	2 6 8 10	E o "ter.mi.no a.to".par da es".ki.Ba "Ru.ta,	-	u.ta	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1569	25	1	En breve hora!	b	romancillo	en breve   hora	5	2 4	eN "brE.Be "O.ra	b	o.ra	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9783549783549783		
-1570	26	1	Pol-o alto cantando,	0	romancillo	polo   alto cantando	7	3 6	po.lo "al.to kan".tan.do	-	an.do	a,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1571	26	1	O sonoroso vái;	a	romancillo	O sonoroso vái;	7	4 6	o so.no".ro.so "baj;	a	aj	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1572	26	1	Coa aguillada ó lombo,	0	romancillo	coa aguillada   o lombo	7	3 6	ko.a a.Gi".La.Da o "lom.bo	-	om.bo	o,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1573	26	1	E garboso ademan;	a	romancillo	E garboso ademán;	7	3 6	E gar".Bo.so a.De".maN;	a	aN	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1574	26	1	Tardío conducindo,	0	romancillo	Tardío conducindo,	7	2 6	tar".Di.o kon.du".Tin.do,	-	in.do	i,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1575	26	1	En nuite de luar,	a	romancillo	en nu~ite de luar	7	3 6	eN "nu ~ "i.te de lu".ar	a	ar	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1576	26	1	Grave o carro de táboas,	0	romancillo	Grave o carro de táboas,	7	1 3 6	"gra.Be o "ka.Ro de "ta.Bo.as,	-	a.Bo.as	a,a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1577	26	1	Anteposto quezáis;	a	romancillo	Anteposto quezáis;	7	3 6	an.te".pOs.to ke".Tajs;	a	ajs	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1578	26	1	E cal quen non se cuide,	0	romancillo	E cal quen non se cuide,	7	3 6	E "kal "kEN "noN se "kwi.De,	-	i.De	i,e	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1579	26	1	Q' o poidan escuitar;	a	romancillo	Que o poidan escuitar;	7	2 6	ke o "pOj.DaN es.kwi".tar;	a	ar	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1580	26	1	Por cousas que n' esprica,	0	romancillo	Por cousas que nesprica,	7	2 6	por "kow.sas ke nes".pri.ka,	-	i.ka	i,a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1581	26	1	D' un suïdoso afan,	a	romancillo	Dun suïdoso afán,	7	1 4 6	"duN su.i".Do.so a".faN,	a	aN	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1582	26	1	Mil pungentes recordos,	0	romancillo	Mil punxentes recordos,	7	1 3 6	"mil pun".Sen.tes Re".kor.Dos,	-	or.Dos	o,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1583	26	1	Se prace en espallar;	a	romancillo	Se prace en espallar;	7	2 6	se "pra.Te eN es.pa".Lar;	a	ar	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1584	26	1	Mil vagas suïdades,	0	romancillo	Mil vagas suïdades,	7	2 6	"mil "ba.Gas su.i".Da.Des,	-	a.Des	a,e	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1585	26	1	Ceiband' os ecos vai;	a	romancillo	Ceibanda os ecos vai;	7	2 4 6	Tej".Ban.da os "E.kos "baj;	a	aj	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8832070707070706		
-1586	26	2	E da pequena pátria a servidume,	0	romancillo	E da pequena pátria a servidume,	11	4 6 10	E da pe".ke.na "pa.trja a ser.Bi".Du.me,	-	u.me	u,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1587	26	2	Parece recordar...	a	romancillo	Parece recordar...	7	2 6	pa".re.Te Re.kor".Dar...	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1588	26	2	Ó pé do noto	0	romancillo	o pé do noto	5	2 4	o "pE do "nO.to	-	o.to	o,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1589	26	2	Ben os mira ó pasar;	a	romancillo	Ben os mira o pasar;	7	1 3 6	"bEN os "mi.ra o pa".sar;	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1590	26	2	Q' en masa escura e infórme,	0	romancillo	Que en masa escura e infórme,	7	2 4 6	ke eN "ma.sa es".ku.ra E iF".for.me,	-	or.me	o,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1591	26	2	Ajuntados están;	a	romancillo	axuntados están;	7	3 6	a.Sun".ta.Dos es".taN;	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1592	26	2	E na nativa costa,	b	romancillo	E na nativa costa,	7	4 6	E na na".ti.Ba "kOs.ta,	b	os.ta	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1593	26	2	Os escuita fungar:	a	romancillo	Os escuita fungar:	7	3 6	os es".kwi.ta fuN".gar:	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1594	26	2	Parécelle que soan,	b	romancillo	Parécelle que soan,	7	2 6	pa".re.Te.Le ke "so.aN,	b	o.aN	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1595	26	2	Intrépido compás,	a	romancillo	Intrépido compás,	7	2 6	in".trE.pi.Do kom".pas,	a	as	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1596	26	2	Cuida, que do combate,	0	romancillo	Cuida, que do combate,	7	1 6	"kwi.Da, ke do kom".ba.te,	-	a.te	a,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1597	26	2	Murmuran o siñal;	a	romancillo	Murmuran o sinal;	7	2 6	mur".mu.raN o si".Jal;	a	al	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1598	26	2	En escadron formados,	0	romancillo	En escadron formados,	7	3 6	eN es".ka.DroN for".ma.Dos,	-	a.Dos	a,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1599	26	2	Cal gente de Breogán,	a	romancillo	cal xente de brogán	7	2 6	"kal "gen.te de bre.o".GaN,	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8832070707070706		
-1600	26	3	En falange de ferro ben tecida,	0	romancillo	En falanxe de ferro ben tecida,	11	3 6 8 10	eN fa".lan.Se de "fE.Ro "bEN te".Ti.Da,	-	i.Da	i,a	False								romancillo	0.8832070707070706		
-1601	26	3	Que s' aprest' a luitar.	a	romancillo	Que se apresta a luitar.	7	3 6	ke se a".pres.ta a lu.i".tar.	a	ar	a	False								romancillo	0.8832070707070706		
-1602	27	1	Xóven, c‘ un tesouro	0	romancillo	Xóven, cun tesouro	6	1 3 5	"So.BeN, "kuN te".sow.ro	-	ow.ro	o,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1603	27	1	desperanzas ledas,	a	romancillo	desperanzas ledas,	6	3 5	des.pe".ran.Tas "le.Das,	a	e.Das	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1604	27	1	dono d‘os amores	0	romancillo	dono dos amores	6	1 5	"do.no dos a".mo.res	-	o.res	o,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1605	27	1	virxes d‘unha nena,	a	romancillo	virxes dunha nena,	6	1 3 5	"bir.Ses "du.Na "ne.na,	a	e.na	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1606	27	1	era ô tempo, cando	0	romancillo	era o tempo, cando	6	1 3 5	"E.ra o "tEm.po, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1607	27	1	saindo d‘ aldea	a	romancillo	saíndo da aldea	6	2 5	sa".in.do da al".de.a	a	e.a	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1608	27	1	pra facer fortua	0	romancillo	pra facer fortu~a	6	3 5	pra fa".Ter "for.tu.a	-	or.tu.a	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1609	27	1	fun á estranas terras.	a	romancillo	fun a estrañas terras.	6	1 3 5	"fuN a es".tra.Jas "tE.Ras.	a	e.Ras	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1610	27	2	¡Nai que me criache,	0	romancillo	na~i que me criache	6	1 5	na ~ "i ke me kri".a.tSe	-	a.tSe	a,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1611	27	2	non me coneceras	a	romancillo	non me coñeceras	6	1 5	"noN me ko.ne".Te.ras	a	e.ras	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1612	27	2	se me vises cando	0	romancillo	se me vises cando	6	3 5	se me "bi.ses "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1613	27	2	retornei pra ela...,	a	romancillo	retornéi pra   ela	6	3 5	Re.tor".nej pra "E.la	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1614	27	2	por que solo trouxen	0	romancillo	por que solo trouxen	6	3 5	por ke "sO.lo "trow.SeN	-	ow.SeN	o,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1615	27	2	galayos e penas,	a	romancillo	galayos e penas,	6	2 5	ga".la.jos E "pe.nas,	a	e.nas	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1616	27	2	angurras n-a frente,	0	romancillo	angurras na frente,	6	2 5	aN".gu.Ras na "fren.te,	-	en.te	e,e	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1617	27	2	canas n-a cabeza!	a	romancillo	canas na cabeza!	6	1 5	"ka.nas na ka".Be.Ta!	a	e.Ta	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1618	27	3	Cheguei ô meu pobo	0	romancillo	Cheguéi o méu pobo	6	2 5	tSe".Gej o "mew "pO.Bo	-	o.Bo	o,o	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1619	27	3	sendo noite pêcha,	a	romancillo	sendo noite pêcha,	6	1 3 5	"sen.do "noj.te "pe.tSa,	a	e.tSa	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1620	27	3	noite com‘ as tumbas	0	romancillo	noite como as tumbas	6	1 5	"noj.te "ko.mo as "tum.bas	-	um.bas	u,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1621	27	3	caladiña e negra.	a	romancillo	caladiña e negra.	6	3 5	ka.la".Di.Ja E "ne.Gra.	a	e.Gra	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1622	27	4	Os veciños cansos	0	romancillo	Os veciños cansos	6	3 5	os be".Ti.Jos "kan.sos	-	an.sos	a,o	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1623	27	4	de cavar n-as terras,	a	romancillo	de cavar nas terras,	6	3 5	de ka".Bar nas "tE.Ras,	a	e.Ras	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1624	27	4	buscaban n-o sono	0	romancillo	buscaban no sono	6	2 5	bus".ka.BaN no "so.no	-	o.no	o,o	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1625	27	4	folganza compreta.	a	romancillo	folganza compreta.	6	2 5	fol".Gan.Ta kom".pre.ta.	a	e.ta	e,a	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1626	27	5	Non com‘outras noites	0	romancillo	Non como outras noites	6	1 3 5	"noN "ko.mo "ow.tras "noj.tes	-	oj.tes	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1627	27	5	soaban n-a serra	a	romancillo	so~aban na serra	6	2 5	"so ~ "a.BaN na "sE.Ra	a	e.Ra	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1628	27	5	alá lonxe... os ecos	0	romancillo	alá lonxe... os ecos	6	2 5	a".la "lon.Se... os "E.kos	-	e.kos	e,o	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1629	27	5	d‘ a gaita parleira,	a	romancillo	da gaita parleira,	6	2 5	da "gaj.ta par".lej.ra,	a	ej.ra	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1630	27	5	nin os aturuxos	0	romancillo	nin os aturuxos	6	5	niN os a.tu".ru.Sos	-	u.Sos	u,o	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1631	27	5	d‘ a trullada leda,	a	romancillo	da trullada leda,	6	3 5	da tru".La.Da "le.Da,	a	e.Da	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1632	27	5	e solo os ladridos	0	romancillo	e solo os ladridos	6	2 5	E "sO.lo os la".Dri.Dos	-	i.Dos	i,o	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1633	27	5	d‘os cás d‘as facendas,	a	romancillo	dos cás das facendas,	6	5	dos kas das fa".Ten.das,	a	en.das	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1634	27	5	que ond‘ â porta dormen	0	romancillo	que onde a porta dormen	6	3 5	ke "on.de a "pOr.ta "dOr.meN	-	or.meN	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1635	27	5	presos â cadéa,	a	romancillo	presos a cadéa,	6	1 5	"pre.sos a ka".De.a,	a	e.a	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1636	27	5	por tempos turbaban	0	romancillo	por tempos turbaban	6	2 5	por "tEm.pos tur".Ba.BaN	-	a.BaN	a,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1637	27	5	a calma solémnia.	a	romancillo	a calma solémnia.	6	2 5	a "kal.ma so".leN.nja.	a	eN.nja	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1638	27	6	Pasei sunt‘ o vello	0	romancillo	Paséi sunta o vello	6	2 5	pa".sej "sun.ta o "bE.Lo	-	e.Lo	e,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1639	27	6	cruceiro de pedra	a	romancillo	cruceiro de pedra	6	2 5	kru".Tej.ro de "pE.Dra	a	e.Dra	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1640	27	6	testigo d‘as miñas	0	romancillo	testigo das míñas	6	2 5	tes".ti.Go das "mi.Jas	-	i.Jas	i,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1641	27	6	amantes escenas;	a	romancillo	amantes escenas;	6	2 5	a".man.tes es".Te.nas;	a	e.nas	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1642	27	6	collin pol-o atallo,	0	romancillo	collín polo atallo,	6	2 5	ko".LiN po.lo a".ta.Lo,	-	a.Lo	a,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1643	27	6	y-âs apalpadelas,	a	romancillo	e as apalpadelas,	6	5	E as a.pal.pa".DE.las,	a	e.las	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1644	27	6	pond‘ os pés n-os seixos.	0	romancillo	pondo os pés nos seixos.	6	1 3 5	"pon.do os "pEs nos "sej.Sos.	-	ej.Sos	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1645	27	6	y-as mans n-as silveiras,	a	romancillo	e as mans nas silveiras,	6	2 5	E as "maNs nas sil".Bej.ras,	a	ej.ras	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1646	27	6	fun á dar co-a casa	0	romancillo	fun a dar coa casa	6	1 3 5	"fuN a "dar ko.a "ka.sa	-	a.sa	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1647	27	6	d‘ a miña Sabela..	a	romancillo	da míña Sabela ..	6	2 5	da "mi.Ja sa".BE.la..	a	e.la	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1648	27	7	Inda estaba â porta.	0	romancillo	Inda estaba a porta.	6	1 3 5	"in.da es".ta.Ba a "pOr.ta.	-	or.ta	o,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1649	27	7	d‘o corral aberta;	a	romancillo	do corral aberta;	6	3 5	do ko".Ral a".BEr.ta;	a	er.ta	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1650	27	7	subin alancando	0	romancillo	subín alancando	6	2 5	su".BiN a.laN".kan.do	-	an.do	a,o	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1651	27	7	poi-as escaleiras,	a	romancillo	poias escaleiras,	6	5	"pO.jas es.ka".lej.ras,	a	ej.ras	e,a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1652	27	7	e ben pronto vínme	0	romancillo	e ben pronto vínme	6	2 5	E "bEN "pron.to "biN.me	-	iN.me	i,e	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1653	27	7	n-a solaina estensa.	a	romancillo	na solaina estensa.	6	3 5	na so".laj.na es".ten.sa.	a	en.sa	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1654	27	8	Axexei d‘a porta	0	romancillo	Axexéi da porta	6	3 5	a.Se".Sej da "pOr.ta	-	or.ta	o,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1655	27	8	pol-as rendixelas,	a	romancillo	polas rendixelas,	6	5	po.las Ren.di".Se.las,	a	e.las	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1656	27	8	e cal fora, drento	0	romancillo	e cal fora, drento	6	3 5	E "kal "fo.ra, "dren.to	-	en.to	e,o	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1657	27	8	vin as mesmas trévoas..	a	romancillo	vin as mesmas trévoas ..	6	1 3 5	"biN as "mEs.mas "tre.Bo.as..	a	e.Bo.as	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1658	27	9	Enton, pol-a mente	0	romancillo	entón, pola mente	6	2 5	en".toN, po.la "men.te	-	en.te	e,e	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1659	27	9	pasoume unha idea;	a	romancillo	pasoume unha idea;	6	2 5	pa".sow.me "u.Na i".DE.a;	a	e.a	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1660	27	9	lembreime d‘as suas	0	romancillo	lembreime das súas	6	2 5	lem".brej.me das "su.as	-	u.as	u,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1661	27	9	palabras postreiras:	a	romancillo	palabras postreiras:	6	2 5	pa".la.Bras pos".trej.ras:	a	ej.ras	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1662	27	9	«váste, mais ben pode	0	romancillo	«váste, máis ben pode	6	1 3 5	« "bas.te, "majs "bEN "po.De	-	o.De	o,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1663	27	9	ser que cando veñas,	a	romancillo	ser que cando veñas,	6	1 5	"ser ke "kan.do "be.Jas,	a	e.Jas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1664	27	9	que m‘ atopes morta,	0	romancillo	que me atopes morta,	6	3 5	ke me a".to.pes "mOr.ta,	-	or.ta	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1665	27	9	que non mais me vexas.»	a	romancillo	que non máis me vexas .»	6	2 5	ke "noN "majs me "be.Sas. »	a	e.Sas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1666	27	10	¡Non toleo, cando	0	romancillo	¡Non toleo, cando	6	1 3 5	¡"noN to".le.o, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1667	27	10	non toleei d‘ aquela!	a	romancillo	non toléi daquela	6	1 3 5	"noN to.le".ej da".kE.la!	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1668	27	10	fun car‘ ô palleiro,	0	romancillo	fun cara o palleiro,	6	2 5	"fuN "ka.ra o pa".Lej.ro,	-	ej.ro	e,o	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1669	27	10	e dínme tal presa	a	romancillo	e dínme tal presa	6	2 5	E "diN.me "tal "pre.sa	a	e.sa	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1670	27	10	que d‘ ali á ben pouco,	0	romancillo	que de alí a ben pouco,	6	3 5	ke de a".li a "bEN "pow.ko,	-	ow.ko	o,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1671	27	10	nin feito por méigas,	a	romancillo	nin feito por méigas,	6	2 5	niN "fej.to por "mej.Gas,	a	ej.Gas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1672	27	10	xa tiña un fachuco	0	romancillo	xa tiña un fachuco	6	1 3 5	"Sa "ti.Ja "uN fa".tSu.ko	-	u.ko	u,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1673	27	10	de pallas acesas.	a	romancillo	de pallas acesas.	6	2 5	de "pa.Las a".Te.sas.	a	e.sas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1674	27	11	Volvinme pra porta,	0	romancillo	Volvinme pra porta,	6	2 5	bol".BiN.me pra "pOr.ta,	-	or.ta	o,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1675	27	11	logo arrempuxéina;	a	romancillo	logo arrempuxéina;	6	5	"lO.Go a.Rem.pu".Sej.na;	a	ej.na	e,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1676	27	11	berrei canto puden	0	romancillo	berréi canto puden	6	2 5	be".Rej "kan.to "pu.DeN	-	u.DeN	u,e	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1677	27	11	chamando á Sabela,	a	romancillo	chamando a Sabela,	6	2 5	tSa".man.do a sa".BE.la,	a	e.la	e,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1678	27	11	¡e nada... o silencio	0	romancillo	¡e nada... o silencio	6	2 5	¡E "na.Da... o si".lEn.Tjo	-	en.Tjo	e,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1679	27	11	y-a quietude mesma!	a	romancillo	e a quietude mesma!	6	3 5	E a kjE".tu.De "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1680	27	11	Tentei a ventana	0	romancillo	Tentéi a ventana	6	2 5	ten".tej a ben".ta.na	-	a.na	a,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1681	27	11	onde a luz puxera	a	romancillo	onde a luz puxera	6	3 5	"on.de a "luT pu".SE.ra	a	e.ra	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1682	27	11	ô mediar a noite	0	romancillo	o mediar a noite	6	3 5	o me".Djar a "noj.te	-	oj.te	o,e	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1683	27	11	cando sain d‘ aldea,	a	romancillo	cando s#ín da aldea	6	3 5	"kan.do erro # "iN da al".de.a	a	e.a	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1684	27	11	e nada tampouco...	b	romancillo	e nada tampouco...	6	2 5	E "na.Da tam".pow.ko...	b	ow.ko	o,o	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1685	27	11	hachábase pêcha,	a	romancillo	hachábase pêcha,	6	2 5	a".tSa.Ba.se "pe.tSa,	a	e.tSa	e,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1686	27	11	pêcha... ¡e mal agoiro!	b	romancillo	pêcha   e mal agoiro	6	1 3 5	"pe.tSa E "mal a".Goj.ro	b	oj.ro	o,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1687	27	11	de froles deserta...	a	romancillo	de froles deserta...	6	2 5	de "fro.les de".sEr.ta...	a	er.ta	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1688	27	12	¡Ollos que tal virón,	0	romancillo	¡Ollos que tal virón,	7	1 4 6	¡"o.Los ke "tal bi".roN,	-	oN	o	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1689	27	12	nunca Dios me dera!	a	romancillo	nunca Dios me dera!	6	1 3 5	"nuN.ka di".os me "de.ra!	a	e.ra	e,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1690	27	12	¿como vivo agora?	0	romancillo	¿como vivo agora?	6	3 5	¿"ko.mo "bi.Bo a".Go.ra?	-	o.ra	o,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1691	27	12	¿que farei sen ela?	a	romancillo	¿que faréi sen ela?	6	3 5	¿ke fa".rej seN "E.la?	a	e.la	e,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1692	27	12	está morta ou viva?	c	romancillo	está morta ou viva?	6	2 5	es".ta "mOr.ta "ow "bi.Ba?	c	i.Ba	i,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1693	27	12	e cal si quixera	a	romancillo	e cal si quixera	6	5	E "kal "si ki".SE.ra	a	e.ra	e,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1694	27	12	perguntarlle ó ceo	0	romancillo	perguntarlle o ceo	6	3 5	per.Gun".tar.Le o "TE.o	-	e.o	e,o	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1695	27	12	pol-a miña prenda,	a	romancillo	pola míña prenda,	6	3 5	po.la "mi.Ja "pren.da,	a	en.da	e,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1696	27	12	a atóneta vista	c	romancillo	a atóneta vista	6	2 5	a a".to.ne.ta "bis.ta	c	is.ta	i,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1697	27	12	n‘ altura fixéina.	a	romancillo	naltura fixéina.	6	2 5	nal".tu.ra fi".Sej.na.	a	ej.na	e,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1698	27	13	Estaba muy triste,	0	romancillo	Estaba muy triste,	6	2 5	es".ta.Ba "muj "tris.te,	-	is.te	i,e	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1699	27	13	de loito coberta,	a	romancillo	de loito coberta,	6	2 5	de "loj.to ko".Ber.ta,	a	er.ta	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1700	27	13	faltáballe o vago	0	romancillo	faltáballe o vago	6	2 5	fal".ta.Ba.Le o "ba.Go	-	a.Go	a,o	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1701	27	13	fulgor d‘as estrelas,	a	romancillo	fulgor das estrelas,	6	2 5	ful".Gor das es".tre.las,	a	e.las	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1702	27	13	que son o feitizo	0	romancillo	que son o feitizo	6	2 5	ke "soN o fej".ti.To	-	i.To	i,o	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1703	27	13	d‘as noites sereas,	a	romancillo	das noites sereas,	6	2 5	das "noj.tes se".re.as,	a	e.as	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1704	27	13	n-as que s'ademira	0	romancillo	nas que se ademira	6	5	nas ke se a.De".mi.ra	-	i.ra	i,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1705	27	13	de Dios a grandeza.	a	romancillo	de Dios a grandeza.	6	2 5	de di".os a gran".de.Ta.	a	e.Ta	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1706	27	14	Inda vive—dixen—	d	romancillo	Inda vive dixen	6	1 3 5	"in.da "bi.Be "di.SeN	d	i.SeN	i,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1707	27	14	curazon, alenta,	a	romancillo	curazon, alenta,	6	2 5	ku".ra.ToN, a".len.ta,	a	en.ta	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1708	27	14	que s‘ el a morrese	0	romancillo	que se el a morrese	6	2 5	ke se "el a mo".Re.se	-	e.se	e,e	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1709	27	14	non ansi estiveran	a	romancillo	non ansi estiveran	6	2 5	"noN "an.si es.ti".BE.raN	a	e.raN	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1710	27	14	o ceo tan triste	d	romancillo	o ceo tan triste	6	2 5	o "TE.o "taN "tris.te	d	is.te	i,e	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1711	27	14	y-a noite tan negra;	a	romancillo	e a noite tan negra;	6	2 5	E a "noj.te "taN "ne.Gra;	a	e.Gra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1712	27	14	pois o verme solo	0	romancillo	pois o verme solo	6	1 3 5	"pojs o "bEr.me "sO.lo	-	o.lo	o,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1713	27	14	dempois d‘ unha ausencia,	a	romancillo	dempós de unha ausencia	6	2 5	dem".pos de "u.Na aw".sEn.Tja	a	en.Tja	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1714	27	14	ô ver o profundo	0	romancillo	o ver o profundo	6	2 5	o "ber o pro".fun.do	-	un.do	u,o	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1715	27	14	delor que m‘ apena,	a	romancillo	delor que me apena,	6	2 5	de".lor ke me a".pe.na,	a	e.na	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1716	27	14	pra darme esperanza,	0	romancillo	pra darme esperanza,	6	2 5	pra "dar.me es.pe".ran.Ta,	-	an.Ta	a,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1717	27	14	meu ánxel, collera	a	romancillo	meu ánxel, collera	6	2 5	"mew "an.Sel, ko".Le.ra	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1718	27	14	forza, voz e vida	0	romancillo	forza, voz e vida	6	1 3 5	"for.Ta, "bOT E "bi.Da	-	i.Da	i,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1719	27	14	n-a luz d‘ unha estrela.	a	romancillo	na luz de unha estrela.	6	2 5	na "luT de "u.Na es".tre.la.	a	e.la	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1720	27	15	Pensando estas cousas	0	romancillo	Pensando estas cousas	6	2 5	pen".san.do "es.tas "kow.sas	-	ow.sas	o,a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1721	27	15	demais pracenteiras,	a	romancillo	demáis pracenteiras,	6	2 5	de".majs pra.Ten".tej.ras,	a	ej.ras	e,a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1722	27	15	pra quen nunca sorte	0	romancillo	pra quen nunca sorte	6	2 5	pra "kEN "nuN.ka "sOr.te	-	or.te	o,e	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1723	27	15	nin pracer tivera,	a	romancillo	nin pracer tivera,	6	3 5	niN pra".Ter ti".BE.ra,	a	e.ra	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1724	27	15	pousei os meus ollos	0	romancillo	pouséi os méus ollos	6	2 5	pow".sej os "mews "o.Los	-	o.Los	o,o	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1725	27	15	n-a estension d‘ a veiga.	a	romancillo	na estensión da veiga.	6	3 5	na es.ten".sjoN da "bej.Ga.	a	ej.Ga	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1726	27	16	¡Cal non foi meu pasmo	0	romancillo	¡Cal non foi meu pasmo	6	2 5	¡"kal "noN "foj "mew "pas.mo	-	as.mo	a,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1727	27	16	y-a miña sorpresa,	a	romancillo	e a míña sorpresa,	6	2 5	E a "mi.Ja sor".pre.sa,	a	e.sa	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1728	27	16	cando vin no escuro	0	romancillo	cando vin no escuro	6	3 5	"kan.do "biN no es".ku.ro	-	u.ro	u,o	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1729	27	16	blanquexar a cirexa,	a	romancillo	blanquexar a cirexa,	7	3 6	blaN.ke".Sar a Ti".re.Sa,	a	e.Sa	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1730	27	16	e no adro, onde	0	romancillo	e no   adro   onde	6	3 5	E no "a.Dro "on.de	-	on.de	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1731	27	16	os mortos enterran,	a	romancillo	os mortos enterran,	6	2 5	os "mOr.tos en".te.RaN,	a	e.RaN	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1732	27	16	vag-ar pol-os ventos	0	romancillo	vagar polos ventos	6	2 5	ba".Gar po.los "ben.tos	-	en.tos	e,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1733	27	16	duas luces intensas,	a	romancillo	d#ús luces intensas	6	2 5	erro # "us "lu.Tes in".ten.sas	a	en.sas	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1734	27	16	brancas, pero brancas	0	romancillo	brancas, pero brancas	6	1 5	"braN.kas, "pe.ro "braN.kas	-	aN.kas	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1735	27	16	com‘ a neve mesma!	a	romancillo	como a neve mesma!	6	3 5	"ko.mo a "nE.Be "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1736	27	17	Corren moito, voan...	e	romancillo	Corren moito, voan...	6	1 3 5	"kO.ReN "moj.to, "bo.aN...	e	o.aN	o,a	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1737	27	17	¿serán volvoretas?	a	romancillo	¿serán volvoretas?	6	2 5	¿se".raN bol.Bo".re.tas?	a	e.tas	e,a	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1738	27	17	non: que pol-a noite	0	romancillo	non: que pola noite	6	1 5	"noN: ke po.la "noj.te	-	oj.te	o,e	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1739	27	17	non se pode vêlas.	a	romancillo	non se pode vêlas.	6	1 3 5	"noN se "po.De "bE.las.	a	e.las	e,a	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1740	27	18	Unha vay â outra	e	romancillo	unha vay   a   outra	6	1 3 5	"u.Na "baj a "ow.tra	e	ow.tra	o,a	False		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1741	27	18	siguindo lixeira,	a	romancillo	siguindo lixeira,	6	2 5	si".Gin.do li".Sej.ra,	a	ej.ra	e,a	False	gaita_galega	ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1742	27	18	como si fuxira	0	romancillo	como si fuxira	6	5	"ko.mo "si fu".Si.ra	-	i.ra	i,a	False	gaita_galega	ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1743	27	18	e quixer collêla...	a	romancillo	e quixer collêla...	5	4	E ki".SEr ko".Le.la...	a	e.la	e,a	False		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1744	27	18	¿si serán cicaes	0	romancillo	¿si serán cicaes	6	3 5	¿"si se".raN Ti".ka.es	-	a.es	a,e	False		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1745	27	18	duas almas en pena?	a	romancillo	d#ús almas en pena	6	2 5	erro # "us "al.mas eN "pe.na	a	e.na	e,a	True		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1746	27	19	No adro..., entr‘as tumbas...	0	romancillo	No adro ..., entre as tumbas...	6	1 5	no "a.Dro..., "en.tre as "tum.bas...	-	um.bas	u,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1747	27	19	n-a hora suprema	a	romancillo	na   hora suprema	6	2 5	na "O.ra su".pre.ma	a	e.ma	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1748	27	19	en que os mortos falan	f	romancillo	en que os mortos falan	6	3 5	eN ke os "mOr.tos "fa.laN	f	a.laN	a,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1749	27	19	y-as mortaxas deixan...,	a	romancillo	e as mortaxas deixan ...,	6	3 5	E as mor".ta.Sas "dej.SaN...,	a	ej.SaN	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1750	27	19	¡Xesus, Dios te ‘axude!	0	romancillo	¡Xesús, Dios te axude!	6	2 5	¡SE".sus, di".os te a".Su.De!	-	u.De	u,e	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1751	27	19	Pode ser que as sexan!	a	romancillo	Pode ser que as sexan!	6	1 3 5	"po.De "ser ke as "se.SaN!	a	e.SaN	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1752	27	20	¿Serán d‘ a compaña	f	romancillo	¿Serán da compaña	6	2 5	¿se".raN da kom".pa.Ja	f	a.Ja	a,a	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	1		
-1753	27	20	duas q‘ â desfeita	a	romancillo	dúas que a desfeita	6	1 5	"du.as ke a des".fej.ta	a	ej.ta	e,a	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	1		
-1754	27	20	andan, ou enfermos	0	romancillo	andan, ou enfermos	6	1 5	"an.daN, "ow eF".fer.mos	g	er.mos	e,o	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	1		
-1755	27	20	n-a parroquea ventana	f	romancillo	na parroquea ventana	8	4 7	na pa.Ro".ke.a ben".ta.na	f	a.na	a,a	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	1		
-1756	27	21	Almas d‘ outro mundo,	0	romancillo	Almas de outro mundo,	6	1 3 5	"al.mas de "ow.tro "mun.do,	-	un.do	u,o	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1757	27	21	luces que n-as tréboas	a	romancillo	luces que nas tréboas	6	1 5	"lu.Tes ke nas "tre.Bo.as	a	e.Bo.as	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1758	27	21	brilás cal lostregos;	0	romancillo	brilás cal lostregos;	6	2 5	bri".las "kal los".tre.Gos;	g	e.Gos	e,o	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1759	27	21	¿sondes aparencia	a	romancillo	¿sondes aparencia	6	1 5	¿"son.des a.pa".rEn.Tja	a	en.Tja	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1760	27	21	ou de cert-o sondes	0	romancillo	ou de certo sondes	6	3 5	"ow de "TEr.to "son.des	-	on.des	o,e	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1761	27	21	duas almas en pena?	a	romancillo	d#ús almas en pena	6	2 5	erro # "us "al.mas eN "pe.na	a	e.na	e,a	True		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	1		
-1762	27	22	Cand‘ eu tal falaba,	0	romancillo	Cando eu tal falaba,	6	2 5	"kan.do "ew "tal fa".la.Ba,	-	a.Ba	a,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1763	27	22	xa despareceran,	a	romancillo	xa despareceran,	6	1 5	"Sa des.pa.re".Te.raN,	a	e.raN	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1764	27	22	espritus ou bruxas,	0	romancillo	espritus ou bruxas,	6	2 5	es".pri.tus "ow "bru.Sas,	-	u.Sas	u,a	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
-1765	27	22	as luces aquelas.	a	romancillo	as luces aquelas.	6	2 5	as "lu.Tes a".ke.las.	a	e.las	e,a	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	1		
+1556	25	1	Oh quen poidera,	a	romancillo	Oh quen poidera,	5	2 4	"O "kEN poj".De.ra,	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1557	25	1	Pillárte soa,	b	romancillo	Pillárte soa,	5	2 4	pi".Lar.te "sO.a,	b	o.a	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1558	25	1	No seo amigo,	0	romancillo	No seo amigo,	5	2 4	no "se.o a".mi.Go,	-	i.Go	i,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1559	25	1	D' escura cova!	b	romancillo	De escura cova!	5	2 4	de es".ku.ra "kO.Ba!	b	o.Ba	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1560	25	1	E como edra,	a	romancillo	e como   edra	5	4	E "ko.mo "e.Dra	a	e.Dra	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1561	25	1	Que cenguidora,	b	romancillo	Que cenguidora,	5	4	ke TeN.gi".Do.ra,	b	o.ra	o,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1562	25	1	Branca coluna,	0	romancillo	Branca coluna,	5	1 4	"braN.ka ko".lu.na,	-	u.na	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1563	25	1	Premente enrosca;	b	romancillo	Premente enrosca;	5	2 4	prE".men.te en".Ros.ka;	b	os.ka	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1564	25	1	Cos brazos dárche,	0	romancillo	Cos brazos dárche,	5	2 4	kos "bra.Tos "dar.tSe,	-	ar.tSe	a,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1565	25	1	Mil tenras voltas;	b	romancillo	Mil tenras voltas;	5	2 4	"mil "tEn.Ras "bOl.tas;	b	ol.tas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1566	25	1	Decirch' o oido,	0	romancillo	Decircha o oído,	5	2 4	de".Tir.tSa o O".i.Do,	-	i.Do	i,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1567	25	1	Mil tenras cousas;	b	romancillo	Mil tenras cousas;	5	2 4	"mil "tEn.Ras "kow.sas;	b	ow.sas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1568	25	1	E o término atopar da esquiva ruta,	0	romancillo	E o término atopar da esquiva ruta,	11	2 6 8 10	E o "ter.mi.no a.to".par da es".ki.Ba "Ru.ta,	-	u.ta	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1569	25	1	En breve hora!	b	romancillo	en breve   hora	5	2 4	eN "brE.Be "O.ra	b	o.ra	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.9877344877344878			romancillo	0.9761904761904763		
+1570	26	1	Pol-o alto cantando,	0	romancillo	polo   alto cantando	7	3 6	po.lo "al.to kan".tan.do	-	an.do	a,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1571	26	1	O sonoroso vái;	a	romancillo	O sonoroso vái;	7	4 6	o so.no".ro.so "baj;	a	aj	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1572	26	1	Coa aguillada ó lombo,	0	romancillo	coa aguillada   o lombo	7	3 6	ko.a a.Gi".La.Da o "lom.bo	-	om.bo	o,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1573	26	1	E garboso ademan;	a	romancillo	E garboso ademán;	7	3 6	E gar".Bo.so a.De".maN;	a	aN	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1574	26	1	Tardío conducindo,	0	romancillo	Tardío conducindo,	7	2 6	tar".Di.o kon.du".Tin.do,	-	in.do	i,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1575	26	1	En nuite de luar,	a	romancillo	en nu~ite de luar	7	3 6	eN "nu ~ "i.te de lu".ar	a	ar	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1576	26	1	Grave o carro de táboas,	0	romancillo	Grave o carro de táboas,	7	1 3 6	"gra.Be o "ka.Ro de "ta.Bo.as,	-	a.Bo.as	a,a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1577	26	1	Anteposto quezáis;	a	romancillo	Anteposto quezáis;	7	3 6	an.te".pOs.to ke".Tajs;	a	ajs	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1578	26	1	E cal quen non se cuide,	0	romancillo	E cal quen non se cuide,	7	3 6	E "kal "kEN "noN se "kwi.De,	-	i.De	i,e	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1579	26	1	Q' o poidan escuitar;	a	romancillo	Que o poidan escuitar;	7	2 6	ke o "pOj.DaN es.kwi".tar;	a	ar	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1580	26	1	Por cousas que n' esprica,	0	romancillo	Por cousas que nesprica,	7	2 6	por "kow.sas ke nes".pri.ka,	-	i.ka	i,a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1581	26	1	D' un suïdoso afan,	a	romancillo	Dun suïdoso afán,	7	1 4 6	"duN su.i".Do.so a".faN,	a	aN	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1582	26	1	Mil pungentes recordos,	0	romancillo	Mil punxentes recordos,	7	1 3 6	"mil pun".Sen.tes Re".kor.Dos,	-	or.Dos	o,o	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1583	26	1	Se prace en espallar;	a	romancillo	Se prace en espallar;	7	2 6	se "pra.Te eN es.pa".Lar;	a	ar	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1584	26	1	Mil vagas suïdades,	0	romancillo	Mil vagas suïdades,	7	2 6	"mil "ba.Gas su.i".Da.Des,	-	a.Des	a,e	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1585	26	1	Ceiband' os ecos vai;	a	romancillo	Ceibanda os ecos vai;	7	2 4 6	Tej".Ban.da os "E.kos "baj;	a	aj	a	False		-a-a-a-a-a-a-a-a	-a-a-a-a-a-a-a-a	romancillo	1			romancillo	0.8813131313131314		
+1586	26	2	E da pequena pátria a servidume,	0	romancillo	E da pequena pátria a servidume,	11	4 6 10	E da pe".ke.na "pa.trja a ser.Bi".Du.me,	-	u.me	u,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1587	26	2	Parece recordar...	a	romancillo	Parece recordar...	7	2 6	pa".re.Te Re.kor".Dar...	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1588	26	2	Ó pé do noto	0	romancillo	o pé do noto	5	2 4	o "pE do "nO.to	-	o.to	o,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1589	26	2	Ben os mira ó pasar;	a	romancillo	Ben os mira o pasar;	7	1 3 6	"bEN os "mi.ra o pa".sar;	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1590	26	2	Q' en masa escura e infórme,	0	romancillo	Que en masa escura e infórme,	7	2 4 6	ke eN "ma.sa es".ku.ra E iF".for.me,	-	or.me	o,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1591	26	2	Ajuntados están;	a	romancillo	axuntados están;	7	3 6	a.Sun".ta.Dos es".taN;	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1592	26	2	E na nativa costa,	b	romancillo	E na nativa costa,	7	4 6	E na na".ti.Ba "kOs.ta,	b	os.ta	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1593	26	2	Os escuita fungar:	a	romancillo	Os escuita fungar:	7	3 6	os es".kwi.ta fuN".gar:	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1594	26	2	Parécelle que soan,	b	romancillo	Parécelle que soan,	7	2 6	pa".re.Te.Le ke "so.aN,	b	o.aN	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1595	26	2	Intrépido compás,	a	romancillo	Intrépido compás,	7	2 6	in".trE.pi.Do kom".pas,	a	as	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1596	26	2	Cuida, que do combate,	0	romancillo	Cuida, que do combate,	7	1 6	"kwi.Da, ke do kom".ba.te,	-	a.te	a,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1597	26	2	Murmuran o siñal;	a	romancillo	Murmuran o sinal;	7	2 6	mur".mu.raN o si".Jal;	a	al	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1598	26	2	En escadron formados,	0	romancillo	En escadron formados,	7	3 6	eN es".ka.DroN for".ma.Dos,	-	a.Dos	a,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1599	26	2	Cal gente de Breogán,	a	romancillo	cal xente de brogán	7	2 6	"kal "gen.te de bre.o".GaN,	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romancillo	0.9956709956709957			romancillo	0.8813131313131314		
+1600	26	3	En falange de ferro ben tecida,	0	romancillo	En falanxe de ferro ben tecida,	11	3 6 8 10	eN fa".lan.Se de "fE.Ro "bEN te".Ti.Da,	-	i.Da	i,a	False								romancillo	0.8813131313131314		
+1601	26	3	Que s' aprest' a luitar.	a	romancillo	Que se apresta a luitar.	7	3 6	ke se a".pres.ta a lu.i".tar.	a	ar	a	False								romancillo	0.8813131313131314		
+1602	27	1	Xóven, c‘ un tesouro	0	romancillo	Xóven, cun tesouro	6	1 3 5	"So.BeN, "kuN te".sow.ro	-	ow.ro	o,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1603	27	1	desperanzas ledas,	a	romancillo	desperanzas ledas,	6	3 5	des.pe".ran.Tas "le.Das,	a	e.Das	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1604	27	1	dono d‘os amores	0	romancillo	dono dos amores	6	1 5	"do.no dos a".mo.res	-	o.res	o,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1605	27	1	virxes d‘unha nena,	a	romancillo	virxes dunha nena,	6	1 3 5	"bir.Ses "du.Na "ne.na,	a	e.na	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1606	27	1	era ô tempo, cando	0	romancillo	era o tempo, cando	6	1 3 5	"E.ra o "tEm.po, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1607	27	1	saindo d‘ aldea	a	romancillo	saíndo da aldea	6	2 5	sa".in.do da al".de.a	a	e.a	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1608	27	1	pra facer fortua	0	romancillo	pra facer fortu~a	6	3 5	pra fa".Ter "for.tu.a	-	or.tu.a	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1609	27	1	fun á estranas terras.	a	romancillo	fun a estrañas terras.	6	1 3 5	"fuN a es".tra.Jas "tE.Ras.	a	e.Ras	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1610	27	2	¡Nai que me criache,	0	romancillo	na~i que me criache	6	1 5	na ~ "i ke me kri".a.tSe	-	a.tSe	a,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1611	27	2	non me coneceras	a	romancillo	non me coñeceras	6	1 5	"noN me ko.ne".Te.ras	a	e.ras	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1612	27	2	se me vises cando	0	romancillo	se me vises cando	6	3 5	se me "bi.ses "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1613	27	2	retornei pra ela...,	a	romancillo	retornéi pra   ela	6	3 5	Re.tor".nej pra "E.la	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1614	27	2	por que solo trouxen	0	romancillo	por que solo trouxen	6	3 5	por ke "sO.lo "trow.SeN	-	ow.SeN	o,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1615	27	2	galayos e penas,	a	romancillo	galayos e penas,	6	2 5	ga".la.jos E "pe.nas,	a	e.nas	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1616	27	2	angurras n-a frente,	0	romancillo	angurras na frente,	6	2 5	aN".gu.Ras na "fren.te,	-	en.te	e,e	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1617	27	2	canas n-a cabeza!	a	romancillo	canas na cabeza!	6	1 5	"ka.nas na ka".Be.Ta!	a	e.Ta	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1618	27	3	Cheguei ô meu pobo	0	romancillo	Cheguéi o méu pobo	6	2 5	tSe".Gej o "mew "pO.Bo	-	o.Bo	o,o	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1619	27	3	sendo noite pêcha,	a	romancillo	sendo noite pêcha,	6	1 3 5	"sen.do "noj.te "pe.tSa,	a	e.tSa	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1620	27	3	noite com‘ as tumbas	0	romancillo	noite como as tumbas	6	1 5	"noj.te "ko.mo as "tum.bas	-	um.bas	u,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1621	27	3	caladiña e negra.	a	romancillo	caladiña e negra.	6	3 5	ka.la".Di.Ja E "ne.Gra.	a	e.Gra	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1622	27	4	Os veciños cansos	0	romancillo	Os veciños cansos	6	3 5	os be".Ti.Jos "kan.sos	-	an.sos	a,o	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1623	27	4	de cavar n-as terras,	a	romancillo	de cavar nas terras,	6	3 5	de ka".Bar nas "tE.Ras,	a	e.Ras	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1624	27	4	buscaban n-o sono	0	romancillo	buscaban no sono	6	2 5	bus".ka.BaN no "so.no	-	o.no	o,o	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1625	27	4	folganza compreta.	a	romancillo	folganza compreta.	6	2 5	fol".Gan.Ta kom".pre.ta.	a	e.ta	e,a	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1626	27	5	Non com‘outras noites	0	romancillo	Non como outras noites	6	1 3 5	"noN "ko.mo "ow.tras "noj.tes	-	oj.tes	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1627	27	5	soaban n-a serra	a	romancillo	so~aban na serra	6	2 5	"so ~ "a.BaN na "sE.Ra	a	e.Ra	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1628	27	5	alá lonxe... os ecos	0	romancillo	alá lonxe... os ecos	6	2 5	a".la "lon.Se... os "E.kos	-	e.kos	e,o	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1629	27	5	d‘ a gaita parleira,	a	romancillo	da gaita parleira,	6	2 5	da "gaj.ta par".lej.ra,	a	ej.ra	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1630	27	5	nin os aturuxos	0	romancillo	nin os aturuxos	6	5	niN os a.tu".ru.Sos	-	u.Sos	u,o	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1631	27	5	d‘ a trullada leda,	a	romancillo	da trullada leda,	6	3 5	da tru".La.Da "le.Da,	a	e.Da	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1632	27	5	e solo os ladridos	0	romancillo	e solo os ladridos	6	2 5	E "sO.lo os la".Dri.Dos	-	i.Dos	i,o	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1633	27	5	d‘os cás d‘as facendas,	a	romancillo	dos cás das facendas,	6	5	dos kas das fa".Ten.das,	a	en.das	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1634	27	5	que ond‘ â porta dormen	0	romancillo	que onde a porta dormen	6	3 5	ke "on.de a "pOr.ta "dOr.meN	-	or.meN	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1635	27	5	presos â cadéa,	a	romancillo	presos a cadéa,	6	1 5	"pre.sos a ka".De.a,	a	e.a	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1636	27	5	por tempos turbaban	0	romancillo	por tempos turbaban	6	2 5	por "tEm.pos tur".Ba.BaN	-	a.BaN	a,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1637	27	5	a calma solémnia.	a	romancillo	a calma solémnia.	6	2 5	a "kal.ma so".leN.nja.	a	eN.nja	e,a	False	gaita_galega	-a-a-a-a-a-a	-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1638	27	6	Pasei sunt‘ o vello	0	romancillo	Paséi sunta o vello	6	2 5	pa".sej "sun.ta o "bE.Lo	-	e.Lo	e,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1639	27	6	cruceiro de pedra	a	romancillo	cruceiro de pedra	6	2 5	kru".Tej.ro de "pE.Dra	a	e.Dra	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1640	27	6	testigo d‘as miñas	0	romancillo	testigo das míñas	6	2 5	tes".ti.Go das "mi.Jas	-	i.Jas	i,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1641	27	6	amantes escenas;	a	romancillo	amantes escenas;	6	2 5	a".man.tes es".Te.nas;	a	e.nas	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1642	27	6	collin pol-o atallo,	0	romancillo	collín polo atallo,	6	2 5	ko".LiN po.lo a".ta.Lo,	-	a.Lo	a,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1643	27	6	y-âs apalpadelas,	a	romancillo	e as apalpadelas,	6	5	E as a.pal.pa".DE.las,	a	e.las	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1644	27	6	pond‘ os pés n-os seixos.	0	romancillo	pondo os pés nos seixos.	6	1 3 5	"pon.do os "pEs nos "sej.Sos.	-	ej.Sos	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1645	27	6	y-as mans n-as silveiras,	a	romancillo	e as mans nas silveiras,	6	2 5	E as "maNs nas sil".Bej.ras,	a	ej.ras	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1646	27	6	fun á dar co-a casa	0	romancillo	fun a dar coa casa	6	1 3 5	"fuN a "dar ko.a "ka.sa	-	a.sa	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1647	27	6	d‘ a miña Sabela..	a	romancillo	da míña Sabela ..	6	2 5	da "mi.Ja sa".BE.la..	a	e.la	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1648	27	7	Inda estaba â porta.	0	romancillo	Inda estaba a porta.	6	1 3 5	"in.da es".ta.Ba a "pOr.ta.	-	or.ta	o,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1649	27	7	d‘o corral aberta;	a	romancillo	do corral aberta;	6	3 5	do ko".Ral a".BEr.ta;	a	er.ta	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1650	27	7	subin alancando	0	romancillo	subín alancando	6	2 5	su".BiN a.laN".kan.do	-	an.do	a,o	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1651	27	7	poi-as escaleiras,	a	romancillo	poias escaleiras,	6	5	"pO.jas es.ka".lej.ras,	a	ej.ras	e,a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1652	27	7	e ben pronto vínme	0	romancillo	e ben pronto vínme	6	2 5	E "bEN "pron.to "biN.me	-	iN.me	i,e	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1653	27	7	n-a solaina estensa.	a	romancillo	na solaina estensa.	6	3 5	na so".laj.na es".ten.sa.	a	en.sa	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1654	27	8	Axexei d‘a porta	0	romancillo	Axexéi da porta	6	3 5	a.Se".Sej da "pOr.ta	-	or.ta	o,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1655	27	8	pol-as rendixelas,	a	romancillo	polas rendixelas,	6	5	po.las Ren.di".Se.las,	a	e.las	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1656	27	8	e cal fora, drento	0	romancillo	e cal fora, drento	6	3 5	E "kal "fo.ra, "dren.to	-	en.to	e,o	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1657	27	8	vin as mesmas trévoas..	a	romancillo	vin as mesmas trévoas ..	6	1 3 5	"biN as "mEs.mas "tre.Bo.as..	a	e.Bo.as	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1658	27	9	Enton, pol-a mente	0	romancillo	entón, pola mente	6	2 5	en".toN, po.la "men.te	-	en.te	e,e	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1659	27	9	pasoume unha idea;	a	romancillo	pasoume unha idea;	6	2 5	pa".sow.me "u.Na i".DE.a;	a	e.a	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1660	27	9	lembreime d‘as suas	0	romancillo	lembreime das súas	6	2 5	lem".brej.me das "su.as	-	u.as	u,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1661	27	9	palabras postreiras:	a	romancillo	palabras postreiras:	6	2 5	pa".la.Bras pos".trej.ras:	a	ej.ras	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1662	27	9	«váste, mais ben pode	0	romancillo	«váste, máis ben pode	6	1 3 5	« "bas.te, "majs "bEN "po.De	-	o.De	o,e	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1663	27	9	ser que cando veñas,	a	romancillo	ser que cando veñas,	6	1 5	"ser ke "kan.do "be.Jas,	a	e.Jas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1664	27	9	que m‘ atopes morta,	0	romancillo	que me atopes morta,	6	3 5	ke me a".to.pes "mOr.ta,	-	or.ta	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1665	27	9	que non mais me vexas.»	a	romancillo	que non máis me vexas .»	6	2 5	ke "noN "majs me "be.Sas. »	a	e.Sas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1666	27	10	¡Non toleo, cando	0	romancillo	¡Non toleo, cando	6	1 3 5	¡"noN to".le.o, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1667	27	10	non toleei d‘ aquela!	a	romancillo	non toléi daquela	6	1 3 5	"noN to.le".ej da".kE.la!	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1668	27	10	fun car‘ ô palleiro,	0	romancillo	fun cara o palleiro,	6	2 5	"fuN "ka.ra o pa".Lej.ro,	-	ej.ro	e,o	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1669	27	10	e dínme tal presa	a	romancillo	e dínme tal presa	6	2 5	E "diN.me "tal "pre.sa	a	e.sa	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1670	27	10	que d‘ ali á ben pouco,	0	romancillo	que de alí a ben pouco,	6	3 5	ke de a".li a "bEN "pow.ko,	-	ow.ko	o,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1671	27	10	nin feito por méigas,	a	romancillo	nin feito por méigas,	6	2 5	niN "fej.to por "mej.Gas,	a	ej.Gas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1672	27	10	xa tiña un fachuco	0	romancillo	xa tiña un fachuco	6	1 3 5	"Sa "ti.Ja "uN fa".tSu.ko	-	u.ko	u,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1673	27	10	de pallas acesas.	a	romancillo	de pallas acesas.	6	2 5	de "pa.Las a".Te.sas.	a	e.sas	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1674	27	11	Volvinme pra porta,	0	romancillo	Volvinme pra porta,	6	2 5	bol".BiN.me pra "pOr.ta,	-	or.ta	o,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1675	27	11	logo arrempuxéina;	a	romancillo	logo arrempuxéina;	6	5	"lO.Go a.Rem.pu".Sej.na;	a	ej.na	e,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1676	27	11	berrei canto puden	0	romancillo	berréi canto puden	6	2 5	be".Rej "kan.to "pu.DeN	-	u.DeN	u,e	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1677	27	11	chamando á Sabela,	a	romancillo	chamando a Sabela,	6	2 5	tSa".man.do a sa".BE.la,	a	e.la	e,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1678	27	11	¡e nada... o silencio	0	romancillo	¡e nada... o silencio	6	2 5	¡E "na.Da... o si".lEn.Tjo	-	en.Tjo	e,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1679	27	11	y-a quietude mesma!	a	romancillo	e a quietude mesma!	6	3 5	E a kjE".tu.De "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1680	27	11	Tentei a ventana	0	romancillo	Tentéi a ventana	6	2 5	ten".tej a ben".ta.na	-	a.na	a,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1681	27	11	onde a luz puxera	a	romancillo	onde a luz puxera	6	3 5	"on.de a "luT pu".SE.ra	a	e.ra	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1682	27	11	ô mediar a noite	0	romancillo	o mediar a noite	6	3 5	o me".Djar a "noj.te	-	oj.te	o,e	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1683	27	11	cando sain d‘ aldea,	a	romancillo	cando s#ín da aldea	6	3 5	"kan.do erro # "iN da al".de.a	a	e.a	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1684	27	11	e nada tampouco...	b	romancillo	e nada tampouco...	6	2 5	E "na.Da tam".pow.ko...	b	ow.ko	o,o	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1685	27	11	hachábase pêcha,	a	romancillo	hachábase pêcha,	6	2 5	a".tSa.Ba.se "pe.tSa,	a	e.tSa	e,a	False	gaita_galega	-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1686	27	11	pêcha... ¡e mal agoiro!	b	romancillo	pêcha   e mal agoiro	6	1 3 5	"pe.tSa E "mal a".Goj.ro	b	oj.ro	o,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1687	27	11	de froles deserta...	a	romancillo	de froles deserta...	6	2 5	de "fro.les de".sEr.ta...	a	er.ta	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1688	27	12	¡Ollos que tal virón,	0	romancillo	¡Ollos que tal virón,	7	1 4 6	¡"o.Los ke "tal bi".roN,	-	oN	o	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1689	27	12	nunca Dios me dera!	a	romancillo	nunca Dios me dera!	6	1 3 5	"nuN.ka di".os me "de.ra!	a	e.ra	e,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1690	27	12	¿como vivo agora?	0	romancillo	¿como vivo agora?	6	3 5	¿"ko.mo "bi.Bo a".Go.ra?	-	o.ra	o,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1691	27	12	¿que farei sen ela?	a	romancillo	¿que faréi sen ela?	6	3 5	¿ke fa".rej seN "E.la?	a	e.la	e,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1692	27	12	está morta ou viva?	c	romancillo	está morta ou viva?	6	2 5	es".ta "mOr.ta "ow "bi.Ba?	c	i.Ba	i,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1693	27	12	e cal si quixera	a	romancillo	e cal si quixera	6	5	E "kal "si ki".SE.ra	a	e.ra	e,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1694	27	12	perguntarlle ó ceo	0	romancillo	perguntarlle o ceo	6	3 5	per.Gun".tar.Le o "TE.o	-	e.o	e,o	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1695	27	12	pol-a miña prenda,	a	romancillo	pola míña prenda,	6	3 5	po.la "mi.Ja "pren.da,	a	en.da	e,a	False		-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1696	27	12	a atóneta vista	c	romancillo	a atóneta vista	6	2 5	a a".to.ne.ta "bis.ta	c	is.ta	i,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1697	27	12	n‘ altura fixéina.	a	romancillo	naltura fixéina.	6	2 5	nal".tu.ra fi".Sej.na.	a	ej.na	e,a	False	gaita_galega	-a-aba-aba	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1698	27	13	Estaba muy triste,	0	romancillo	Estaba muy triste,	6	2 5	es".ta.Ba "muj "tris.te,	-	is.te	i,e	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1699	27	13	de loito coberta,	a	romancillo	de loito coberta,	6	2 5	de "loj.to ko".Ber.ta,	a	er.ta	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1700	27	13	faltáballe o vago	0	romancillo	faltáballe o vago	6	2 5	fal".ta.Ba.Le o "ba.Go	-	a.Go	a,o	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1701	27	13	fulgor d‘as estrelas,	a	romancillo	fulgor das estrelas,	6	2 5	ful".Gor das es".tre.las,	a	e.las	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1702	27	13	que son o feitizo	0	romancillo	que son o feitizo	6	2 5	ke "soN o fej".ti.To	-	i.To	i,o	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1703	27	13	d‘as noites sereas,	a	romancillo	das noites sereas,	6	2 5	das "noj.tes se".re.as,	a	e.as	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1704	27	13	n-as que s'ademira	0	romancillo	nas que se ademira	6	5	nas ke se a.De".mi.ra	-	i.ra	i,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1705	27	13	de Dios a grandeza.	a	romancillo	de Dios a grandeza.	6	2 5	de di".os a gran".de.Ta.	a	e.Ta	e,a	False	gaita_galega	-a-a-a-a	-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1706	27	14	Inda vive—dixen—	d	romancillo	Inda vive dixen	6	1 3 5	"in.da "bi.Be "di.SeN	d	i.SeN	i,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1707	27	14	curazon, alenta,	a	romancillo	curazon, alenta,	6	2 5	ku".ra.ToN, a".len.ta,	a	en.ta	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1708	27	14	que s‘ el a morrese	0	romancillo	que se el a morrese	6	2 5	ke se "el a mo".Re.se	-	e.se	e,e	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1709	27	14	non ansi estiveran	a	romancillo	non ansi estiveran	6	2 5	"noN "an.si es.ti".BE.raN	a	e.raN	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1710	27	14	o ceo tan triste	d	romancillo	o ceo tan triste	6	2 5	o "TE.o "taN "tris.te	d	is.te	i,e	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1711	27	14	y-a noite tan negra;	a	romancillo	e a noite tan negra;	6	2 5	E a "noj.te "taN "ne.Gra;	a	e.Gra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1712	27	14	pois o verme solo	0	romancillo	pois o verme solo	6	1 3 5	"pojs o "bEr.me "sO.lo	-	o.lo	o,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1713	27	14	dempois d‘ unha ausencia,	a	romancillo	dempós de unha ausencia	6	2 5	dem".pos de "u.Na aw".sEn.Tja	a	en.Tja	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1714	27	14	ô ver o profundo	0	romancillo	o ver o profundo	6	2 5	o "ber o pro".fun.do	-	un.do	u,o	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1715	27	14	delor que m‘ apena,	a	romancillo	delor que me apena,	6	2 5	de".lor ke me a".pe.na,	a	e.na	e,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1716	27	14	pra darme esperanza,	0	romancillo	pra darme esperanza,	6	2 5	pra "dar.me es.pe".ran.Ta,	-	an.Ta	a,a	False	gaita_galega	ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1717	27	14	meu ánxel, collera	a	romancillo	meu ánxel, collera	6	2 5	"mew "an.Sel, ko".Le.ra	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1718	27	14	forza, voz e vida	0	romancillo	forza, voz e vida	6	1 3 5	"for.Ta, "bOT E "bi.Da	-	i.Da	i,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1719	27	14	n-a luz d‘ unha estrela.	a	romancillo	na luz de unha estrela.	6	2 5	na "luT de "u.Na es".tre.la.	a	e.la	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1720	27	15	Pensando estas cousas	0	romancillo	Pensando estas cousas	6	2 5	pen".san.do "es.tas "kow.sas	-	ow.sas	o,a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1721	27	15	demais pracenteiras,	a	romancillo	demáis pracenteiras,	6	2 5	de".majs pra.Ten".tej.ras,	a	ej.ras	e,a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1722	27	15	pra quen nunca sorte	0	romancillo	pra quen nunca sorte	6	2 5	pra "kEN "nuN.ka "sOr.te	-	or.te	o,e	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1723	27	15	nin pracer tivera,	a	romancillo	nin pracer tivera,	6	3 5	niN pra".Ter ti".BE.ra,	a	e.ra	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1724	27	15	pousei os meus ollos	0	romancillo	pouséi os méus ollos	6	2 5	pow".sej os "mews "o.Los	-	o.Los	o,o	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1725	27	15	n-a estension d‘ a veiga.	a	romancillo	na estensión da veiga.	6	3 5	na es.ten".sjoN da "bej.Ga.	a	ej.Ga	e,a	False		-a-a-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1726	27	16	¡Cal non foi meu pasmo	0	romancillo	¡Cal non foi meu pasmo	6	2 5	¡"kal "noN "foj "mew "pas.mo	-	as.mo	a,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1727	27	16	y-a miña sorpresa,	a	romancillo	e a míña sorpresa,	6	2 5	E a "mi.Ja sor".pre.sa,	a	e.sa	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1728	27	16	cando vin no escuro	0	romancillo	cando vin no escuro	6	3 5	"kan.do "biN no es".ku.ro	-	u.ro	u,o	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1729	27	16	blanquexar a cirexa,	a	romancillo	blanquexar a cirexa,	7	3 6	blaN.ke".Sar a Ti".re.Sa,	a	e.Sa	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1730	27	16	e no adro, onde	0	romancillo	e no   adro   onde	6	3 5	E no "a.Dro "on.de	-	on.de	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1731	27	16	os mortos enterran,	a	romancillo	os mortos enterran,	6	2 5	os "mOr.tos en".te.RaN,	a	e.RaN	e,a	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1732	27	16	vag-ar pol-os ventos	0	romancillo	vagar polos ventos	6	2 5	ba".Gar po.los "ben.tos	-	en.tos	e,o	False	gaita_galega	-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1733	27	16	duas luces intensas,	a	romancillo	d#ús luces intensas	6	2 5	erro # "us "lu.Tes in".ten.sas	a	en.sas	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1734	27	16	brancas, pero brancas	0	romancillo	brancas, pero brancas	6	1 5	"braN.kas, "pe.ro "braN.kas	-	aN.kas	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1735	27	16	com‘ a neve mesma!	a	romancillo	como a neve mesma!	6	3 5	"ko.mo a "nE.Be "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1736	27	17	Corren moito, voan...	e	romancillo	Corren moito, voan...	6	1 3 5	"kO.ReN "moj.to, "bo.aN...	e	o.aN	o,a	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1737	27	17	¿serán volvoretas?	a	romancillo	¿serán volvoretas?	6	2 5	¿se".raN bol.Bo".re.tas?	a	e.tas	e,a	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1738	27	17	non: que pol-a noite	0	romancillo	non: que pola noite	6	1 5	"noN: ke po.la "noj.te	-	oj.te	o,e	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1739	27	17	non se pode vêlas.	a	romancillo	non se pode vêlas.	6	1 3 5	"noN se "po.De "bE.las.	a	e.las	e,a	False		ab-b	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1740	27	18	Unha vay â outra	e	romancillo	unha vay   a   outra	6	1 3 5	"u.Na "baj a "ow.tra	e	ow.tra	o,a	False		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1741	27	18	siguindo lixeira,	a	romancillo	siguindo lixeira,	6	2 5	si".Gin.do li".Sej.ra,	a	ej.ra	e,a	False	gaita_galega	ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1742	27	18	como si fuxira	0	romancillo	como si fuxira	6	5	"ko.mo "si fu".Si.ra	-	i.ra	i,a	False	gaita_galega	ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1743	27	18	e quixer collêla...	a	romancillo	e quixer collêla...	5	4	E ki".SEr ko".Le.la...	a	e.la	e,a	False		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1744	27	18	¿si serán cicaes	0	romancillo	¿si serán cicaes	6	3 5	¿"si se".raN Ti".ka.es	-	a.es	a,e	False		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1745	27	18	duas almas en pena?	a	romancillo	d#ús almas en pena	6	2 5	erro # "us "al.mas eN "pe.na	a	e.na	e,a	True		ab-b-b	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1746	27	19	No adro..., entr‘as tumbas...	0	romancillo	No adro ..., entre as tumbas...	6	1 5	no "a.Dro..., "en.tre as "tum.bas...	-	um.bas	u,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1747	27	19	n-a hora suprema	a	romancillo	na   hora suprema	6	2 5	na "O.ra su".pre.ma	a	e.ma	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1748	27	19	en que os mortos falan	f	romancillo	en que os mortos falan	6	3 5	eN ke os "mOr.tos "fa.laN	f	a.laN	a,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1749	27	19	y-as mortaxas deixan...,	a	romancillo	e as mortaxas deixan ...,	6	3 5	E as mor".ta.Sas "dej.SaN...,	a	ej.SaN	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1750	27	19	¡Xesus, Dios te ‘axude!	0	romancillo	¡Xesús, Dios te axude!	6	2 5	¡SE".sus, di".os te a".Su.De!	-	u.De	u,e	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1751	27	19	Pode ser que as sexan!	a	romancillo	Pode ser que as sexan!	6	1 3 5	"po.De "ser ke as "se.SaN!	a	e.SaN	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1752	27	20	¿Serán d‘ a compaña	f	romancillo	¿Serán da compaña	6	2 5	¿se".raN da kom".pa.Ja	f	a.Ja	a,a	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	0.9997459349593495		
+1753	27	20	duas q‘ â desfeita	a	romancillo	dúas que a desfeita	6	1 5	"du.as ke a des".fej.ta	a	ej.ta	e,a	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	0.9997459349593495		
+1754	27	20	andan, ou enfermos	0	romancillo	andan, ou enfermos	6	1 5	"an.daN, "ow eF".fer.mos	g	er.mos	e,o	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	0.9997459349593495		
+1755	27	20	n-a parroquea ventana	f	romancillo	na parroquea ventana	8	4 7	na pa.Ro".ke.a ben".ta.na	f	a.na	a,a	False		abca	-a-a	romancillo	0.5478219696969697			romancillo	0.9997459349593495		
+1756	27	21	Almas d‘ outro mundo,	0	romancillo	Almas de outro mundo,	6	1 3 5	"al.mas de "ow.tro "mun.do,	-	un.do	u,o	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1757	27	21	luces que n-as tréboas	a	romancillo	luces que nas tréboas	6	1 5	"lu.Tes ke nas "tre.Bo.as	a	e.Bo.as	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1758	27	21	brilás cal lostregos;	0	romancillo	brilás cal lostregos;	6	2 5	bri".las "kal los".tre.Gos;	g	e.Gos	e,o	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1759	27	21	¿sondes aparencia	a	romancillo	¿sondes aparencia	6	1 5	¿"son.des a.pa".rEn.Tja	a	en.Tja	e,a	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1760	27	21	ou de cert-o sondes	0	romancillo	ou de certo sondes	6	3 5	"ow de "TEr.to "son.des	-	on.des	o,e	False		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1761	27	21	duas almas en pena?	a	romancillo	d#ús almas en pena	6	2 5	erro # "us "al.mas eN "pe.na	a	e.na	e,a	True		-aba-a	-a-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1762	27	22	Cand‘ eu tal falaba,	0	romancillo	Cando eu tal falaba,	6	2 5	"kan.do "ew "tal fa".la.Ba,	-	a.Ba	a,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1763	27	22	xa despareceran,	a	romancillo	xa despareceran,	6	1 5	"Sa des.pa.re".Te.raN,	a	e.raN	e,a	False		-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1764	27	22	espritus ou bruxas,	0	romancillo	espritus ou bruxas,	6	2 5	es".pri.tus "ow "bru.Sas,	-	u.Sas	u,a	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
+1765	27	22	as luces aquelas.	a	romancillo	as luces aquelas.	6	2 5	as "lu.Tes a".ke.las.	a	e.las	e,a	False	gaita_galega	-a-a	-a-a	romancillo	0.8863636363636364			romancillo	0.9997459349593495		
 1766	29	1	Os infortunios o ser lle deron,	0	none	Os infortunios o ser lle deron,	10	4 7 9	os iF.for".tu.njos o "ser Le "de.roN,	-	e.roN	e,o	False		-a-a	-a-a	romance_arte_maior	1			romance_heroico	1		
 1767	29	1	sen luz n-os ollos naceue probe,	A	none	sen luz nos ollos naceue probe,	10	2 4 7 9	seN "luT nos "o.Los na".Tew.e "pro.Be,	A	o.Be	o,e	False		-a-a	-a-a	romance_arte_maior	1			romance_heroico	1		
 1768	29	1	o de farrapos coberto sempre,	0	none	o de farrapos coberto sempre,	10	4 7 9	o de fa".Ra.pos ko".Ber.to "sEm.pre,	-	em.pre	e,e	False		-a-a	-a-a	romance_arte_maior	1			romance_heroico	1		

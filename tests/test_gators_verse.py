@@ -97,6 +97,28 @@ def test_analyze_text_with_gama_gets_meter_and_stanza_type():
     assert set(results["stanza_type"]) == {"redondilla"}
 
 
+def test_assonant_lines_keep_their_letter_in_a_stanza_read_as_consonant():
+    # Test corpus poem 33, stanzas 14-16, a romance in á-o. Stanza 15 is read
+    # as consonant (-ados); its line "bafo" only assonates, but must still
+    # share the letter of "trayo" and "sanos" in stanza 14, read as assonant.
+    stanzas = [
+        ["—Tribuno d'os servos.", "Meus nenos che trayo;", "Doentes ch'os deixo,",
+         "Devólvemos sanos."],
+        ["Pois cecais que tan pronto Iles chegue", "O calor meciñal d'o teu bafo,",
+         "Os meus nenos entangarañidos", "Quedarán desentangarañados."],
+        ["Todos éles naceron saniños", "Cal repôlos en horto pechado.",
+         "Mais despois, non sey cómo, torcéronse", "E tortiños están ¡mal pocados!"],
+    ]
+    df = pd.DataFrame(
+        [(1, n, line) for n, stanza in enumerate(stanzas, start=1) for line in stanza],
+        columns=["poem_id", "stanza_n", "text"],
+    )
+    df["transcription"] = transcribe(df["text"].tolist())
+    rhyme = annotate(df)[0]["rhyme"].tolist()
+    trayo, sanos, bafo, pechado = rhyme[1], rhyme[3], rhyme[5], rhyme[9]
+    assert trayo == sanos == bafo == pechado
+
+
 def test_decima_antiga_is_two_quintillas_that_may_share_rhymes():
     # Two quintillas, the second reusing the rhyme -ido: not a copla_real
     # (four different rhymes), but a décima_antiga.

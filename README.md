@@ -138,7 +138,7 @@ other 12 were chosen to cover stanza types missing from the sample, and
 Gators gets 86.7% of their stanzas right.
 
 Without Gama and without meter in the input, stanza type accuracy on the
-public test set falls to 32.94% (rhyme F1 88.98%).
+public test set falls to 32.94% (rhyme F1 94.18%).
 
 See [`docs/EVALUATION.md`](docs/EVALUATION.md) for the metrics, the settings,
 and how the corpus poems were chosen and scored, and

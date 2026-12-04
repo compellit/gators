@@ -130,7 +130,7 @@ Each setting's folder in `evaluation/results/` has:
 |---|---|---|
 | `gold_meter` | 98.14% | 96.47% (246 of 255) |
 | `end_to_end` | 98.13% | 96.86% (247 of 255) |
-| `no_gama` | 88.98% | 32.94% (84 of 255) |
+| `no_gama` | 94.18% | 32.94% (84 of 255) |
 
 The public test set covers 18 stanza types, but only 11 with five or more
 stanzas.

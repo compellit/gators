@@ -414,7 +414,13 @@ def choose_final_from_patterns(
             data["consonante_score"] = consonante_score
             data["chosen_source"] = source_key
             if data["final"] is False:
-                data["final"] = data[source_key]
+                if source_key == "consonante" and data["_consonante_key"] is False:
+                    # A line that only assonates keeps its assonant class, so
+                    # that it shares its letter with the same assonance in
+                    # stanzas read as assonant.
+                    data["final"] = data["asonante"]
+                else:
+                    data["final"] = data[source_key]
                 data["final_score"] = score
 
 

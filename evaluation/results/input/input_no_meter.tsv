@@ -233,7 +233,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 232	5	1	Soupen sô, que non sei que me faltaba	0	none
 233	5	1	En donde o cravo faltou,	b	none
 234	5	1	E seica, seica tiven soidades	0	none
-235	5	1	D’aquela pena... ¡Bon Diosl	b	none
+235	5	1	D’aquela pena... ¡Bon Dios!	b	none
 236	5	1	Este barro mortal qu’envolve o esprito	0	none
 237	5	1	¡Quen-o entenderá, Señor!...	b	none
 238	6	1	Adios rios, adios fontes,	0	cantar
@@ -890,7 +890,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 889	12	15	Pol-a xigante lomba	ab	lira
 890	12	15	Érguete á ver o meu miniño, quedo,	AC	lira
 891	12	15	Cal namorada pomba	ab	lira
-892	12	15	Que poI-a mañá cedo	ac	lira
+892	12	15	Que pol-a mañá cedo	ac	lira
 893	12	15	Léva os fillos calor n'o pico ledo.	AC	lira
 894	12	16	D'o mundo n'os lumiales,	ad	lira
 895	12	16	¡Ouh, sol! ¡sol imortal! meu neno espera	AE	lira
@@ -1064,7 +1064,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1063	16	2	pr' os rapaces ha de ser.	e	sextilla
 1064	16	3	Ben saben qu' as anduriñas	g	sextilla
 1065	16	3	as espiñas	g	sextilla
-1066	16	3	He quitaban ó Señor,	h	sextilla
+1066	16	3	lle quitaban ó Señor,	h	sextilla
 1067	16	3	e qu' o niño tés bendito	i	sextilla
 1068	16	3	y-é un delito	i	sextilla
 1069	16	3	privarbos d' o seu calor.	h	sextilla
@@ -1091,7 +1091,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1090	17	3	de cote chorand' está,	h	sextilla
 1091	17	3	qu' o torcedor infinito	i	sextilla
 1092	17	3	d' o delito,	i	sextilla
-1093	17	3	o peito lie queimará.	h	sextilla
+1093	17	3	o peito lle queimará.	h	sextilla
 1094	18	1	Vint' un-ha crara noite,	0	romancillo
 1095	18	1	Noitiña de S. Xoán,	a	romancillo
 1096	18	1	Poñend' as frescas herbas	0	romancillo
@@ -1396,7 +1396,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1395	21	2	Terán de presa andado, n’a senda d’a desgracia!	a	none
 1396	21	2	Y eu.....mais eu nada temo n’o mundo	0	none
 1397	21	2	¡Qu’ á morte me tarda!	a	none
-1398	22	1	—Tod’está negro, as somhras envolven á vereda,	a	none
+1398	22	1	—Tod’está negro, as sombras envolven á vereda,	a	none
 1399	22	1	E nin o ceu ten ollos, nin o pinar ten lengua.	a	none
 1400	22	2	¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	b	none
 1401	22	2	¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	b	none
@@ -1425,7 +1425,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1424	23	2	Uns globos de vento cheos	b	estrofa_manriqueña
 1425	23	2	Feitos de agua de xabron	d	estrofa_manriqueña
 1426	23	2	Asoprando,	e	estrofa_manriqueña
-1427	23	2	Que He sirven de enrédeos	b	estrofa_manriqueña
+1427	23	2	Que lle sirven de enrédeos	b	estrofa_manriqueña
 1428	23	2	A nenos que de un pallón	d	estrofa_manriqueña
 1429	23	2	Van soltando.	e	estrofa_manriqueña
 1430	23	3	Onde van aquelas glorias	f	estrofa_manriqueña
@@ -1449,7 +1449,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1448	23	6	As voltas que houbo na Europa	l	estrofa_manriqueña
 1449	23	6	Sin deixar os cardenales	m	estrofa_manriqueña
 1450	23	6	Nin o Papa,	n	estrofa_manriqueña
-1451	23	6	Os tronos, gentes, e Iropa	l	estrofa_manriqueña
+1451	23	6	Os tronos, gentes, e tropa	l	estrofa_manriqueña
 1452	23	6	Contando as horas fatales	m	estrofa_manriqueña
 1453	23	6	Sobre ó mapa!	n	estrofa_manriqueña
 1454	23	7	Aquela gran revulsión	ñ	estrofa_manriqueña
@@ -1506,10 +1506,10 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1505	23	15	Sabedes vos si os rendeiros	al	estrofa_manriqueña
 1506	23	15	Fan hora as pagas mais duras	am	estrofa_manriqueña
 1507	23	15	Que as pasadas?	an	estrofa_manriqueña
-1508	23	16	De costumes nin de cuito	añ	estrofa_manriqueña
+1508	23	16	De costumes nin de culto	añ	estrofa_manriqueña
 1509	23	16	De virtudes non faledes	ao	estrofa_manriqueña
 1510	23	16	Nin moral;	ap	estrofa_manriqueña
-1511	23	16	Entre vos vai todo a bullo,	añ	estrofa_manriqueña
+1511	23	16	Entre vos vai todo a bulto,	añ	estrofa_manriqueña
 1512	23	16	Sò dos homes prometes	ao	estrofa_manriqueña
 1513	23	16	Ben ou mal.	ap	estrofa_manriqueña
 1514	23	17	Bos exempros e leucios	aq	estrofa_manriqueña
@@ -1649,7 +1649,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1648	27	7	Inda estaba â porta.	0	romancillo
 1649	27	7	d‘o corral aberta;	a	romancillo
 1650	27	7	subin alancando	0	romancillo
-1651	27	7	poi-as escaleiras,	a	romancillo
+1651	27	7	pol-as escaleiras,	a	romancillo
 1652	27	7	e ben pronto vínme	0	romancillo
 1653	27	7	n-a solaina estensa.	a	romancillo
 1654	27	8	Axexei d‘a porta	0	romancillo
@@ -1775,7 +1775,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1774	29	2	as volvoretas siguindo tolos,	0	none
 1775	29	2	ou ben collendo niños e froles;	A	none
 1776	29	2	él, n-un curruncho d‘ a humilde chouza	0	none
-1777	29	2	vivia a solas cr‘os seus delores,	A	none
+1777	29	2	vivia a solas cos seus delores,	A	none
 1778	29	2	calado e quedo com‘ un calávre,	0	none
 1779	29	2	envolto en negras sombras de cote.	A	none
 1780	29	3	Non pr‘el tiveron nunc‘ as mulleres	0	none
@@ -1993,7 +1993,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1992	33	2	E mitido n'un queipo de vimio	0	none
 1993	33	2	Alá o levan, a festa en chegando.	A	none
 1994	33	3	Y-aos dous lados d'a boca d'a pena,	0	none
-1995	33	3	Que Ile colle d un lado á outro lado,	A	none
+1995	33	3	Que lle colle d un lado á outro lado,	A	none
 1996	33	3	Din a nay y-a madriña d'o renco	B	none
 1997	33	3	Pol-a gorxa de pedra pasándo-o:	A	none
 1998	33	4	—Ten conta, santiño,	0	none
@@ -2040,7 +2040,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 2039	33	14	Meus nenos che trayo;	a	none
 2040	33	14	Doentes ch'os deixo,	e	none
 2041	33	14	Devólvemos sanos.	a	none
-2042	33	15	Pois cecais que tan pronto Iles chegue	0	none
+2042	33	15	Pois cecais que tan pronto lles chegue	0	none
 2043	33	15	O calor meciñal d'o teu bafo,	A	none
 2044	33	15	Os meus nenos entangarañidos	F	none
 2045	33	15	Quedarán desentangarañados.	A	none

@@ -1,2 +1,2 @@
-poems	lines	pairs	tp	fp	fn	precision	recall	f1	stanzas	stanzas_correct	stanzas_without_prediction	stanza_accuracy
-33	2188	8355	8049	64	242	0.9921114261062493	0.9708117235556628	0.9813460131675201	255	247	1	0.9686274509803922
+poems	lines	pairs	tp	fp	fn	precision	recall	f1	poems_with_pairs	macro_f1	stanzas	stanzas_correct	stanzas_without_prediction	stanza_accuracy
+33	2188	8355	8050	64	241	0.9921123983238846	0.9709323362682427	0.9814081072843646	33	0.9668038961782757	255	248	1	0.9725490196078431

@@ -49,6 +49,17 @@ Pairwise F1 is the main rhyme result, with precision and recall showing
 whether errors come mainly from extra or missed rhymes. None of these needs
 true negatives.
 
+A rhyme chain of n lines gives n(n-1)/2 pairs, so the F1 over all pairs is
+dominated by the poems with long chains (in the test corpus, three of the 33
+poems have 61% of the pairs, one of them 39%). The F1 is therefore also
+computed per poem and averaged over the poems (`macro_f1`), each poem counting
+the same:
+
+```text
+poem_f1  = 2 * tp / (2 * tp + fp + fn)     (the pairs of one poem)
+macro_f1 = mean of poem_f1 over the poems with at least one counted pair
+```
+
 Metrics that need true negatives (accuracy, specificity, Cohen's kappa) are
 not reported. True negatives would be all the remaining pairs of lines within
 a poem, and they would swamp the rest; accuracy would be disproportionately high.
@@ -82,8 +93,8 @@ that Gators computes do not contribute to it.
    standard column names, to `evaluation/results/input/`. The gold meter
    (`nbSyll`, `meterNbr`) goes into `metrical_syllables` and
    `stressed_syllables`; the gold rhyme letters and stanza types go into
-   `gold_rhyme` and `gold_stanza_type`. The corpus's `nbSG` and `gprMet`
-   columns are an earlier Gama output and are not used.
+   `gold_rhyme` and `gold_stanza_type`. The corpus's `nbSG`, `gprMet` and
+   `gprMetNoA` columns are an earlier Gama output and are not used.
 2. `gators-verse` annotates the corpus in three settings.
 3. `evaluate.py` scores each setting.
 
@@ -92,6 +103,11 @@ that Gators computes do not contribute to it.
 | `gold_meter` | Gama | gold annotation |
 | `end_to_end` | Gama | Gama |
 | `no_gama` | none (light cleanup only) | none |
+
+The gold meter is the manually corrected scansion of the poems, made for
+evaluating Gama. Poem 34 (Rosalía de Castro's "Alborada", with lines split
+inside words) is not part of it and has no gold meter, so in `gold_meter` its
+lines get no meter; its stanzas have no gold type, so this only affects rhyme.
 
 `gold_meter` evaluates the rhyme and stanza analysis on its own; `end_to_end`
 is what a user gets with `gators-verse[gama]`, and `no_gama` what a user gets
@@ -118,19 +134,21 @@ Each setting's folder in `evaluation/results/` has:
   - `pred_pair` and `gold_pair`: their labels;
   - `pred_same` and `gold_same`: whether each annotation links the lines;
   - `correct`: whether the two pairwise decisions agree.
+- `poems.tsv`: rhyme per poem: the pair counts (`tp`, `fp`, `fn`) and the
+  poem's F1, for the poems with at least one counted pair.
 - `stanzas.tsv`: one row per evaluated stanza, with the gold and predicted
   types, whether the prediction is correct, and the observed and expected rhyme
   patterns.
-- `summary.tsv`: the metrics above, with the counts of poems, lines, pairs and
-  stanzas.
+- `summary.tsv`: the metrics above (including `macro_f1`), with the counts of
+  poems, lines, pairs and stanzas.
 
 ## Results on the public test set
 
-| Setting | Rhyme F1 (pairwise) | Stanza type accuracy |
-|---|---|---|
-| `gold_meter` | 98.14% | 96.47% (246 of 255) |
-| `end_to_end` | 98.13% | 96.86% (247 of 255) |
-| `no_gama` | 94.18% | 32.94% (84 of 255) |
+| Setting | Rhyme F1, all pairs | Rhyme F1, mean per poem | Stanza type accuracy |
+|---|---|---|---|
+| `gold_meter` | 98.17% | 96.71% | 97.25% (248 of 255) |
+| `end_to_end` | 98.14% | 96.68% | 97.25% (248 of 255) |
+| `no_gama` | 94.19% | 91.71% | 32.94% (84 of 255) |
 
 The public test set covers 18 stanza types, but only 11 with five or more
 stanzas.
@@ -224,7 +242,7 @@ estimate = 0.15 * accuracy_low + 0.23 * accuracy_mid + 0.62 * accuracy_high
 
 | Stanza type accuracy | All types | Min. score 0.75 |
 |---|---|---|
-| **Public test set** (255 stanzas) | 96.9% | 93.3% |
+| **Public test set** (255 stanzas) | 97.3% | 93.7% |
 | **Corpus sample**, all (296 stanzas) | 74.7% | 69.6% |
 | ↳ low confidence (122 stanzas) | 72.1% | 62.3% |
 | ↳ mid confidence (126 stanzas) | 69.0% | 66.7% |

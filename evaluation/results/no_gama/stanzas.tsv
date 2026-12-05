@@ -215,7 +215,7 @@ poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	cor
 23	13	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
 23	14	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
 23	15	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	16	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	-ab-ab	abcabc
+23	16	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
 23	17	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	aab-ab	abcabc
 23	18	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
 23	19	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc

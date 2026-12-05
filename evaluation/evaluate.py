@@ -4,7 +4,10 @@ Rhyme is evaluated pairwise: rhyme letters are arbitrary names, so what is
 compared is whether two lines of the same poem rhyme together (ABAB and CDCD
 agree fully). Only pairs that the prediction or the gold marks as rhyming are
 counted, so there are no true negatives; precision, recall and F1 do not
-need them. See docs/EVALUATION.md.
+need them. The F1 over all pairs is dominated by poems with long rhyme
+chains (a chain of n lines gives n(n-1)/2 pairs), so the F1 is also computed
+poem by poem, 2tp / (2tp + fp + fn), and averaged over the poems that have at
+least one counted pair (macro_f1). See docs/EVALUATION.md.
 
 Stanza types: a stanza is correct when its gold type equals the predicted
 stanza type or subtype; a stanza without a predicted type counts as wrong.
@@ -12,8 +15,8 @@ Stanzas whose gold type is "none" or empty are not annotated in the gold and
 are not evaluated; this does not mean that they should get no type.
 
 Input: gators-verse output with the gold columns written by prepare.py
-(gold_rhyme, gold_stanza_type). Writes pairs.tsv, stanzas.tsv and summary.tsv
-to the output folder.
+(gold_rhyme, gold_stanza_type). Writes pairs.tsv, poems.tsv (rhyme per poem),
+stanzas.tsv and summary.tsv to the output folder.
 """
 
 import argparse
@@ -67,6 +70,24 @@ def evaluate_rhyme(results):
     return counts, pair_rows
 
 
+def evaluate_poems(pair_rows):
+    """Return one row per poem with counted pairs: its pair counts and F1."""
+    poems = {}
+    for row in pair_rows:
+        counts = poems.setdefault(row["poem_id"], {"tp": 0, "fp": 0, "fn": 0})
+        outcome = "tp" if row["pred_same"] and row["gold_same"] else "fp" if row["pred_same"] else "fn"
+        counts[outcome] += 1
+    return [
+        {
+            "poem_id": poem_id,
+            "pairs": sum(counts.values()),
+            **counts,
+            "f1": ratio(2 * counts["tp"], 2 * counts["tp"] + counts["fp"] + counts["fn"]),
+        }
+        for poem_id, counts in poems.items()
+    ]
+
+
 def evaluate_stanzas(results):
     """Return the number of evaluated and correct stanzas, and one row per stanza."""
     stanza_rows = []
@@ -114,6 +135,7 @@ def main():
     counts, pair_rows = evaluate_rhyme(results)
     precision = ratio(counts["tp"], counts["tp"] + counts["fp"])
     recall = ratio(counts["tp"], counts["tp"] + counts["fn"])
+    poem_rows = evaluate_poems(pair_rows)
     stanza_rows = evaluate_stanzas(results)
     correct_stanzas = sum(row["correct"] for row in stanza_rows)
     summary = {
@@ -124,6 +146,8 @@ def main():
         "precision": precision,
         "recall": recall,
         "f1": ratio(2 * precision * recall, precision + recall),
+        "poems_with_pairs": len(poem_rows),
+        "macro_f1": ratio(sum(row["f1"] for row in poem_rows), len(poem_rows)),
         "stanzas": len(stanza_rows),
         "stanzas_correct": correct_stanzas,
         "stanzas_without_prediction": sum(
@@ -133,6 +157,7 @@ def main():
     }
 
     pd.DataFrame(pair_rows).to_csv(output_dir / "pairs.tsv", index=False, **TSV_OPTIONS)
+    pd.DataFrame(poem_rows).to_csv(output_dir / "poems.tsv", index=False, **TSV_OPTIONS)
     pd.DataFrame(stanza_rows).to_csv(output_dir / "stanzas.tsv", index=False, **TSV_OPTIONS)
     pd.DataFrame([summary]).to_csv(output_dir / "summary.tsv", index=False, **TSV_OPTIONS)
     for key, value in summary.items():

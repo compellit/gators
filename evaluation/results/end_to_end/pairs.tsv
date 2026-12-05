@@ -346,7 +346,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 5	217-229	Cravado no corazon,	Mais... ¿quen pensara?... Despois	b-b	b-b	1	1	1
 5	217-231	Cravado no corazon,	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	217-233	Cravado no corazon,	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	217-235	Cravado no corazon,	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	217-235	Cravado no corazon,	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	217-237	Cravado no corazon,	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	219-221	D’ouro, de ferro, ou d’amor.	Que tanto m’atormentou,	b-b	b-b	1	1	1
 5	219-223	D’ouro, de ferro, ou d’amor.	Cal chorou Madanela n’a pasion.	b-b	b-b	1	1	1
@@ -355,7 +355,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 5	219-229	D’ouro, de ferro, ou d’amor.	Mais... ¿quen pensara?... Despois	b-b	b-b	1	1	1
 5	219-231	D’ouro, de ferro, ou d’amor.	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	219-233	D’ouro, de ferro, ou d’amor.	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	219-235	D’ouro, de ferro, ou d’amor.	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	219-235	D’ouro, de ferro, ou d’amor.	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	219-237	D’ouro, de ferro, ou d’amor.	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	221-223	Que tanto m’atormentou,	Cal chorou Madanela n’a pasion.	b-b	b-b	1	1	1
 5	221-225	Que tanto m’atormentou,	Pedinlle un-ha vez á Dios,	b-b	b-b	1	1	1
@@ -363,37 +363,37 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 5	221-229	Que tanto m’atormentou,	Mais... ¿quen pensara?... Despois	b-b	b-b	1	1	1
 5	221-231	Que tanto m’atormentou,	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	221-233	Que tanto m’atormentou,	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	221-235	Que tanto m’atormentou,	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	221-235	Que tanto m’atormentou,	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	221-237	Que tanto m’atormentou,	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	223-225	Cal chorou Madanela n’a pasion.	Pedinlle un-ha vez á Dios,	b-b	b-b	1	1	1
 5	223-227	Cal chorou Madanela n’a pasion.	Cravo de tal condicion.	b-b	b-b	1	1	1
 5	223-229	Cal chorou Madanela n’a pasion.	Mais... ¿quen pensara?... Despois	b-b	b-b	1	1	1
 5	223-231	Cal chorou Madanela n’a pasion.	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	223-233	Cal chorou Madanela n’a pasion.	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	223-235	Cal chorou Madanela n’a pasion.	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	223-235	Cal chorou Madanela n’a pasion.	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	223-237	Cal chorou Madanela n’a pasion.	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	225-227	Pedinlle un-ha vez á Dios,	Cravo de tal condicion.	b-b	b-b	1	1	1
 5	225-229	Pedinlle un-ha vez á Dios,	Mais... ¿quen pensara?... Despois	b-b	b-b	1	1	1
 5	225-231	Pedinlle un-ha vez á Dios,	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	225-233	Pedinlle un-ha vez á Dios,	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	225-235	Pedinlle un-ha vez á Dios,	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	225-235	Pedinlle un-ha vez á Dios,	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	225-237	Pedinlle un-ha vez á Dios,	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	227-229	Cravo de tal condicion.	Mais... ¿quen pensara?... Despois	b-b	b-b	1	1	1
 5	227-231	Cravo de tal condicion.	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	227-233	Cravo de tal condicion.	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	227-235	Cravo de tal condicion.	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	227-235	Cravo de tal condicion.	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	227-237	Cravo de tal condicion.	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	228-230	E doumo Dios e arrinqueino,	Xa non sentin mais tormentos	c-c	c-c	1	1	1
 5	229-231	Mais... ¿quen pensara?... Despois	Nin soupen qu’era delor;	b-b	b-b	1	1	1
 5	229-233	Mais... ¿quen pensara?... Despois	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	229-235	Mais... ¿quen pensara?... Despois	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	229-235	Mais... ¿quen pensara?... Despois	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	229-237	Mais... ¿quen pensara?... Despois	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 5	231-233	Nin soupen qu’era delor;	En donde o cravo faltou,	b-b	b-b	1	1	1
-5	231-235	Nin soupen qu’era delor;	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	231-235	Nin soupen qu’era delor;	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	231-237	Nin soupen qu’era delor;	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
-5	233-235	En donde o cravo faltou,	D’aquela pena... ¡Bon Diosl	b-b	b-b	1	1	1
+5	233-235	En donde o cravo faltou,	D’aquela pena... ¡Bon Dios!	b-b	b-b	1	1	1
 5	233-237	En donde o cravo faltou,	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
-5	235-237	D’aquela pena... ¡Bon Diosl	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
+5	235-237	D’aquela pena... ¡Bon Dios!	¡Quen-o entenderá, Señor!...	b-b	b-b	1	1	1
 6	239-241	Adios regatos pequenos,	Non sei cando nos veremos.	a-a	a-a	1	1	1
 6	242-246	Miña terra, miña terra,	Prados, rios, arboredas,	b-b	b-b	1	1	1
 6	243-245	Terra donde m' eu criey,	Figueiriñas que prantey.	c-c	c-c	1	1	1
@@ -983,9 +983,9 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 12	885-888	A lus que esparxe a brétema sombría;	O ceo, a terra, o mar, a tarde, o día;	aa-aa	aa-aa	1	1	1
 12	887-888	E inundas d' armonía	O ceo, a terra, o mar, a tarde, o día;	aa-aa	aa-aa	1	1	1
 12	889-891	Pol-a xigante lomba	Cal namorada pomba	ab-ab	ab-ab	1	1	1
-12	890-892	Érguete á ver o meu miniño, quedo,	Que poI-a mañá cedo	ac-ac	ac-ac	1	1	1
+12	890-892	Érguete á ver o meu miniño, quedo,	Que pol-a mañá cedo	ac-ac	ac-ac	1	1	1
 12	890-893	Érguete á ver o meu miniño, quedo,	Léva os fillos calor n'o pico ledo.	ac-ac	ac-ac	1	1	1
-12	892-893	Que poI-a mañá cedo	Léva os fillos calor n'o pico ledo.	ac-ac	ac-ac	1	1	1
+12	892-893	Que pol-a mañá cedo	Léva os fillos calor n'o pico ledo.	ac-ac	ac-ac	1	1	1
 12	894-896	D'o mundo n'os lumiales,	Teus rayos celestiales....	ad-ad	ad-ad	1	1	1
 12	895-897	¡Ouh, sol! ¡sol imortal! meu neno espera	¡Si cara á ti nacera	ae-ae	ae-ae	1	1	1
 12	895-898	¡Ouh, sol! ¡sol imortal! meu neno espera	Non cara á noite, cara á tí correra!	ae-ae	ae-ae	1	1	1
@@ -1155,7 +1155,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 16	1060-1063	xa podes eiquí faguer.	pr' os rapaces ha de ser.	e-e	e-e	1	1	1
 16	1061-1062	Baixo de calquer tellado	un sagrado	f-f	f-f	1	1	1
 16	1064-1065	Ben saben qu' as anduriñas	as espiñas	g-g	g-g	1	1	1
-16	1066-1069	He quitaban ó Señor,	privarbos d' o seu calor.	h-h	h-h	1	1	1
+16	1066-1069	lle quitaban ó Señor,	privarbos d' o seu calor.	h-h	h-h	1	1	1
 16	1067-1068	e qu' o niño tés bendito	y-é un delito	i-i	i-i	1	1	1
 16	1070-1071	Non dúbides, anduriña,	n-a terriña	j-j	j-j	1	1	1
 16	1072-1075	ond' eu nacín, aniñar.	han-o todos de mirar.	k-k	k-k	1	1	1
@@ -1167,7 +1167,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 17	1084-1087	qu' era doce habitaceon;	poide durmir n-a priseon.	e-e	e-e	1	1	1
 17	1085-1086	qu' o que non está culpado	sen coidado	f-f	f-f	1	1	1
 17	1088-1089	¡Ay! triste d' o qu' antre ferros,	os seus erros	g-g	g-g	1	1	1
-17	1090-1093	de cote chorand' está,	o peito lie queimará.	h-h	h-h	1	1	1
+17	1090-1093	de cote chorand' está,	o peito lle queimará.	h-h	h-h	1	1	1
 17	1091-1092	qu' o torcedor infinito	d' o delito,	i-i	i-i	1	1	1
 18	1095-1097	Noitiña de S. Xoán,	Na font' á serenar.	a-a	a-a	1	1	1
 18	1095-1099	Noitiña de S. Xoán,	Cál rosa nó rosal,	a-a	a-a	1	1	1
@@ -2627,7 +2627,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 21	1394-1395	Canto, cand’eu tornare vitimas d’a mudanza	Terán de presa andado, n’a senda d’a desgracia!	a-a	a-a	1	1	1
 21	1394-1397	Canto, cand’eu tornare vitimas d’a mudanza	¡Qu’ á morte me tarda!	a-a	a-a	1	1	1
 21	1395-1397	Terán de presa andado, n’a senda d’a desgracia!	¡Qu’ á morte me tarda!	a-a	a-a	1	1	1
-22	1398-1399	—Tod’está negro, as somhras envolven á vereda,	E nin o ceu ten ollos, nin o pinar ten lengua.	a-a	a-a	1	1	1
+22	1398-1399	—Tod’está negro, as sombras envolven á vereda,	E nin o ceu ten ollos, nin o pinar ten lengua.	a-a	a-a	1	1	1
 22	1400-1401	¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	b-b	b-b	1	1	1
 22	1402-1403	—¿Escura?...mais relumbra non sei que luz traidora...	—E un-ha estrela que brila, n’as auguas bulidoras.	c-c	c-c	1	1	1
 22	1404-1405	—¿E non oyes que runxe algo ond’aquel herbal?	—Eovento queanda tolo, corrend’antr’á follax.	d-d	d-d	1	1	1
@@ -2640,11 +2640,11 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 23	1418-1421	«Que foi de tanto barullo	Que foi de aquel fero orgullo	a-a	a-a	1	1	1
 23	1419-1422	Que foi de tanto bureo	E soberbios devaneos	b-b	b-b	1	1	1
 23	1419-1424	Que foi de tanto bureo	Uns globos de vento cheos	b-b	b-b	1	1	1
-23	1419-1427	Que foi de tanto bureo	Que He sirven de enrédeos	b-b	b-b	1	1	1
+23	1419-1427	Que foi de tanto bureo	Que lle sirven de enrédeos	b-b	b-b	1	1	1
 23	1420-1423	E mil gandayas?	De estas sayas?	c-c	c-c	1	1	1
 23	1422-1424	E soberbios devaneos	Uns globos de vento cheos	b-b	b-b	1	1	1
-23	1422-1427	E soberbios devaneos	Que He sirven de enrédeos	b-b	b-b	1	1	1
-23	1424-1427	Uns globos de vento cheos	Que He sirven de enrédeos	b-b	b-b	1	1	1
+23	1422-1427	E soberbios devaneos	Que lle sirven de enrédeos	b-b	b-b	1	1	1
+23	1424-1427	Uns globos de vento cheos	Que lle sirven de enrédeos	b-b	b-b	1	1	1
 23	1425-1428	Feitos de agua de xabron	A nenos que de un pallón	d-d	d-d	1	1	1
 23	1426-1429	Asoprando,	Van soltando.	e-e	e-e	1	1	1
 23	1426-1432	Asoprando,	Po los astros?	e-h	e-e	0	1	0
@@ -2680,7 +2680,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 23	1442-1445	E vindo mais ò presente	Quen habrá que no escarmente	l-l	j-j	1	1	1
 23	1443-1446	Das cousas que agora vistes	Cos trocamentos tan tristes	m-m	k-k	1	1	1
 23	1444-1447	Que pasaron,	Que pasmaron?	j-j	e-e	1	1	1
-23	1448-1451	As voltas que houbo na Europa	Os tronos, gentes, e Iropa	n-n	l-l	1	1	1
+23	1448-1451	As voltas que houbo na Europa	Os tronos, gentes, e tropa	n-n	l-l	1	1	1
 23	1449-1452	Sin deixar os cardenales	Contando as horas fatales	ñ-ñ	m-m	1	1	1
 23	1450-1453	Nin o Papa,	Sobre ó mapa!	o-o	n-n	1	1	1
 23	1454-1457	Aquela gran revulsión	E llo puxo á Napoleón	p-p	ñ-ñ	1	1	1
@@ -2710,26 +2710,26 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 23	1502-1505	Tantas rentas, e diñeiros,	Sabedes vos si os rendeiros	am-am	al-al	1	1	1
 23	1503-1506	E facendas, e pinturas	Fan hora as pagas mais duras	an-an	am-am	1	1	1
 23	1504-1507	Tan prezadas?	Que as pasadas?	añ-añ	an-an	1	1	1
-23	1508-1511	De costumes nin de cuito	Entre vos vai todo a bullo,	---	añ-añ	0	1	0
-23	1509-1512	De virtudes non faledes	Sò dos homes prometes	ao-ao	ao-ao	1	1	1
-23	1510-1513	Nin moral;	Ben ou mal.	ap-ap	ap-ap	1	1	1
-23	1514-1515	Bos exempros e leucios	Dos mayores os pequeños	aq-aq	aq-ar	1	0	0
-23	1514-1517	Bos exempros e leucios	Caminos de perdicios	aq--	aq-aq	0	1	0
-23	1514-1518	Bos exempros e leucios	Pralican os mais e os menos	aq-aq	aq-ar	1	0	0
-23	1515-1518	Dos mayores os pequeños	Pralican os mais e os menos	aq-aq	ar-ar	1	1	1
-23	1516-1519	Non se ven.	Mais de cen,	ar-ar	as-as	1	1	1
-23	1520-1523	O carballo mais ferrudo	Amolece e ja golvudo	as-as	at-at	1	1	1
-23	1521-1524	Si o becho lle eraba o dente	Vèn ao chan prestamente	at-at	au-au	1	1	1
-23	1522-1525	No raigado,	Derrumbado.	au-au	av-av	1	1	1
-23	1526-1529	Os vicios son vechos fortes	Os pecados son as morles	av-av	aw-aw	1	1	1
-23	1527-1530	Que amolegan corpos duros	Que tumban torres e muros	aw-aw	ax-ax	1	1	1
-23	1528-1531	E valentes.	Insolentes.	ax-ax	ay-ay	1	1	1
-23	1532-1535	Non botés a naide a culpa.	E aquel que teña disculpa	ay-ay	az-az	1	1	1
-23	1533-1536	Que meta a man no seu peito	Diga si eso leva geito	az-az	ba-ba	1	1	1
-23	1534-1537	Cada cal,	Ben ou mal.	ba-ba	bb-bb	1	1	1
-23	1538-1541	Tende conta que somente	Os que viven torpemente	bb-bb	bc-bc	1	1	1
-23	1539-1542	A virtude nunca falla	Vólvense todos borralla	bc-bc	bd-bd	1	1	1
-23	1540-1543	Tarde ou cedo.	Cheos de medo.	bd-bd	be-be	1	1	1
+23	1508-1511	De costumes nin de culto	Entre vos vai todo a bulto,	ao-ao	añ-añ	1	1	1
+23	1509-1512	De virtudes non faledes	Sò dos homes prometes	ap-ap	ao-ao	1	1	1
+23	1510-1513	Nin moral;	Ben ou mal.	aq-aq	ap-ap	1	1	1
+23	1514-1515	Bos exempros e leucios	Dos mayores os pequeños	ar-ar	aq-ar	1	0	0
+23	1514-1517	Bos exempros e leucios	Caminos de perdicios	ar--	aq-aq	0	1	0
+23	1514-1518	Bos exempros e leucios	Pralican os mais e os menos	ar-ar	aq-ar	1	0	0
+23	1515-1518	Dos mayores os pequeños	Pralican os mais e os menos	ar-ar	ar-ar	1	1	1
+23	1516-1519	Non se ven.	Mais de cen,	as-as	as-as	1	1	1
+23	1520-1523	O carballo mais ferrudo	Amolece e ja golvudo	at-at	at-at	1	1	1
+23	1521-1524	Si o becho lle eraba o dente	Vèn ao chan prestamente	au-au	au-au	1	1	1
+23	1522-1525	No raigado,	Derrumbado.	av-av	av-av	1	1	1
+23	1526-1529	Os vicios son vechos fortes	Os pecados son as morles	aw-aw	aw-aw	1	1	1
+23	1527-1530	Que amolegan corpos duros	Que tumban torres e muros	ax-ax	ax-ax	1	1	1
+23	1528-1531	E valentes.	Insolentes.	ay-ay	ay-ay	1	1	1
+23	1532-1535	Non botés a naide a culpa.	E aquel que teña disculpa	az-az	az-az	1	1	1
+23	1533-1536	Que meta a man no seu peito	Diga si eso leva geito	ba-ba	ba-ba	1	1	1
+23	1534-1537	Cada cal,	Ben ou mal.	bb-bb	bb-bb	1	1	1
+23	1538-1541	Tende conta que somente	Os que viven torpemente	bc-bc	bc-bc	1	1	1
+23	1539-1542	A virtude nunca falla	Vólvense todos borralla	bd-bd	bd-bd	1	1	1
+23	1540-1543	Tarde ou cedo.	Cheos de medo.	be-be	be-be	1	1	1
 24	1544-1546	Dourado pintor de natura no Ceo	Nin sei si te escribo, nin sei si te leo,	a-a	a-a	1	1	1
 24	1545-1547	Cos ollos cravados en tí maginando	Nin si estou desperto nin sí estou soñando.	b-b	b-b	1	1	1
 24	1548-1550	Farasme ò favor de un cachiño de lume	Frangulla noviña do délfico nume	c-c	c-c	1	1	1
@@ -2902,7 +2902,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1603-1645	desperanzas ledas,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1603-1647	desperanzas ledas,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1603-1649	desperanzas ledas,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1603-1651	desperanzas ledas,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1603-1651	desperanzas ledas,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1603-1653	desperanzas ledas,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1603-1655	desperanzas ledas,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1603-1657	desperanzas ledas,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -2981,7 +2981,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1605-1645	virxes d‘unha nena,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1605-1647	virxes d‘unha nena,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1605-1649	virxes d‘unha nena,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1605-1651	virxes d‘unha nena,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1605-1651	virxes d‘unha nena,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1605-1653	virxes d‘unha nena,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1605-1655	virxes d‘unha nena,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1605-1657	virxes d‘unha nena,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3059,7 +3059,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1607-1645	saindo d‘ aldea	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1607-1647	saindo d‘ aldea	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1607-1649	saindo d‘ aldea	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1607-1651	saindo d‘ aldea	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1607-1651	saindo d‘ aldea	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1607-1653	saindo d‘ aldea	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1607-1655	saindo d‘ aldea	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1607-1657	saindo d‘ aldea	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3136,7 +3136,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1609-1645	fun á estranas terras.	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1609-1647	fun á estranas terras.	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1609-1649	fun á estranas terras.	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1609-1651	fun á estranas terras.	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1609-1651	fun á estranas terras.	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1609-1653	fun á estranas terras.	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1609-1655	fun á estranas terras.	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1609-1657	fun á estranas terras.	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3212,7 +3212,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1611-1645	non me coneceras	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1611-1647	non me coneceras	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1611-1649	non me coneceras	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1611-1651	non me coneceras	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1611-1651	non me coneceras	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1611-1653	non me coneceras	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1611-1655	non me coneceras	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1611-1657	non me coneceras	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3287,7 +3287,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1613-1645	retornei pra ela...,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1613-1647	retornei pra ela...,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1613-1649	retornei pra ela...,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1613-1651	retornei pra ela...,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1613-1651	retornei pra ela...,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1613-1653	retornei pra ela...,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1613-1655	retornei pra ela...,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1613-1657	retornei pra ela...,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3361,7 +3361,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1615-1645	galayos e penas,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1615-1647	galayos e penas,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1615-1649	galayos e penas,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1615-1651	galayos e penas,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1615-1651	galayos e penas,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1615-1653	galayos e penas,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1615-1655	galayos e penas,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1615-1657	galayos e penas,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3434,7 +3434,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1617-1645	canas n-a cabeza!	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1617-1647	canas n-a cabeza!	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1617-1649	canas n-a cabeza!	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1617-1651	canas n-a cabeza!	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1617-1651	canas n-a cabeza!	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1617-1653	canas n-a cabeza!	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1617-1655	canas n-a cabeza!	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1617-1657	canas n-a cabeza!	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3506,7 +3506,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1619-1645	sendo noite pêcha,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1619-1647	sendo noite pêcha,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1619-1649	sendo noite pêcha,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1619-1651	sendo noite pêcha,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1619-1651	sendo noite pêcha,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1619-1653	sendo noite pêcha,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1619-1655	sendo noite pêcha,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1619-1657	sendo noite pêcha,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3577,7 +3577,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1621-1645	caladiña e negra.	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1621-1647	caladiña e negra.	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1621-1649	caladiña e negra.	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1621-1651	caladiña e negra.	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1621-1651	caladiña e negra.	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1621-1653	caladiña e negra.	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1621-1655	caladiña e negra.	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1621-1657	caladiña e negra.	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3647,7 +3647,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1623-1645	de cavar n-as terras,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1623-1647	de cavar n-as terras,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1623-1649	de cavar n-as terras,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1623-1651	de cavar n-as terras,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1623-1651	de cavar n-as terras,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1623-1653	de cavar n-as terras,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1623-1655	de cavar n-as terras,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1623-1657	de cavar n-as terras,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3716,7 +3716,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1625-1645	folganza compreta.	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1625-1647	folganza compreta.	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1625-1649	folganza compreta.	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1625-1651	folganza compreta.	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1625-1651	folganza compreta.	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1625-1653	folganza compreta.	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1625-1655	folganza compreta.	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1625-1657	folganza compreta.	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3784,7 +3784,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1627-1645	soaban n-a serra	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1627-1647	soaban n-a serra	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1627-1649	soaban n-a serra	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1627-1651	soaban n-a serra	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1627-1651	soaban n-a serra	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1627-1653	soaban n-a serra	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1627-1655	soaban n-a serra	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1627-1657	soaban n-a serra	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3851,7 +3851,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1629-1645	d‘ a gaita parleira,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1629-1647	d‘ a gaita parleira,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1629-1649	d‘ a gaita parleira,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1629-1651	d‘ a gaita parleira,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1629-1651	d‘ a gaita parleira,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1629-1653	d‘ a gaita parleira,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1629-1655	d‘ a gaita parleira,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1629-1657	d‘ a gaita parleira,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3917,7 +3917,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1631-1645	d‘ a trullada leda,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1631-1647	d‘ a trullada leda,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1631-1649	d‘ a trullada leda,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1631-1651	d‘ a trullada leda,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1631-1651	d‘ a trullada leda,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1631-1653	d‘ a trullada leda,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1631-1655	d‘ a trullada leda,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1631-1657	d‘ a trullada leda,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -3982,7 +3982,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1633-1645	d‘os cás d‘as facendas,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1633-1647	d‘os cás d‘as facendas,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1633-1649	d‘os cás d‘as facendas,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1633-1651	d‘os cás d‘as facendas,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1633-1651	d‘os cás d‘as facendas,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1633-1653	d‘os cás d‘as facendas,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1633-1655	d‘os cás d‘as facendas,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1633-1657	d‘os cás d‘as facendas,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4046,7 +4046,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1635-1645	presos â cadéa,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1635-1647	presos â cadéa,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1635-1649	presos â cadéa,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1635-1651	presos â cadéa,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1635-1651	presos â cadéa,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1635-1653	presos â cadéa,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1635-1655	presos â cadéa,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1635-1657	presos â cadéa,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4109,7 +4109,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1637-1645	a calma solémnia.	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1637-1647	a calma solémnia.	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1637-1649	a calma solémnia.	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1637-1651	a calma solémnia.	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1637-1651	a calma solémnia.	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1637-1653	a calma solémnia.	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1637-1655	a calma solémnia.	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1637-1657	a calma solémnia.	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4171,7 +4171,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1639-1645	cruceiro de pedra	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1639-1647	cruceiro de pedra	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1639-1649	cruceiro de pedra	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1639-1651	cruceiro de pedra	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1639-1651	cruceiro de pedra	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1639-1653	cruceiro de pedra	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1639-1655	cruceiro de pedra	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1639-1657	cruceiro de pedra	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4232,7 +4232,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1641-1645	amantes escenas;	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1641-1647	amantes escenas;	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1641-1649	amantes escenas;	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1641-1651	amantes escenas;	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1641-1651	amantes escenas;	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1641-1653	amantes escenas;	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1641-1655	amantes escenas;	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1641-1657	amantes escenas;	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4292,7 +4292,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1643-1645	y-âs apalpadelas,	y-as mans n-as silveiras,	a-a	a-a	1	1	1
 27	1643-1647	y-âs apalpadelas,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1643-1649	y-âs apalpadelas,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1643-1651	y-âs apalpadelas,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1643-1651	y-âs apalpadelas,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1643-1653	y-âs apalpadelas,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1643-1655	y-âs apalpadelas,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1643-1657	y-âs apalpadelas,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4351,7 +4351,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1643-1765	y-âs apalpadelas,	as luces aquelas.	a-a	a-a	1	1	1
 27	1645-1647	y-as mans n-as silveiras,	d‘ a miña Sabela..	a-a	a-a	1	1	1
 27	1645-1649	y-as mans n-as silveiras,	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1645-1651	y-as mans n-as silveiras,	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1645-1651	y-as mans n-as silveiras,	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1645-1653	y-as mans n-as silveiras,	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1645-1655	y-as mans n-as silveiras,	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1645-1657	y-as mans n-as silveiras,	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4409,7 +4409,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1645-1763	y-as mans n-as silveiras,	xa despareceran,	a-a	a-a	1	1	1
 27	1645-1765	y-as mans n-as silveiras,	as luces aquelas.	a-a	a-a	1	1	1
 27	1647-1649	d‘ a miña Sabela..	d‘o corral aberta;	a-a	a-a	1	1	1
-27	1647-1651	d‘ a miña Sabela..	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1647-1651	d‘ a miña Sabela..	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1647-1653	d‘ a miña Sabela..	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1647-1655	d‘ a miña Sabela..	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1647-1657	d‘ a miña Sabela..	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4466,7 +4466,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1647-1761	d‘ a miña Sabela..	duas almas en pena?	a-a	a-a	1	1	1
 27	1647-1763	d‘ a miña Sabela..	xa despareceran,	a-a	a-a	1	1	1
 27	1647-1765	d‘ a miña Sabela..	as luces aquelas.	a-a	a-a	1	1	1
-27	1649-1651	d‘o corral aberta;	poi-as escaleiras,	a-a	a-a	1	1	1
+27	1649-1651	d‘o corral aberta;	pol-as escaleiras,	a-a	a-a	1	1	1
 27	1649-1653	d‘o corral aberta;	n-a solaina estensa.	a-a	a-a	1	1	1
 27	1649-1655	d‘o corral aberta;	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1649-1657	d‘o corral aberta;	vin as mesmas trévoas..	a-a	a-a	1	1	1
@@ -4523,62 +4523,62 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 27	1649-1761	d‘o corral aberta;	duas almas en pena?	a-a	a-a	1	1	1
 27	1649-1763	d‘o corral aberta;	xa despareceran,	a-a	a-a	1	1	1
 27	1649-1765	d‘o corral aberta;	as luces aquelas.	a-a	a-a	1	1	1
-27	1651-1653	poi-as escaleiras,	n-a solaina estensa.	a-a	a-a	1	1	1
-27	1651-1655	poi-as escaleiras,	pol-as rendixelas,	a-a	a-a	1	1	1
-27	1651-1657	poi-as escaleiras,	vin as mesmas trévoas..	a-a	a-a	1	1	1
-27	1651-1659	poi-as escaleiras,	pasoume unha idea;	a-a	a-a	1	1	1
-27	1651-1661	poi-as escaleiras,	palabras postreiras:	a-a	a-a	1	1	1
-27	1651-1663	poi-as escaleiras,	ser que cando veñas,	a-a	a-a	1	1	1
-27	1651-1665	poi-as escaleiras,	que non mais me vexas.»	a-a	a-a	1	1	1
-27	1651-1667	poi-as escaleiras,	non toleei d‘ aquela!	a-a	a-a	1	1	1
-27	1651-1669	poi-as escaleiras,	e dínme tal presa	a-a	a-a	1	1	1
-27	1651-1671	poi-as escaleiras,	nin feito por méigas,	a-a	a-a	1	1	1
-27	1651-1673	poi-as escaleiras,	de pallas acesas.	a-a	a-a	1	1	1
-27	1651-1675	poi-as escaleiras,	logo arrempuxéina;	a-a	a-a	1	1	1
-27	1651-1677	poi-as escaleiras,	chamando á Sabela,	a-a	a-a	1	1	1
-27	1651-1679	poi-as escaleiras,	y-a quietude mesma!	a-a	a-a	1	1	1
-27	1651-1681	poi-as escaleiras,	onde a luz puxera	a-a	a-a	1	1	1
-27	1651-1683	poi-as escaleiras,	cando sain d‘ aldea,	a-a	a-a	1	1	1
-27	1651-1685	poi-as escaleiras,	hachábase pêcha,	a-a	a-a	1	1	1
-27	1651-1687	poi-as escaleiras,	de froles deserta...	a-a	a-a	1	1	1
-27	1651-1689	poi-as escaleiras,	nunca Dios me dera!	a-a	a-a	1	1	1
-27	1651-1691	poi-as escaleiras,	¿que farei sen ela?	a-a	a-a	1	1	1
-27	1651-1693	poi-as escaleiras,	e cal si quixera	a-a	a-a	1	1	1
-27	1651-1695	poi-as escaleiras,	pol-a miña prenda,	a-a	a-a	1	1	1
-27	1651-1697	poi-as escaleiras,	n‘ altura fixéina.	a-a	a-a	1	1	1
-27	1651-1699	poi-as escaleiras,	de loito coberta,	a-a	a-a	1	1	1
-27	1651-1701	poi-as escaleiras,	fulgor d‘as estrelas,	a-a	a-a	1	1	1
-27	1651-1703	poi-as escaleiras,	d‘as noites sereas,	a-a	a-a	1	1	1
-27	1651-1705	poi-as escaleiras,	de Dios a grandeza.	a-a	a-a	1	1	1
-27	1651-1707	poi-as escaleiras,	curazon, alenta,	a-a	a-a	1	1	1
-27	1651-1709	poi-as escaleiras,	non ansi estiveran	a-a	a-a	1	1	1
-27	1651-1711	poi-as escaleiras,	y-a noite tan negra;	a-a	a-a	1	1	1
-27	1651-1713	poi-as escaleiras,	dempois d‘ unha ausencia,	a-a	a-a	1	1	1
-27	1651-1715	poi-as escaleiras,	delor que m‘ apena,	a-a	a-a	1	1	1
-27	1651-1717	poi-as escaleiras,	meu ánxel, collera	a-a	a-a	1	1	1
-27	1651-1719	poi-as escaleiras,	n-a luz d‘ unha estrela.	a-a	a-a	1	1	1
-27	1651-1721	poi-as escaleiras,	demais pracenteiras,	a-a	a-a	1	1	1
-27	1651-1723	poi-as escaleiras,	nin pracer tivera,	a-a	a-a	1	1	1
-27	1651-1725	poi-as escaleiras,	n-a estension d‘ a veiga.	a-a	a-a	1	1	1
-27	1651-1727	poi-as escaleiras,	y-a miña sorpresa,	a-a	a-a	1	1	1
-27	1651-1729	poi-as escaleiras,	blanquexar a cirexa,	a-a	a-a	1	1	1
-27	1651-1731	poi-as escaleiras,	os mortos enterran,	a-a	a-a	1	1	1
-27	1651-1733	poi-as escaleiras,	duas luces intensas,	a-a	a-a	1	1	1
-27	1651-1735	poi-as escaleiras,	com‘ a neve mesma!	a-a	a-a	1	1	1
-27	1651-1737	poi-as escaleiras,	¿serán volvoretas?	a-a	a-a	1	1	1
-27	1651-1739	poi-as escaleiras,	non se pode vêlas.	a-a	a-a	1	1	1
-27	1651-1741	poi-as escaleiras,	siguindo lixeira,	a-a	a-a	1	1	1
-27	1651-1743	poi-as escaleiras,	e quixer collêla...	a-a	a-a	1	1	1
-27	1651-1745	poi-as escaleiras,	duas almas en pena?	a-a	a-a	1	1	1
-27	1651-1747	poi-as escaleiras,	n-a hora suprema	a-a	a-a	1	1	1
-27	1651-1749	poi-as escaleiras,	y-as mortaxas deixan...,	a-a	a-a	1	1	1
-27	1651-1751	poi-as escaleiras,	Pode ser que as sexan!	a-a	a-a	1	1	1
-27	1651-1753	poi-as escaleiras,	duas q‘ â desfeita	a-a	a-a	1	1	1
-27	1651-1757	poi-as escaleiras,	luces que n-as tréboas	a-a	a-a	1	1	1
-27	1651-1759	poi-as escaleiras,	¿sondes aparencia	a-a	a-a	1	1	1
-27	1651-1761	poi-as escaleiras,	duas almas en pena?	a-a	a-a	1	1	1
-27	1651-1763	poi-as escaleiras,	xa despareceran,	a-a	a-a	1	1	1
-27	1651-1765	poi-as escaleiras,	as luces aquelas.	a-a	a-a	1	1	1
+27	1651-1653	pol-as escaleiras,	n-a solaina estensa.	a-a	a-a	1	1	1
+27	1651-1655	pol-as escaleiras,	pol-as rendixelas,	a-a	a-a	1	1	1
+27	1651-1657	pol-as escaleiras,	vin as mesmas trévoas..	a-a	a-a	1	1	1
+27	1651-1659	pol-as escaleiras,	pasoume unha idea;	a-a	a-a	1	1	1
+27	1651-1661	pol-as escaleiras,	palabras postreiras:	a-a	a-a	1	1	1
+27	1651-1663	pol-as escaleiras,	ser que cando veñas,	a-a	a-a	1	1	1
+27	1651-1665	pol-as escaleiras,	que non mais me vexas.»	a-a	a-a	1	1	1
+27	1651-1667	pol-as escaleiras,	non toleei d‘ aquela!	a-a	a-a	1	1	1
+27	1651-1669	pol-as escaleiras,	e dínme tal presa	a-a	a-a	1	1	1
+27	1651-1671	pol-as escaleiras,	nin feito por méigas,	a-a	a-a	1	1	1
+27	1651-1673	pol-as escaleiras,	de pallas acesas.	a-a	a-a	1	1	1
+27	1651-1675	pol-as escaleiras,	logo arrempuxéina;	a-a	a-a	1	1	1
+27	1651-1677	pol-as escaleiras,	chamando á Sabela,	a-a	a-a	1	1	1
+27	1651-1679	pol-as escaleiras,	y-a quietude mesma!	a-a	a-a	1	1	1
+27	1651-1681	pol-as escaleiras,	onde a luz puxera	a-a	a-a	1	1	1
+27	1651-1683	pol-as escaleiras,	cando sain d‘ aldea,	a-a	a-a	1	1	1
+27	1651-1685	pol-as escaleiras,	hachábase pêcha,	a-a	a-a	1	1	1
+27	1651-1687	pol-as escaleiras,	de froles deserta...	a-a	a-a	1	1	1
+27	1651-1689	pol-as escaleiras,	nunca Dios me dera!	a-a	a-a	1	1	1
+27	1651-1691	pol-as escaleiras,	¿que farei sen ela?	a-a	a-a	1	1	1
+27	1651-1693	pol-as escaleiras,	e cal si quixera	a-a	a-a	1	1	1
+27	1651-1695	pol-as escaleiras,	pol-a miña prenda,	a-a	a-a	1	1	1
+27	1651-1697	pol-as escaleiras,	n‘ altura fixéina.	a-a	a-a	1	1	1
+27	1651-1699	pol-as escaleiras,	de loito coberta,	a-a	a-a	1	1	1
+27	1651-1701	pol-as escaleiras,	fulgor d‘as estrelas,	a-a	a-a	1	1	1
+27	1651-1703	pol-as escaleiras,	d‘as noites sereas,	a-a	a-a	1	1	1
+27	1651-1705	pol-as escaleiras,	de Dios a grandeza.	a-a	a-a	1	1	1
+27	1651-1707	pol-as escaleiras,	curazon, alenta,	a-a	a-a	1	1	1
+27	1651-1709	pol-as escaleiras,	non ansi estiveran	a-a	a-a	1	1	1
+27	1651-1711	pol-as escaleiras,	y-a noite tan negra;	a-a	a-a	1	1	1
+27	1651-1713	pol-as escaleiras,	dempois d‘ unha ausencia,	a-a	a-a	1	1	1
+27	1651-1715	pol-as escaleiras,	delor que m‘ apena,	a-a	a-a	1	1	1
+27	1651-1717	pol-as escaleiras,	meu ánxel, collera	a-a	a-a	1	1	1
+27	1651-1719	pol-as escaleiras,	n-a luz d‘ unha estrela.	a-a	a-a	1	1	1
+27	1651-1721	pol-as escaleiras,	demais pracenteiras,	a-a	a-a	1	1	1
+27	1651-1723	pol-as escaleiras,	nin pracer tivera,	a-a	a-a	1	1	1
+27	1651-1725	pol-as escaleiras,	n-a estension d‘ a veiga.	a-a	a-a	1	1	1
+27	1651-1727	pol-as escaleiras,	y-a miña sorpresa,	a-a	a-a	1	1	1
+27	1651-1729	pol-as escaleiras,	blanquexar a cirexa,	a-a	a-a	1	1	1
+27	1651-1731	pol-as escaleiras,	os mortos enterran,	a-a	a-a	1	1	1
+27	1651-1733	pol-as escaleiras,	duas luces intensas,	a-a	a-a	1	1	1
+27	1651-1735	pol-as escaleiras,	com‘ a neve mesma!	a-a	a-a	1	1	1
+27	1651-1737	pol-as escaleiras,	¿serán volvoretas?	a-a	a-a	1	1	1
+27	1651-1739	pol-as escaleiras,	non se pode vêlas.	a-a	a-a	1	1	1
+27	1651-1741	pol-as escaleiras,	siguindo lixeira,	a-a	a-a	1	1	1
+27	1651-1743	pol-as escaleiras,	e quixer collêla...	a-a	a-a	1	1	1
+27	1651-1745	pol-as escaleiras,	duas almas en pena?	a-a	a-a	1	1	1
+27	1651-1747	pol-as escaleiras,	n-a hora suprema	a-a	a-a	1	1	1
+27	1651-1749	pol-as escaleiras,	y-as mortaxas deixan...,	a-a	a-a	1	1	1
+27	1651-1751	pol-as escaleiras,	Pode ser que as sexan!	a-a	a-a	1	1	1
+27	1651-1753	pol-as escaleiras,	duas q‘ â desfeita	a-a	a-a	1	1	1
+27	1651-1757	pol-as escaleiras,	luces que n-as tréboas	a-a	a-a	1	1	1
+27	1651-1759	pol-as escaleiras,	¿sondes aparencia	a-a	a-a	1	1	1
+27	1651-1761	pol-as escaleiras,	duas almas en pena?	a-a	a-a	1	1	1
+27	1651-1763	pol-as escaleiras,	xa despareceran,	a-a	a-a	1	1	1
+27	1651-1765	pol-as escaleiras,	as luces aquelas.	a-a	a-a	1	1	1
 27	1653-1655	n-a solaina estensa.	pol-as rendixelas,	a-a	a-a	1	1	1
 27	1653-1657	n-a solaina estensa.	vin as mesmas trévoas..	a-a	a-a	1	1	1
 27	1653-1659	n-a solaina estensa.	pasoume unha idea;	a-a	a-a	1	1	1
@@ -6131,7 +6131,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 29	1767-1771	sen luz n-os ollos naceue probe,	ledos xogaban n-os alredores,	a-a	a-a	1	1	1
 29	1767-1773	sen luz n-os ollos naceue probe,	vend‘ os cabildos brincar n-o monte,	a-a	a-a	1	1	1
 29	1767-1775	sen luz n-os ollos naceue probe,	ou ben collendo niños e froles;	a-a	a-a	1	1	1
-29	1767-1777	sen luz n-os ollos naceue probe,	vivia a solas cr‘os seus delores,	a-a	a-a	1	1	1
+29	1767-1777	sen luz n-os ollos naceue probe,	vivia a solas cos seus delores,	a-a	a-a	1	1	1
 29	1767-1779	sen luz n-os ollos naceue probe,	envolto en negras sombras de cote.	a-a	a-a	1	1	1
 29	1767-1781	sen luz n-os ollos naceue probe,	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
 29	1767-1783	sen luz n-os ollos naceue probe,	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
@@ -6175,7 +6175,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 29	1769-1771	famento e falto d‘ amor crióuse.	ledos xogaban n-os alredores,	a-a	a-a	1	1	1
 29	1769-1773	famento e falto d‘ amor crióuse.	vend‘ os cabildos brincar n-o monte,	a-a	a-a	1	1	1
 29	1769-1775	famento e falto d‘ amor crióuse.	ou ben collendo niños e froles;	a-a	a-a	1	1	1
-29	1769-1777	famento e falto d‘ amor crióuse.	vivia a solas cr‘os seus delores,	a-a	a-a	1	1	1
+29	1769-1777	famento e falto d‘ amor crióuse.	vivia a solas cos seus delores,	a-a	a-a	1	1	1
 29	1769-1779	famento e falto d‘ amor crióuse.	envolto en negras sombras de cote.	a-a	a-a	1	1	1
 29	1769-1781	famento e falto d‘ amor crióuse.	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
 29	1769-1783	famento e falto d‘ amor crióuse.	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
@@ -6218,7 +6218,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 29	1769-1857	famento e falto d‘ amor crióuse.	n-as nosas almas, ti nunca morres!	a-a	a-a	1	1	1
 29	1771-1773	ledos xogaban n-os alredores,	vend‘ os cabildos brincar n-o monte,	a-a	a-a	1	1	1
 29	1771-1775	ledos xogaban n-os alredores,	ou ben collendo niños e froles;	a-a	a-a	1	1	1
-29	1771-1777	ledos xogaban n-os alredores,	vivia a solas cr‘os seus delores,	a-a	a-a	1	1	1
+29	1771-1777	ledos xogaban n-os alredores,	vivia a solas cos seus delores,	a-a	a-a	1	1	1
 29	1771-1779	ledos xogaban n-os alredores,	envolto en negras sombras de cote.	a-a	a-a	1	1	1
 29	1771-1781	ledos xogaban n-os alredores,	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
 29	1771-1783	ledos xogaban n-os alredores,	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
@@ -6260,7 +6260,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 29	1771-1855	ledos xogaban n-os alredores,	¡Ou sentemento subrime e dolce,	a-a	a-a	1	1	1
 29	1771-1857	ledos xogaban n-os alredores,	n-as nosas almas, ti nunca morres!	a-a	a-a	1	1	1
 29	1773-1775	vend‘ os cabildos brincar n-o monte,	ou ben collendo niños e froles;	a-a	a-a	1	1	1
-29	1773-1777	vend‘ os cabildos brincar n-o monte,	vivia a solas cr‘os seus delores,	a-a	a-a	1	1	1
+29	1773-1777	vend‘ os cabildos brincar n-o monte,	vivia a solas cos seus delores,	a-a	a-a	1	1	1
 29	1773-1779	vend‘ os cabildos brincar n-o monte,	envolto en negras sombras de cote.	a-a	a-a	1	1	1
 29	1773-1781	vend‘ os cabildos brincar n-o monte,	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
 29	1773-1783	vend‘ os cabildos brincar n-o monte,	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
@@ -6301,7 +6301,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 29	1773-1853	vend‘ os cabildos brincar n-o monte,	que vin n-a miña perpétoa noite!»	a-a	a-a	1	1	1
 29	1773-1855	vend‘ os cabildos brincar n-o monte,	¡Ou sentemento subrime e dolce,	a-a	a-a	1	1	1
 29	1773-1857	vend‘ os cabildos brincar n-o monte,	n-as nosas almas, ti nunca morres!	a-a	a-a	1	1	1
-29	1775-1777	ou ben collendo niños e froles;	vivia a solas cr‘os seus delores,	a-a	a-a	1	1	1
+29	1775-1777	ou ben collendo niños e froles;	vivia a solas cos seus delores,	a-a	a-a	1	1	1
 29	1775-1779	ou ben collendo niños e froles;	envolto en negras sombras de cote.	a-a	a-a	1	1	1
 29	1775-1781	ou ben collendo niños e froles;	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
 29	1775-1783	ou ben collendo niños e froles;	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
@@ -6342,46 +6342,46 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 29	1775-1853	ou ben collendo niños e froles;	que vin n-a miña perpétoa noite!»	a-a	a-a	1	1	1
 29	1775-1855	ou ben collendo niños e froles;	¡Ou sentemento subrime e dolce,	a-a	a-a	1	1	1
 29	1775-1857	ou ben collendo niños e froles;	n-as nosas almas, ti nunca morres!	a-a	a-a	1	1	1
-29	1777-1779	vivia a solas cr‘os seus delores,	envolto en negras sombras de cote.	a-a	a-a	1	1	1
-29	1777-1781	vivia a solas cr‘os seus delores,	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
-29	1777-1783	vivia a solas cr‘os seus delores,	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
-29	1777-1785	vivia a solas cr‘os seus delores,	o neno cego chegou á xóven.	a-a	a-a	1	1	1
-29	1777-1787	vivia a solas cr‘os seus delores,	mais s‘ afondaron, foron mais fortes,	a-a	a-a	1	1	1
-29	1777-1789	vivia a solas cr‘os seus delores,	sen agarimo, sen luz e probe.	a-a	a-a	1	1	1
-29	1777-1791	vivia a solas cr‘os seus delores,	fixo un esforzo supremo estonces,	a-a	a-a	1	1	1
-29	1777-1793	vivia a solas cr‘os seus delores,	púxose en fero loitar co-a sorte.	a-a	a-a	1	1	1
-29	1777-1795	vivia a solas cr‘os seus delores,	un cadeliño levou, e fóise	a-a	a-a	1	1	1
-29	1777-1797	vivia a solas cr‘os seus delores,	entoando ledas cancios acordes,	a-a	a-a	1	1	1
-29	1777-1799	vivia a solas cr‘os seus delores,	e n-as romaxes d‘ os labradores;	a-a	a-a	1	1	1
-29	1777-1801	vivia a solas cr‘os seus delores,	vertia ô verse solo de noite,	a-a	a-a	1	1	1
-29	1777-1803	vivia a solas cr‘os seus delores,	causa de risa, xúbilo e goce.	a-a	a-a	1	1	1
-29	1777-1805	vivia a solas cr‘os seus delores,	á costa d‘ este supricio enorme,	a-a	a-a	1	1	1
-29	1777-1807	vivia a solas cr‘os seus delores,	ter pan e roupas algo millores,	a-a	a-a	1	1	1
-29	1777-1809	vivia a solas cr‘os seus delores,	mais q‘ a fortua d‘ un rico prócer.	a-a	a-a	1	1	1
-29	1777-1811	vivia a solas cr‘os seus delores,	un mundo inteiro do sinsabores,	a-a	a-a	1	1	1
-29	1777-1813	vivia a solas cr‘os seus delores,	o premio a un fondo delor sen nome!	a-a	a-a	1	1	1
-29	1777-1815	vivia a solas cr‘os seus delores,	as relembranzas erguendo fóronse	a-a	a-a	1	1	1
-29	1777-1817	vivia a solas cr‘os seus delores,	a todo afeuto, pasion e goce,	a-a	a-a	1	1	1
-29	1777-1819	vivia a solas cr‘os seus delores,	foi os empulsos d‘ un amor dócil.	a--	a-a	0	1	0
-29	1777-1821	vivia a solas cr‘os seus delores,	lle dera solo de neno e xóven,	a-a	a-a	1	1	1
-29	1777-1823	vivia a solas cr‘os seus delores,	custoulle estare d‘ ela tan lonxe!	a-a	a-a	1	1	1
-29	1777-1825	vivia a solas cr‘os seus delores,	o triste cego, ben sabe, pr‘ onde,	a-a	a-a	1	1	1
-29	1777-1827	vivia a solas cr‘os seus delores,	poder o leva de car‘ os montes	a-a	a-a	1	1	1
-29	1777-1829	vivia a solas cr‘os seus delores,	que fora limbo d‘ os seus delores.	a-a	a-a	1	1	1
-29	1777-1831	vivia a solas cr‘os seus delores,	q‘ os desenganos dícenlle a voces,	a-a	a-a	1	1	1
-29	1777-1833	vivia a solas cr‘os seus delores,	que non hay alma q‘ alí o recordé;	a--	a-a	0	1	0
-29	1777-1835	vivia a solas cr‘os seus delores,	puras e frescas d‘ aquelas fontes,	a-a	a-a	1	1	1
-29	1777-1837	vivia a solas cr‘os seus delores,	qu‘ ecos y-aromas d‘ o val recolle,	a-a	a-a	1	1	1
-29	1777-1839	vivia a solas cr‘os seus delores,	cantos feitizos soñan os homes.	a-a	a-a	1	1	1
-29	1777-1841	vivia a solas cr‘os seus delores,	soar as ledas campanas oye,	a-a	a-a	1	1	1
-29	1777-1843	vivia a solas cr‘os seus delores,	cicaes de pena, porque non pode	a-a	a-a	1	1	1
-29	1777-1845	vivia a solas cr‘os seus delores,	con fogo d‘ ouro n-os hourizontes;	a-a	a-a	1	1	1
-29	1777-1847	vivia a solas cr‘os seus delores,	â sua terriña de novo volve,	a-a	a-a	1	1	1
-29	1777-1849	vivia a solas cr‘os seus delores,	«¡Querida pátria d‘ os meus amores	a-a	a-a	1	1	1
-29	1777-1851	vivia a solas cr‘os seus delores,	meiga que todo meu ser conmoves!	a-a	a-a	1	1	1
-29	1777-1853	vivia a solas cr‘os seus delores,	que vin n-a miña perpétoa noite!»	a-a	a-a	1	1	1
-29	1777-1855	vivia a solas cr‘os seus delores,	¡Ou sentemento subrime e dolce,	a-a	a-a	1	1	1
-29	1777-1857	vivia a solas cr‘os seus delores,	n-as nosas almas, ti nunca morres!	a-a	a-a	1	1	1
+29	1777-1779	vivia a solas cos seus delores,	envolto en negras sombras de cote.	a-a	a-a	1	1	1
+29	1777-1781	vivia a solas cos seus delores,	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
+29	1777-1783	vivia a solas cos seus delores,	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
+29	1777-1785	vivia a solas cos seus delores,	o neno cego chegou á xóven.	a-a	a-a	1	1	1
+29	1777-1787	vivia a solas cos seus delores,	mais s‘ afondaron, foron mais fortes,	a-a	a-a	1	1	1
+29	1777-1789	vivia a solas cos seus delores,	sen agarimo, sen luz e probe.	a-a	a-a	1	1	1
+29	1777-1791	vivia a solas cos seus delores,	fixo un esforzo supremo estonces,	a-a	a-a	1	1	1
+29	1777-1793	vivia a solas cos seus delores,	púxose en fero loitar co-a sorte.	a-a	a-a	1	1	1
+29	1777-1795	vivia a solas cos seus delores,	un cadeliño levou, e fóise	a-a	a-a	1	1	1
+29	1777-1797	vivia a solas cos seus delores,	entoando ledas cancios acordes,	a-a	a-a	1	1	1
+29	1777-1799	vivia a solas cos seus delores,	e n-as romaxes d‘ os labradores;	a-a	a-a	1	1	1
+29	1777-1801	vivia a solas cos seus delores,	vertia ô verse solo de noite,	a-a	a-a	1	1	1
+29	1777-1803	vivia a solas cos seus delores,	causa de risa, xúbilo e goce.	a-a	a-a	1	1	1
+29	1777-1805	vivia a solas cos seus delores,	á costa d‘ este supricio enorme,	a-a	a-a	1	1	1
+29	1777-1807	vivia a solas cos seus delores,	ter pan e roupas algo millores,	a-a	a-a	1	1	1
+29	1777-1809	vivia a solas cos seus delores,	mais q‘ a fortua d‘ un rico prócer.	a-a	a-a	1	1	1
+29	1777-1811	vivia a solas cos seus delores,	un mundo inteiro do sinsabores,	a-a	a-a	1	1	1
+29	1777-1813	vivia a solas cos seus delores,	o premio a un fondo delor sen nome!	a-a	a-a	1	1	1
+29	1777-1815	vivia a solas cos seus delores,	as relembranzas erguendo fóronse	a-a	a-a	1	1	1
+29	1777-1817	vivia a solas cos seus delores,	a todo afeuto, pasion e goce,	a-a	a-a	1	1	1
+29	1777-1819	vivia a solas cos seus delores,	foi os empulsos d‘ un amor dócil.	a--	a-a	0	1	0
+29	1777-1821	vivia a solas cos seus delores,	lle dera solo de neno e xóven,	a-a	a-a	1	1	1
+29	1777-1823	vivia a solas cos seus delores,	custoulle estare d‘ ela tan lonxe!	a-a	a-a	1	1	1
+29	1777-1825	vivia a solas cos seus delores,	o triste cego, ben sabe, pr‘ onde,	a-a	a-a	1	1	1
+29	1777-1827	vivia a solas cos seus delores,	poder o leva de car‘ os montes	a-a	a-a	1	1	1
+29	1777-1829	vivia a solas cos seus delores,	que fora limbo d‘ os seus delores.	a-a	a-a	1	1	1
+29	1777-1831	vivia a solas cos seus delores,	q‘ os desenganos dícenlle a voces,	a-a	a-a	1	1	1
+29	1777-1833	vivia a solas cos seus delores,	que non hay alma q‘ alí o recordé;	a--	a-a	0	1	0
+29	1777-1835	vivia a solas cos seus delores,	puras e frescas d‘ aquelas fontes,	a-a	a-a	1	1	1
+29	1777-1837	vivia a solas cos seus delores,	qu‘ ecos y-aromas d‘ o val recolle,	a-a	a-a	1	1	1
+29	1777-1839	vivia a solas cos seus delores,	cantos feitizos soñan os homes.	a-a	a-a	1	1	1
+29	1777-1841	vivia a solas cos seus delores,	soar as ledas campanas oye,	a-a	a-a	1	1	1
+29	1777-1843	vivia a solas cos seus delores,	cicaes de pena, porque non pode	a-a	a-a	1	1	1
+29	1777-1845	vivia a solas cos seus delores,	con fogo d‘ ouro n-os hourizontes;	a-a	a-a	1	1	1
+29	1777-1847	vivia a solas cos seus delores,	â sua terriña de novo volve,	a-a	a-a	1	1	1
+29	1777-1849	vivia a solas cos seus delores,	«¡Querida pátria d‘ os meus amores	a-a	a-a	1	1	1
+29	1777-1851	vivia a solas cos seus delores,	meiga que todo meu ser conmoves!	a-a	a-a	1	1	1
+29	1777-1853	vivia a solas cos seus delores,	que vin n-a miña perpétoa noite!»	a-a	a-a	1	1	1
+29	1777-1855	vivia a solas cos seus delores,	¡Ou sentemento subrime e dolce,	a-a	a-a	1	1	1
+29	1777-1857	vivia a solas cos seus delores,	n-as nosas almas, ti nunca morres!	a-a	a-a	1	1	1
 29	1779-1781	envolto en negras sombras de cote.	tenras palabras, promesas dolces,	a-a	a-a	1	1	1
 29	1779-1783	envolto en negras sombras de cote.	a voz deixaron oubir os homes,	a-a	a-a	1	1	1
 29	1779-1785	envolto en negras sombras de cote.	o neno cego chegou á xóven.	a-a	a-a	1	1	1
@@ -7441,7 +7441,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 33	1987-1989	Ten n 'o cume un penedo furado,	Que é o asombro d'o mundo cristiano.	a-a	a-a	1	1	1
 33	1987-1991	Ten n 'o cume un penedo furado,	Seus parentes oférceno ó santo,	a-a	a-a	1	1	1
 33	1987-1993	Ten n 'o cume un penedo furado,	Alá o levan, a festa en chegando.	a-a	a-a	1	1	1
-33	1987-1995	Ten n 'o cume un penedo furado,	Que Ile colle d un lado á outro lado,	a-a	a-a	1	1	1
+33	1987-1995	Ten n 'o cume un penedo furado,	Que lle colle d un lado á outro lado,	a-a	a-a	1	1	1
 33	1987-1997	Ten n 'o cume un penedo furado,	Pol-a gorxa de pedra pasándo-o:	a-a	a-a	1	1	1
 33	1987-1999	Ten n 'o cume un penedo furado,	D'o meu tangaraño:	a-a	a-a	1	1	1
 33	1987-2001	Ten n 'o cume un penedo furado,	Devólvemo sano.	a-a	a-a	1	1	1
@@ -7479,7 +7479,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 33	1987-2065	Ten n 'o cume un penedo furado,	Vivirán desentangarañados.	a-a	a-a	1	1	1
 33	1989-1991	Que é o asombro d'o mundo cristiano.	Seus parentes oférceno ó santo,	a-a	a-a	1	1	1
 33	1989-1993	Que é o asombro d'o mundo cristiano.	Alá o levan, a festa en chegando.	a-a	a-a	1	1	1
-33	1989-1995	Que é o asombro d'o mundo cristiano.	Que Ile colle d un lado á outro lado,	a-a	a-a	1	1	1
+33	1989-1995	Que é o asombro d'o mundo cristiano.	Que lle colle d un lado á outro lado,	a-a	a-a	1	1	1
 33	1989-1997	Que é o asombro d'o mundo cristiano.	Pol-a gorxa de pedra pasándo-o:	a-a	a-a	1	1	1
 33	1989-1999	Que é o asombro d'o mundo cristiano.	D'o meu tangaraño:	a-a	a-a	1	1	1
 33	1989-2001	Que é o asombro d'o mundo cristiano.	Devólvemo sano.	a-a	a-a	1	1	1
@@ -7516,7 +7516,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 33	1989-2063	Que é o asombro d'o mundo cristiano.	Como queiras farás o milagro;	a-a	a-a	1	1	1
 33	1989-2065	Que é o asombro d'o mundo cristiano.	Vivirán desentangarañados.	a-a	a-a	1	1	1
 33	1991-1993	Seus parentes oférceno ó santo,	Alá o levan, a festa en chegando.	a-a	a-a	1	1	1
-33	1991-1995	Seus parentes oférceno ó santo,	Que Ile colle d un lado á outro lado,	a-a	a-a	1	1	1
+33	1991-1995	Seus parentes oférceno ó santo,	Que lle colle d un lado á outro lado,	a-a	a-a	1	1	1
 33	1991-1997	Seus parentes oférceno ó santo,	Pol-a gorxa de pedra pasándo-o:	a-a	a-a	1	1	1
 33	1991-1999	Seus parentes oférceno ó santo,	D'o meu tangaraño:	a-a	a-a	1	1	1
 33	1991-2001	Seus parentes oférceno ó santo,	Devólvemo sano.	a-a	a-a	1	1	1
@@ -7552,7 +7552,7 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 33	1991-2061	Seus parentes oférceno ó santo,	Devólvemos sanos.	a-a	a-a	1	1	1
 33	1991-2063	Seus parentes oférceno ó santo,	Como queiras farás o milagro;	a-a	a-a	1	1	1
 33	1991-2065	Seus parentes oférceno ó santo,	Vivirán desentangarañados.	a-a	a-a	1	1	1
-33	1993-1995	Alá o levan, a festa en chegando.	Que Ile colle d un lado á outro lado,	a-a	a-a	1	1	1
+33	1993-1995	Alá o levan, a festa en chegando.	Que lle colle d un lado á outro lado,	a-a	a-a	1	1	1
 33	1993-1997	Alá o levan, a festa en chegando.	Pol-a gorxa de pedra pasándo-o:	a-a	a-a	1	1	1
 33	1993-1999	Alá o levan, a festa en chegando.	D'o meu tangaraño:	a-a	a-a	1	1	1
 33	1993-2001	Alá o levan, a festa en chegando.	Devólvemo sano.	a-a	a-a	1	1	1
@@ -7588,41 +7588,41 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 33	1993-2061	Alá o levan, a festa en chegando.	Devólvemos sanos.	a-a	a-a	1	1	1
 33	1993-2063	Alá o levan, a festa en chegando.	Como queiras farás o milagro;	a-a	a-a	1	1	1
 33	1993-2065	Alá o levan, a festa en chegando.	Vivirán desentangarañados.	a-a	a-a	1	1	1
-33	1995-1997	Que Ile colle d un lado á outro lado,	Pol-a gorxa de pedra pasándo-o:	a-a	a-a	1	1	1
-33	1995-1999	Que Ile colle d un lado á outro lado,	D'o meu tangaraño:	a-a	a-a	1	1	1
-33	1995-2001	Que Ile colle d un lado á outro lado,	Devólvemo sano.	a-a	a-a	1	1	1
-33	1995-2003	Que Ile colle d un lado á outro lado,	Sin refolgo tomar nin descanso,	a-a	a-a	1	1	1
-33	1995-2005	Que Ile colle d un lado á outro lado,	Queda xa desentangarañado.	a-a	a-a	1	1	1
-33	1995-2007	Que Ile colle d un lado á outro lado,	San Benito quirido, meu santo,	a-a	a-a	1	1	1
-33	1995-2009	Que Ile colle d un lado á outro lado,	Que xa tiven de fillos un fato,	a-a	a-a	1	1	1
-33	1995-2011	Que Ile colle d un lado á outro lado,	D'a concencia ou d'os membros baldados,	a-a	a-a	1	1	1
-33	1995-2013	Que Ile colle d un lado á outro lado,	Pr'os meus nenos n'o voso santuario.	a-a	a-a	1	1	1
-33	1995-2015	Que Ile colle d un lado á outro lado,	Seis perniles de porco cebado,	a-a	a-a	1	1	1
-33	1995-2017	Que Ile colle d un lado á outro lado,	Repitin aquel místico ensalmo:	a-a	a-a	1	1	1
-33	1995-2019	Que Ile colle d un lado á outro lado,	Meus fillos vos trayo;	a-a	a-a	1	1	1
-33	1995-2021	Que Ile colle d un lado á outro lado,	Volvédemos sanos.	a-a	a-a	1	1	1
-33	1995-2023	Que Ile colle d un lado á outro lado,	Todas tres sin me dar resultado,	a-a	a-a	1	1	1
-33	1995-2025	Que Ile colle d un lado á outro lado,	Morren todos entangarañados.	a-a	a-a	1	1	1
-33	1995-2027	Que Ile colle d un lado á outro lado,	Novo Cristo d'os povos escravos,	a-a	a-a	1	1	1
-33	1995-2029	Que Ile colle d un lado á outro lado,	De verdugos, de reis é tiranos,	a-a	a-a	1	1	1
-33	1995-2031	Que Ile colle d un lado á outro lado,	Vés traguer o consolo agardado,	a-a	a-a	1	1	1
-33	1995-2033	Que Ile colle d un lado á outro lado,	De ben probe e mizquiño agasallo,	a-a	a-a	1	1	1
-33	1995-2035	Que Ile colle d un lado á outro lado,	Tí serás dende agora o meu santo,	a-a	a-a	1	1	1
-33	1995-2037	Que Ile colle d un lado á outro lado,	Baixo ó teu proteutor patronado:	a-a	a-a	1	1	1
-33	1995-2039	Que Ile colle d un lado á outro lado,	Meus nenos che trayo;	a-a	a-a	1	1	1
-33	1995-2041	Que Ile colle d un lado á outro lado,	Devólvemos sanos.	a-a	a-a	1	1	1
-33	1995-2043	Que Ile colle d un lado á outro lado,	O calor meciñal d'o teu bafo,	a-a	a-a	1	1	1
-33	1995-2045	Que Ile colle d un lado á outro lado,	Quedarán desentangarañados.	a-a	a-a	1	1	1
-33	1995-2047	Que Ile colle d un lado á outro lado,	Cal repôlos en horto pechado.	a-a	a-a	1	1	1
-33	1995-2049	Que Ile colle d un lado á outro lado,	E tortiños están ¡mal pocados!	a-a	a-a	1	1	1
-33	1995-2051	Que Ile colle d un lado á outro lado,	Aquel outro cacique d'o raño,	a-a	a-a	1	1	1
-33	1995-2053	Que Ile colle d un lado á outro lado,	Dóise aquel d'un Sylock n'o espiñazo.	a-a	a-a	1	1	1
-33	1995-2055	Que Ile colle d un lado á outro lado,	Que nin mesmo que os viran meigallos:	a-a	a-a	1	1	1
-33	1995-2057	Que Ile colle d un lado á outro lado,	Esta gran xuventude de sapos!	a-a	a-a	1	1	1
-33	1995-2059	Que Ile colle d un lado á outro lado,	D'os meus tangarañes!	a--	a-a	0	1	0
-33	1995-2061	Que Ile colle d un lado á outro lado,	Devólvemos sanos.	a-a	a-a	1	1	1
-33	1995-2063	Que Ile colle d un lado á outro lado,	Como queiras farás o milagro;	a-a	a-a	1	1	1
-33	1995-2065	Que Ile colle d un lado á outro lado,	Vivirán desentangarañados.	a-a	a-a	1	1	1
+33	1995-1997	Que lle colle d un lado á outro lado,	Pol-a gorxa de pedra pasándo-o:	a-a	a-a	1	1	1
+33	1995-1999	Que lle colle d un lado á outro lado,	D'o meu tangaraño:	a-a	a-a	1	1	1
+33	1995-2001	Que lle colle d un lado á outro lado,	Devólvemo sano.	a-a	a-a	1	1	1
+33	1995-2003	Que lle colle d un lado á outro lado,	Sin refolgo tomar nin descanso,	a-a	a-a	1	1	1
+33	1995-2005	Que lle colle d un lado á outro lado,	Queda xa desentangarañado.	a-a	a-a	1	1	1
+33	1995-2007	Que lle colle d un lado á outro lado,	San Benito quirido, meu santo,	a-a	a-a	1	1	1
+33	1995-2009	Que lle colle d un lado á outro lado,	Que xa tiven de fillos un fato,	a-a	a-a	1	1	1
+33	1995-2011	Que lle colle d un lado á outro lado,	D'a concencia ou d'os membros baldados,	a-a	a-a	1	1	1
+33	1995-2013	Que lle colle d un lado á outro lado,	Pr'os meus nenos n'o voso santuario.	a-a	a-a	1	1	1
+33	1995-2015	Que lle colle d un lado á outro lado,	Seis perniles de porco cebado,	a-a	a-a	1	1	1
+33	1995-2017	Que lle colle d un lado á outro lado,	Repitin aquel místico ensalmo:	a-a	a-a	1	1	1
+33	1995-2019	Que lle colle d un lado á outro lado,	Meus fillos vos trayo;	a-a	a-a	1	1	1
+33	1995-2021	Que lle colle d un lado á outro lado,	Volvédemos sanos.	a-a	a-a	1	1	1
+33	1995-2023	Que lle colle d un lado á outro lado,	Todas tres sin me dar resultado,	a-a	a-a	1	1	1
+33	1995-2025	Que lle colle d un lado á outro lado,	Morren todos entangarañados.	a-a	a-a	1	1	1
+33	1995-2027	Que lle colle d un lado á outro lado,	Novo Cristo d'os povos escravos,	a-a	a-a	1	1	1
+33	1995-2029	Que lle colle d un lado á outro lado,	De verdugos, de reis é tiranos,	a-a	a-a	1	1	1
+33	1995-2031	Que lle colle d un lado á outro lado,	Vés traguer o consolo agardado,	a-a	a-a	1	1	1
+33	1995-2033	Que lle colle d un lado á outro lado,	De ben probe e mizquiño agasallo,	a-a	a-a	1	1	1
+33	1995-2035	Que lle colle d un lado á outro lado,	Tí serás dende agora o meu santo,	a-a	a-a	1	1	1
+33	1995-2037	Que lle colle d un lado á outro lado,	Baixo ó teu proteutor patronado:	a-a	a-a	1	1	1
+33	1995-2039	Que lle colle d un lado á outro lado,	Meus nenos che trayo;	a-a	a-a	1	1	1
+33	1995-2041	Que lle colle d un lado á outro lado,	Devólvemos sanos.	a-a	a-a	1	1	1
+33	1995-2043	Que lle colle d un lado á outro lado,	O calor meciñal d'o teu bafo,	a-a	a-a	1	1	1
+33	1995-2045	Que lle colle d un lado á outro lado,	Quedarán desentangarañados.	a-a	a-a	1	1	1
+33	1995-2047	Que lle colle d un lado á outro lado,	Cal repôlos en horto pechado.	a-a	a-a	1	1	1
+33	1995-2049	Que lle colle d un lado á outro lado,	E tortiños están ¡mal pocados!	a-a	a-a	1	1	1
+33	1995-2051	Que lle colle d un lado á outro lado,	Aquel outro cacique d'o raño,	a-a	a-a	1	1	1
+33	1995-2053	Que lle colle d un lado á outro lado,	Dóise aquel d'un Sylock n'o espiñazo.	a-a	a-a	1	1	1
+33	1995-2055	Que lle colle d un lado á outro lado,	Que nin mesmo que os viran meigallos:	a-a	a-a	1	1	1
+33	1995-2057	Que lle colle d un lado á outro lado,	Esta gran xuventude de sapos!	a-a	a-a	1	1	1
+33	1995-2059	Que lle colle d un lado á outro lado,	D'os meus tangarañes!	a--	a-a	0	1	0
+33	1995-2061	Que lle colle d un lado á outro lado,	Devólvemos sanos.	a-a	a-a	1	1	1
+33	1995-2063	Que lle colle d un lado á outro lado,	Como queiras farás o milagro;	a-a	a-a	1	1	1
+33	1995-2065	Que lle colle d un lado á outro lado,	Vivirán desentangarañados.	a-a	a-a	1	1	1
 33	1996-2000	Din a nay y-a madriña d'o renco	Doente ch'o deixo	b-b	b-b	1	1	1
 33	1996-2002	Din a nay y-a madriña d'o renco	Y-ésto dito tres veces arreo,	b-b	b-b	1	1	1
 33	1997-1999	Pol-a gorxa de pedra pasándo-o:	D'o meu tangaraño:	a-a	a-a	1	1	1

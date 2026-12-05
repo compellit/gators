@@ -214,28 +214,28 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 213	4	8	Partirey pois á hirencia de dous modos;	F	none	par.ti".rej "pojs a: i".ren.Tja de "dows "mO.Dos;	g	o.Dos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 214	4	8	Ña nay, fareille ben á quen cho fixo...	0	none	"Ja "naj, fa".rej.Le "bEN a: "kEN tSo "fi.So...	-	i.So	i,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 215	4	8	Meu pay, vinganza piden os teus osos.	F	none	"mew "paj, biN".gan.Ta "pi.DeN os "tews "o.sos.	g	o.sos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-216	5	1	Un-ha vez tiven un cravo	a	none	"u.Na "beT "ti.BeN "uN "kra.Bo	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-217	5	1	Cravado no corazon,	b	none	kra".Ba.Do no ko".ra.ToN,	a	a.ToN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-218	5	1	Y eu non m’acordo xa s’era aquel cravo,	A	none	"j "ew "noN ma".kor.Do "Sa "se.ra a".kel "kra.Bo,	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-219	5	1	D’ouro, de ferro, ou d’amor.	b	none	"dow.ro, de "fE.Ro, "ow da".mor.	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-220	5	1	Soyo sei que me fixo un mal tan fondo,	0	none	"so.jo "sej ke me "fi.So "uN "mal "taN "fon.do,	-	on.do	o,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-221	5	1	Que tanto m’atormentou,	b	none	ke "tan.to ma.tor.men".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-222	5	1	Qu’eu dia e noite sin cesar choraba	0	none	"kew di".a E "noj.te "siN TE".sar tSo".ra.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-223	5	1	Cal chorou Madanela n’a pasion.	B	none	"kal tSo".row ma.Da".nE.la na "pa.sjoN.	-	a.sjoN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-224	5	1	—Señor, que todo ó podedes,	0	none	— se".Jor, ke "to.Do O po".De.Des,	-	e.Des	e,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-225	5	1	Pedinlle un-ha vez á Dios,	b	none	pe".Din.Le "u.Na "beT a: di".os,	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-226	5	1	Daime valor par’arrincar d’un golpe	0	none	"daj.me ba".lor pa.ra.RiN".kar "duN "gOl.pe	-	ol.pe	o,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-227	5	1	Cravo de tal condicion.	b	none	"kra.Bo de "tal kon".di.TjoN.	-	i.TjoN	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-228	5	1	E doumo Dios e arrinqueino,	c	none	E "dow.mo di".os E a.RiN".kej.no,	c	ej.no	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-229	5	1	Mais... ¿quen pensara?... Despois	b	none	majs... ¿"kEN pen".sa.ra?... des".pojs	b	ojs	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-230	5	1	Xa non sentin mais tormentos	c	none	"Sa "noN "sen.tiN majs tor".men.tos	c	en.tos	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-231	5	1	Nin soupen qu’era delor;	b	none	niN "sow.peN "ke.ra de".lor;	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-232	5	1	Soupen sô, que non sei que me faltaba	0	none	"sow.peN "so, ke "noN "sej ke me fal".ta.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-233	5	1	En donde o cravo faltou,	b	none	eN "don.de o "kra.Bo fal".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-234	5	1	E seica, seica tiven soidades	0	none	E "sej.ka, "sej.ka "ti.BeN soj".Da.Des	-	a.Des	a,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-235	5	1	D’aquela pena... ¡Bon Diosl	b	none	da".kE.la "pe.na... ¡"boN di".osl	b	osl	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-236	5	1	Este barro mortal qu’envolve o esprito	0	none	"es.te "ba.Ro mor".tal kem".bol.Be o es".pri.to	-	i.to	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
-237	5	1	¡Quen-o entenderá, Señor!...	b	none	¡"ke.no en.ten.de".ra, se".Jor!...	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7363636363636363			romance	0.921875		
+216	5	1	Un-ha vez tiven un cravo	a	none	"u.Na "beT "ti.BeN "uN "kra.Bo	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+217	5	1	Cravado no corazon,	b	none	kra".Ba.Do no ko".ra.ToN,	a	a.ToN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+218	5	1	Y eu non m’acordo xa s’era aquel cravo,	A	none	"j "ew "noN ma".kor.Do "Sa "se.ra a".kel "kra.Bo,	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+219	5	1	D’ouro, de ferro, ou d’amor.	b	none	"dow.ro, de "fE.Ro, "ow da".mor.	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+220	5	1	Soyo sei que me fixo un mal tan fondo,	0	none	"so.jo "sej ke me "fi.So "uN "mal "taN "fon.do,	-	on.do	o,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+221	5	1	Que tanto m’atormentou,	b	none	ke "tan.to ma.tor.men".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+222	5	1	Qu’eu dia e noite sin cesar choraba	0	none	"kew di".a E "noj.te "siN TE".sar tSo".ra.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+223	5	1	Cal chorou Madanela n’a pasion.	B	none	"kal tSo".row ma.Da".nE.la na "pa.sjoN.	-	a.sjoN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+224	5	1	—Señor, que todo ó podedes,	0	none	— se".Jor, ke "to.Do O po".De.Des,	-	e.Des	e,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+225	5	1	Pedinlle un-ha vez á Dios,	b	none	pe".Din.Le "u.Na "beT a: di".os,	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+226	5	1	Daime valor par’arrincar d’un golpe	0	none	"daj.me ba".lor pa.ra.RiN".kar "duN "gOl.pe	-	ol.pe	o,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+227	5	1	Cravo de tal condicion.	b	none	"kra.Bo de "tal kon".di.TjoN.	-	i.TjoN	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+228	5	1	E doumo Dios e arrinqueino,	c	none	E "dow.mo di".os E a.RiN".kej.no,	c	ej.no	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+229	5	1	Mais... ¿quen pensara?... Despois	b	none	majs... ¿"kEN pen".sa.ra?... des".pojs	b	ojs	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+230	5	1	Xa non sentin mais tormentos	c	none	"Sa "noN "sen.tiN majs tor".men.tos	c	en.tos	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+231	5	1	Nin soupen qu’era delor;	b	none	niN "sow.peN "ke.ra de".lor;	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+232	5	1	Soupen sô, que non sei que me faltaba	0	none	"sow.peN "so, ke "noN "sej ke me fal".ta.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+233	5	1	En donde o cravo faltou,	b	none	eN "don.de o "kra.Bo fal".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+234	5	1	E seica, seica tiven soidades	0	none	E "sej.ka, "sej.ka "ti.BeN soj".Da.Des	-	a.Des	a,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+235	5	1	D’aquela pena... ¡Bon Dios!	b	none	da".kE.la "pe.na... ¡"boN di".os!	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+236	5	1	Este barro mortal qu’envolve o esprito	0	none	"es.te "ba.Ro mor".tal kem".bol.Be o es".pri.to	-	i.to	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
+237	5	1	¡Quen-o entenderá, Señor!...	b	none	¡"ke.no en.ten.de".ra, se".Jor!...	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
 238	6	1	Adios rios, adios fontes,	0	cantar	"a.Djos Ri".os, "a.Djos "fon.tes,	-	on.tes	o,e	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
 239	6	1	Adios regatos pequenos,	a	cantar	"a.Djos Re".Ga.tos pe".ke.nos,	a	e.nos	e,o	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
 240	6	1	Adios vista dos meus ollos	0	cantar	"a.Djos "bis.ta dos "mews "o.Los	-	o.Los	o,o	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
@@ -890,7 +890,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 889	12	15	Pol-a xigante lomba	ab	lira	po.la Si".Gan.te "lom.ba	ab	om.ba	o,a	False		ababb	ababb	lira	1			silva	1		
 890	12	15	Érguete á ver o meu miniño, quedo,	AC	lira	"er.Ge.te a: "ber o "mew mi".ni.Jo, "ke.Do,	ac	e.Do	e,o	False		ababb	ababb	lira	1			silva	1		
 891	12	15	Cal namorada pomba	ab	lira	"kal na.mo".ra.Da "pOm.ba	ab	om.ba	o,a	False		ababb	ababb	lira	1			silva	1		
-892	12	15	Que poI-a mañá cedo	ac	lira	ke "pO.ja ma".Ja "Te.Do	ac	e.Do	e,o	False		ababb	ababb	lira	1			silva	1		
+892	12	15	Que pol-a mañá cedo	ac	lira	ke po.la ma".Ja "Te.Do	ac	e.Do	e,o	False		ababb	ababb	lira	1			silva	1		
 893	12	15	Léva os fillos calor n'o pico ledo.	AC	lira	"le.Ba os "fi.Los ka".lor no "pi.ko "le.Do.	ac	e.Do	e,o	False		ababb	ababb	lira	1			silva	1		
 894	12	16	D'o mundo n'os lumiales,	ad	lira	do "mun.do nos lu".mja.les,	ad	a.les	a,e	False		ababb	ababb	lira	1			silva	1		
 895	12	16	¡Ouh, sol! ¡sol imortal! meu neno espera	AE	lira	¡"ow, "sOl! ¡"sOl i.mor".tal! "mew "ne.no es".pE.ra	ae	e.ra	e,a	False		ababb	ababb	lira	1			silva	1		
@@ -1064,7 +1064,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1063	16	2	pr' os rapaces ha de ser.	e	sextilla	pros Ra".pa.Tes "a de "ser.	e	er	e	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1064	16	3	Ben saben qu' as anduriñas	g	sextilla	"bEN "sa.BeN "kas an.du".ri.Jas	g	i.Jas	i,a	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1065	16	3	as espiñas	g	sextilla	as es".pi.Jas	g	i.Jas	i,a	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
-1066	16	3	He quitaban ó Señor,	h	sextilla	"e ki".ta.BaN O se".Jor,	h	or	o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
+1066	16	3	lle quitaban ó Señor,	h	sextilla	Le ki".ta.BaN O se".Jor,	h	or	o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1067	16	3	e qu' o niño tés bendito	i	sextilla	E "ko "ni.Jo "tEs bEn".di.to	i	i.to	i,o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1068	16	3	y-é un delito	i	sextilla	"je "uN de".li.to	i	i.to	i,o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1069	16	3	privarbos d' o seu calor.	h	sextilla	pri".Bar.Bos do "sew ka".lor.	h	or	o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
@@ -1091,7 +1091,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1090	17	3	de cote chorand' está,	h	sextilla	de "kO.te tSo.ran.des".ta,	h	a	a	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1091	17	3	qu' o torcedor infinito	i	sextilla	"ko tor.Te".Dor iF.fi".ni.to	i	i.to	i,o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1092	17	3	d' o delito,	i	sextilla	do de".li.to,	i	i.to	i,o	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
-1093	17	3	o peito lie queimará.	h	sextilla	o "pej.to li".e kej.ma".ra.	h	a	a	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
+1093	17	3	o peito lle queimará.	h	sextilla	o "pej.to Le kej.ma".ra.	h	a	a	False		aabccb	*	sexteto	1	sexta_rima	1	silva	1		
 1094	18	1	Vint' un-ha crara noite,	0	romancillo	bin".tu.Na "kra.ra "noj.te,	-	oj.te	o,e	False		-a-a-a-ababa-a-a-a-a-a-a---a-a-a-aaa-aca	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.95			romance	1		
 1095	18	1	Noitiña de S. Xoán,	a	romancillo	nOj".ti.Ja de erro. So".aN,	a	aN	a	False		-a-a-a-ababa-a-a-a-a-a-a---a-a-a-aaa-aca	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.95			romance	1		
 1096	18	1	Poñend' as frescas herbas	0	romancillo	po".Jen.das "fres.kas "Er.Bas	-	er.Bas	e,a	True		-a-a-a-ababa-a-a-a-a-a-a---a-a-a-aaa-aca	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.95			romance	1		
@@ -1396,7 +1396,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1395	21	2	Terán de presa andado, n’a senda d’a desgracia!	a	none	te".raN de "pre.sa an".da.Do, na "sen.da da des".Gra.Tja!	a	a.Tja	a,a	False		aaaaaa-aa-a	-a-a-a-a-a-	romance	0.8			romance	1		
 1396	21	2	Y eu.....mais eu nada temo n’o mundo	0	none	"j "ew..... majs "ew "na.Da "te.mo no "mun.do	-	un.do	u,o	False		aaaaaa-aa-a	-a-a-a-a-a-	romance	0.8			romance	1		
 1397	21	2	¡Qu’ á morte me tarda!	a	none	¡"ka "mOr.te me "tar.Da!	a	ar.Da	a,a	False		aaaaaa-aa-a	-a-a-a-a-a-	romance	0.8			romance	1		
-1398	22	1	—Tod’está negro, as somhras envolven á vereda,	a	none	— to.Des".ta "ne.Gro, as "som.Ras em".bOl.BeN a: be".re.Da,	a	e.Da	e,a	False		aa	aa	pareado	1			-			
+1398	22	1	—Tod’está negro, as sombras envolven á vereda,	a	none	— to.Des".ta "ne.Gro, as "som.bras em".bOl.BeN a: be".re.Da,	a	e.Da	e,a	False		aa	aa	pareado	1			-			
 1399	22	1	E nin o ceu ten ollos, nin o pinar ten lengua.	a	none	E niN o "Tew "teN "o.Los, niN o pi".nar "teN "leN.gwa.	a	eN.gwa	e,a	False		aa	aa	pareado	1			-			
 1400	22	2	¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	b	none	¡"ba.mos! do ke "aj O".kul.to, ¿"kEN mi".Dew as fon".du.ras?	b	u.ras	u,a	False		aa	aa	pareado	1			-			
 1401	22	2	¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	b	none	¡"al.ma na".Bra ke "se.pa!... ¡"beN!... a: noj.tes".ta es".ku.ra.	b	u.ra	u,a	False		aa	aa	pareado	1			-			
@@ -1425,7 +1425,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1424	23	2	Uns globos de vento cheos	b	estrofa_manriqueña	"uNs "glo.Bos de "ben.to "tSe.os	b	e.os	e,o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
 1425	23	2	Feitos de agua de xabron	d	estrofa_manriqueña	"fej.tos de "a.Gwa de "Sa.BroN	d	a.BroN	a,o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
 1426	23	2	Asoprando,	e	estrofa_manriqueña	a.so".pran.do,	d	an.do	a,o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
-1427	23	2	Que He sirven de enrédeos	b	estrofa_manriqueña	ke "e "sir.BeN de en".Re.De_^os	b	e.De_^os	e,o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
+1427	23	2	Que lle sirven de enrédeos	b	estrofa_manriqueña	ke Le "sir.BeN de en".Re.De_^os	b	e.De_^os	e,o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
 1428	23	2	A nenos que de un pallón	d	estrofa_manriqueña	a "ne.nos ke de "uN pa".LoN	-	oN	o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
 1429	23	2	Van soltando.	e	estrofa_manriqueña	"baN sol".tan.do.	d	an.do	a,o	False		abba-b	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
 1430	23	3	Onde van aquelas glorias	f	estrofa_manriqueña	"on.de "baN a".ke.las "glO.rjas	e	o.rjas	o,a	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
@@ -1449,7 +1449,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1448	23	6	As voltas que houbo na Europa	l	estrofa_manriqueña	as "bOl.tas ke "ow.Bo na ew".rO.pa	j	o.pa	o,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1449	23	6	Sin deixar os cardenales	m	estrofa_manriqueña	"siN dej".Sar os kar.De".na.les	k	a.les	a,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1450	23	6	Nin o Papa,	n	estrofa_manriqueña	niN o "pa.pa,	l	a.pa	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1451	23	6	Os tronos, gentes, e Iropa	l	estrofa_manriqueña	os "tro.nos, "gen.tes, E i".ro.pa	j	o.pa	o,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1451	23	6	Os tronos, gentes, e tropa	l	estrofa_manriqueña	os "tro.nos, "gen.tes, E "trO.pa	j	o.pa	o,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1452	23	6	Contando as horas fatales	m	estrofa_manriqueña	kon".tan.do as "O.ras fa".ta.les	k	a.les	a,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1453	23	6	Sobre ó mapa!	n	estrofa_manriqueña	"so.Bre O "ma.pa!	l	a.pa	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1454	23	7	Aquela gran revulsión	ñ	estrofa_manriqueña	a".ke.la "graN Re.Bul".sjoN	m	oN	o	False		ab-ab-	*	sextilla	1	estrofa_manriqueña	0.9	Serie de sextilla			
@@ -1506,42 +1506,42 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1505	23	15	Sabedes vos si os rendeiros	al	estrofa_manriqueña	sa".Be.Des bos "si os Ren".dej.ros	ai	ej.ros	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1506	23	15	Fan hora as pagas mais duras	am	estrofa_manriqueña	"faN "O.ra as "pa.Gas majs "du.ras	aj	u.ras	u,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1507	23	15	Que as pasadas?	an	estrofa_manriqueña	ke as pa".sa.Das?	ak	a.Das	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1508	23	16	De costumes nin de cuito	añ	estrofa_manriqueña	de kos".tu.mes niN de "kwi.to	-	i.to	i,o	False		-ab-ab	abcabc	sextilla	0.75	estrofa_manriqueña	0.8166666666666667	Serie de sextilla			
-1509	23	16	De virtudes non faledes	ao	estrofa_manriqueña	de bir".tu.Des "noN fa".le.Des	al	e.Des	e,e	False		-ab-ab	abcabc	sextilla	0.75	estrofa_manriqueña	0.8166666666666667	Serie de sextilla			
-1510	23	16	Nin moral;	ap	estrofa_manriqueña	niN mO".ral;	am	al	a	False		-ab-ab	abcabc	sextilla	0.75	estrofa_manriqueña	0.8166666666666667	Serie de sextilla			
-1511	23	16	Entre vos vai todo a bullo,	añ	estrofa_manriqueña	"en.tre bos "baj "to.Do a "bu.Lo,	-	u.Lo	u,o	False		-ab-ab	abcabc	sextilla	0.75	estrofa_manriqueña	0.8166666666666667	Serie de sextilla			
-1512	23	16	Sò dos homes prometes	ao	estrofa_manriqueña	"so dos "O.mes pro".mE.tes	al	e.tes	e,e	False		-ab-ab	abcabc	sextilla	0.75	estrofa_manriqueña	0.8166666666666667	Serie de sextilla			
-1513	23	16	Ben ou mal.	ap	estrofa_manriqueña	"bEN "ow "mal.	am	al	a	True		-ab-ab	abcabc	sextilla	0.75	estrofa_manriqueña	0.8166666666666667	Serie de sextilla			
-1514	23	17	Bos exempros e leucios	aq	estrofa_manriqueña	"bos e".Sem.pros E "lew.Tjos	an	ew.Tjos	e,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
-1515	23	17	Dos mayores os pequeños	ar	estrofa_manriqueña	dos ma".jo.res os pe".ke.Jos	an	e.Jos	e,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
-1516	23	17	Non se ven.	as	estrofa_manriqueña	"noN se "beN.	añ	eN	e	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
+1508	23	16	De costumes nin de culto	añ	estrofa_manriqueña	de kos".tu.mes niN de "kul.to	al	ul.to	u,o	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1509	23	16	De virtudes non faledes	ao	estrofa_manriqueña	de bir".tu.Des "noN fa".le.Des	am	e.Des	e,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1510	23	16	Nin moral;	ap	estrofa_manriqueña	niN mO".ral;	an	al	a	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1511	23	16	Entre vos vai todo a bulto,	añ	estrofa_manriqueña	"en.tre bos "baj "to.Do a "bul.to,	al	ul.to	u,o	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1512	23	16	Sò dos homes prometes	ao	estrofa_manriqueña	"so dos "O.mes pro".mE.tes	am	e.tes	e,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1513	23	16	Ben ou mal.	ap	estrofa_manriqueña	"bEN "ow "mal.	an	al	a	True		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1514	23	17	Bos exempros e leucios	aq	estrofa_manriqueña	"bos e".Sem.pros E "lew.Tjos	añ	ew.Tjos	e,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
+1515	23	17	Dos mayores os pequeños	ar	estrofa_manriqueña	dos ma".jo.res os pe".ke.Jos	añ	e.Jos	e,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
+1516	23	17	Non se ven.	as	estrofa_manriqueña	"noN se "beN.	ao	eN	e	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
 1517	23	17	Caminos de perdicios	aq	estrofa_manriqueña	ka".mi.nos de per".Di.Tjos	-	i.Tjos	i,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
-1518	23	17	Pralican os mais e os menos	ar	estrofa_manriqueña	pra".li.kaN os majs E os "me.nos	an	e.nos	e,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
-1519	23	17	Mais de cen,	as	estrofa_manriqueña	majs de "TEN,	añ	eN	e	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
-1520	23	18	O carballo mais ferrudo	at	estrofa_manriqueña	o kar".Ba.Lo majs fe".Ru.Do	ao	u.Do	u,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1521	23	18	Si o becho lle eraba o dente	au	estrofa_manriqueña	"si o "be.tSo Le e".ra.Ba o "den.te	ap	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1522	23	18	No raigado,	av	estrofa_manriqueña	no Raj".Ga.Do,	aq	a.Do	a,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1523	23	18	Amolece e ja golvudo	at	estrofa_manriqueña	a.mo".le.Te E "xa gol".Bu.Do	ao	u.Do	u,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1524	23	18	Vèn ao chan prestamente	au	estrofa_manriqueña	"beN O "tSaN prEs.ta".men.te	ap	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1525	23	18	Derrumbado.	av	estrofa_manriqueña	de.Rum".ba.Do.	aq	a.Do	a,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1526	23	19	Os vicios son vechos fortes	aw	estrofa_manriqueña	os "bi.Tjos "soN "be.tSos "fOr.tes	ar	or.tes	o,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
-1527	23	19	Que amolegan corpos duros	ax	estrofa_manriqueña	ke a.mo".le.GaN "kor.pos "du.ros	as	u.ros	u,o	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
-1528	23	19	E valentes.	ay	estrofa_manriqueña	E ba".len.tes.	at	en.tes	e,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
-1529	23	19	Os pecados son as morles	aw	estrofa_manriqueña	os pe".ka.Dos "soN as "mor.les	ar	or.les	o,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
-1530	23	19	Que tumban torres e muros	ax	estrofa_manriqueña	ke "tum.baN "to.Res E "mu.ros	as	u.ros	u,o	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
-1531	23	19	Insolentes.	ay	estrofa_manriqueña	in.so".len.tes.	at	en.tes	e,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
-1532	23	20	Non botés a naide a culpa.	az	estrofa_manriqueña	"noN bo".tes a "naj.De a "kul.pa.	au	ul.pa	u,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1533	23	20	Que meta a man no seu peito	ba	estrofa_manriqueña	ke "me.ta a "maN no "sew "pej.to	av	ej.to	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1534	23	20	Cada cal,	bb	estrofa_manriqueña	"ka.Da "kal,	aw	al	a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1535	23	20	E aquel que teña disculpa	az	estrofa_manriqueña	E a".kel ke "te.Ja dis".kul.pa	au	ul.pa	u,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1536	23	20	Diga si eso leva geito	ba	estrofa_manriqueña	"di.Ga "si "e.so "lE.Ba "gej.to	av	ej.to	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1537	23	20	Ben ou mal.	bb	estrofa_manriqueña	"bEN "ow "mal.	aw	al	a	True		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1538	23	21	Tende conta que somente	bc	estrofa_manriqueña	"ten.de "kon.ta ke so".men.te	ax	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1539	23	21	A virtude nunca falla	bd	estrofa_manriqueña	a bir".tu.De "nuN.ka "fa.La	ay	a.La	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1540	23	21	Tarde ou cedo.	be	estrofa_manriqueña	"tar.De "ow "Te.Do.	az	e.Do	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1541	23	21	Os que viven torpemente	bc	estrofa_manriqueña	os ke "bi.BeN tOr.pe".men.te	ax	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1542	23	21	Vólvense todos borralla	bd	estrofa_manriqueña	"bol.Ben.se "to.Dos bo".Ra.La	ay	a.La	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
-1543	23	21	Cheos de medo.	be	estrofa_manriqueña	"tSe.os de "me.Do.	az	e.Do	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1518	23	17	Pralican os mais e os menos	ar	estrofa_manriqueña	pra".li.kaN os majs E os "me.nos	añ	e.nos	e,o	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
+1519	23	17	Mais de cen,	as	estrofa_manriqueña	majs de "TEN,	ao	eN	e	False		aab-ab	abcabc	sextilla	0.625	estrofa_manriqueña	0.7833333333333333	Serie de sextilla			
+1520	23	18	O carballo mais ferrudo	at	estrofa_manriqueña	o kar".Ba.Lo majs fe".Ru.Do	ap	u.Do	u,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1521	23	18	Si o becho lle eraba o dente	au	estrofa_manriqueña	"si o "be.tSo Le e".ra.Ba o "den.te	aq	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1522	23	18	No raigado,	av	estrofa_manriqueña	no Raj".Ga.Do,	ar	a.Do	a,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1523	23	18	Amolece e ja golvudo	at	estrofa_manriqueña	a.mo".le.Te E "xa gol".Bu.Do	ap	u.Do	u,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1524	23	18	Vèn ao chan prestamente	au	estrofa_manriqueña	"beN O "tSaN prEs.ta".men.te	aq	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1525	23	18	Derrumbado.	av	estrofa_manriqueña	de.Rum".ba.Do.	ar	a.Do	a,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1526	23	19	Os vicios son vechos fortes	aw	estrofa_manriqueña	os "bi.Tjos "soN "be.tSos "fOr.tes	as	or.tes	o,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1527	23	19	Que amolegan corpos duros	ax	estrofa_manriqueña	ke a.mo".le.GaN "kor.pos "du.ros	at	u.ros	u,o	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1528	23	19	E valentes.	ay	estrofa_manriqueña	E ba".len.tes.	au	en.tes	e,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1529	23	19	Os pecados son as morles	aw	estrofa_manriqueña	os pe".ka.Dos "soN as "mor.les	as	or.les	o,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1530	23	19	Que tumban torres e muros	ax	estrofa_manriqueña	ke "tum.baN "to.Res E "mu.ros	at	u.ros	u,o	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1531	23	19	Insolentes.	ay	estrofa_manriqueña	in.so".len.tes.	au	en.tes	e,e	False		abcabc	abcabc	sextilla	0.8333333333333333	estrofa_manriqueña	0.9166666666666666	Serie de sextilla			
+1532	23	20	Non botés a naide a culpa.	az	estrofa_manriqueña	"noN bo".tes a "naj.De a "kul.pa.	av	ul.pa	u,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1533	23	20	Que meta a man no seu peito	ba	estrofa_manriqueña	ke "me.ta a "maN no "sew "pej.to	aw	ej.to	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1534	23	20	Cada cal,	bb	estrofa_manriqueña	"ka.Da "kal,	ax	al	a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1535	23	20	E aquel que teña disculpa	az	estrofa_manriqueña	E a".kel ke "te.Ja dis".kul.pa	av	ul.pa	u,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1536	23	20	Diga si eso leva geito	ba	estrofa_manriqueña	"di.Ga "si "e.so "lE.Ba "gej.to	aw	ej.to	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1537	23	20	Ben ou mal.	bb	estrofa_manriqueña	"bEN "ow "mal.	ax	al	a	True		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1538	23	21	Tende conta que somente	bc	estrofa_manriqueña	"ten.de "kon.ta ke so".men.te	ay	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1539	23	21	A virtude nunca falla	bd	estrofa_manriqueña	a bir".tu.De "nuN.ka "fa.La	az	a.La	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1540	23	21	Tarde ou cedo.	be	estrofa_manriqueña	"tar.De "ow "Te.Do.	ba	e.Do	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1541	23	21	Os que viven torpemente	bc	estrofa_manriqueña	os ke "bi.BeN tOr.pe".men.te	ay	en.te	e,e	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1542	23	21	Vólvense todos borralla	bd	estrofa_manriqueña	"bol.Ben.se "to.Dos bo".Ra.La	az	a.La	a,a	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
+1543	23	21	Cheos de medo.	be	estrofa_manriqueña	"tSe.os de "me.Do.	ba	e.Do	e,o	False		abcabc	*	sextilla	1	estrofa_manriqueña	1	Serie de sextilla			
 1544	24	1	Dourado pintor de natura no Ceo	A	serventesio	dow".ra.Do pin".tor de na".tu.ra no "TE.o	a	e.o	e,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	silva	0.8		
 1545	24	1	Cos ollos cravados en tí maginando	B	serventesio	kos "o.Los kra".Ba.Dos eN "ti ma.Gi".nan.do	b	an.do	a,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	silva	0.8		
 1546	24	1	Nin sei si te escribo, nin sei si te leo,	A	serventesio	niN "sej "si te es".kri.Bo, niN "sej "si te "le.o,	a	e.o	e,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	silva	0.8		
@@ -1649,7 +1649,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1648	27	7	Inda estaba â porta.	0	romancillo	"in.da es".ta.Ba a "pOr.ta.	-	or.ta	o,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1649	27	7	d‘o corral aberta;	a	romancillo	do ko".Ral a".BEr.ta;	a	er.ta	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1650	27	7	subin alancando	0	romancillo	"su.BiN a.laN".kan.do	-	an.do	a,o	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1651	27	7	poi-as escaleiras,	a	romancillo	"pO.jas es.ka".lej.ras,	a	ej.ras	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
+1651	27	7	pol-as escaleiras,	a	romancillo	po.las es.ka".lej.ras,	a	ej.ras	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1652	27	7	e ben pronto vínme	0	romancillo	E "bEN "pron.to "biN.me	-	iN.me	i,e	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1653	27	7	n-a solaina estensa.	a	romancillo	na so".laj.na es".ten.sa.	a	en.sa	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1654	27	8	Axexei d‘a porta	0	romancillo	a.Se".Sej da "pOr.ta	-	or.ta	o,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
@@ -1775,7 +1775,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1774	29	2	as volvoretas siguindo tolos,	0	none	as bol.Bo".re.tas si".Gin.do "to.los,	-	o.los	o,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1775	29	2	ou ben collendo niños e froles;	A	none	"ow "bEN ko".Len.do "ni.Jos E "fro.les;	a	o.les	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1776	29	2	él, n-un curruncho d‘ a humilde chouza	0	none	"el, "nuN ku".Run.tSo da u".mil.de "tSow.Ta	-	ow.Ta	o,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1777	29	2	vivia a solas cr‘os seus delores,	A	none	"bi.Bja a "sO.las "krOs "sews de".lo.res,	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
+1777	29	2	vivia a solas cos seus delores,	A	none	"bi.Bja a "sO.las kos "sews de".lo.res,	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1778	29	2	calado e quedo com‘ un calávre,	0	none	ka".la.Do E "ke.Do "ko.muN ka".la.Bre,	-	a.Bre	a,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1779	29	2	envolto en negras sombras de cote.	A	none	em".bOl.to eN "ne.Gras "som.bras de "kO.te.	a	o.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1780	29	3	Non pr‘el tiveron nunc‘ as mulleres	0	none	"noN "prel ti".BE.roN "nuN.kas mu".LE.res	-	e.res	e,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
@@ -1993,7 +1993,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1992	33	2	E mitido n'un queipo de vimio	0	none	E mi".ti.Do "nuN "kej.po de "bi.mjo	-	i.mjo	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1993	33	2	Alá o levan, a festa en chegando.	A	none	a".la o "le.BaN, a "fEs.ta eN tSe".Gan.do.	a	an.do	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1994	33	3	Y-aos dous lados d'a boca d'a pena,	0	none	"ja.os "dows "la.Dos da "bo.ka da "pe.na,	-	e.na	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1995	33	3	Que Ile colle d un lado á outro lado,	A	none	ke "i.le "ko.Le "duN "la.Do a: "ow.tro "la.Do,	a	a.Do	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1995	33	3	Que lle colle d un lado á outro lado,	A	none	ke Le "ko.Le "duN "la.Do a: "ow.tro "la.Do,	a	a.Do	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1996	33	3	Din a nay y-a madriña d'o renco	B	none	"diN a "naj "ja ma".Dri.Ja do "ReN.ko	b	eN.ko	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1997	33	3	Pol-a gorxa de pedra pasándo-o:	A	none	po.la "gOr.Sa de "pE.Dra pa".san.do.o:	a	an.do.o	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1998	33	4	—Ten conta, santiño,	0	none	— "teN "kon.ta, san".ti.Jo,	-	i.Jo	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
@@ -2040,7 +2040,7 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 2039	33	14	Meus nenos che trayo;	a	none	"mews "ne.nos tSe "tra.jo;	a	a.jo	a,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 2040	33	14	Doentes ch'os deixo,	e	none	do".en.tes tSos "dej.So,	e	ej.So	e,o	True		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 2041	33	14	Devólvemos sanos.	a	none	de".Bol.Be.mos "sa.nos.	a	a.nos	a,o	True		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2042	33	15	Pois cecais que tan pronto Iles chegue	0	none	"pojs Te".kajs ke "taN "pron.to "i.les "tSE.Ge	-	e.Ge	e,e	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+2042	33	15	Pois cecais que tan pronto lles chegue	0	none	"pojs Te".kajs ke "taN "pron.to Les "tSE.Ge	-	e.Ge	e,e	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 2043	33	15	O calor meciñal d'o teu bafo,	A	none	o ka".lor me.Ti".Jal do "tew "ba.fo,	a	a.fo	a,o	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 2044	33	15	Os meus nenos entangarañidos	F	none	os "mews "ne.nos en.taN.ga.ra".Ji.Dos	f	i.Dos	i,o	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 2045	33	15	Quedarán desentangarañados.	A	none	ke.Da".raN de.sen.taN.ga.ra".Ja.Dos.	g	a.Dos	a,o	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			

@@ -13,7 +13,7 @@ from gators_verse.transcription import rhyme_text
 # meter tells the redondilla (octosyllables) from the cuarteto (hendecasyllables).
 REDONDILLA = [
     ("-Ña muller, pilla esa roca", 8, "3 4 5 7"),
-    ("e déixate de ir á misa,", 8, "2 7"),
+    ("e déixate de ir á misa,", 8, "2 5 7"),
     ("pensa que non tés camisa", 8, "1 4 5 7"),
     ("e fía unha mazaroca.", 8, "2 3 7"),
 ]

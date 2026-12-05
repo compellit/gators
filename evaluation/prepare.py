@@ -2,14 +2,16 @@
 
 Two inputs are written to the output folder:
 
-- input_gold_meter.tsv: with the gold meter (syllable count nbSyll and
-  metrical stresses meterNbr), to evaluate rhyme and stanza analysis alone.
+- input_gold_meter.tsv: with the gold meter (metrical syllable count nbSyll
+  and metrical stresses meterNbr), to evaluate rhyme and stanza analysis
+  alone. Poem 34 has no gold meter (empty cells), so its lines get no meter.
 - input_no_meter.tsv: without meter, so that gators-verse gets it from
   gama-verse (end to end), or goes without it if gama-verse is not used.
 
 The gold rhyme letters and stanza types are kept as gold_rhyme and
-gold_stanza_type, for evaluate.py. Only nbSyll and meterNbr are gold meter;
-nbSG and gprMet in the corpus are an earlier GAMA output and are not used.
+gold_stanza_type, for evaluate.py. Only nbSyll and meterNbr are gold meter
+(from GAMA's corrected scansion gold); nbSG, gprMet and gprMetNoA in the
+corpus are an earlier GAMA output and are not used.
 """
 
 import argparse
@@ -39,7 +41,8 @@ def main():
     corpus = pd.read_csv(args.test_corpus, keep_default_na=False, na_values=[""], **TSV_OPTIONS)
     # The file ends with two empty rows.
     corpus = corpus.dropna(subset=["lines"])
-    corpus = corpus.astype({"lineID": int, "workId": int, "stanzaNbr": int})
+    # nbSyll is empty for poem 34 (no gold meter): a nullable integer keeps "11", not "11.0".
+    corpus = corpus.astype({"lineID": int, "workId": int, "stanzaNbr": int, "nbSyll": "Int64"})
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
 

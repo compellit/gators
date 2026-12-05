@@ -2,6 +2,12 @@
 
 Rhyme letters are arbitrary cluster names, so agreement is calculated over
 pairs of lines ("same rhyme" versus "different rhyme").
+
+A blank cell means that the line was not annotated: lines that either
+annotator left blank are left out, and so are groups (poems) with no line
+annotated by both. "-", "0" (and "nan", "none", "null") mean "no rhyme".
+The F1 is given over all pairs and per group (macro: the mean of the groups'
+F1, over groups with at least one pair marked as rhyming by either annotator).
 """
 
 import argparse
@@ -10,7 +16,7 @@ from collections import defaultdict
 from itertools import combinations
 
 TSV_QUOTECHAR = "\x07"  # never in the data, so quotation marks are read as text
-NO_RHYME_VALUES = {"", "-", "0", "nan", "none", "null"}
+NO_RHYME_VALUES = {"-", "0", "nan", "none", "null"}
 
 
 def normalize_label(value):
@@ -20,6 +26,10 @@ def normalize_label(value):
 def same_rhyme(left, right):
     left = normalize_label(left)
     return left == normalize_label(right) and left not in NO_RHYME_VALUES
+
+
+def annotated(value):
+    return normalize_label(value) != ""
 
 
 def safe_divide(numerator, denominator):
@@ -96,10 +106,23 @@ def align_rows(rows_1, rows_2, group_column, text_column):
 
 def evaluate(aligned, column_1, column_2, text_column):
     yes_yes = yes_no = no_yes = no_no = perfect_groups = 0
+    unannotated_lines = unannotated_groups = 0
+    group_f1 = []
     disagreements = []
     for group, lines in aligned.items():
+        # Positions are kept from the full group, for the disagreement file.
+        indexed = [
+            (i, (line_1, line_2))
+            for i, (line_1, line_2) in enumerate(lines, start=1)
+            if annotated(line_1[column_1]) and annotated(line_2[column_2])
+        ]
+        unannotated_lines += len(lines) - len(indexed)
+        if not indexed:
+            unannotated_groups += 1
+            continue
         group_perfect = True
-        indexed_pairs = combinations(enumerate(lines, start=1), 2)
+        group_both_same = group_one_same = 0
+        indexed_pairs = combinations(indexed, 2)
         for (left_i, (left_1, left_2)), (right_i, (right_1, right_2)) in indexed_pairs:
             same_1 = same_rhyme(left_1[column_1], right_1[column_1])
             same_2 = same_rhyme(left_2[column_2], right_2[column_2])
@@ -111,6 +134,10 @@ def evaluate(aligned, column_1, column_2, text_column):
                 no_yes += 1
             else:
                 no_no += 1
+            if same_1 and same_2:
+                group_both_same += 1
+            elif same_1 or same_2:
+                group_one_same += 1
             if same_1 != same_2:
                 group_perfect = False
                 disagreements.append(
@@ -132,13 +159,18 @@ def evaluate(aligned, column_1, column_2, text_column):
                     }
                 )
         perfect_groups += group_perfect
+        if group_both_same or group_one_same:
+            group_f1.append(safe_divide(2 * group_both_same, 2 * group_both_same + group_one_same))
 
     total = yes_yes + yes_no + no_yes + no_no
     union = yes_yes + yes_no + no_yes
     precision = safe_divide(yes_yes, yes_yes + no_yes)
     recall = safe_divide(yes_yes, yes_yes + yes_no)
+    groups = len(aligned) - unannotated_groups
     values = {
-        "groups": len(aligned),
+        "unannotated_lines": unannotated_lines,
+        "unannotated_groups": unannotated_groups,
+        "groups": groups,
         "perfect_relation_groups": perfect_groups,
         "all_line_pairs": total,
         "union_rhyme_pairs": union,
@@ -149,9 +181,11 @@ def evaluate(aligned, column_1, column_2, text_column):
         "pairwise_precision_2_vs_1": precision,
         "pairwise_recall_2_vs_1": recall,
         "pairwise_f1": safe_divide(2 * precision * recall, precision + recall),
+        "groups_with_rhyme_pairs": len(group_f1),
+        "macro_pairwise_f1": safe_divide(sum(group_f1), len(group_f1)),
         "pairwise_jaccard": safe_divide(yes_yes, union),
         "binary_pair_accuracy": safe_divide(yes_yes + no_no, total),
-        "perfect_relation_group_accuracy": safe_divide(perfect_groups, len(aligned)),
+        "perfect_relation_group_accuracy": safe_divide(perfect_groups, groups),
         "disagreements": len(disagreements),
     }
     return values, disagreements

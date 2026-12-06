@@ -419,8 +419,29 @@
     "stanza_length": 6
   },
   {
+    "stanza_type": "copla_de_pé_quebrado",
+    "notes": ["Spanish: copla de pie quebrado. Octosyllables combined with broken lines (pés quebrados), the tetrasyllable, half of the octosyllable; consonant rhyme. Paraíso: the copla de arte menor and the copla castellana admit broken lines, usually in symmetric positions but also elsewhere, and the medieval coplas de pie quebrado include stanzas of 8, 6, 10 or any other number of lines. Caparrós: the broken line has four metrical syllables, or five when the previous octosyllable is oxytone or there is synalepha between the lines (compensation).", "Our decisions, not from the sources: any number of lines from 4; rhyme scheme open (pattern '1' repeated: the pattern score is the share of lines that rhyme with another line of the stanza); broken lines of 4 or 5 syllables (a 5 scores 0.8 against 4); min_meter_similarity 0.9, lower than the lira family's 0.95 so that a manriqueña with two 5-syllable broken lines (0.93) passes; requires_meter, as for silva. Only octosyllables and their broken lines: heterometric sextets such as 12-12-5 or 14-14-7 (Curros) are not coplas de pie quebrado (Paraíso treats them as symmetric sextets, section 8.6).", "As a mixed-meter type, the 80% dominance rule applies: a stanza with only one broken line among five or more octosyllables scores 0 for meter.", "refines_type is a precedence rule, not a hierarchy: copla_de_pé_quebrado is a type of its own, not a subtype of octavilla or sextilla. Those accept any rhyme in 8 and 6 lines of up to 8 syllables, so a copla de pie quebrado of 8 or 6 lines fits them perfectly; when one of them wins and copla_de_pé_quebrado scores at least 0.8, the stanza is output as copla_de_pé_quebrado (with its subtype, e.g. estrofa_manriqueña), and octavilla or sextilla does not appear in the output."],
+    "sources": ["Isabel Paraíso, La métrica española en su contexto románico, section 10.4, p. 269 (copla de pie quebrado); pp. 113 and 126 (the tetrasyllable as the pie quebrado of the octosyllable); section 12.2, pp. 278-279 (décima de pie quebrado)", "José Domínguez Caparrós, Métrica española, pp. 66-67 (the broken line: four metrical syllables, five with compensation)"],
+    "refines_type": ["octavilla", "sextilla"],
+    "meter": [
+      8,
+      4
+    ],
+    "meter_kind": "mixed",
+    "requires_meter": true,
+    "min_meter_similarity": 0.9,
+    "rhyme_kind": "consonante",
+    "patterns": [
+      "1"
+    ],
+    "repeat_pattern": true,
+    "min_verses": 4
+  },
+  {
     "stanza_type": "estrofa_manriqueña",
-    "parent_type": "sextilla",
+    "notes": ["Six lines, 8a 8b 4c 8a 8b 4c, as in Caparrós; the corpus and the test set divide Jorge Manrique-style coplas (e.g. Pintos's) in stanzas of six lines. Paraíso considers the copla manriqueña a 12-line stanza (two such sextets) and notes that it is 'estrofa de 12 versos y no de 6 —como figura en algunos libros de Métrica—, puesto que el sentido de la oración no se completa hasta los 12 versos'. Rantanplan accepts both (abcabc and abcabcdefdef).", "Subtype of copla_de_pé_quebrado (until December 2026, of sextilla)."],
+    "sources": ["José Domínguez Caparrós, Métrica española, section 10.2.5, p. 196: 'copla de pie quebrado (combinación de octosílabos con tetrasílabos) con rima consonante, según el siguiente esquema: 8a 8b 4c 8a 8b 4c'", "Isabel Paraíso, La métrica española en su contexto románico, section 14.4, p. 287 (copla manriqueña, 12 lines)", "Caparrós also says it could be considered a 12-line stanza, given that 'meaning' flows from the odd-position to the even-position stanza (p. 197), but rhymes differ between the odd and even stanza."],
+    "parent_type": "copla_de_pé_quebrado",
     "meter": [
       8,
       8,
@@ -975,6 +996,7 @@
   },
   {
     "stanza_type": "romancillo",
+    "notes": ["A type of the romance family, not a subtype of octavilla or sextilla. refines_type is a precedence rule, not a hierarchy: octavilla and sextilla accept any rhyme in 8 and 6 lines of up to 8 syllables, so a romancillo of 8 or 6 lines fits them perfectly; when one of them wins and romancillo scores at least 0.8, the stanza is output as romancillo, and octavilla or sextilla does not appear in the output."],
     "refines_type": ["octavilla", "sextilla"],
     "meter": [
       7
@@ -990,6 +1012,7 @@
   },
   {
     "stanza_type": "romance_arte_maior",
+    "notes": ["A type of the romance family, not a subtype of oitava or sexteto. refines_type is a precedence rule, not a hierarchy: oitava and sexteto are broad types for 8 and 6 lines of 9 or more syllables with any rhyme scheme, so a romance_arte_maior stanza of 8 or 6 lines fits them well; when one of them wins and romance_arte_maior scores at least 0.8, the stanza is output as romance_arte_maior, and oitava or sexteto does not appear in the output."],
     "refines_type": ["oitava", "sexteto"],
     "meter": [
       9

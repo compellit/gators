@@ -461,6 +461,32 @@
     "stanza_length": 6
   },
   {
+    "stanza_type": "estrofa_manriqueña",
+    "notes": ["The 12-line copla manriqueña of Paraíso (two sextets 8a 8b 4c 8a 8b 4c, with different rhymes), for texts that do not divide it in two stanzas; the 6-line entry above covers the corpus and the test set. A separate entry because a line-by-line meter must have the stanza's length (decision of December 2026, prompted by Rantanplan's public stanza set, whose ten manriqueñas have 12 lines). No other entry has a fixed length of 12, so it only gives the subtype to 12-line coplas de pé quebrado with this scheme."],
+    "sources": ["Isabel Paraíso, La métrica española en su contexto románico, section 14.4, p. 287 (copla manriqueña, 12 lines)"],
+    "parent_type": "copla_de_pé_quebrado",
+    "meter": [
+      8,
+      8,
+      4,
+      8,
+      8,
+      4,
+      8,
+      8,
+      4,
+      8,
+      8,
+      4
+    ],
+    "repeat_meter": false,
+    "rhyme_kind": "consonante",
+    "patterns": [
+      "abcabcdefdef"
+    ],
+    "stanza_length": 12
+  },
+  {
     "stanza_type": "copla_mixta",
     "meter": [
       8

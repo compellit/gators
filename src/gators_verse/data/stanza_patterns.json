@@ -57,6 +57,9 @@
   },
   {
     "stanza_type": "terceto_monorrimo",
+    "notes": ["refines_type terceto (decision of December 2026): an aaa stanza also fits the terceto's -aa, both score 1.0, and the terceto, listed first, won; the refinement makes the monorhyme win. min_pattern_similarity 1.0 keeps tercetos with one free line (-aa, a-a) from being output as monorhymes. Found with Rantanplan's public stanza set, where all nine monorhymed tercets were output as terceto."],
+    "refines_type": "terceto",
+    "min_pattern_similarity": 1.0,
     "meter": [
       9
     ],
@@ -912,6 +915,8 @@
   },
   {
     "stanza_type": "ovillejo",
+    "notes": ["refines_type copla_de_pé_quebrado (decision of December 2026, both ovillejo entries): an ovillejo in 8 and 4 (or 3) also fits the copla de pé quebrado (8 and 4 mixed, every line rhyming), and the copla won ties; the refinement makes the ovillejo, with its fixed scheme, win. Found with Rantanplan's public stanza set, where four ovillejos were output as copla_de_pé_quebrado."],
+    "refines_type": "copla_de_pé_quebrado",
     "min_pattern_similarity": 1.0,
     "meter": [
       8,
@@ -934,6 +939,7 @@
   },
   {
     "stanza_type": "ovillejo",
+    "refines_type": "copla_de_pé_quebrado",
     "min_pattern_similarity": 1.0,
     "meter": [
       8,

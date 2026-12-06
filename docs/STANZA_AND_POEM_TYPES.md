@@ -109,6 +109,16 @@ and which work was preferred where they disagree.
 | `sonetillo` | 14 | 4-4-3-3: `redondilla` or `cuarteta` twice, `tercerilla` twice | up to 8 | consonant |
 | `cosaute` | 6 or more, multiple of 3 | `aab` repeated, refrain in the third line | any | either |
 
+Caparrós and Paraíso call romance heroico only the romance in
+hendecasyllables. Gators uses `romance_heroico` for romances in lines of 9 or
+more syllables, which the sources do not name otherwise. A romance is not
+stanzaic: its `romance`, `romancillo` or `romance_arte_maior` stanzas are the
+blocks the edition prints it in, such as the quatrains of Paraíso's "romance
+en cuartetas". The assonance stays the same through the whole poem, across
+these blocks. Gators does not check this: it scores each block on its own, so
+quatrains whose assonance changes from block to block can also be output as
+romance stanzas.
+
 ## Rhyme schemes
 
 Observed schemes (`stanza_rhyme_pattern` in the output) have one letter per

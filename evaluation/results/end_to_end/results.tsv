@@ -1900,90 +1900,90 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	normalized_text	metric
 1899	30	4	—Corrente, ben 'sta;	a	romancillo	Corrente, ben sta;	6	2 5	ko".Ren.te, "bEN "sta;	a	a	a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	1			romancillo	1		
 1900	30	4	E logo o gran pillo,	0	romancillo	E lógo o gran pillo,	6	2 5	E "lo.Go o "graN "pi.Lo,	-	i.Lo	i,o	False	gaita_galega	-a-a-a	-a-a-a	romancillo	1			romancillo	1		
 1901	30	4	Tumbóuse no chan.	a	romancillo	Tumbóuse no chan.	6	2 5	tum".bow.se no "tSaN.	a	aN	a	False	gaita_galega	-a-a-a	-a-a-a	romancillo	1			romancillo	1		
-1902	32	1	Fada garrida de leves alas,	A	none	Fada garrida de leves alas,	10	1 4 7 9	"fa.Da ga".Ri.Da de "lE.Bes "a.las,	A	a.las	a,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1903	32	1	Que leda voas,	0	none	Que leda voas,	5	2 4	ke "le.Da "bo.as,	-	o.as	o,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1904	32	1	No doce abril;	b	none	No doce abril;	5	2 4	no "do.Te a".Bril;	b	il	i	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1905	32	1	Rompendo a brétoma,	0	none	Rompendo a brétoma,	5	2 4	Rom".pen.do a "bre.to.ma,	-	e.to.ma	e,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1906	32	1	Con lindas galas,	a	none	Con lindas galas,	5	2 4	koN "lin.das "ga.las,	a	a.las	a,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1907	32	1	Desconocida, presta e gentil:	B	none	Desconocida, presta e xentil:	10	4 6 9	des.ko.no".Ti.Da, "prEs.ta E gen".til:	B	il	i	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1908	32	2	Fada q' as veces,	0	none	Fada que as veces,	5	1 4	"fa.Da ke as "be.Tes,	-	e.Tes	e,e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1909	32	2	No espacio culto,	c	none	No espacio culto,	5	2 4	no es".pa.Tjo "kul.to,	c	ul.to	u,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1910	32	2	Dos pátrios agros costumas voar;	D	none	Dos pátrios agros costumas voar;	10	2 4 7 9	dos "pa.trjos "a.Gros kos".tu.mas bo".ar;	D	ar	a	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1911	32	2	E as veces no aire,	0	none	E as veces no aire,	5	2 4	E as "be.Tes no "aj.re,	-	aj.re	a,e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1912	32	2	Do monte inculto,	c	none	Do monte inculto,	5	2 4	do "mon.te iN".kul.to,	c	ul.to	u,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1913	32	2	Te soes sin trazas evaporar:	D	none	te s#es sin trazas evaporar	10	2 4 9	te erro # "Es "siN "tra.Tas E.Ba.po".rar	D	ar	a	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1914	32	3	Das tuas alas o doce ruido,	E	none	das túas alas o doce r#ído	10	2 4 7 9	das tu.as "a.las o "do.Te Ru".i.Do,	E	i.Do	i,o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1915	32	3	E dos teus pasos,	0	none	E dos téus pasos,	5	4	E dos "tews "pa.sos,	-	a.sos	a,o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1916	32	3	O grato son;	f	none	O grato son;	5	2 4	o "gra.to "soN;	f	oN	o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1917	32	3	Que n' o percibe o atento oído,	E	none	que no percibe o atento   oído	10	4 6 9	ke no per".Ti.Be o a".ten.to O".i.Do	E	i.Do	i,o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1918	32	3	Mais que só o sente,	0	none	Mais que só o sente,	5	1 4	majs ke "sO o "sEn.te,	-	en.te	e,e	False	gaita_galega	a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1919	32	3	O corazon:	f	none	O corazón:	5	4	o ko.ra".ToN:	f	oN	o	False	gaita_galega	a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1920	32	4	Oín mil veces na miña infancia,	G	none	Oín mil veces na míña infancia,	10	2 4 7 9	O".iN "mil "be.Tes na "mi.Ja iF".fan.Tja,	G	an.Tja	a,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1921	32	4	Nos pátrios montes.	0	none	Nos pátrios montes.	5	2 4	nos "pa.trjos "mon.tes.	-	on.tes	o,e	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1922	32	4	Da verde Erín	h	none	Da verde Erín	5	2 4	da "ber.De e".riN	h	iN	i	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1923	32	4	Sentín tua engebre,	0	none	sentín tt#ú enxebre	5	2 4	sen".tiN tu.a eN".ge.Bre,	-	e.Bre	e,e	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1924	32	4	Doce fragáncia,	g	none	Doce fragáncia,	5	1 4	"do.Te fra".Gan.Tja,	g	an.Tja	a,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1925	32	4	Cando pasabas por junta min.	h	none	Cando pasabas por xunta min.	10	4 9	"kan.do pa".sa.Bas por "Sun.ta "miN.	H	iN	i	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1926	32	5	Non te conozo;	0	none	Non te conozo;	5	1 4	"noN te ko".no.To;	-	o.To	o,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1927	32	5	Nin sei a donde,	i	none	Nin sei a donde,	5	2 4	niN "sej a "don.de,	i	on.de	o,e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1928	32	5	Ou vas ou tornas, nin por qué lei;	J	none	Ou vas ou tornas, nin por qué lei;	10	2 4 9	"ow "bas "ow "tOr.nas, niN por "ke "lej;	J	ej	e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1929	32	5	Nin sei se antes,	0	none	nin sei se   antes	5	2 4	niN "sej se "an.tes	-	an.tes	a,e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1930	32	5	Nin como ou onde,	i	none	Nin como ou onde,	5	4	niN "ko.mo "ow "on.de,	i	on.de	o,e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1931	32	5	Nin en q' antigo tempo t' hachéi.	J	none	Nin en que antigo tempo te hachéi.	10	4 6 9	niN eN ke an".ti.Go "tEm.po te a".tSej.	J	ej	e	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1932	32	6	Se fui na gandra de Carboéiro,	K	none	Se fui na gandra de Carboéiro,	10	2 4 9	se "fu.i na "gan.dra de kar.Bo".ej.ro,	K	ej.ro	e,o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1933	32	6	Nos verdes d' Oca,	0	none	Nos verdes de Oca,	5	2 4	nos "ber.Des de "O.ka,	-	o.ka	o,a	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1934	32	6	Ou de Buxán;	l	none	Ou de Buxán;	5	4	"ow de bu".SaN;	l	aN	a	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1935	32	6	Se nas alturas de Portoméiro,	K	none	Se nas alturas de Portoméiro,	10	4 9	se nas al".tu.ras de por.to".mej.ro,	K	ej.ro	e,o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1936	32	6	Se nas areas	0	none	Se nas areas	5	4	se nas a".re.as	-	e.as	e,a	False	gaita_galega	a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1937	32	6	De Barrañán.	l	none	De Barrañán.	5	4	de ba.Ra".JaN.	l	aN	a	False	gaita_galega	a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1938	32	7	N' os verdexantes cómaros do Esto,	M	none	Nos verdexantes cómaros do Esto,	10	4 6 9	nos ber.De".San.tes "ko.ma.ros do "es.to,	M	es.to	e,o	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1939	32	7	No val de Brántuas,	0	none	No val de Brántuas,	5	2 4	no "bal de "bran.tu.as,	-	an.tu.as	a,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1940	32	7	Ou d' Angeriz;	n	none	Ou de Angeriz;	5	4	"ow de aN.ge".riT;	n	iT	i	False	gaita_galega	a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1941	32	7	Ou nas pendentes	0	none	Ou nas pendentes	5	4	"ow nas pen".den.tes	-	en.tes	e,e	False	gaita_galega	a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1942	32	7	De Corcoésto,	m	none	De Corcoésto,	5	4	de kor.ko".es.to,	m	es.to	e,o	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1943	32	7	Ou sobr' o cume do Gomariz.	N	none	Ou sobre o cume do Gomariz.	10	4 9	"ow "so.Bre o "ku.me do go.ma".riT.	N	iT	i	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1944	32	8	Se dos curutos.	0	none	Se dos curutos.	5	4	se dos ku".ru.tos.	-	u.tos	u,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1945	32	8	Na vaga bruma,	ñ	none	Na vaga bruma,	5	2 4	na "ba.Ga "bru.ma,	ñ	u.ma	u,a	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1946	32	8	De prado verde na branda cor;	O	none	De prado verde na branda cor;	10	2 4 7 9	de "pra.Do "ber.De na "bran.da "kor;	O	or	o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1947	32	8	De negro baixo,	0	none	De negro baixo,	5	2 4	de "ne.Gro "baj.So,	-	aj.So	a,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1948	32	8	Na branca escuma,	ñ	none	Na branca escuma,	5	2 4	na "braN.ka es".ku.ma,	ñ	u.ma	u,a	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1949	32	8	De casta estrela no resprandor.	O	none	De casta estrela no resprandor.	10	2 4 9	de "kas.ta es".tre.la no Res.pran".dor.	O	or	o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1950	32	9	Nas negras copas armoniosas,	P	none	nas negras copas armoni~osas	10	2 4 9	nas "ne.Gras "kO.pas ar.mo".njo.sas,	P	o.sas	o,a	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1951	32	9	Dos altos pinos,	0	none	Dos altos pinos,	5	2 4	dos "al.tos "pi.nos,	-	i.nos	i,o	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1952	32	9	Q' hai en Cartel;	q	none	Que hai en Cartel;	5	1 4	ke "aj eN kar".tEl;	q	el	e	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1953	32	9	Se fui nas gandras espacïosas,	P	none	Se fui nas gandras espacïosas,	10	2 4 9	se "fu.i nas "gan.dras es.pak.i".o.sas,	P	o.sas	o,a	False		a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1954	32	9	Nas correduiras	0	none	Nas correduiras	5	4	nas ko.Re.Du".i.ras	-	i.ras	i,a	False	gaita_galega	a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1955	32	9	De Recemel.	q	none	De Recemel.	5	4	de Re.Te".mEl.	q	el	e	False	gaita_galega	a-ba-b	*	sextilla	0.9476190476190476			Serie de sextilla			
-1956	32	10	Non sei... mais levo tua doce historia;	R	none	non sei mais levo tt#ú doce historia	10	2 4 6 9	"noN "sej majs "le.Bo erro # "u "do.Te is".tO.rja	R	o.rja	o,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1957	32	10	Non sei tampouco,	0	none	Non sei tampouco,	5	2 4	"noN "sej tam".pow.ko,	-	ow.ko	o,o	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1958	32	10	Quen m' a insinóu;	s	none	Quen ma insinóu;	5	1 4	"kEN ma in.si".now;	s	ow	o	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1959	32	10	Nin sei de certo,	0	none	Nin sei de certo,	5	2 4	niN "sej de "TEr.to,	-	er.to	e,o	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1960	32	10	Porq' a memoria,	r	none	porca a memoria,	5	1 4	"pOr.ka a me".mO.rja,	r	o.rja	o,a	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1961	32	10	Doces lembranzas de ti gardóu.	S	none	Doces lembranzas de ti gardóu.	10	1 4 7 9	"do.Tes lem".bran.Tas de "ti gar".Dow.	S	ow	o	False		a-b-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1962	32	11	Quezáis celeste	0	none	Quezáis celeste	5	2 4	ke".Tajs Te".lEs.te	-	es.te	e,e	False		-abcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1963	32	11	Reminiscencia,	t	none	Reminiscencia,	5	4	Re.mi.nis".TEn.Tja,	t	en.Tja	e,a	False		-abcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1964	32	11	És d' outra vida que paséi já;	U	none	És de outra vida que paséi já;	10	2 4 9	"Es de "ow.tra "bi.Da ke pa".sej "xa;	U	a	a	False		-abcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1965	32	11	Quezáis presagio,	0	none	Quezáis presaxio,	5	2 4	ke".Tajs pre".sa.Gi.o,	v	a.Gi.o	a,o	False		-abcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1966	32	11	D' outra existencia	t	none	De outra existencia	5	1 4	de "ow.tra Ek.sis".tEn.Tja	t	en.Tja	e,a	False		-abcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1967	32	11	Misterïosa q' inda virá.	U	none	Misterïosa que inda virá.	10	4 6 9	mis.ter.i".o.sa ke "in.da bi".ra.	U	a	a	False		-abcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1968	32	12	Virgen dos celtas d' amigos astros,	V	none	Virgen dos celtas de amigos astros,	10	1 4 7 9	"bir.GeN dos "TEl.tas de a".mi.Gos "as.tros,	V	as.tros	a,o	False		abcacc	*	sextilla	0.8226190476190476			Serie de sextilla			
-1969	32	12	Dos nobres celtas,	t	none	Dos nobres celtas,	5	2 4	dos "no.Bres "TEl.tas,	t	el.tas	e,a	False		abcacc	*	sextilla	0.8226190476190476			Serie de sextilla			
-1970	32	12	Fortes e bóos;	w	none	Fortes e bóos;	5	1 4	"fOr.tes E "bo.os;	w	o.os	o,o	False		abcacc	*	sextilla	0.8226190476190476			Serie de sextilla			
-1971	32	12	Quezáis habitas nos verdes castros,	V	none	Quezáis habitas nos verdes castros,	10	2 4 7 9	ke".Tajs a".Bi.tas nos "ber.Des "kas.tros,	V	as.tros	a,o	False		abcacc	*	sextilla	0.8226190476190476			Serie de sextilla			
-1972	32	12	Genio dos nosos	x	none	xenio dos nósos	5	1 4	"SE.njo dos "no.sos	w	o.sos	o,o	False	gaita_galega	abcacc	*	sextilla	0.8226190476190476			Serie de sextilla			
-1973	32	12	Grandes avóos.	w	none	Grandes avóos.	5	1 4	"gran.des a".Bo.os.	w	o.os	o,o	False	gaita_galega	abcacc	*	sextilla	0.8226190476190476			Serie de sextilla			
-1974	32	13	E pois no cárzle q' ó home encerra,	Y	none	e pois no cárzle que o home   encerra	10	2 4 6 9	E "pojs no "kar.Tle ke o "O.me en".Te.Ra	X	e.Ra	e,a	False		a-bcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1975	32	13	Pracer non hacha,	0	none	Pracer non hacha,	5	2 4	pra".Ter "noN "a.tSa,	-	a.tSa	a,a	False		a-bcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1976	32	13	Tregua ou solaz;	z	none	Tregua ou solaz;	5	1 4	"trE.Gwa "ow so".laT;	y	aT	a	False		a-bcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1977	32	13	Detén un pouco,	x	none	Detén un pouco,	5	2 4	de".teN "uN "pow.ko,	w	ow.ko	o,o	False		a-bcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1978	32	13	Na escura terra,	y	none	Na escura terra,	5	2 4	na es".ku.ra "tE.Ra,	x	e.Ra	e,a	False		a-bcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1979	32	13	O teu gracioso paso fugaz.	Z	none	O téu gracioso paso fugaz.	10	2 4 6 9	o "tew gra".Tjo.so "pa.so fu".GaT.	Y	aT	a	False		a-bcab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1980	32	14	E m' apreixando,	0	none	E me apreixando,	5	4	E me a.prej".San.do,	-	an.do	a,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1981	32	14	Dos teus garridos,	aa	none	Dos téus garridos,	5	2 4	dos "tews ga".Ri.Dos,	z	i.Dos	i,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1982	32	14	Graciosos velos de ledo tul,	AB	none	Graciosos velos de ledo tul,	10	2 4 7 9	gra".Tjo.sos "bE.los de "le.Do "tul,	AA	ul	u	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1983	32	14	Nos perderemos,	0	none	Nos perderemos,	5	4	nos per.De".re.mos,	-	e.mos	e,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1984	32	14	Do van collidos,	aa	none	Do van collidos,	5	2 4	do "baN ko".Li.Dos,	z	i.Dos	i,o	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
-1985	32	14	Dos pátrios ceos no brando azul.	AB	none	Dos pátrios ceos no brando azul.	10	2 4 7 9	dos "pa.trjos "TE.os no "bran.do a".Tul.	AA	ul	u	False		-ab-ab	*	sextilla	0.9476190476190476			Serie de sextilla			
+1902	32	1	Fada garrida de leves alas,	A	none	Fada garrida de leves alas,	10	1 4 7 9	"fa.Da ga".Ri.Da de "lE.Bes "a.las,	A	a.las	a,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1903	32	1	Que leda voas,	0	none	Que leda voas,	5	2 4	ke "le.Da "bo.as,	-	o.as	o,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1904	32	1	No doce abril;	b	none	No doce abril;	5	2 4	no "do.Te a".Bril;	b	il	i	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1905	32	1	Rompendo a brétoma,	0	none	Rompendo a brétoma,	5	2 4	Rom".pen.do a "bre.to.ma,	-	e.to.ma	e,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1906	32	1	Con lindas galas,	a	none	Con lindas galas,	5	2 4	koN "lin.das "ga.las,	a	a.las	a,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1907	32	1	Desconocida, presta e gentil:	B	none	Desconocida, presta e xentil:	10	4 6 9	des.ko.no".Ti.Da, "prEs.ta E gen".til:	B	il	i	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1908	32	2	Fada q' as veces,	0	none	Fada que as veces,	5	1 4	"fa.Da ke as "be.Tes,	-	e.Tes	e,e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1909	32	2	No espacio culto,	c	none	No espacio culto,	5	2 4	no es".pa.Tjo "kul.to,	c	ul.to	u,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1910	32	2	Dos pátrios agros costumas voar;	D	none	Dos pátrios agros costumas voar;	10	2 4 7 9	dos "pa.trjos "a.Gros kos".tu.mas bo".ar;	D	ar	a	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1911	32	2	E as veces no aire,	0	none	E as veces no aire,	5	2 4	E as "be.Tes no "aj.re,	-	aj.re	a,e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1912	32	2	Do monte inculto,	c	none	Do monte inculto,	5	2 4	do "mon.te iN".kul.to,	c	ul.to	u,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1913	32	2	Te soes sin trazas evaporar:	D	none	te s#es sin trazas evaporar	10	2 4 9	te erro # "Es "siN "tra.Tas E.Ba.po".rar	D	ar	a	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1914	32	3	Das tuas alas o doce ruido,	E	none	das túas alas o doce r#ído	10	2 4 7 9	das tu.as "a.las o "do.Te Ru".i.Do,	E	i.Do	i,o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1915	32	3	E dos teus pasos,	0	none	E dos téus pasos,	5	4	E dos "tews "pa.sos,	-	a.sos	a,o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1916	32	3	O grato son;	f	none	O grato son;	5	2 4	o "gra.to "soN;	f	oN	o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1917	32	3	Que n' o percibe o atento oído,	E	none	que no percibe o atento   oído	10	4 6 9	ke no per".Ti.Be o a".ten.to O".i.Do	E	i.Do	i,o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1918	32	3	Mais que só o sente,	0	none	Mais que só o sente,	5	1 4	majs ke "sO o "sEn.te,	-	en.te	e,e	False	gaita_galega	a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1919	32	3	O corazon:	f	none	O corazón:	5	4	o ko.ra".ToN:	f	oN	o	False	gaita_galega	a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1920	32	4	Oín mil veces na miña infancia,	G	none	Oín mil veces na míña infancia,	10	2 4 7 9	O".iN "mil "be.Tes na "mi.Ja iF".fan.Tja,	G	an.Tja	a,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1921	32	4	Nos pátrios montes.	0	none	Nos pátrios montes.	5	2 4	nos "pa.trjos "mon.tes.	-	on.tes	o,e	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1922	32	4	Da verde Erín	h	none	Da verde Erín	5	2 4	da "ber.De e".riN	h	iN	i	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1923	32	4	Sentín tua engebre,	0	none	sentín tt#ú enxebre	5	2 4	sen".tiN tu.a eN".ge.Bre,	-	e.Bre	e,e	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1924	32	4	Doce fragáncia,	g	none	Doce fragáncia,	5	1 4	"do.Te fra".Gan.Tja,	g	an.Tja	a,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1925	32	4	Cando pasabas por junta min.	h	none	Cando pasabas por xunta min.	10	4 9	"kan.do pa".sa.Bas por "Sun.ta "miN.	H	iN	i	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1926	32	5	Non te conozo;	0	none	Non te conozo;	5	1 4	"noN te ko".no.To;	-	o.To	o,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1927	32	5	Nin sei a donde,	i	none	Nin sei a donde,	5	2 4	niN "sej a "don.de,	i	on.de	o,e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1928	32	5	Ou vas ou tornas, nin por qué lei;	J	none	Ou vas ou tornas, nin por qué lei;	10	2 4 9	"ow "bas "ow "tOr.nas, niN por "ke "lej;	J	ej	e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1929	32	5	Nin sei se antes,	0	none	nin sei se   antes	5	2 4	niN "sej se "an.tes	-	an.tes	a,e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1930	32	5	Nin como ou onde,	i	none	Nin como ou onde,	5	4	niN "ko.mo "ow "on.de,	i	on.de	o,e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1931	32	5	Nin en q' antigo tempo t' hachéi.	J	none	Nin en que antigo tempo te hachéi.	10	4 6 9	niN eN ke an".ti.Go "tEm.po te a".tSej.	J	ej	e	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1932	32	6	Se fui na gandra de Carboéiro,	K	none	Se fui na gandra de Carboéiro,	10	2 4 9	se "fu.i na "gan.dra de kar.Bo".ej.ro,	K	ej.ro	e,o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1933	32	6	Nos verdes d' Oca,	0	none	Nos verdes de Oca,	5	2 4	nos "ber.Des de "O.ka,	-	o.ka	o,a	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1934	32	6	Ou de Buxán;	l	none	Ou de Buxán;	5	4	"ow de bu".SaN;	l	aN	a	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1935	32	6	Se nas alturas de Portoméiro,	K	none	Se nas alturas de Portoméiro,	10	4 9	se nas al".tu.ras de por.to".mej.ro,	K	ej.ro	e,o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1936	32	6	Se nas areas	0	none	Se nas areas	5	4	se nas a".re.as	-	e.as	e,a	False	gaita_galega	a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1937	32	6	De Barrañán.	l	none	De Barrañán.	5	4	de ba.Ra".JaN.	l	aN	a	False	gaita_galega	a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1938	32	7	N' os verdexantes cómaros do Esto,	M	none	Nos verdexantes cómaros do Esto,	10	4 6 9	nos ber.De".San.tes "ko.ma.ros do "es.to,	M	es.to	e,o	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1939	32	7	No val de Brántuas,	0	none	No val de Brántuas,	5	2 4	no "bal de "bran.tu.as,	-	an.tu.as	a,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1940	32	7	Ou d' Angeriz;	n	none	Ou de Angeriz;	5	4	"ow de aN.ge".riT;	n	iT	i	False	gaita_galega	a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1941	32	7	Ou nas pendentes	0	none	Ou nas pendentes	5	4	"ow nas pen".den.tes	-	en.tes	e,e	False	gaita_galega	a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1942	32	7	De Corcoésto,	m	none	De Corcoésto,	5	4	de kor.ko".es.to,	m	es.to	e,o	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1943	32	7	Ou sobr' o cume do Gomariz.	N	none	Ou sobre o cume do Gomariz.	10	4 9	"ow "so.Bre o "ku.me do go.ma".riT.	N	iT	i	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1944	32	8	Se dos curutos.	0	none	Se dos curutos.	5	4	se dos ku".ru.tos.	-	u.tos	u,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1945	32	8	Na vaga bruma,	ñ	none	Na vaga bruma,	5	2 4	na "ba.Ga "bru.ma,	ñ	u.ma	u,a	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1946	32	8	De prado verde na branda cor;	O	none	De prado verde na branda cor;	10	2 4 7 9	de "pra.Do "ber.De na "bran.da "kor;	O	or	o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1947	32	8	De negro baixo,	0	none	De negro baixo,	5	2 4	de "ne.Gro "baj.So,	-	aj.So	a,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1948	32	8	Na branca escuma,	ñ	none	Na branca escuma,	5	2 4	na "braN.ka es".ku.ma,	ñ	u.ma	u,a	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1949	32	8	De casta estrela no resprandor.	O	none	De casta estrela no resprandor.	10	2 4 9	de "kas.ta es".tre.la no Res.pran".dor.	O	or	o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1950	32	9	Nas negras copas armoniosas,	P	none	nas negras copas armoni~osas	10	2 4 9	nas "ne.Gras "kO.pas ar.mo".njo.sas,	P	o.sas	o,a	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1951	32	9	Dos altos pinos,	0	none	Dos altos pinos,	5	2 4	dos "al.tos "pi.nos,	-	i.nos	i,o	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1952	32	9	Q' hai en Cartel;	q	none	Que hai en Cartel;	5	1 4	ke "aj eN kar".tEl;	q	el	e	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1953	32	9	Se fui nas gandras espacïosas,	P	none	Se fui nas gandras espacïosas,	10	2 4 9	se "fu.i nas "gan.dras es.pak.i".o.sas,	P	o.sas	o,a	False		a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1954	32	9	Nas correduiras	0	none	Nas correduiras	5	4	nas ko.Re.Du".i.ras	-	i.ras	i,a	False	gaita_galega	a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1955	32	9	De Recemel.	q	none	De Recemel.	5	4	de Re.Te".mEl.	q	el	e	False	gaita_galega	a-ba-b	*	sextilla	0.9833333333333333			Serie de sextilla			
+1956	32	10	Non sei... mais levo tua doce historia;	R	none	non sei mais levo tt#ú doce historia	10	2 4 6 9	"noN "sej majs "le.Bo erro # "u "do.Te is".tO.rja	R	o.rja	o,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1957	32	10	Non sei tampouco,	0	none	Non sei tampouco,	5	2 4	"noN "sej tam".pow.ko,	-	ow.ko	o,o	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1958	32	10	Quen m' a insinóu;	s	none	Quen ma insinóu;	5	1 4	"kEN ma in.si".now;	s	ow	o	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1959	32	10	Nin sei de certo,	0	none	Nin sei de certo,	5	2 4	niN "sej de "TEr.to,	-	er.to	e,o	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1960	32	10	Porq' a memoria,	r	none	porca a memoria,	5	1 4	"pOr.ka a me".mO.rja,	r	o.rja	o,a	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1961	32	10	Doces lembranzas de ti gardóu.	S	none	Doces lembranzas de ti gardóu.	10	1 4 7 9	"do.Tes lem".bran.Tas de "ti gar".Dow.	S	ow	o	False		a-b-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1962	32	11	Quezáis celeste	0	none	Quezáis celeste	5	2 4	ke".Tajs Te".lEs.te	-	es.te	e,e	False		-abcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1963	32	11	Reminiscencia,	t	none	Reminiscencia,	5	4	Re.mi.nis".TEn.Tja,	t	en.Tja	e,a	False		-abcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1964	32	11	És d' outra vida que paséi já;	U	none	És de outra vida que paséi já;	10	2 4 9	"Es de "ow.tra "bi.Da ke pa".sej "xa;	U	a	a	False		-abcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1965	32	11	Quezáis presagio,	0	none	Quezáis presaxio,	5	2 4	ke".Tajs pre".sa.Gi.o,	v	a.Gi.o	a,o	False		-abcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1966	32	11	D' outra existencia	t	none	De outra existencia	5	1 4	de "ow.tra Ek.sis".tEn.Tja	t	en.Tja	e,a	False		-abcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1967	32	11	Misterïosa q' inda virá.	U	none	Misterïosa que inda virá.	10	4 6 9	mis.ter.i".o.sa ke "in.da bi".ra.	U	a	a	False		-abcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1968	32	12	Virgen dos celtas d' amigos astros,	V	none	Virgen dos celtas de amigos astros,	10	1 4 7 9	"bir.GeN dos "TEl.tas de a".mi.Gos "as.tros,	V	as.tros	a,o	False		abcacc	*	sextilla	0.8583333333333333			Serie de sextilla			
+1969	32	12	Dos nobres celtas,	t	none	Dos nobres celtas,	5	2 4	dos "no.Bres "TEl.tas,	t	el.tas	e,a	False		abcacc	*	sextilla	0.8583333333333333			Serie de sextilla			
+1970	32	12	Fortes e bóos;	w	none	Fortes e bóos;	5	1 4	"fOr.tes E "bo.os;	w	o.os	o,o	False		abcacc	*	sextilla	0.8583333333333333			Serie de sextilla			
+1971	32	12	Quezáis habitas nos verdes castros,	V	none	Quezáis habitas nos verdes castros,	10	2 4 7 9	ke".Tajs a".Bi.tas nos "ber.Des "kas.tros,	V	as.tros	a,o	False		abcacc	*	sextilla	0.8583333333333333			Serie de sextilla			
+1972	32	12	Genio dos nosos	x	none	xenio dos nósos	5	1 4	"SE.njo dos "no.sos	w	o.sos	o,o	False	gaita_galega	abcacc	*	sextilla	0.8583333333333333			Serie de sextilla			
+1973	32	12	Grandes avóos.	w	none	Grandes avóos.	5	1 4	"gran.des a".Bo.os.	w	o.os	o,o	False	gaita_galega	abcacc	*	sextilla	0.8583333333333333			Serie de sextilla			
+1974	32	13	E pois no cárzle q' ó home encerra,	Y	none	e pois no cárzle que o home   encerra	10	2 4 6 9	E "pojs no "kar.Tle ke o "O.me en".Te.Ra	X	e.Ra	e,a	False		a-bcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1975	32	13	Pracer non hacha,	0	none	Pracer non hacha,	5	2 4	pra".Ter "noN "a.tSa,	-	a.tSa	a,a	False		a-bcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1976	32	13	Tregua ou solaz;	z	none	Tregua ou solaz;	5	1 4	"trE.Gwa "ow so".laT;	y	aT	a	False		a-bcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1977	32	13	Detén un pouco,	x	none	Detén un pouco,	5	2 4	de".teN "uN "pow.ko,	w	ow.ko	o,o	False		a-bcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1978	32	13	Na escura terra,	y	none	Na escura terra,	5	2 4	na es".ku.ra "tE.Ra,	x	e.Ra	e,a	False		a-bcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1979	32	13	O teu gracioso paso fugaz.	Z	none	O téu gracioso paso fugaz.	10	2 4 6 9	o "tew gra".Tjo.so "pa.so fu".GaT.	Y	aT	a	False		a-bcab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1980	32	14	E m' apreixando,	0	none	E me apreixando,	5	4	E me a.prej".San.do,	-	an.do	a,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1981	32	14	Dos teus garridos,	aa	none	Dos téus garridos,	5	2 4	dos "tews ga".Ri.Dos,	z	i.Dos	i,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1982	32	14	Graciosos velos de ledo tul,	AB	none	Graciosos velos de ledo tul,	10	2 4 7 9	gra".Tjo.sos "bE.los de "le.Do "tul,	AA	ul	u	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1983	32	14	Nos perderemos,	0	none	Nos perderemos,	5	4	nos per.De".re.mos,	-	e.mos	e,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1984	32	14	Do van collidos,	aa	none	Do van collidos,	5	2 4	do "baN ko".Li.Dos,	z	i.Dos	i,o	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
+1985	32	14	Dos pátrios ceos no brando azul.	AB	none	Dos pátrios ceos no brando azul.	10	2 4 7 9	dos "pa.trjos "TE.os no "bran.do a".Tul.	AA	ul	u	False		-ab-ab	*	sextilla	0.9833333333333333			Serie de sextilla			
 1986	33	1	San Benito de Coba de Lobo	0	none	San Benito de cova de Lobo	10	3 6 9	"saN be".ni.to de "kO.Ba de "lo.Bo	-	o.Bo	o,o	True	gaita_galega	-a-a	-a-a	romance_arte_maior	0.9			romance_heroico	0.9777777777777779		
 1987	33	1	Ten n 'o cume un penedo furado,	A	none	Ten n o cume un penedo furado,	11	2 4 10	"teN erro o "ku.me "uN pe".ne.Do fu".ra.Do,	A	a.Do	a,o	False		-a-a	-a-a	romance_arte_maior	0.9			romance_heroico	0.9777777777777779		
 1988	33	1	De tan rara virtude ortopédeca	0	none	De tan rara virtude ortopédeca	10	3 6 9	de "taN "Ra.ra bir".tu.De or.to".pe.De.ka	-	e.De.ka	e,a	False	gaita_galega	-a-a	-a-a	romance_arte_maior	0.9			romance_heroico	0.9777777777777779		

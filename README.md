@@ -129,7 +129,7 @@ whole corpus, Gators assigns them to 54 of 18,421 stanzas (0.3%).
 
 | End to end (Gama normalization and meter) | Rhyme F1, all pairs | Rhyme F1, mean per poem | Stanza type accuracy |
 |---|---|---|---|
-| Public test set | 98.14% | 96.68% | 97.25% |
+| Public test set | 98.24% | 96.89% | 97.25% |
 | Corpus | not evaluated | not evaluated | 86.1%* |
 
 \* Estimated for the whole corpus from a sample of 61 of the 73 poems; the
@@ -137,7 +137,7 @@ other 12 were chosen to cover stanza types missing from the sample, and
 Gators gets 86.7% of their stanzas right.
 
 Without Gama and without meter in the input, stanza type accuracy on the
-public test set falls to 32.94% (rhyme F1 94.19%).
+public test set falls to 32.94% (rhyme F1 94.30%).
 
 See [`docs/EVALUATION.md`](docs/EVALUATION.md) for the metrics, the settings,
 and how the corpus poems were chosen and scored, and

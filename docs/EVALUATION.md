@@ -146,9 +146,9 @@ Each setting's folder in `evaluation/results/` has:
 
 | Setting | Rhyme F1, all pairs | Rhyme F1, mean per poem | Stanza type accuracy |
 |---|---|---|---|
-| `gold_meter` | 98.17% | 96.71% | 97.25% (248 of 255) |
-| `end_to_end` | 98.14% | 96.68% | 97.25% (248 of 255) |
-| `no_gama` | 94.19% | 91.71% | 32.94% (84 of 255) |
+| `gold_meter` | 98.24% | 96.87% | 97.25% (248 of 255) |
+| `end_to_end` | 98.24% | 96.89% | 97.25% (248 of 255) |
+| `no_gama` | 94.30% | 91.97% | 32.94% (84 of 255) |
 
 The public test set covers 18 stanza types, but only 11 with five or more
 stanzas.

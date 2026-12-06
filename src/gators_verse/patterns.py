@@ -114,9 +114,15 @@ def meets_min_meter_similarity(entry, meter_score):
     # Hard constraint, like min_pattern_similarity: forms defined by
     # their meter alone (rhyme pattern "----") are not candidates for
     # a stanza far from that meter, or they would take any quatrain
-    # that no rhymed form fits. Stanzas without meter are not affected.
+    # that no rhymed form fits. Stanzas without meter are not affected,
+    # unless the entry has "requires_meter".
+    # Types defined mainly by their meter ("requires_meter", e.g. silva) are
+    # not candidates for a stanza without meter, or they would be chosen on
+    # rhyme alone.
+    if meter_score is None:
+        return not entry.get("requires_meter")
     threshold = entry.get("min_meter_similarity")
-    if threshold is None or meter_score is None:
+    if threshold is None:
         return True
     return meter_score >= threshold
 

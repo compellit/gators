@@ -57,6 +57,7 @@
   },
   {
     "poem_type": "silva",
+    "stanza_type": "silva",
     "meter": [
       7,
       11

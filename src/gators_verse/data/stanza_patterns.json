@@ -999,5 +999,23 @@
     ],
     "repeat_pattern": true,
     "min_verses": 4
+  },
+  {
+    "stanza_type": "silva",
+    "notes": ["A free series of 7- and 11-syllable lines in any order, with consonant rhyme in any order; some lines may stay unrhymed (sueltos). As a stanza type, a block of silva (Paraíso's paraestrofas, irregular groups of lines of a silva). Pattern '1' repeated: the pattern score is the share of lines that rhyme with another line of the stanza.", "Our decisions, not from the sources, to fit silva with the other types: at least 9 lines, so that shorter 7/11 stanzas go to the lira family (cuarteto_lira, lira, sexteto_lira, sétima_lira) and 7/11 octaves stay oitava (see the oitava lira point in the dev notes); min_meter_similarity 0.95, as for the lira family, so that stanzas in other meters (e.g. espinelas in octosyllables) are not silvas; requires_meter, so that without meter (no Gama) a fully rhymed stanza is not a silva on rhyme alone.", "Caparrós's definition also includes a combination of hendecasyllables only ('combinación asimétrica de endecasílabos, o de endecasílabos y heptasílabos'); with meter_kind mixed, a block of only 11s is not a silva here."],
+    "sources": ["Isabel Paraíso, La métrica española en su contexto románico, pp. 174-176 (silva italiana: 11- and 7-syllable lines in the order the poet chooses, consonant rhyme with some unrhymed lines, usually more than twenty lines, unbroken or in irregular groups)", "José Domínguez Caparrós, Métrica española, section 11.2.2: 'combinación asimétrica de endecasílabos, o de endecasílabos y heptasílabos, con rima consonante libremente dispuesta, y con la posibilidad de dejar algunos versos sueltos'"],
+    "meter": [
+      7,
+      11
+    ],
+    "meter_kind": "mixed",
+    "requires_meter": true,
+    "min_meter_similarity": 0.95,
+    "rhyme_kind": "consonante",
+    "patterns": [
+      "1"
+    ],
+    "repeat_pattern": true,
+    "min_verses": 9
   }
 ]

@@ -574,7 +574,7 @@
     "meter": [
       8
     ],
-    "repeat_meter": false,
+    "repeat_meter": true,
     "rhyme_kind": "consonante",
     "patterns": [
       "ababcdcd",

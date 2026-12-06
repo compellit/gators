@@ -611,6 +611,23 @@
     "stanza_length": 8
   },
   {
+    "stanza_type": "oitava_lira",
+    "notes": ["Paraíso (10.6): eight lines of 7 and 11 syllables, clearest with a final couplet. Any 7/11 octave with consonant rhyme is accepted (decision of 2026-11-23); the rhyme pattern stays open (*), as for sexteto_lira and sétima_lira.", "min_meter_similarity 0.95, as for the rest of the lira family: only lines of 7 and 11. With meter_kind mixed, an octave with only one 7 (or one 11) is not an oitava lira (80% dominance rule); to be decided together with the sexteto_lira case of poem 144."],
+    "sources": ["Isabel Paraíso, La métrica española en su contexto románico, section 10.6"],
+    "min_meter_similarity": 0.95,
+    "parent_type": "oitava",
+    "meter": [
+      7,
+      11
+    ],
+    "meter_kind": "mixed",
+    "rhyme_kind": "consonante",
+    "patterns": [
+      "*"
+    ],
+    "stanza_length": 8
+  },
+  {
     "stanza_type": "oitava_real",
     "parent_type": "oitava",
     "meter": [

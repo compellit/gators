@@ -1050,48 +1050,48 @@ workId	part	lineId	author	title	collection	lines	gumperLine	testEq	nbSyll	meterN
 15	test		Manuel Curros Enríquez	O vento		miña muller, xa que andamos en léngoas;	miña muller, xa que andamos en léngoas;	1	11	1 4 5 7 10	1 4 5 7 10	1	11	1 4 10	6				A				romance de arte mayor																				
 15	test		Manuel Curros Enríquez	O vento		bótalle ó pote unha léngoa de porco:	bótalle o pote unha léngoa de porco:	0	11	1 4 5 7 10	1 4 5 7 10	1	11	1 4 10	6				0				romance de arte mayor																				
 15	test		Manuel Curros Enríquez	O vento		para engordar non che hai cousa como ela.	para engordar non che hai cousa como ela.	1	11	4 5 6 7 10	4 5 6 7 10	1	11	4 6 10	6				A				romance de arte mayor																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Anduriña viaxeira	anduriña viaxe~ira	0	8	3 6	3 7	0	8	3 7	1	a			a		eira	a	sextilla						aka copla manriqueña														
-16	dev		Filomena Dato	Non dúbides	Follatos	que lixeira	que lixeira	1	4	3	3	1	4	3	1	a			a			a	sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	cruzach' a térra y-o mar,	cruzach a térra y-o mar,	0	8	2 4 7	2 4 6 7	0	8	2 4 7	1	b			b		ar	b	sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	pousa xa, prob' anduriña	pousa xa, prob anduriña	0	8	1 3 4 7	1 3 4 7	1	8	1 3 7	1	c			c		iña	c	sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	cansadiña,	cansadiña,	1	4	3	3	1	4	3	1	c			c			c	sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	pousa, xa podes pousar.	pousa, xa podes pousar.	1	8	1 3 4 7	1 3 4 7	1	8	1 3 7	1	b			b			b	sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Pousa xa, mal pocadiño,	Pousa xa, mal pocadiño,	1	8	1 3 4 7	1 3 4 7	1	8	1 3 7	2	d			d		iño		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	qu' o teu niño	qo teu niño	0	4	2 3	1 2 3	0	4	1 3	2	d			d				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	xa podes eiquí faguer.	xa podes eiquí faguer.	1	8	1 2 5 7	1 2 5 7	1	8	2 5 7	2	e			e		er		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Baixo de calquer tellado	Baixo de calquer tellado	1	8	5 7	5 7	1	8	5 7	2	f			f		ado		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	un sagrado	un sagrado	1	4	1 3	1 3	1	4	1 3	2	f			f				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	pr' os rapaces ha de ser.	pr os rapaces ha de ser.	0	8	3 5 7	0 3 5 7	1	8	3 5 7	2	e			e		er		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Ben saben qu' as anduriñas	Ben saben qas anduriñas	0	8	1 2 7	1 2 4 7	0	8	2 4 7	3	c			g				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	as espiñas	as espiñas	1	4	3	3	1	4	3	3	c			g				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Lle quitaban ó Señor,	He quitaban o Señor,	0	8	3 7	1 3 7	0	8	1 3 7	3	g			h		or		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	e qu' o niño tés bendito	e qo niño tés bendito	0	8	3 5 7	2 3 5 7	0	8	2 5 7	3	d			i		ito		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	y-é un delito	y-é un delito	1	4	1 3	1 3	1	4	1 3	3	d			i				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	privarbos d' o seu calor.	privarbos do seu calor.	0	8	2 5 7	2 5 7	1	8	2 5 7	3	g			h				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Non dúbides, anduriña,	Non dúbides, anduriña,	1	8	1 2 7	1 2 7	1	8	2 7	4	c			g				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	n-a terriña	n-a terriña	1	4	3	3	1	4	3	4	c			g				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	ond' eu nacín, aniñar.	ondeu nacín, aniñar.	0	8	2 4 7	1 4 7	0	8	1 4 7	4	b			j		ar		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	Non dúbides, qu' o teu niño	Non dúbides, qo teu niño	0	8	1 2 6 7	1 2 5 6 7	0	8	2 5 7	4	d			k		iño		sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	con cariño	con cariño	1	4	3	3	1	4	3	4	d			k				sextilla																				
-16	dev		Filomena Dato	Non dúbides	Follatos	han-o todos de mirar.	han-o todos de mirar.	1	8	1 3 7	1 3 7	1	8	1 3 7	4	b			j				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	Xilgariño qu' enxaulado	Xilgariño qenxaulado	0	8	3 7	3 7	1	8	3 7	1				l		ado		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	namorado	namorado	1	4	3	3	1	4	3	1				l				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	te sintes d' a libertá,	te sintes da libertá,	0	8	2 7	2 7	1	8	2 7	1				m		a		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	non sospires, ten pacencia	non sospires, ten pacencia	1	8	1 3 5 7	1 3 5 7	1	8	1 3 5 7	1				n		encia		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	qu' a nocencia	qa nocencia	0	4	1 3	1 3	1	4	1 3	1				n				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	o teu consolo será.	o teu consolo será.	1	8	2 4 7	2 4 7	1	8	2 4 7	1				m				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	Non sospires, xilgariño,	Non sospires, xilgariño,	1	8	1 3 7	1 3 7	1	8	1 3 7	2				o		iño		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	pol-o niño,	pol-o niño,	1	4	3	3	1	4	3	2				o				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	qu' era doce habitaceon;	qera doce habitaceon;	0	8	1 3 7	1 3 7	1	8	1 3 7	2				p		eon		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	qu' o que non está culpado	qo que non está culpado	0	8	3 5 7	1 3 5 7	0	8	1 3 5 7	2				q		ado		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	sen coidado	sen coidado	1	4	3	3	1	4	3	2				q				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	poide durmir n-a priseon.	poide durmir n-a priseon.	1	8	1 4 7	1 4 7	1	8	1 4 7	2				p				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	¡Ay! triste d' o qu' antre ferros,	¡Ay! triste do qantre ferros,	0	8	1 2 7	1 2 5 7	0	8	2 5 7	3				r		erros		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	os seus erros	os seus erros	1	4	2 3	2 3	1	4	3	3				r				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	de cote chorand' está,	de cote chorandestá,	0	8	2 5 7	2 7	0	8	2 7	3				s		a		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	qu' o torcedor infinito	qo torcedor infinito	0	8	4 7	1 4 7	0	8	1 4 7	3				t		ito		sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	d' o delito,	do delito,	0	4	3	3	1	4	3	3				t				sextilla																				
-17	test		Filomena Dato	Non sospires	Follatos	o peito lle queimará.	o peito lie queimará.	1	8	2 7	2 4 7	0	8	2 4 7	3				s				sextilla																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Anduriña viaxeira	anduriña viaxe~ira	0	8	3 6	3 7	0	8	3 7	1	a			a		eira	a	copla_de_pé_quebrado						aka copla manriqueña														
+16	dev		Filomena Dato	Non dúbides	Follatos	que lixeira	que lixeira	1	4	3	3	1	4	3	1	a			a			a	copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	cruzach' a térra y-o mar,	cruzach a térra y-o mar,	0	8	2 4 7	2 4 6 7	0	8	2 4 7	1	b			b		ar	b	copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	pousa xa, prob' anduriña	pousa xa, prob anduriña	0	8	1 3 4 7	1 3 4 7	1	8	1 3 7	1	c			c		iña	c	copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	cansadiña,	cansadiña,	1	4	3	3	1	4	3	1	c			c			c	copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	pousa, xa podes pousar.	pousa, xa podes pousar.	1	8	1 3 4 7	1 3 4 7	1	8	1 3 7	1	b			b			b	copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Pousa xa, mal pocadiño,	Pousa xa, mal pocadiño,	1	8	1 3 4 7	1 3 4 7	1	8	1 3 7	2	d			d		iño		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	qu' o teu niño	qo teu niño	0	4	2 3	1 2 3	0	4	1 3	2	d			d				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	xa podes eiquí faguer.	xa podes eiquí faguer.	1	8	1 2 5 7	1 2 5 7	1	8	2 5 7	2	e			e		er		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Baixo de calquer tellado	Baixo de calquer tellado	1	8	5 7	5 7	1	8	5 7	2	f			f		ado		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	un sagrado	un sagrado	1	4	1 3	1 3	1	4	1 3	2	f			f				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	pr' os rapaces ha de ser.	pr os rapaces ha de ser.	0	8	3 5 7	0 3 5 7	1	8	3 5 7	2	e			e		er		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Ben saben qu' as anduriñas	Ben saben qas anduriñas	0	8	1 2 7	1 2 4 7	0	8	2 4 7	3	c			g				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	as espiñas	as espiñas	1	4	3	3	1	4	3	3	c			g				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Lle quitaban ó Señor,	He quitaban o Señor,	0	8	3 7	1 3 7	0	8	1 3 7	3	g			h		or		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	e qu' o niño tés bendito	e qo niño tés bendito	0	8	3 5 7	2 3 5 7	0	8	2 5 7	3	d			i		ito		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	y-é un delito	y-é un delito	1	4	1 3	1 3	1	4	1 3	3	d			i				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	privarbos d' o seu calor.	privarbos do seu calor.	0	8	2 5 7	2 5 7	1	8	2 5 7	3	g			h				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Non dúbides, anduriña,	Non dúbides, anduriña,	1	8	1 2 7	1 2 7	1	8	2 7	4	c			g				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	n-a terriña	n-a terriña	1	4	3	3	1	4	3	4	c			g				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	ond' eu nacín, aniñar.	ondeu nacín, aniñar.	0	8	2 4 7	1 4 7	0	8	1 4 7	4	b			j		ar		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	Non dúbides, qu' o teu niño	Non dúbides, qo teu niño	0	8	1 2 6 7	1 2 5 6 7	0	8	2 5 7	4	d			k		iño		copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	con cariño	con cariño	1	4	3	3	1	4	3	4	d			k				copla_de_pé_quebrado																				
+16	dev		Filomena Dato	Non dúbides	Follatos	han-o todos de mirar.	han-o todos de mirar.	1	8	1 3 7	1 3 7	1	8	1 3 7	4	b			j				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	Xilgariño qu' enxaulado	Xilgariño qenxaulado	0	8	3 7	3 7	1	8	3 7	1				l		ado		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	namorado	namorado	1	4	3	3	1	4	3	1				l				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	te sintes d' a libertá,	te sintes da libertá,	0	8	2 7	2 7	1	8	2 7	1				m		a		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	non sospires, ten pacencia	non sospires, ten pacencia	1	8	1 3 5 7	1 3 5 7	1	8	1 3 5 7	1				n		encia		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	qu' a nocencia	qa nocencia	0	4	1 3	1 3	1	4	1 3	1				n				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	o teu consolo será.	o teu consolo será.	1	8	2 4 7	2 4 7	1	8	2 4 7	1				m				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	Non sospires, xilgariño,	Non sospires, xilgariño,	1	8	1 3 7	1 3 7	1	8	1 3 7	2				o		iño		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	pol-o niño,	pol-o niño,	1	4	3	3	1	4	3	2				o				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	qu' era doce habitaceon;	qera doce habitaceon;	0	8	1 3 7	1 3 7	1	8	1 3 7	2				p		eon		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	qu' o que non está culpado	qo que non está culpado	0	8	3 5 7	1 3 5 7	0	8	1 3 5 7	2				q		ado		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	sen coidado	sen coidado	1	4	3	3	1	4	3	2				q				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	poide durmir n-a priseon.	poide durmir n-a priseon.	1	8	1 4 7	1 4 7	1	8	1 4 7	2				p				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	¡Ay! triste d' o qu' antre ferros,	¡Ay! triste do qantre ferros,	0	8	1 2 7	1 2 5 7	0	8	2 5 7	3				r		erros		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	os seus erros	os seus erros	1	4	2 3	2 3	1	4	3	3				r				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	de cote chorand' está,	de cote chorandestá,	0	8	2 5 7	2 7	0	8	2 7	3				s		a		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	qu' o torcedor infinito	qo torcedor infinito	0	8	4 7	1 4 7	0	8	1 4 7	3				t		ito		copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	d' o delito,	do delito,	0	4	3	3	1	4	3	3				t				copla_de_pé_quebrado																				
+17	test		Filomena Dato	Non sospires	Follatos	o peito lle queimará.	o peito lie queimará.	1	8	2 7	2 4 7	0	8	2 4 7	3				s				copla_de_pé_quebrado																				
 18	dev		Rosalía de Castro	Cantares Gallegos 1. ed. - 10 - I	Cantares Gallegos 1. ed	Vint' un-ha crara noite,	Vint un-ha crara noite,	0	7	1 2 4 6	1 2 4 6	1	7	2 4 6	1				0				romancillo																				
 18	dev		Rosalía de Castro	Cantares Gallegos 1. ed. - 10 - I	Cantares Gallegos 1. ed	Noitiña de S. Xoán,	noitiña de s x#án	0	7	2 6	2 5 6	0	7	2 6	1				a		a		romancillo																				
 18	dev		Rosalía de Castro	Cantares Gallegos 1. ed. - 10 - I	Cantares Gallegos 1. ed	Poñend' as frescas herbas	Poñendas frescas herbas	0	7	2 4 6	2 4 6	1	7	2 4 6	1				0				romancillo																				

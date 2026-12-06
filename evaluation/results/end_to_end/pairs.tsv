@@ -8316,41 +8316,20 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 34	2165-2166	A porta está!...	Xá!...	ab-ab	ad-ad	1	1	1
 34	2168-2169	Que t' esprica	Repinica,	ac-ac	ae-ae	1	1	1
 34	2168-2170	Que t' esprica	Repinica,	ac-ac	ae-ae	1	1	1
-34	2168-2173	Que t' esprica	Das meniñas	ac-ac	ae-ag	1	0	0
-34	2168-2177	Que t' esprica	D' as belliñas	ac-ac	ae-ag	1	0	0
-34	2168-2178	Que t' esprica	Alegriñas,	ac-ac	ae-ag	1	0	0
-34	2168-2181	Que t' esprica	Arriba!	ac-ac	ae-aj	1	0	0
-34	2168-2185	Que t' esprica	Arriba!	ac-ac	ae-aj	1	0	0
 34	2169-2170	Repinica,	Repinica,	ac-ac	ae-ae	1	1	1
-34	2169-2173	Repinica,	Das meniñas	ac-ac	ae-ag	1	0	0
-34	2169-2177	Repinica,	D' as belliñas	ac-ac	ae-ag	1	0	0
-34	2169-2178	Repinica,	Alegriñas,	ac-ac	ae-ag	1	0	0
-34	2169-2181	Repinica,	Arriba!	ac-ac	ae-aj	1	0	0
-34	2169-2185	Repinica,	Arriba!	ac-ac	ae-aj	1	0	0
-34	2170-2173	Repinica,	Das meniñas	ac-ac	ae-ag	1	0	0
-34	2170-2177	Repinica,	D' as belliñas	ac-ac	ae-ag	1	0	0
-34	2170-2178	Repinica,	Alegriñas,	ac-ac	ae-ag	1	0	0
-34	2170-2181	Repinica,	Arriba!	ac-ac	ae-aj	1	0	0
-34	2170-2185	Repinica,	Arriba!	ac-ac	ae-aj	1	0	0
 34	2171-2172	N' alborada	Ben amada	ad-ad	af-af	1	1	1
-34	2173-2177	Das meniñas	D' as belliñas	ac-ac	ag-ag	1	1	1
-34	2173-2178	Das meniñas	Alegriñas,	ac-ac	ag-ag	1	1	1
-34	2173-2181	Das meniñas	Arriba!	ac-ac	ag-aj	1	0	0
-34	2173-2185	Das meniñas	Arriba!	ac-ac	ag-aj	1	0	0
-34	2174-2176	Cantadeiras,	Rebuldeiras,	ae-ae	ah-ah	1	1	1
-34	2177-2178	D' as belliñas	Alegriñas,	ac-ac	ag-ag	1	1	1
-34	2177-2181	D' as belliñas	Arriba!	ac-ac	ag-aj	1	0	0
-34	2177-2185	D' as belliñas	Arriba!	ac-ac	ag-aj	1	0	0
-34	2178-2181	Alegriñas,	Arriba!	ac-ac	ag-aj	1	0	0
-34	2178-2185	Alegriñas,	Arriba!	ac-ac	ag-aj	1	0	0
-34	2180-2182	Ben ruar.	Todas, rapaciñas do lugar,	af-af	ai-ai	1	1	1
-34	2180-2184	Ben ruar.	Y á aurora xa vos vén á dispertar:	af-af	ai-ai	1	1	1
-34	2180-2186	Ben ruar.	Arriba toleirona mocidád!	af-af	ai-ai	1	1	1
-34	2180-2188	Ben ruar.	charemos—cantaremos ó ala... lá!!!..	af-af	ai-ai	1	1	1
-34	2181-2185	Arriba!	Arriba!	ac-ac	aj-aj	1	1	1
-34	2182-2184	Todas, rapaciñas do lugar,	Y á aurora xa vos vén á dispertar:	af-af	ai-ai	1	1	1
-34	2182-2186	Todas, rapaciñas do lugar,	Arriba toleirona mocidád!	af-af	ai-ai	1	1	1
-34	2182-2188	Todas, rapaciñas do lugar,	charemos—cantaremos ó ala... lá!!!..	af-af	ai-ai	1	1	1
-34	2184-2186	Y á aurora xa vos vén á dispertar:	Arriba toleirona mocidád!	af-af	ai-ai	1	1	1
-34	2184-2188	Y á aurora xa vos vén á dispertar:	charemos—cantaremos ó ala... lá!!!..	af-af	ai-ai	1	1	1
-34	2186-2188	Arriba toleirona mocidád!	charemos—cantaremos ó ala... lá!!!..	af-af	ai-ai	1	1	1
+34	2173-2177	Das meniñas	D' as belliñas	ae-ae	ag-ag	1	1	1
+34	2173-2178	Das meniñas	Alegriñas,	ae-ae	ag-ag	1	1	1
+34	2174-2176	Cantadeiras,	Rebuldeiras,	af-af	ah-ah	1	1	1
+34	2177-2178	D' as belliñas	Alegriñas,	ae-ae	ag-ag	1	1	1
+34	2180-2182	Ben ruar.	Todas, rapaciñas do lugar,	ag-ai	ai-ai	0	1	0
+34	2180-2184	Ben ruar.	Y á aurora xa vos vén á dispertar:	ag-ai	ai-ai	0	1	0
+34	2180-2186	Ben ruar.	Arriba toleirona mocidád!	ag-ai	ai-ai	0	1	0
+34	2180-2188	Ben ruar.	charemos—cantaremos ó ala... lá!!!..	ag-ai	ai-ai	0	1	0
+34	2181-2185	Arriba!	Arriba!	ah-ah	aj-aj	1	1	1
+34	2182-2184	Todas, rapaciñas do lugar,	Y á aurora xa vos vén á dispertar:	ai-ai	ai-ai	1	1	1
+34	2182-2186	Todas, rapaciñas do lugar,	Arriba toleirona mocidád!	ai-ai	ai-ai	1	1	1
+34	2182-2188	Todas, rapaciñas do lugar,	charemos—cantaremos ó ala... lá!!!..	ai-ai	ai-ai	1	1	1
+34	2184-2186	Y á aurora xa vos vén á dispertar:	Arriba toleirona mocidád!	ai-ai	ai-ai	1	1	1
+34	2184-2188	Y á aurora xa vos vén á dispertar:	charemos—cantaremos ó ala... lá!!!..	ai-ai	ai-ai	1	1	1
+34	2186-2188	Arriba toleirona mocidád!	charemos—cantaremos ó ala... lá!!!..	ai-ai	ai-ai	1	1	1

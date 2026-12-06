@@ -8352,90 +8352,73 @@ poem_id	line_pair	left_text	right_text	pred_pair	gold_pair	pred_same	gold_same	c
 34	2116-2117	De cristal.	Sal!...	p-p	r-r	1	1	1
 34	2116-2118	De cristal.	Señora en todo mal,	p-p	r-r	1	1	1
 34	2116-2121	De cristal.	Nas cunchiñas do areal.	p-p	r-r	1	1	1
-34	2116-2123	De cristal.	Do dia	p-p	r-s	1	0	0
-34	2116-2126	De cristal.	Derrete con amor á escarcha fria.	p-p	r-s	1	0	0
 34	2117-2118	Sal!...	Señora en todo mal,	p-p	r-r	1	1	1
 34	2117-2121	Sal!...	Nas cunchiñas do areal.	p-p	r-r	1	1	1
-34	2117-2123	Sal!...	Do dia	p-p	r-s	1	0	0
-34	2117-2126	Sal!...	Derrete con amor á escarcha fria.	p-p	r-s	1	0	0
 34	2118-2121	Señora en todo mal,	Nas cunchiñas do areal.	p-p	r-r	1	1	1
-34	2118-2123	Señora en todo mal,	Do dia	p-p	r-s	1	0	0
-34	2118-2126	Señora en todo mal,	Derrete con amor á escarcha fria.	p-p	r-s	1	0	0
-34	2120-2123	Xa brila	Do dia	--p	s-s	0	1	0
-34	2120-2124	Xa brila	Vist' á terra d' alegria,	--q	s-s	0	1	0
-34	2120-2126	Xa brila	Derrete con amor á escarcha fria.	--p	s-s	0	1	0
-34	2121-2123	Nas cunchiñas do areal.	Do dia	p-p	r-s	1	0	0
-34	2121-2126	Nas cunchiñas do areal.	Derrete con amor á escarcha fria.	p-p	r-s	1	0	0
-34	2123-2124	Do dia	Vist' á terra d' alegria,	p-q	s-s	0	1	0
-34	2123-2126	Do dia	Derrete con amor á escarcha fria.	p-p	s-s	1	1	1
-34	2124-2126	Vist' á terra d' alegria,	Derrete con amor á escarcha fria.	q-p	s-s	0	1	0
-34	2124-2128	Vist' á terra d' alegria,	ra—Ven chegan-	q-q	s-u	1	0	0
-34	2124-2132	Vist' á terra d' alegria,	men—Esperan-	q-q	s-u	1	0	0
+34	2120-2123	Xa brila	Do dia	--q	s-s	0	1	0
+34	2120-2124	Xa brila	Vist' á terra d' alegria,	--r	s-s	0	1	0
+34	2120-2126	Xa brila	Derrete con amor á escarcha fria.	--q	s-s	0	1	0
+34	2123-2124	Do dia	Vist' á terra d' alegria,	q-r	s-s	0	1	0
+34	2123-2126	Do dia	Derrete con amor á escarcha fria.	q-q	s-s	1	1	1
+34	2124-2126	Vist' á terra d' alegria,	Derrete con amor á escarcha fria.	r-q	s-s	0	1	0
+34	2124-2128	Vist' á terra d' alegria,	ra—Ven chegan-	r-r	s-u	1	0	0
+34	2124-2132	Vist' á terra d' alegria,	men—Esperan-	r-r	s-u	1	0	0
 34	2125-2127	Qu' ó sol	Branc' auro-	---	t-t	0	1	0
-34	2125-2131	Qu' ó sol	do—D' os que dor-	--r	t-t	0	1	0
-34	2125-2133	Qu' ó sol	do—O teu folgor!...	--r	t-t	0	1	0
-34	2125-2134	Qu' ó sol	Cor...	--r	t-t	0	1	0
-34	2127-2131	Branc' auro-	do—D' os que dor-	--r	t-t	0	1	0
-34	2127-2133	Branc' auro-	do—O teu folgor!...	--r	t-t	0	1	0
-34	2127-2134	Branc' auro-	Cor...	--r	t-t	0	1	0
-34	2128-2130	ra—Ven chegan-	ñas—Bay chaman-	q--	u-u	0	1	0
-34	2128-2132	ra—Ven chegan-	men—Esperan-	q-q	u-u	1	1	1
-34	2130-2132	ñas—Bay chaman-	men—Esperan-	--q	u-u	0	1	0
-34	2131-2133	do—D' os que dor-	do—O teu folgor!...	r-r	t-t	1	1	1
-34	2131-2134	do—D' os que dor-	Cor...	r-r	t-t	1	1	1
-34	2133-2134	do—O teu folgor!...	Cor...	r-r	t-t	1	1	1
-34	2135-2138	D' alba hermosa	Cariñosa,	s-s	v-v	1	1	1
-34	2136-2140	Lles estende	Tamen suspende,	t-t	w-w	1	1	1
-34	2136-2142	Lles estende	No mar se tende	t-t	w-w	1	1	1
-34	2136-2145	Lles estende	Dempois leve	t-t	w-w	1	1	1
-34	2139-2141	Dond' ó sol	Cand' aló	u-u	x-x	1	1	1
-34	2140-2142	Tamen suspende,	No mar se tende	t-t	w-w	1	1	1
-34	2140-2145	Tamen suspende,	Dempois leve	t-t	w-w	1	1	1
-34	2142-2145	No mar se tende	Dempois leve	t-t	w-w	1	1	1
-34	2144-2146	Larada viva	Fuxitiva	v-v	y-y	1	1	1
-34	2148-2149	Resprandor.	Cantor	w-w	z-z	1	1	1
-34	2151-2153	Paxariño alegre	Canta por qu' ó millo medre	x-x	aa-aa	1	1	1
-34	2156-2158	Alegre namorado	Que xa sal ó sol dourado.	y-y	ac-ac	1	1	1
-34	2156-2160	Alegre namorado	Ben lavado	y-y	ac-ac	1	1	1
-34	2156-2162	Alegre namorado	Ben peitado,	y-y	ac-ac	1	1	1
-34	2156-2164	Alegre namorado	Acompañado	y-y	ac-ac	1	1	1
-34	2156-2167	Alegre namorado	S' espricando	y-y	ac-ac	1	1	1
-34	2158-2160	Que xa sal ó sol dourado.	Ben lavado	y-y	ac-ac	1	1	1
-34	2158-2162	Que xa sal ó sol dourado.	Ben peitado,	y-y	ac-ac	1	1	1
-34	2158-2164	Que xa sal ó sol dourado.	Acompañado	y-y	ac-ac	1	1	1
-34	2158-2167	Que xa sal ó sol dourado.	S' espricando	y-y	ac-ac	1	1	1
-34	2160-2162	Ben lavado	Ben peitado,	y-y	ac-ac	1	1	1
-34	2160-2164	Ben lavado	Acompañado	y-y	ac-ac	1	1	1
-34	2160-2167	Ben lavado	S' espricando	y-y	ac-ac	1	1	1
-34	2162-2164	Ben peitado,	Acompañado	y-y	ac-ac	1	1	1
-34	2162-2167	Ben peitado,	S' espricando	y-y	ac-ac	1	1	1
-34	2164-2167	Acompañado	S' espricando	y-y	ac-ac	1	1	1
-34	2165-2166	A porta está!...	Xá!...	z-z	ad-ad	1	1	1
-34	2168-2169	Que t' esprica	Repinica,	aa-aa	ae-ae	1	1	1
-34	2168-2170	Que t' esprica	Repinica,	aa-aa	ae-ae	1	1	1
-34	2168-2173	Que t' esprica	Das meniñas	aa-aa	ae-ag	1	0	0
-34	2168-2177	Que t' esprica	D' as belliñas	aa-aa	ae-ag	1	0	0
-34	2168-2178	Que t' esprica	Alegriñas,	aa-aa	ae-ag	1	0	0
-34	2169-2170	Repinica,	Repinica,	aa-aa	ae-ae	1	1	1
-34	2169-2173	Repinica,	Das meniñas	aa-aa	ae-ag	1	0	0
-34	2169-2177	Repinica,	D' as belliñas	aa-aa	ae-ag	1	0	0
-34	2169-2178	Repinica,	Alegriñas,	aa-aa	ae-ag	1	0	0
-34	2170-2173	Repinica,	Das meniñas	aa-aa	ae-ag	1	0	0
-34	2170-2177	Repinica,	D' as belliñas	aa-aa	ae-ag	1	0	0
-34	2170-2178	Repinica,	Alegriñas,	aa-aa	ae-ag	1	0	0
-34	2171-2172	N' alborada	Ben amada	ab-ab	af-af	1	1	1
-34	2173-2177	Das meniñas	D' as belliñas	aa-aa	ag-ag	1	1	1
-34	2173-2178	Das meniñas	Alegriñas,	aa-aa	ag-ag	1	1	1
-34	2174-2176	Cantadeiras,	Rebuldeiras,	ac-ac	ah-ah	1	1	1
-34	2177-2178	D' as belliñas	Alegriñas,	aa-aa	ag-ag	1	1	1
-34	2180-2182	Ben ruar.	Todas, rapaciñas do lugar,	ad-af	ai-ai	0	1	0
-34	2180-2184	Ben ruar.	Y á aurora xa vos vén á dispertar:	ad-af	ai-ai	0	1	0
-34	2180-2186	Ben ruar.	Arriba toleirona mocidád!	ad-ag	ai-ai	0	1	0
-34	2180-2188	Ben ruar.	charemos—cantaremos ó ala... lá!!!..	ad-ag	ai-ai	0	1	0
-34	2181-2185	Arriba!	Arriba!	ae-ae	aj-aj	1	1	1
+34	2125-2131	Qu' ó sol	do—D' os que dor-	--s	t-t	0	1	0
+34	2125-2133	Qu' ó sol	do—O teu folgor!...	--s	t-t	0	1	0
+34	2125-2134	Qu' ó sol	Cor...	--s	t-t	0	1	0
+34	2127-2131	Branc' auro-	do—D' os que dor-	--s	t-t	0	1	0
+34	2127-2133	Branc' auro-	do—O teu folgor!...	--s	t-t	0	1	0
+34	2127-2134	Branc' auro-	Cor...	--s	t-t	0	1	0
+34	2128-2130	ra—Ven chegan-	ñas—Bay chaman-	r--	u-u	0	1	0
+34	2128-2132	ra—Ven chegan-	men—Esperan-	r-r	u-u	1	1	1
+34	2130-2132	ñas—Bay chaman-	men—Esperan-	--r	u-u	0	1	0
+34	2131-2133	do—D' os que dor-	do—O teu folgor!...	s-s	t-t	1	1	1
+34	2131-2134	do—D' os que dor-	Cor...	s-s	t-t	1	1	1
+34	2133-2134	do—O teu folgor!...	Cor...	s-s	t-t	1	1	1
+34	2135-2138	D' alba hermosa	Cariñosa,	t-t	v-v	1	1	1
+34	2136-2140	Lles estende	Tamen suspende,	u-u	w-w	1	1	1
+34	2136-2142	Lles estende	No mar se tende	u-u	w-w	1	1	1
+34	2136-2145	Lles estende	Dempois leve	u-u	w-w	1	1	1
+34	2139-2141	Dond' ó sol	Cand' aló	v-v	x-x	1	1	1
+34	2140-2142	Tamen suspende,	No mar se tende	u-u	w-w	1	1	1
+34	2140-2145	Tamen suspende,	Dempois leve	u-u	w-w	1	1	1
+34	2142-2145	No mar se tende	Dempois leve	u-u	w-w	1	1	1
+34	2144-2146	Larada viva	Fuxitiva	w-w	y-y	1	1	1
+34	2148-2149	Resprandor.	Cantor	x-x	z-z	1	1	1
+34	2151-2153	Paxariño alegre	Canta por qu' ó millo medre	y-y	aa-aa	1	1	1
+34	2156-2158	Alegre namorado	Que xa sal ó sol dourado.	z-z	ac-ac	1	1	1
+34	2156-2160	Alegre namorado	Ben lavado	z-z	ac-ac	1	1	1
+34	2156-2162	Alegre namorado	Ben peitado,	z-z	ac-ac	1	1	1
+34	2156-2164	Alegre namorado	Acompañado	z-z	ac-ac	1	1	1
+34	2156-2167	Alegre namorado	S' espricando	z-z	ac-ac	1	1	1
+34	2158-2160	Que xa sal ó sol dourado.	Ben lavado	z-z	ac-ac	1	1	1
+34	2158-2162	Que xa sal ó sol dourado.	Ben peitado,	z-z	ac-ac	1	1	1
+34	2158-2164	Que xa sal ó sol dourado.	Acompañado	z-z	ac-ac	1	1	1
+34	2158-2167	Que xa sal ó sol dourado.	S' espricando	z-z	ac-ac	1	1	1
+34	2160-2162	Ben lavado	Ben peitado,	z-z	ac-ac	1	1	1
+34	2160-2164	Ben lavado	Acompañado	z-z	ac-ac	1	1	1
+34	2160-2167	Ben lavado	S' espricando	z-z	ac-ac	1	1	1
+34	2162-2164	Ben peitado,	Acompañado	z-z	ac-ac	1	1	1
+34	2162-2167	Ben peitado,	S' espricando	z-z	ac-ac	1	1	1
+34	2164-2167	Acompañado	S' espricando	z-z	ac-ac	1	1	1
+34	2165-2166	A porta está!...	Xá!...	aa-aa	ad-ad	1	1	1
+34	2168-2169	Que t' esprica	Repinica,	ab-ab	ae-ae	1	1	1
+34	2168-2170	Que t' esprica	Repinica,	ab-ab	ae-ae	1	1	1
+34	2169-2170	Repinica,	Repinica,	ab-ab	ae-ae	1	1	1
+34	2171-2172	N' alborada	Ben amada	ac-ac	af-af	1	1	1
+34	2173-2177	Das meniñas	D' as belliñas	ad-ad	ag-ag	1	1	1
+34	2173-2178	Das meniñas	Alegriñas,	ad-ad	ag-ag	1	1	1
+34	2174-2176	Cantadeiras,	Rebuldeiras,	ae-ae	ah-ah	1	1	1
+34	2177-2178	D' as belliñas	Alegriñas,	ad-ad	ag-ag	1	1	1
+34	2180-2182	Ben ruar.	Todas, rapaciñas do lugar,	af-af	ai-ai	1	1	1
+34	2180-2184	Ben ruar.	Y á aurora xa vos vén á dispertar:	af-af	ai-ai	1	1	1
+34	2180-2186	Ben ruar.	Arriba toleirona mocidád!	af-ah	ai-ai	0	1	0
+34	2180-2188	Ben ruar.	charemos—cantaremos ó ala... lá!!!..	af-ah	ai-ai	0	1	0
+34	2181-2185	Arriba!	Arriba!	ag-ag	aj-aj	1	1	1
 34	2182-2184	Todas, rapaciñas do lugar,	Y á aurora xa vos vén á dispertar:	af-af	ai-ai	1	1	1
-34	2182-2186	Todas, rapaciñas do lugar,	Arriba toleirona mocidád!	af-ag	ai-ai	0	1	0
-34	2182-2188	Todas, rapaciñas do lugar,	charemos—cantaremos ó ala... lá!!!..	af-ag	ai-ai	0	1	0
-34	2184-2186	Y á aurora xa vos vén á dispertar:	Arriba toleirona mocidád!	af-ag	ai-ai	0	1	0
-34	2184-2188	Y á aurora xa vos vén á dispertar:	charemos—cantaremos ó ala... lá!!!..	af-ag	ai-ai	0	1	0
-34	2186-2188	Arriba toleirona mocidád!	charemos—cantaremos ó ala... lá!!!..	ag-ag	ai-ai	1	1	1
+34	2182-2186	Todas, rapaciñas do lugar,	Arriba toleirona mocidád!	af-ah	ai-ai	0	1	0
+34	2182-2188	Todas, rapaciñas do lugar,	charemos—cantaremos ó ala... lá!!!..	af-ah	ai-ai	0	1	0
+34	2184-2186	Y á aurora xa vos vén á dispertar:	Arriba toleirona mocidád!	af-ah	ai-ai	0	1	0
+34	2184-2188	Y á aurora xa vos vén á dispertar:	charemos—cantaremos ó ala... lá!!!..	af-ah	ai-ai	0	1	0
+34	2186-2188	Arriba toleirona mocidád!	charemos—cantaremos ó ala... lá!!!..	ah-ah	ai-ai	1	1	1

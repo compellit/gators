@@ -1050,48 +1050,48 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
 1049	15	6	miña muller, xa que andamos en léngoas;	A	none
 1050	15	6	bótalle ó pote unha léngoa de porco:	B	none
 1051	15	6	para engordar non che hai cousa como ela.	A	none
-1052	16	1	Anduriña viaxeira	a	sextilla
-1053	16	1	que lixeira	a	sextilla
-1054	16	1	cruzach' a térra y-o mar,	b	sextilla
-1055	16	1	pousa xa, prob' anduriña	c	sextilla
-1056	16	1	cansadiña,	c	sextilla
-1057	16	1	pousa, xa podes pousar.	b	sextilla
-1058	16	2	Pousa xa, mal pocadiño,	d	sextilla
-1059	16	2	qu' o teu niño	d	sextilla
-1060	16	2	xa podes eiquí faguer.	e	sextilla
-1061	16	2	Baixo de calquer tellado	f	sextilla
-1062	16	2	un sagrado	f	sextilla
-1063	16	2	pr' os rapaces ha de ser.	e	sextilla
-1064	16	3	Ben saben qu' as anduriñas	g	sextilla
-1065	16	3	as espiñas	g	sextilla
-1066	16	3	lle quitaban ó Señor,	h	sextilla
-1067	16	3	e qu' o niño tés bendito	i	sextilla
-1068	16	3	y-é un delito	i	sextilla
-1069	16	3	privarbos d' o seu calor.	h	sextilla
-1070	16	4	Non dúbides, anduriña,	j	sextilla
-1071	16	4	n-a terriña	j	sextilla
-1072	16	4	ond' eu nacín, aniñar.	k	sextilla
-1073	16	4	Non dúbides, qu' o teu niño	l	sextilla
-1074	16	4	con cariño	l	sextilla
-1075	16	4	han-o todos de mirar.	k	sextilla
-1076	17	1	Xilgariño qu' enxaulado	a	sextilla
-1077	17	1	namorado	a	sextilla
-1078	17	1	te sintes d' a libertá,	b	sextilla
-1079	17	1	non sospires, ten pacencia	c	sextilla
-1080	17	1	qu' a nocencia	c	sextilla
-1081	17	1	o teu consolo será.	b	sextilla
-1082	17	2	Non sospires, xilgariño,	d	sextilla
-1083	17	2	pol-o niño,	d	sextilla
-1084	17	2	qu' era doce habitaceon;	e	sextilla
-1085	17	2	qu' o que non está culpado	f	sextilla
-1086	17	2	sen coidado	f	sextilla
-1087	17	2	poide durmir n-a priseon.	e	sextilla
-1088	17	3	¡Ay! triste d' o qu' antre ferros,	g	sextilla
-1089	17	3	os seus erros	g	sextilla
-1090	17	3	de cote chorand' está,	h	sextilla
-1091	17	3	qu' o torcedor infinito	i	sextilla
-1092	17	3	d' o delito,	i	sextilla
-1093	17	3	o peito lle queimará.	h	sextilla
+1052	16	1	Anduriña viaxeira	a	copla_de_pé_quebrado
+1053	16	1	que lixeira	a	copla_de_pé_quebrado
+1054	16	1	cruzach' a térra y-o mar,	b	copla_de_pé_quebrado
+1055	16	1	pousa xa, prob' anduriña	c	copla_de_pé_quebrado
+1056	16	1	cansadiña,	c	copla_de_pé_quebrado
+1057	16	1	pousa, xa podes pousar.	b	copla_de_pé_quebrado
+1058	16	2	Pousa xa, mal pocadiño,	d	copla_de_pé_quebrado
+1059	16	2	qu' o teu niño	d	copla_de_pé_quebrado
+1060	16	2	xa podes eiquí faguer.	e	copla_de_pé_quebrado
+1061	16	2	Baixo de calquer tellado	f	copla_de_pé_quebrado
+1062	16	2	un sagrado	f	copla_de_pé_quebrado
+1063	16	2	pr' os rapaces ha de ser.	e	copla_de_pé_quebrado
+1064	16	3	Ben saben qu' as anduriñas	g	copla_de_pé_quebrado
+1065	16	3	as espiñas	g	copla_de_pé_quebrado
+1066	16	3	lle quitaban ó Señor,	h	copla_de_pé_quebrado
+1067	16	3	e qu' o niño tés bendito	i	copla_de_pé_quebrado
+1068	16	3	y-é un delito	i	copla_de_pé_quebrado
+1069	16	3	privarbos d' o seu calor.	h	copla_de_pé_quebrado
+1070	16	4	Non dúbides, anduriña,	j	copla_de_pé_quebrado
+1071	16	4	n-a terriña	j	copla_de_pé_quebrado
+1072	16	4	ond' eu nacín, aniñar.	k	copla_de_pé_quebrado
+1073	16	4	Non dúbides, qu' o teu niño	l	copla_de_pé_quebrado
+1074	16	4	con cariño	l	copla_de_pé_quebrado
+1075	16	4	han-o todos de mirar.	k	copla_de_pé_quebrado
+1076	17	1	Xilgariño qu' enxaulado	a	copla_de_pé_quebrado
+1077	17	1	namorado	a	copla_de_pé_quebrado
+1078	17	1	te sintes d' a libertá,	b	copla_de_pé_quebrado
+1079	17	1	non sospires, ten pacencia	c	copla_de_pé_quebrado
+1080	17	1	qu' a nocencia	c	copla_de_pé_quebrado
+1081	17	1	o teu consolo será.	b	copla_de_pé_quebrado
+1082	17	2	Non sospires, xilgariño,	d	copla_de_pé_quebrado
+1083	17	2	pol-o niño,	d	copla_de_pé_quebrado
+1084	17	2	qu' era doce habitaceon;	e	copla_de_pé_quebrado
+1085	17	2	qu' o que non está culpado	f	copla_de_pé_quebrado
+1086	17	2	sen coidado	f	copla_de_pé_quebrado
+1087	17	2	poide durmir n-a priseon.	e	copla_de_pé_quebrado
+1088	17	3	¡Ay! triste d' o qu' antre ferros,	g	copla_de_pé_quebrado
+1089	17	3	os seus erros	g	copla_de_pé_quebrado
+1090	17	3	de cote chorand' está,	h	copla_de_pé_quebrado
+1091	17	3	qu' o torcedor infinito	i	copla_de_pé_quebrado
+1092	17	3	d' o delito,	i	copla_de_pé_quebrado
+1093	17	3	o peito lle queimará.	h	copla_de_pé_quebrado
 1094	18	1	Vint' un-ha crara noite,	0	romancillo
 1095	18	1	Noitiña de S. Xoán,	a	romancillo
 1096	18	1	Poñend' as frescas herbas	0	romancillo

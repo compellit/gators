@@ -155,13 +155,13 @@ poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	cor
 14	14	4	redondilla	redondilla		1	abba	abba
 14	15	4	redondilla	redondilla		1	abba	abba
 14	16	4	cuarteta	cuarteta		1	abab	abab
-16	1	6	sextilla	sextilla		1	aabccb	*
-16	2	6	sextilla	sextilla		1	aabccb	*
-16	3	6	sextilla	sextilla		1	aabccb	*
-16	4	6	sextilla	sextilla		1	aabccb	*
-17	1	6	sextilla	sextilla		1	aabccb	*
-17	2	6	sextilla	sextilla		1	aabccb	*
-17	3	6	sextilla	sextilla		1	aabccb	*
+16	1	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
+16	2	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
+16	3	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
+16	4	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
+17	1	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
+17	2	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
+17	3	6	copla_de_pé_quebrado	copla_de_pé_quebrado		1	aabccb	111111
 18	1	40	romancillo	romancillo		1	-a-a-a-ababa-a-a-a-a-a-a-a-a-a-a-acacada	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a
 18	2	32	romancillo	romancillo		1	abcbabcbdb-bdb-bdb-bdbebdbebeb-b	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a
 19	1	4	cantar	cantar		1	-a-a	-a-a
@@ -200,27 +200,27 @@ poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	cor
 19	34	4	cantar	cantar		1	-aba	-a-a
 19	35	4	cantar	romancillo		0	abac	-a-a
 19	36	4	cantar	romancillo		0	a-ab	-a-a
-23	1	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
-23	2	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
-23	3	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
-23	4	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	5	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	6	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	7	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	ab-ab-	*
-23	8	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	9	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
-23	10	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	11	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	12	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	13	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	14	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	15	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	16	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
-23	17	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	aab-ab	abcabc
-23	18	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	19	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	abcabc
-23	20	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
-23	21	6	estrofa_manriqueña	sextilla	estrofa_manriqueña	1	abcabc	*
+23	1	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	2	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	3	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	4	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	5	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	6	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	7	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	ab-ab-	111111
+23	8	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	9	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	10	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	11	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	12	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	13	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	14	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	15	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	16	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	17	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	aab-ab	abcabc
+23	18	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	19	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	20	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
+23	21	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	111111
 24	1	4	serventesio	serventesio		1	abab	abab
 24	2	4	serventesio	serventesio		1	abab	abab
 24	3	4	serventesio	serventesio		1	abab	abab

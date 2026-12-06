@@ -8,7 +8,7 @@ Gators finds the rhymes of Galician poems and assigns verse, stanza and
 poem types. It transcribes each line with [Trasgo](https://github.com/compellit/trasgo),
 takes the rhyme from the stressed vowel of the line's last word, groups lines
 into assonant and consonant rhymes, and scores each stanza and poem against
-49 stanza types and 10 poem types, defined in `src/gators_verse/data/` and
+51 stanza types and 10 poem types, defined in `src/gators_verse/data/` and
 listed in [`docs/STANZA_AND_POEM_TYPES.md`](docs/STANZA_AND_POEM_TYPES.md#types).
 
 Stanza and poem types depend on meter (an `abba` quatrain is a redondilla in
@@ -27,7 +27,6 @@ cd gators
 pip install ".[gama]"     # or: pip install . (without gama-verse)
 gama-verse-download       # gama-verse's data files
 ```
-
 This installs `trasgo` and `gama-verse` from GitHub, as they are not on PyPI yet.
 
 Python 3.10 or later is required.

@@ -3,8 +3,8 @@
 Gators assigns a stanza type to each stanza and a poem type to each poem
 by scoring them against the entries of two files:
 
-- `src/gators_verse/data/stanza_patterns.json` (49 stanza types, in 50
-  entries: `ovillejo` has two)
+- `src/gators_verse/data/stanza_patterns.json` (52 stanza types; two
+  of them require two entries, for 54 entries in total)
 - `src/gators_verse/data/poem_patterns.json` (10 poem types)
 
 Each entry describes one type: its rhyme scheme, meter, rhyme type, and, for
@@ -20,8 +20,16 @@ To add a type or change one, edit these files; no code changes are needed.
 The tables summarize the entries; the files are the reference. "Syllables"
 reads as in [Meter](#meter): "up to 8" is `meter_kind: "max"`, "9 or more"
 `"min"`, "7 and 11" `"mixed"`, and "7-5-7-5" gives the count of each line.
-A scheme marked "any" is not scored. Subtypes and refinements are explained in
-[Subtypes and refinements](#subtypes-and-refinements).
+A scheme marked "any" is not scored.
+
+The Relation column describes how Gators decides which type to output, not
+necessarily how the stanzas are related historically or poetically.
+"Refines X" means that when X wins and this type also fits the stanza, this
+type is output instead of X. "Subtype of X" means that the stanza is output
+with X as its type and this one as its subtype. For example,
+`copla_de_pé_quebrado` refines `sextilla` only because a 6-line copla de pé
+quebrado also fits the sextilla, which accepts any rhyme scheme, and would
+otherwise be output as one. See [Subtypes and refinements](#subtypes-and-refinements).
 
 The definitions are based on Domínguez Caparrós (2014), Paraíso (2000),
 Rodríguez Fer (1991) and Jauralde Pou (2020); see [References](#references).
@@ -37,7 +45,7 @@ and which work was preferred where they disagree.
 | `tercerilla` | 3 | up to 8 | `a-a` | consonant |  |
 | `terceto` | 3 | 9 or more | `-aa`, `a-a`, `aa-` | consonant |  |
 | `soledad` | 3 | 8 | `a-a` | assonant |  |
-| `terceto_monorrimo` | 3 | 9 or more | `aaa` | consonant |  |
+| `terceto_monorrimo` | 3 | 9 or more | `aaa` | consonant | refines `terceto` |
 | `cantar` | 4 | up to 8 | `-a-a` | either | refines `romance`, `romancillo` |
 | `cuaderna_vía` | 4 | 14 | `aaaa` | consonant |  |
 | `cuarteta` | 4 | up to 8 | `abab` | consonant | refines `cantar` |
@@ -60,7 +68,8 @@ and which work was preferred where they disagree.
 | `sexta_rima` | 6 | 11 | `aabcbc`, `aabccb`, `ababcc` | consonant | subtype of `sexteto` |
 | `sexteto_lira` | 6 | 7 and 11 | any | consonant | subtype of `sexteto` |
 | `sextilla` | 6 | up to 8 | any | consonant |  |
-| `estrofa_manriqueña` | 6 | 8-8-4-8-8-4 | `abcabc` | consonant | subtype of `sextilla` |
+| `copla_de_pé_quebrado` | 4 or more | 8 and 4 | free; every line should rhyme (`1` repeated), some may not | consonant | refines `octavilla`, `sextilla` |
+| `estrofa_manriqueña` | 6 or 12 | 8-8-4-8-8-4, twice in 12 lines | `abcabc`, `abcabcdefdef` | consonant | subtype of `copla_de_pé_quebrado` |
 | `copla_mixta` | 7 | up to 8 | `abbacca` | consonant |  |
 | `seguidilla_composta` | 7 | 7-5-7-5-5-7-5 | `-a-ab-b` | either | subtype of `setina` |
 | `sétima` | 7 | 9 or more | any | any |  |
@@ -71,17 +80,19 @@ and which work was preferred where they disagree.
 | `copla_castelá` | 8 | 8 | 4 schemes, e.g. `ababcdcd` | consonant | subtype of `octavilla` |
 | `octavilla` | 8 | up to 8 | any | either |  |
 | `oitava` | 8 | 9 or more | any | any |  |
+| `oitava_lira` | 8 | 7 and 11 | any | consonant | subtype of `oitava` |
 | `oitava_real` | 8 | 11 | `abababcc` | consonant | subtype of `oitava` |
 | `novena` | 9 | any | any | any |  |
 | `copla_real` | 10 | 8 | 25 schemes, e.g. `aababccdcd` | consonant | refines `décima_antiga` |
 | `décima_antiga` | 10 | 8 | two quintillas, which may share rhymes (175 schemes, e.g. `abaabcbccb`) | consonant |  |
 | `espinela` | 10 | 8 | `abbaaccddc` | consonant | refines `décima_antiga` |
-| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8 or 8-3-8-3-8-3-8-8-8-8 | `aabbcccddc` | consonant |  |
+| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8 or 8-3-8-3-8-3-8-8-8-8 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` |
 | `seguidilla_chamberga` | 10 | 7-5-7-5-3-7-3-7-3-7 | `-a-abbccdd` | per rhyme |  |
 | `romance` | 4 or more | 8 | `-a` repeated | assonant |  |
 | `romancillo` | 4 or more | up to 7 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
 | `romance_arte_maior` | 4 or more | 9 or more | `-a` repeated | assonant | refines `oitava`, `sexteto` |
 | `silva_arromanzada` | 4 or more | 7 and 11 | `-a` repeated | assonant |  |
+| `silva` | 9 or more | 7 and 11 | free; every line should rhyme (`1` repeated), some may not | consonant |  |
 
 ### Poem types
 
@@ -91,7 +102,7 @@ and which work was preferred where they disagree.
 | `romance` | 4 or more, even | `romance` | 8 | assonant |
 | `romancillo` | 4 or more, even | `romancillo` | up to 7 | assonant |
 | `romance_heroico` | 4 or more, even | `romance_arte_maior` | 9 or more | assonant |
-| `silva` | 2 or more | any | 7 and 11 | consonant |
+| `silva` | 2 or more | `silva` | 7 and 11 | consonant |
 | `silva_arromanzada` | 4 or more | `silva_arromanzada` | 7 and 11 | assonant |
 | `soneto` | 14 | 4-4-3-3: `cuarteto` or `serventesio` twice, `terceto` twice | 9 or more | consonant |
 | `soneto_con_estrambote` | 17 or more | as `soneto`, then `terceto` | 9 or more | consonant |
@@ -129,6 +140,8 @@ An entry is a candidate for a stanza when:
   (`-a` gives `-a-a-a...`);
 - its meter similarity is at least `min_meter_similarity`, when the entry
   has one;
+- the stanza has meter, when the entry has `requires_meter: true` (types
+  defined mainly by their meter, such as `silva`);
 - its rhyme scheme similarity is at least `min_pattern_similarity`, when the
   entry has one.
 
@@ -178,10 +191,22 @@ Two keys relate an entry to a broader type:
   0.8. An entry can compare another score instead, with
   `subtype_selection_component` (e.g. `meter_similarity`) and
   `subtype_selection_threshold`.
-- `refines_type`: the entry replaces the broader type (one or a list). If the
-  broader type wins and the refinement scores at least 0.8, the refinement is
-  output as `stanza_type`. For example, `cantar` refines `romance`: an
-  octosyllabic `-a-a` quatrain that wins as `romance` is output as `cantar`.
+
+  It is mostly, but not always, a poetic subtype. When it isn't, it reflects
+  the implementation of the pattern matching algorithm.
+- `refines_type`: the entry replaces another type (one or a list). If the
+  other type wins and the refinement scores at least 0.8, the refinement is
+  output as `stanza_type`, and the other type does not appear in the output.
+  For example, `cantar` refines `romance`: an octosyllabic `-a-a` quatrain
+  that wins as `romance` is output as `cantar`.
+
+  This is a precedence rule, not a hierarchy: the refinement is not a kind of
+  the type it replaces. It is mostly used where a broad type would otherwise
+  take the stanza: `octavilla` and `sextilla` accept any rhyme in 8 and 6
+  lines of up to 8 syllables, so a romancillo of 8 or 6 lines fits them
+  perfectly; `romancillo` refines them so that such stanzas are output as
+  `romancillo`, a type of the romance family, not of `octavilla` or
+  `sextilla`.
 
 ### Meter
 

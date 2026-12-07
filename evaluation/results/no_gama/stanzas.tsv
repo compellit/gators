@@ -36,19 +36,19 @@ poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	cor
 2	31	3	tercerilla	tercerilla		1	a-a	a-a
 2	32	3	tercerilla	tercerilla		1	a-a	a-a
 2	33	3	tercerilla	tercerilla		1	a-a	a-a
-6	1	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
+6	1	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
 6	2	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	a---	----
-6	3	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-6	4	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
+6	3	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+6	4	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
 6	5	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	----	----
 6	6	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	----	----
-6	7	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-6	8	5	quintilla	quinteto		0	ababa	ababa
-6	9	5	quintilla	quinteto		0	ababa	ababa
-6	10	5	quintilla	quinteto		0	ababa	ababa
-6	11	5	quintilla	quinteto		0	ababa	ababa
-6	12	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	----
-6	13	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	----
+6	7	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+6	8	5	quintilla	lira		0	ababa	ababa
+6	9	5	quintilla	lira		0	ababa	ababa
+6	10	5	quintilla	lira		0	ababa	ababa
+6	11	5	quintilla	lira		0	ababa	ababa
+6	12	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	-a-a
+6	13	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	-a-a
 6	14	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-c	----
 6	15	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-c	----
 7	1	7	seguidilla_composta	setina	seguidilla_composta	1	-a-ab-b	-a-ab-b
@@ -164,40 +164,40 @@ poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	cor
 17	3	6	copla_de_pé_quebrado	sexteto	sexta_rima	0	aabccb	*
 18	1	40	romancillo	romance		0	-a-a-a-ababa-a-a-a-a-a-a---a-a-a-aaa-aca	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a
 18	2	32	romancillo	romance		0	abcbabcbdb-bdb-bdb-bdbebdbebeb-b	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a
-19	1	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	2	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	3	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-19	4	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	----
-19	5	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
+19	1	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	2	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	3	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+19	4	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	-a-a
+19	5	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
 19	6	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abab	abab
-19	7	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	8	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	9	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	10	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	----
-19	11	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	12	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	13	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	14	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	15	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	16	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	17	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	18	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-19	19	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	20	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	21	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-19	22	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	----
-19	23	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	24	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	25	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	26	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-19	27	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	----
-19	28	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	29	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	30	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	31	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	32	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	----
-19	33	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
-19	34	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	----
+19	7	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	8	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	9	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	10	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	-a-a
+19	11	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	12	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	13	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	14	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	15	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	16	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	17	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	18	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+19	19	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	20	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	21	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+19	22	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abcb	-a-a
+19	23	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	24	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	25	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	26	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+19	27	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	ab-b	-a-a
+19	28	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	29	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	30	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	31	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	32	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-a-a	-a-a
+19	33	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
+19	34	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	-aba	-a-a
 19	35	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	abac	----
 19	36	4	cantar	cuarteto_lira	estrofa_francisco_de_la_torre	0	a-ab	----
 23	1	6	estrofa_manriqueña	copla_de_pé_quebrado	estrofa_manriqueña	1	abcabc	abcabc
@@ -227,7 +227,7 @@ poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	cor
 25	1	14	romancillo	romance		0	ab-bab-b-b-b-b	-a-a-a-a-a-a-a
 26	1	16	romancillo	romance		0	-a---a-a-a---a-a	-a-a-a-a-a-a-a-a
 26	2	14	romancillo	romance		0	-a-a-ababa-a-a	-a-a-a-a-a-a-a
-26	3	2	romancillo			0		
+26	3	2	romancillo	romance		0	-a	-a
 27	1	8	romancillo	romance_arte_maior		0	-a-a-a-a	-a-a-a-a
 27	2	8	romancillo	romance_arte_maior		0	-a-a-a-a	-a-a-a-a
 27	3	4	romancillo	romance_arte_maior		0	-a-a	-a-a

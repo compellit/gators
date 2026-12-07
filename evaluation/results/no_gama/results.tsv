@@ -112,70 +112,70 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 111	2	33	Ladrade, mordede, ríde:	ai	tercerilla	la".Dra.De, mor".De.De, "Ri.De:	ah	i.De	i,e	False		a-a	a-a	tercerilla	1			Serie de tercerilla			
 112	2	33	Onde haxa virtú, bicade,	0	tercerilla	"on.de "a.Sa bir".tu, bi".ka.De,	-	a.De	a,e	False		a-a	a-a	tercerilla	1			Serie de tercerilla			
 113	2	33	Onde haxa vicio, feride.	ai	tercerilla	"on.de "a.Sa "bi.Tjo, fe".ri.De.	ah	i.De	i,e	False		a-a	a-a	tercerilla	1			Serie de tercerilla			
-114	3	1	¿Qué ten ó mozo ?	0	none	¿"ke "teN O "mo.To?	-	o.To	o,o	True		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-115	3	1	Ay! ¿qué terá ?	a	none	"aj! ¿"ke te".ra?	a	a	a	False		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-116	3	1	Ponm' agora unha cara d' inverno ,	0	none	poN.ma".Go.ra "u.Na "ka.ra dim".ber.no,	-	er.no	e,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-117	3	1	Despois na fiada ¡sonrisas de tal! .....	A	none	des".pojs na fi".a.Da ¡son".Ri.sas de "tal!.....	a	al	a	False		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-118	3	1	Quer que baile con él n' o muiño,	0	none	"kEr ke "baj.le koN "el no mu".i.Jo,	-	i.Jo	i,o	False		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-119	3	1	Y aló pó-la vila, nin fala quixais .....	A	none	"j a".lo "pO.la "bi.la, niN "fa.la ki".Sajs.....	a	ajs	a	False		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-120	3	1	¿Qué ten ó mozo?	0	none	¿"ke "teN O "mo.To?	-	o.To	o,o	True		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-121	3	1	Pois ..... ¿qué terá ?	a	none	"pojs..... ¿"ke te".ra?	a	a	a	False		-a-a-a-a	-a-a-a-a	romancillo	0.9583333333333334			romancillo	0.9792531120331951		
-122	3	2	Unhas veces , canciño de cego,	0	none	"u.Nas "be.Tes, kan".Ti.Jo de "TE.Go,	-	e.Go	e,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-123	3	2	Por' ond' eu andare seguindome vay,	a	none	po.ron".dew an".da.re se.Gin".do.me "baj,	a	aj	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-124	3	2	Nin hay sitio dond' eu non atope	0	none	niN "aj "si.tjo don".dew "noN a".to.pe	-	o.pe	o,e	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-125	3	2	Un Bras con cirolas , y os zocos na man.	A	none	"uN "bras koN Ti".rO.las, "j os "TO.kos na "maN.	a	aN	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-126	3	2	Ay! qué mociño......	0	none	"aj! "ke mo".Ti.Jo......	-	i.Jo	i,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-127	3	2	Ay! qué rapaz !	a	none	"aj! "ke Ra".paT!	a	aT	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-128	3	3	N' outro instante ¡mirá que fachenda ! .....	0	none	"now.tro ins".tan.te ¡mi".ra ke fa".tSen.da!.....	-	en.da	e,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-129	3	3	Atruxos qu' asombran ó mesmo lugar.	A	none	a".tru.Sos ka".som.braN O "mEs.mo lu".Gar.	a	ar	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-130	3	3	Brrr!!! parece que pasa soberbo ,	0	none	erro!!! pa".re.Te ke "pa.sa so".Ber.Bo,	-	er.Bo	e,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-131	3	3	Mandando nos homes su real maxestá.	A	none	man".dan.do nos "O.mes "su Re".al ma.Ses".ta.	a	a	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-132	3	3	Mociño ¿ és tolo ?	0	none	mo".Ti.Jo ¿"Es "to.lo?	-	o.lo	o,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-133	3	3	Ay! ¿s' ó serás ?	a	none	"aj! ¿"sO se".ras?	a	as	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-134	3	4	Eu non podo entender meu amore,	0	none	"ew "noN "po.Do en.ten".der "mew a".mo.re,	-	o.re	o,e	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-135	3	4	Qu' airiños te levan, q' airiños te trân,	A	none	kaj".ri.Jos te "le.BaN, kaj".ri.Jos te "traN,	a	aN	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-136	3	4	Nin tampouco cal xeito te cadra,	0	none	niN tam".pow.ko "kal "Sej.to te "ka.Dra,	-	a.Dra	a,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-137	3	4	Tratándose, mozo, d'ó teu namorar.	A	none	tra".tan.do.se, "mo.To, "dO "tew na.mo".rar.	a	ar	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-138	3	4	Ay ! Dios me libre,	0	none	"aj! di".os me "li.Bre,	-	i.Bre	i,e	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-139	3	4	De ti, bon Bras !	a	none	de "ti, "boN "bras!	a	as	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-140	3	5	Que no meu entender t' acomparo,	0	none	ke no "mew en.ten".der ta.kom".pa.ro,	-	a.ro	a,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-141	3	5	Ô mesiño de Marzo marzal:	A	none	o me".si.Jo de "mar.To mar".Tal:	a	al	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-142	3	5	Pó-la mañan, cariña de rosas;	0	none	"pO.la "ma.JaN, ka".ri.Ja de "RO.sas;	-	o.sas	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-143	3	5	Pó-la tarde, cara de can.	A	none	"pO.la "tar.De, "ka.ra de "kaN.	a	aN	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-144	3	5	¡Mala xuntanza	0	none	¡"ma.la Sun".tan.Ta	-	an.Ta	a,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-145	3	5	Facemos! ¡Ay!!	a	none	fa".Te.mos! ¡"aj!!	a	aj	a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-146	3	6	¿Qué di á meiguiña,	0	none	¿"ke "di a: mej".Gi.Ja,	-	i.Ja	i,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-147	3	6	Que di á traidora?	b	none	ke "di a: traj".Do.ra?	b	o.ra	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-148	3	6	Corazon qu' enloitado te crubes ,	0	none	ko".ra.ToN ken.loj".ta.Do te "kru.Bes,	-	u.Bes	u,e	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-149	3	6	C' os negros desprezos qu' á falsa che dona,	B	none	kos "ne.Gros des".pre.Tos "ka "fal.sa tSe "do.na,	b	o.na	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-150	3	6	¿Por que vives sofrindo por ela?	0	none	¿por ke "bi.Bes so".frin.do por "E.la?	-	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-151	3	6	¿Por qué namorado, de pena saloucas?	B	none	¿por "ke na.mo".ra.Do, de "pe.na sa".low.kas?	b	ow.kas	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-152	3	6	S' ela é bonita,	0	none	"sE.la "E bo".ni.ta,	-	i.ta	i,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-153	3	6	Ela é traidora.	b	none	"E.la "E traj".Do.ra.	b	o.ra	o,a	False		-a-a-a-a	-a-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-154	3	7	Di con mengua de min que non sabe,	0	none	"di koN "meN.gwa de "miN ke "noN "sa.Be,	-	a.Be	a,e	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-155	3	7	Qu' airiños me viran veleta mal posta.....	B	none	kaj".ri.Jos me "bi.raN be".le.ta "mal "pOs.ta.....	b	os.ta	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-156	3	7	Que ch' ó digan, rapaza, os teus ollos ,	0	none	ke "tSo "di.GaN, Ra".pa.Ta, os "tews "o.Los,	-	o.Los	o,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-157	3	7	Qu' agora me chaman,dempois me desbotan.	B	none	ka".Go.ra me "tSa.maN, dem".pojs me des".Bo.taN.	b	o.taN	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-158	3	7	Qu' anqu' és bonita,	0	none	kaN".kes bo".ni.ta,	-	i.ta	i,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-159	3	7	Eres traidora.	b	none	"e.res traj".Do.ra.	b	o.ra	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-160	3	8	S' unhas veces amante che falo,	0	none	"su.Nas "be.Tes a".man.te tSe "fa.lo,	-	a.lo	a,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-161	3	8	E s' outras renego de ti..... ¡pecadora!	B	none	E "sow.tras Re".ne.Go de "ti..... ¡pe.ka".Do.ra!	b	o.ra	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-162	3	8	¿Cales auguas repousan serenas,	0	none	¿"ka.les "aw.Gwas Re".pow.saN se".re.nas,	-	e.nas	e,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-163	3	8	S' ó vento qu' as manda rebole antr' as ondas?	B	none	"sO "ben.to "kas "man.da Re".Bo.le "an.tras "on.das?	b	on.das	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-164	3	8	E ti ben sabes	0	none	E "ti "bEN "sa.Bes	-	a.Bes	a,e	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-165	3	8	Qu' és revoltosa.	b	none	"kes Re.Bol".to.sa.	b	o.sa	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-166	3	9	Son canciño de cego en quererte.....	c	none	"soN kan".Ti.Jo de "TE.Go eN ke".rer.te.....	c	er.te	e,e	False		abab-b	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-167	3	9	Tal bulra merece quen ama sin conta,	B	none	"tal "bul.Ra me".re.Te "kEN "a.ma "siN "kon.ta,	b	on.ta	o,a	False		abab-b	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-168	3	9	Pois c' os zocos na man ou sin eles	c	none	"pojs kos "TO.kos na "maN "ow "siN "e.les	c	e.les	e,e	False		abab-b	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-169	3	9	Âs portas d' ó inferno seguindote fora.	B	none	as "pOr.tas "dO iF".fEr.no se.Gin".do.te "fo.ra.	b	o.ra	o,a	False		abab-b	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-170	3	9	Tal estou tolo,	0	none	"tal es".tow "to.lo,	-	o.lo	o,o	False		abab-b	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-171	3	9	Tal és graciosa.	b	none	"tal "Es gra".Tjo.sa.	b	o.sa	o,a	False		abab-b	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-172	3	10	Que de Marzo marzal teño á cara ! ....	0	none	ke de "mar.To mar".Tal "te.Jo a: "ka.ra!....	-	a.ra	a,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-173	3	10	Quixais qu' asi sea, mais ti, miña xoya,	B	none	ki".Sajs "ka.si "se.a, majs "ti, "mi.Ja "So.ja,	b	o.ja	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-174	3	10	Tamen és cal rayola de Marzo,	0	none	"ta.meN "Es "kal Ra".jo.la de "mar.To,	-	ar.To	a,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-175	3	10	Qu' agora descrube, qu' agora s' entolda.	B	none	ka".Go.ra des".kru.Be, ka".Go.ra sen".tol.da.	b	ol.da	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-176	3	10	Iguales semos,	0	none	i".Gwa.les "se.mos,	-	e.mos	e,o	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
-177	3	10	Nena fermosa.	b	none	"ne.na fer".mo.sa.	b	o.sa	o,a	False		-a-a-a	-a-a-a	romancillo	1			romancillo	0.9792531120331951		
+114	3	1	¿Qué ten ó mozo ?	0	none	¿"ke "teN O "mo.To?	-	o.To	o,o	True		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+115	3	1	Ay! ¿qué terá ?	a	none	"aj! ¿"ke te".ra?	a	a	a	False		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+116	3	1	Ponm' agora unha cara d' inverno ,	0	none	poN.ma".Go.ra "u.Na "ka.ra dim".ber.no,	-	er.no	e,o	False		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+117	3	1	Despois na fiada ¡sonrisas de tal! .....	A	none	des".pojs na fi".a.Da ¡son".Ri.sas de "tal!.....	a	al	a	False		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+118	3	1	Quer que baile con él n' o muiño,	0	none	"kEr ke "baj.le koN "el no mu".i.Jo,	-	i.Jo	i,o	False		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+119	3	1	Y aló pó-la vila, nin fala quixais .....	A	none	"j a".lo "pO.la "bi.la, niN "fa.la ki".Sajs.....	a	ajs	a	False		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+120	3	1	¿Qué ten ó mozo?	0	none	¿"ke "teN O "mo.To?	-	o.To	o,o	True		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+121	3	1	Pois ..... ¿qué terá ?	a	none	"pojs..... ¿"ke te".ra?	a	a	a	False		-a-a-a-a	-a-a-a-a	romance	0.9583333333333334			romance	0.9792531120331951		
+122	3	2	Unhas veces , canciño de cego,	0	none	"u.Nas "be.Tes, kan".Ti.Jo de "TE.Go,	-	e.Go	e,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+123	3	2	Por' ond' eu andare seguindome vay,	a	none	po.ron".dew an".da.re se.Gin".do.me "baj,	a	aj	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+124	3	2	Nin hay sitio dond' eu non atope	0	none	niN "aj "si.tjo don".dew "noN a".to.pe	-	o.pe	o,e	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+125	3	2	Un Bras con cirolas , y os zocos na man.	A	none	"uN "bras koN Ti".rO.las, "j os "TO.kos na "maN.	a	aN	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+126	3	2	Ay! qué mociño......	0	none	"aj! "ke mo".Ti.Jo......	-	i.Jo	i,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+127	3	2	Ay! qué rapaz !	a	none	"aj! "ke Ra".paT!	a	aT	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+128	3	3	N' outro instante ¡mirá que fachenda ! .....	0	none	"now.tro ins".tan.te ¡mi".ra ke fa".tSen.da!.....	-	en.da	e,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+129	3	3	Atruxos qu' asombran ó mesmo lugar.	A	none	a".tru.Sos ka".som.braN O "mEs.mo lu".Gar.	a	ar	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+130	3	3	Brrr!!! parece que pasa soberbo ,	0	none	erro!!! pa".re.Te ke "pa.sa so".Ber.Bo,	-	er.Bo	e,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+131	3	3	Mandando nos homes su real maxestá.	A	none	man".dan.do nos "O.mes "su Re".al ma.Ses".ta.	a	a	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+132	3	3	Mociño ¿ és tolo ?	0	none	mo".Ti.Jo ¿"Es "to.lo?	-	o.lo	o,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+133	3	3	Ay! ¿s' ó serás ?	a	none	"aj! ¿"sO se".ras?	a	as	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+134	3	4	Eu non podo entender meu amore,	0	none	"ew "noN "po.Do en.ten".der "mew a".mo.re,	-	o.re	o,e	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+135	3	4	Qu' airiños te levan, q' airiños te trân,	A	none	kaj".ri.Jos te "le.BaN, kaj".ri.Jos te "traN,	a	aN	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+136	3	4	Nin tampouco cal xeito te cadra,	0	none	niN tam".pow.ko "kal "Sej.to te "ka.Dra,	-	a.Dra	a,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+137	3	4	Tratándose, mozo, d'ó teu namorar.	A	none	tra".tan.do.se, "mo.To, "dO "tew na.mo".rar.	a	ar	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+138	3	4	Ay ! Dios me libre,	0	none	"aj! di".os me "li.Bre,	-	i.Bre	i,e	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+139	3	4	De ti, bon Bras !	a	none	de "ti, "boN "bras!	a	as	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+140	3	5	Que no meu entender t' acomparo,	0	none	ke no "mew en.ten".der ta.kom".pa.ro,	-	a.ro	a,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+141	3	5	Ô mesiño de Marzo marzal:	A	none	o me".si.Jo de "mar.To mar".Tal:	a	al	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+142	3	5	Pó-la mañan, cariña de rosas;	0	none	"pO.la "ma.JaN, ka".ri.Ja de "RO.sas;	-	o.sas	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+143	3	5	Pó-la tarde, cara de can.	A	none	"pO.la "tar.De, "ka.ra de "kaN.	a	aN	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+144	3	5	¡Mala xuntanza	0	none	¡"ma.la Sun".tan.Ta	-	an.Ta	a,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+145	3	5	Facemos! ¡Ay!!	a	none	fa".Te.mos! ¡"aj!!	a	aj	a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+146	3	6	¿Qué di á meiguiña,	0	none	¿"ke "di a: mej".Gi.Ja,	-	i.Ja	i,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+147	3	6	Que di á traidora?	b	none	ke "di a: traj".Do.ra?	b	o.ra	o,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+148	3	6	Corazon qu' enloitado te crubes ,	0	none	ko".ra.ToN ken.loj".ta.Do te "kru.Bes,	-	u.Bes	u,e	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+149	3	6	C' os negros desprezos qu' á falsa che dona,	B	none	kos "ne.Gros des".pre.Tos "ka "fal.sa tSe "do.na,	b	o.na	o,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+150	3	6	¿Por que vives sofrindo por ela?	0	none	¿por ke "bi.Bes so".frin.do por "E.la?	-	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+151	3	6	¿Por qué namorado, de pena saloucas?	B	none	¿por "ke na.mo".ra.Do, de "pe.na sa".low.kas?	b	ow.kas	o,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+152	3	6	S' ela é bonita,	0	none	"sE.la "E bo".ni.ta,	-	i.ta	i,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+153	3	6	Ela é traidora.	b	none	"E.la "E traj".Do.ra.	b	o.ra	o,a	False		-a-a-a-a	-a-a-a-a	romance	1			romance	0.9792531120331951		
+154	3	7	Di con mengua de min que non sabe,	0	none	"di koN "meN.gwa de "miN ke "noN "sa.Be,	-	a.Be	a,e	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+155	3	7	Qu' airiños me viran veleta mal posta.....	B	none	kaj".ri.Jos me "bi.raN be".le.ta "mal "pOs.ta.....	b	os.ta	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+156	3	7	Que ch' ó digan, rapaza, os teus ollos ,	0	none	ke "tSo "di.GaN, Ra".pa.Ta, os "tews "o.Los,	-	o.Los	o,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+157	3	7	Qu' agora me chaman,dempois me desbotan.	B	none	ka".Go.ra me "tSa.maN, dem".pojs me des".Bo.taN.	b	o.taN	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+158	3	7	Qu' anqu' és bonita,	0	none	kaN".kes bo".ni.ta,	-	i.ta	i,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+159	3	7	Eres traidora.	b	none	"e.res traj".Do.ra.	b	o.ra	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+160	3	8	S' unhas veces amante che falo,	0	none	"su.Nas "be.Tes a".man.te tSe "fa.lo,	-	a.lo	a,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+161	3	8	E s' outras renego de ti..... ¡pecadora!	B	none	E "sow.tras Re".ne.Go de "ti..... ¡pe.ka".Do.ra!	b	o.ra	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+162	3	8	¿Cales auguas repousan serenas,	0	none	¿"ka.les "aw.Gwas Re".pow.saN se".re.nas,	-	e.nas	e,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+163	3	8	S' ó vento qu' as manda rebole antr' as ondas?	B	none	"sO "ben.to "kas "man.da Re".Bo.le "an.tras "on.das?	b	on.das	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+164	3	8	E ti ben sabes	0	none	E "ti "bEN "sa.Bes	-	a.Bes	a,e	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+165	3	8	Qu' és revoltosa.	b	none	"kes Re.Bol".to.sa.	b	o.sa	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+166	3	9	Son canciño de cego en quererte.....	c	none	"soN kan".Ti.Jo de "TE.Go eN ke".rer.te.....	c	er.te	e,e	False		abab-b	-a-a-a	romance	1			romance	0.9792531120331951		
+167	3	9	Tal bulra merece quen ama sin conta,	B	none	"tal "bul.Ra me".re.Te "kEN "a.ma "siN "kon.ta,	b	on.ta	o,a	False		abab-b	-a-a-a	romance	1			romance	0.9792531120331951		
+168	3	9	Pois c' os zocos na man ou sin eles	c	none	"pojs kos "TO.kos na "maN "ow "siN "e.les	c	e.les	e,e	False		abab-b	-a-a-a	romance	1			romance	0.9792531120331951		
+169	3	9	Âs portas d' ó inferno seguindote fora.	B	none	as "pOr.tas "dO iF".fEr.no se.Gin".do.te "fo.ra.	b	o.ra	o,a	False		abab-b	-a-a-a	romance	1			romance	0.9792531120331951		
+170	3	9	Tal estou tolo,	0	none	"tal es".tow "to.lo,	-	o.lo	o,o	False		abab-b	-a-a-a	romance	1			romance	0.9792531120331951		
+171	3	9	Tal és graciosa.	b	none	"tal "Es gra".Tjo.sa.	b	o.sa	o,a	False		abab-b	-a-a-a	romance	1			romance	0.9792531120331951		
+172	3	10	Que de Marzo marzal teño á cara ! ....	0	none	ke de "mar.To mar".Tal "te.Jo a: "ka.ra!....	-	a.ra	a,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+173	3	10	Quixais qu' asi sea, mais ti, miña xoya,	B	none	ki".Sajs "ka.si "se.a, majs "ti, "mi.Ja "So.ja,	b	o.ja	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+174	3	10	Tamen és cal rayola de Marzo,	0	none	"ta.meN "Es "kal Ra".jo.la de "mar.To,	-	ar.To	a,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+175	3	10	Qu' agora descrube, qu' agora s' entolda.	B	none	ka".Go.ra des".kru.Be, ka".Go.ra sen".tol.da.	b	ol.da	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+176	3	10	Iguales semos,	0	none	i".Gwa.les "se.mos,	-	e.mos	e,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
+177	3	10	Nena fermosa.	b	none	"ne.na fer".mo.sa.	b	o.sa	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
 178	4	1	—Se astuto s’é que sabes,	a	none	— se as".tu.to "sE ke "sa.Bes,	a	a.Bes	a,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 179	4	1	Víngate d’as ofensas s’é que podes,	B	none	"biN.ga.te das O".fen.sas "sE ke "po.Des,	b	o.Des	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 180	4	1	Ô que che sirva, págalle,	a	none	o ke tSe "sir.Ba, "pa.Ga.Le,	a	a.Ga.Le	a,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
@@ -196,10 +196,10 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 195	4	4	D’o montañés, morrendo antr’a miseria	D	none	do mon.ta".Jes, mo".Ren.do "an.tra mi".sE.rja	d	e.rja	e,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 196	4	4	Resinada ô seu fillo lle dicia...	0	none	Re.si".na.Da o "sew "fi.Lo Le "di.Tja...	-	i.Tja	i,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 197	4	4	Y á Dios o esprito ll’entregou serena.	D	none	"j a: di".os o es".pri.to Len.tre".Gow se".re.na.	d	e.na	e,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-198	4	5	E fixolle él as honras,	0	none	E fi".So.Le "el as "on.Ras,	e	on.Ras	o,a	False		aa-b	----	cuarteto_lira	0.5625	estrofa_francisco_de_la_torre	0.8125	romance_heroico	0.9375		
-199	4	5	Mais tan só con xemidos e con bagoas;	E	none	majs "taN "sO koN Se".mi.Dos E koN ba".Go.as;	e	o.as	o,a	False		aa-b	----	cuarteto_lira	0.5625	estrofa_francisco_de_la_torre	0.8125	romance_heroico	0.9375		
-200	4	5	Crego non houbo ô rededor, que â probe	0	none	"krE.Go "noN "ow.Bo o Re.De".Dor, ke a "pro.Be	-	o.Be	o,e	False		aa-b	----	cuarteto_lira	0.5625	estrofa_francisco_de_la_torre	0.8125	romance_heroico	0.9375		
-201	4	5	O enterro de limosna lle cantara.	E	none	o en".tE.Ro de li".mos.na Le kan".ta.ra.	f	a.ra	a,a	False		aa-b	----	cuarteto_lira	0.5625	estrofa_francisco_de_la_torre	0.8125	romance_heroico	0.9375		
+198	4	5	E fixolle él as honras,	0	none	E fi".So.Le "el as "on.Ras,	e	on.Ras	o,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
+199	4	5	Mais tan só con xemidos e con bagoas;	E	none	majs "taN "sO koN Se".mi.Dos E koN ba".Go.as;	e	o.as	o,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
+200	4	5	Crego non houbo ô rededor, que â probe	0	none	"krE.Go "noN "ow.Bo o Re.De".Dor, ke a "pro.Be	-	o.Be	o,e	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
+201	4	5	O enterro de limosna lle cantara.	E	none	o en".tE.Ro de li".mos.na Le kan".ta.ra.	f	a.ra	a,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
 202	4	6	N’un corruncho d’o adro	0	none	"nuN ko".Run.tSo do "a.Dro	-	a.Dro	a,o	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 203	4	6	Ond’as ortigas ásperas medraban,	E	none	"on.das or".ti.Gas "as.pe.ras me".Dra.BaN,	f	a.BaN	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 204	4	6	Sin cruz, señal, nin lousa	0	none	"siN "kruT, se".Jal, niN "low.sa	-	ow.sa	o,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
@@ -214,92 +214,92 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 213	4	8	Partirey pois á hirencia de dous modos;	F	none	par.ti".rej "pojs a: i".ren.Tja de "dows "mO.Dos;	g	o.Dos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 214	4	8	Ña nay, fareille ben á quen cho fixo...	0	none	"Ja "naj, fa".rej.Le "bEN a: "kEN tSo "fi.So...	-	i.So	i,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
 215	4	8	Meu pay, vinganza piden os teus osos.	F	none	"mew "paj, biN".gan.Ta "pi.DeN os "tews "o.sos.	g	o.sos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-216	5	1	Un-ha vez tiven un cravo	a	none	"u.Na "beT "ti.BeN "uN "kra.Bo	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-217	5	1	Cravado no corazon,	b	none	kra".Ba.Do no ko".ra.ToN,	a	a.ToN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-218	5	1	Y eu non m’acordo xa s’era aquel cravo,	A	none	"j "ew "noN ma".kor.Do "Sa "se.ra a".kel "kra.Bo,	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-219	5	1	D’ouro, de ferro, ou d’amor.	b	none	"dow.ro, de "fE.Ro, "ow da".mor.	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-220	5	1	Soyo sei que me fixo un mal tan fondo,	0	none	"so.jo "sej ke me "fi.So "uN "mal "taN "fon.do,	-	on.do	o,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-221	5	1	Que tanto m’atormentou,	b	none	ke "tan.to ma.tor.men".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-222	5	1	Qu’eu dia e noite sin cesar choraba	0	none	"kew di".a E "noj.te "siN TE".sar tSo".ra.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-223	5	1	Cal chorou Madanela n’a pasion.	B	none	"kal tSo".row ma.Da".nE.la na "pa.sjoN.	-	a.sjoN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-224	5	1	—Señor, que todo ó podedes,	0	none	— se".Jor, ke "to.Do O po".De.Des,	-	e.Des	e,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-225	5	1	Pedinlle un-ha vez á Dios,	b	none	pe".Din.Le "u.Na "beT a: di".os,	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-226	5	1	Daime valor par’arrincar d’un golpe	0	none	"daj.me ba".lor pa.ra.RiN".kar "duN "gOl.pe	-	ol.pe	o,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-227	5	1	Cravo de tal condicion.	b	none	"kra.Bo de "tal kon".di.TjoN.	-	i.TjoN	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-228	5	1	E doumo Dios e arrinqueino,	c	none	E "dow.mo di".os E a.RiN".kej.no,	c	ej.no	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-229	5	1	Mais... ¿quen pensara?... Despois	b	none	majs... ¿"kEN pen".sa.ra?... des".pojs	b	ojs	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-230	5	1	Xa non sentin mais tormentos	c	none	"Sa "noN "sen.tiN majs tor".men.tos	c	en.tos	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-231	5	1	Nin soupen qu’era delor;	b	none	niN "sow.peN "ke.ra de".lor;	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-232	5	1	Soupen sô, que non sei que me faltaba	0	none	"sow.peN "so, ke "noN "sej ke me fal".ta.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-233	5	1	En donde o cravo faltou,	b	none	eN "don.de o "kra.Bo fal".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-234	5	1	E seica, seica tiven soidades	0	none	E "sej.ka, "sej.ka "ti.BeN soj".Da.Des	-	a.Des	a,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-235	5	1	D’aquela pena... ¡Bon Dios!	b	none	da".kE.la "pe.na... ¡"boN di".os!	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-236	5	1	Este barro mortal qu’envolve o esprito	0	none	"es.te "ba.Ro mor".tal kem".bol.Be o es".pri.to	-	i.to	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-237	5	1	¡Quen-o entenderá, Señor!...	b	none	¡"ke.no en.ten.de".ra, se".Jor!...	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.7318181818181818			romance	0.90625		
-238	6	1	Adios rios, adios fontes,	0	cantar	"a.Djos Ri".os, "a.Djos "fon.tes,	-	on.tes	o,e	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-239	6	1	Adios regatos pequenos,	a	cantar	"a.Djos Re".Ga.tos pe".ke.nos,	a	e.nos	e,o	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-240	6	1	Adios vista dos meus ollos	0	cantar	"a.Djos "bis.ta dos "mews "o.Los	-	o.Los	o,o	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-241	6	1	Non sei cando nos veremos.	a	cantar	"noN "sej "kan.do nos be".re.mos.	a	e.mos	e,o	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-242	6	2	Miña terra, miña terra,	b	cantar	"mi.Ja "tE.Ra, "mi.Ja "tE.Ra,	b	e.Ra	e,a	False		a---	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-243	6	2	Terra donde m' eu criey,	c	cantar	"tE.Ra "don.de "mew krje".j,	-			False		a---	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-244	6	2	Ortiña que quero tanto,	0	cantar	or".ti.Ja ke "kE.ro "tan.to,	-	an.to	a,o	False		a---	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-245	6	2	Figueiriñas que prantey.	c	cantar	fi.Gej".ri.Jas ke pran".tej.	-	ej	e	False		a---	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-246	6	3	Prados, rios, arboredas,	b	cantar	"pra.Dos, Ri".os, ar.Bo".re.Das,	b	e.Das	e,a	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-247	6	3	Pinares que move ó vento,	d	cantar	pi".na.res ke "mo.Be O "ben.to,	c	en.to	e,o	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-248	6	3	Paxariños piadores,	0	cantar	pa.Sa".ri.Jos pja".Do.res,	-	o.res	o,e	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-249	6	3	Casiña dó meu contento.	d	cantar	ka".si.Ja "dO "mew kon".ten.to.	c	en.to	e,o	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-250	6	4	Muhiño d' os castañares,	0	cantar	mu".i.Jo dos kas.ta".Ja.res,	-	a.res	a,e	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-251	6	4	Noites craras de luar,	e	cantar	"noj.tes "kra.ras de lu".ar,	d	ar	a	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-252	6	4	Campaniñas trimbadoras	0	cantar	kam.pa".ni.Jas trim.ba".Do.ras	-	o.ras	o,a	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-253	6	4	Dá igrexiña dó lugar.	e	cantar	"da i.Gre".Si.Ja "dO lu".Gar.	d	ar	a	False		-a-a	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-254	6	5	Amoriñas d' ás silveiras	0	cantar	a.mo".ri.Jas "das sil".Bej.ras	-	ej.ras	e,a	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-255	6	5	Qu' eu lle dab' ó meu amor,	f	cantar	"kew Le da".Bo "mew a".mor,	-	or	o	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-256	6	5	Camiñiños antr' ó millo,	0	cantar	ka.mi".Ji.Jos an".tro "mi.Lo,	-	i.Lo	i,o	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-257	6	5	Adios para sempr' adios!	f	cantar	"a.Djos "pa.ra sem".pra.Djos!	-	a.Djos	a,o	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-258	6	6	Adios groria! adios contento!	0	cantar	"a.Djos "gro.rja! "a.Djos kon".ten.to!	-	en.to	e,o	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-259	6	6	Deixo á casa onde nacin,	g	cantar	"dej.So a: "ka.sa "on.de "na.TiN,	-	a.TiN	a,i	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-260	6	6	Deixo á aldea que conoço,	0	cantar	"dej.So a: al".de.a ke ko".no.To,	-	o.To	o,o	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-261	6	6	Por un mundo que non vin!	g	cantar	por "uN "mun.do ke "noN "biN!	-	iN	i	False		----	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-262	6	7	Deixo amigos por estraños,	h	cantar	"dej.So a".mi.Gos por es".tra.Jos,	e	a.Jos	a,o	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-263	6	7	Deixo á veiga pó lo mar,	i	cantar	"dej.So a: "bej.Ga "po "lO "mar,	f	ar	a	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-264	6	7	Deixo, en fin, canto ben quero...	0	cantar	"dej.So, eN "fiN, "kan.to "bEN "kE.ro...	-	e.ro	e,o	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-265	6	7	¡Que pudera non deixar!...	i	quintilla	¡ke pu".DE.ra "noN dej".Sar!...	f	ar	a	False		ab-b	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-266	6	8	Mais son prob' e mal pecado,	h	quintilla	majs "soN "pro.Be "mal pe".ka.Do,	e	a.Do	a,o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-267	6	8	A miña terra n' é miña,	j	quintilla	a "mi.Ja "tE.Ra "ne "mi.Ja,	g	i.Ja	i,a	False		ababa	ababa	quinteto	0.6333333333333333			-			
-268	6	8	Qu' hastra lle dán de prestado	h	quintilla	"kas.tra Le "daN de pres".ta.Do	e	a.Do	a,o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-269	6	8	A veira por que camiña	j	quintilla	a "bej.ra por ke ka".mi.Ja	g	i.Ja	i,a	False		ababa	ababa	quinteto	0.6333333333333333			-			
-270	6	8	O que naceu desdichado.	h	quintilla	o ke na".Tew des.Di".tSa.Do.	e	a.Do	a,o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-271	6	9	Téñovos pois que deixar,	k	quintilla	"te.Jo.Bos "pojs ke dej".Sar,	h	ar	a	False		ababa	ababa	quinteto	0.6333333333333333			-			
-272	6	9	Hortiña que tanto amei,	l	quintilla	Or".ti.Ja ke "tan.to a".mej,	i	ej	e	False		ababa	ababa	quinteto	0.6333333333333333			-			
-273	6	9	Fogueiriña dó meu lár,	k	quintilla	fo.Gej".ri.Ja "dO "mew "lar,	h	ar	a	False		ababa	ababa	quinteto	0.6333333333333333			-			
-274	6	9	Arboriños que prantei,	l	quintilla	ar.Bo".ri.Jos ke pran".tej,	i	ej	e	False		ababa	ababa	quinteto	0.6333333333333333			-			
-275	6	9	Fontiña do cabañar.	k	quintilla	fon".ti.Ja do ka.Ba".Jar.	h	ar	a	False		ababa	ababa	quinteto	0.6333333333333333			-			
-276	6	10	Adios, adios que me vou,	m	quintilla	"a.Djos, "a.Djos ke me "bow,	j	ow	o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-277	6	10	Herbiñas do camposanto,	n	quintilla	er".Bi.Jas do kam.po".san.to,	k	an.to	a,o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-278	6	10	Donde meu pay s' enterrou,	m	quintilla	"don.de "mew "paj sen.te".Row,	j	ow	o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-279	6	10	Herbiñas que biquey tanto,	n	quintilla	er".Bi.Jas ke bi".kej "tan.to,	k	an.to	a,o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-280	6	10	Terriña que nos criou.	m	quintilla	tE".Ri.Ja ke nos kri".ow.	j	ow	o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-281	6	11	Adiós Virxe d’ Asunción,	ñ	quintilla	a".Djos "bir.Se da.sun".TjoN,	l	oN	o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-282	6	11	Branca com’ un serafín	o	quintilla	"braN.ka "ko.muN se.ra".fiN	m	iN	i	False		ababa	ababa	quinteto	0.6333333333333333			-			
-283	6	11	Lévobos no coraçon,	ñ	quintilla	"le.Bo.Bos no ko.ra".ToN,	l	oN	o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-284	6	11	Pedídelle á Dios por min	o	quintilla	pe".Di.De.Le a: di".os por "miN	m	iN	i	False		ababa	ababa	quinteto	0.6333333333333333			-			
-285	6	11	Miña Virxe d’ Asunción.	ñ	quintilla	"mi.Ja "bir.Se da.sun".TjoN.	l	oN	o	False		ababa	ababa	quinteto	0.6333333333333333			-			
-286	6	12	Xa s’ oyen lonxe, moy lonxe	p	cantar	"Sa "so.jeN "lon.Se, "moj "lon.Se	n	on.Se	o,e	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-287	6	12	As campanas do pomar,	q	cantar	as kam".pa.nas do po".mar,	ñ	ar	a	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-288	6	12	Para min ¡ay! coitadiño	r	cantar	"pa.ra "miN ¡"aj! koj.ta".Di.Jo	o	i.Jo	i,o	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-289	6	12	Nunca mais han de tocar.	q	cantar	"nuN.ka majs "aN de to".kar.	ñ	ar	a	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-290	6	13	Xa s’ oyen lonxe, mais lonxe,	p	cantar	"Sa "so.jeN "lon.Se, majs "lon.Se,	n	on.Se	o,e	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-291	6	13	Cada balada e un dolor,	s	cantar	"ka.Da ba".la.Da E "uN do".lor,	p	or	o	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-292	6	13	Voume soyo, sin arrimo,	r	cantar	"bow.me "so.jo, "siN a".Ri.mo,	o	i.mo	i,o	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-293	6	13	Miña terra, adiós! adiós!	s	cantar	"mi.Ja "tE.Ra, a".Djos! a".Djos!	p	os	o	False		abcb	----	cuarteto_lira	0.7833333333333333	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-294	6	14	Adios tamén, queridiña...	t	cantar	"a.Djos ta".mEN, ke.ri".Di.Ja...	q	i.Ja	i,a	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-295	6	14	Adios por sempre quizais!...	u	cantar	"a.Djos por "sEm.pre ki".Tajs!...	r	ajs	a	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-296	6	14	Dígoch' este adios chorando	0	cantar	"di.Go.tSes.te "a.Djos tSo".ran.do	-	an.do	a,o	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-297	6	14	Desd' á veiriña do mar.	u	cantar	des".Da bej".ri.Ja do "mar.	s	ar	a	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-298	6	15	Non m' olvides, queridiña,	t	cantar	"noN mol".Bi.Des, ke.ri".Di.Ja,	q	i.Ja	i,a	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-299	6	15	Si morro de soidás...	u	cantar	"si "mo.Ro de soj".Das...	r	as	a	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-300	6	15	Tantas legoas mar adentro...	0	cantar	"tan.tas le".Go.as "mar a".Den.tro...	-	en.tro	e,o	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
-301	6	15	¡Miña casiña! meu lar!	u	cantar	¡"mi.Ja ka".si.Ja! "mew "lar!	s	ar	a	False		ab-c	----	cuarteto_lira	0.7	estrofa_francisco_de_la_torre	0.8666666666666667	-			
+216	5	1	Un-ha vez tiven un cravo	a	none	"u.Na "beT "ti.BeN "uN "kra.Bo	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+217	5	1	Cravado no corazon,	b	none	kra".Ba.Do no ko".ra.ToN,	a	a.ToN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+218	5	1	Y eu non m’acordo xa s’era aquel cravo,	A	none	"j "ew "noN ma".kor.Do "Sa "se.ra a".kel "kra.Bo,	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+219	5	1	D’ouro, de ferro, ou d’amor.	b	none	"dow.ro, de "fE.Ro, "ow da".mor.	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+220	5	1	Soyo sei que me fixo un mal tan fondo,	0	none	"so.jo "sej ke me "fi.So "uN "mal "taN "fon.do,	-	on.do	o,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+221	5	1	Que tanto m’atormentou,	b	none	ke "tan.to ma.tor.men".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+222	5	1	Qu’eu dia e noite sin cesar choraba	0	none	"kew di".a E "noj.te "siN TE".sar tSo".ra.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+223	5	1	Cal chorou Madanela n’a pasion.	B	none	"kal tSo".row ma.Da".nE.la na "pa.sjoN.	-	a.sjoN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+224	5	1	—Señor, que todo ó podedes,	0	none	— se".Jor, ke "to.Do O po".De.Des,	-	e.Des	e,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+225	5	1	Pedinlle un-ha vez á Dios,	b	none	pe".Din.Le "u.Na "beT a: di".os,	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+226	5	1	Daime valor par’arrincar d’un golpe	0	none	"daj.me ba".lor pa.ra.RiN".kar "duN "gOl.pe	-	ol.pe	o,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+227	5	1	Cravo de tal condicion.	b	none	"kra.Bo de "tal kon".di.TjoN.	-	i.TjoN	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+228	5	1	E doumo Dios e arrinqueino,	c	none	E "dow.mo di".os E a.RiN".kej.no,	c	ej.no	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+229	5	1	Mais... ¿quen pensara?... Despois	b	none	majs... ¿"kEN pen".sa.ra?... des".pojs	b	ojs	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+230	5	1	Xa non sentin mais tormentos	c	none	"Sa "noN "sen.tiN majs tor".men.tos	c	en.tos	e,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+231	5	1	Nin soupen qu’era delor;	b	none	niN "sow.peN "ke.ra de".lor;	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+232	5	1	Soupen sô, que non sei que me faltaba	0	none	"sow.peN "so, ke "noN "sej ke me fal".ta.Ba	-	a.Ba	a,a	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+233	5	1	En donde o cravo faltou,	b	none	eN "don.de o "kra.Bo fal".tow,	b	ow	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+234	5	1	E seica, seica tiven soidades	0	none	E "sej.ka, "sej.ka "ti.BeN soj".Da.Des	-	a.Des	a,e	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+235	5	1	D’aquela pena... ¡Bon Dios!	b	none	da".kE.la "pe.na... ¡"boN di".os!	b	os	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+236	5	1	Este barro mortal qu’envolve o esprito	0	none	"es.te "ba.Ro mor".tal kem".bol.Be o es".pri.to	-	i.to	i,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+237	5	1	¡Quen-o entenderá, Señor!...	b	none	¡"ke.no en.ten.de".ra, se".Jor!...	b	or	o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
+238	6	1	Adios rios, adios fontes,	0	cantar	"a.Djos Ri".os, "a.Djos "fon.tes,	-	on.tes	o,e	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+239	6	1	Adios regatos pequenos,	a	cantar	"a.Djos Re".Ga.tos pe".ke.nos,	a	e.nos	e,o	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+240	6	1	Adios vista dos meus ollos	0	cantar	"a.Djos "bis.ta dos "mews "o.Los	-	o.Los	o,o	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+241	6	1	Non sei cando nos veremos.	a	cantar	"noN "sej "kan.do nos be".re.mos.	a	e.mos	e,o	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+242	6	2	Miña terra, miña terra,	b	cantar	"mi.Ja "tE.Ra, "mi.Ja "tE.Ra,	b	e.Ra	e,a	False		a---	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+243	6	2	Terra donde m' eu criey,	c	cantar	"tE.Ra "don.de "mew krje".j,	-			False		a---	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+244	6	2	Ortiña que quero tanto,	0	cantar	or".ti.Ja ke "kE.ro "tan.to,	-	an.to	a,o	False		a---	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+245	6	2	Figueiriñas que prantey.	c	cantar	fi.Gej".ri.Jas ke pran".tej.	-	ej	e	False		a---	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+246	6	3	Prados, rios, arboredas,	b	cantar	"pra.Dos, Ri".os, ar.Bo".re.Das,	b	e.Das	e,a	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+247	6	3	Pinares que move ó vento,	d	cantar	pi".na.res ke "mo.Be O "ben.to,	c	en.to	e,o	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+248	6	3	Paxariños piadores,	0	cantar	pa.Sa".ri.Jos pja".Do.res,	-	o.res	o,e	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+249	6	3	Casiña dó meu contento.	d	cantar	ka".si.Ja "dO "mew kon".ten.to.	c	en.to	e,o	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+250	6	4	Muhiño d' os castañares,	0	cantar	mu".i.Jo dos kas.ta".Ja.res,	-	a.res	a,e	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+251	6	4	Noites craras de luar,	e	cantar	"noj.tes "kra.ras de lu".ar,	d	ar	a	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+252	6	4	Campaniñas trimbadoras	0	cantar	kam.pa".ni.Jas trim.ba".Do.ras	-	o.ras	o,a	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+253	6	4	Dá igrexiña dó lugar.	e	cantar	"da i.Gre".Si.Ja "dO lu".Gar.	d	ar	a	False		-a-a	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+254	6	5	Amoriñas d' ás silveiras	0	cantar	a.mo".ri.Jas "das sil".Bej.ras	-	ej.ras	e,a	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+255	6	5	Qu' eu lle dab' ó meu amor,	f	cantar	"kew Le da".Bo "mew a".mor,	-	or	o	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+256	6	5	Camiñiños antr' ó millo,	0	cantar	ka.mi".Ji.Jos an".tro "mi.Lo,	-	i.Lo	i,o	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+257	6	5	Adios para sempr' adios!	f	cantar	"a.Djos "pa.ra sem".pra.Djos!	-	a.Djos	a,o	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+258	6	6	Adios groria! adios contento!	0	cantar	"a.Djos "gro.rja! "a.Djos kon".ten.to!	-	en.to	e,o	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+259	6	6	Deixo á casa onde nacin,	g	cantar	"dej.So a: "ka.sa "on.de "na.TiN,	-	a.TiN	a,i	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+260	6	6	Deixo á aldea que conoço,	0	cantar	"dej.So a: al".de.a ke ko".no.To,	-	o.To	o,o	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+261	6	6	Por un mundo que non vin!	g	cantar	por "uN "mun.do ke "noN "biN!	-	iN	i	False		----	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+262	6	7	Deixo amigos por estraños,	h	cantar	"dej.So a".mi.Gos por es".tra.Jos,	e	a.Jos	a,o	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+263	6	7	Deixo á veiga pó lo mar,	i	cantar	"dej.So a: "bej.Ga "po "lO "mar,	f	ar	a	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+264	6	7	Deixo, en fin, canto ben quero...	0	cantar	"dej.So, eN "fiN, "kan.to "bEN "kE.ro...	-	e.ro	e,o	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+265	6	7	¡Que pudera non deixar!...	i	quintilla	¡ke pu".DE.ra "noN dej".Sar!...	f	ar	a	False		ab-b	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+266	6	8	Mais son prob' e mal pecado,	h	quintilla	majs "soN "pro.Be "mal pe".ka.Do,	e	a.Do	a,o	False		ababa	ababa	lira	0.6333333333333333			-			
+267	6	8	A miña terra n' é miña,	j	quintilla	a "mi.Ja "tE.Ra "ne "mi.Ja,	g	i.Ja	i,a	False		ababa	ababa	lira	0.6333333333333333			-			
+268	6	8	Qu' hastra lle dán de prestado	h	quintilla	"kas.tra Le "daN de pres".ta.Do	e	a.Do	a,o	False		ababa	ababa	lira	0.6333333333333333			-			
+269	6	8	A veira por que camiña	j	quintilla	a "bej.ra por ke ka".mi.Ja	g	i.Ja	i,a	False		ababa	ababa	lira	0.6333333333333333			-			
+270	6	8	O que naceu desdichado.	h	quintilla	o ke na".Tew des.Di".tSa.Do.	e	a.Do	a,o	False		ababa	ababa	lira	0.6333333333333333			-			
+271	6	9	Téñovos pois que deixar,	k	quintilla	"te.Jo.Bos "pojs ke dej".Sar,	h	ar	a	False		ababa	ababa	lira	0.6333333333333333			-			
+272	6	9	Hortiña que tanto amei,	l	quintilla	Or".ti.Ja ke "tan.to a".mej,	i	ej	e	False		ababa	ababa	lira	0.6333333333333333			-			
+273	6	9	Fogueiriña dó meu lár,	k	quintilla	fo.Gej".ri.Ja "dO "mew "lar,	h	ar	a	False		ababa	ababa	lira	0.6333333333333333			-			
+274	6	9	Arboriños que prantei,	l	quintilla	ar.Bo".ri.Jos ke pran".tej,	i	ej	e	False		ababa	ababa	lira	0.6333333333333333			-			
+275	6	9	Fontiña do cabañar.	k	quintilla	fon".ti.Ja do ka.Ba".Jar.	h	ar	a	False		ababa	ababa	lira	0.6333333333333333			-			
+276	6	10	Adios, adios que me vou,	m	quintilla	"a.Djos, "a.Djos ke me "bow,	j	ow	o	False		ababa	ababa	lira	0.6333333333333333			-			
+277	6	10	Herbiñas do camposanto,	n	quintilla	er".Bi.Jas do kam.po".san.to,	k	an.to	a,o	False		ababa	ababa	lira	0.6333333333333333			-			
+278	6	10	Donde meu pay s' enterrou,	m	quintilla	"don.de "mew "paj sen.te".Row,	j	ow	o	False		ababa	ababa	lira	0.6333333333333333			-			
+279	6	10	Herbiñas que biquey tanto,	n	quintilla	er".Bi.Jas ke bi".kej "tan.to,	k	an.to	a,o	False		ababa	ababa	lira	0.6333333333333333			-			
+280	6	10	Terriña que nos criou.	m	quintilla	tE".Ri.Ja ke nos kri".ow.	j	ow	o	False		ababa	ababa	lira	0.6333333333333333			-			
+281	6	11	Adiós Virxe d’ Asunción,	ñ	quintilla	a".Djos "bir.Se da.sun".TjoN,	l	oN	o	False		ababa	ababa	lira	0.6333333333333333			-			
+282	6	11	Branca com’ un serafín	o	quintilla	"braN.ka "ko.muN se.ra".fiN	m	iN	i	False		ababa	ababa	lira	0.6333333333333333			-			
+283	6	11	Lévobos no coraçon,	ñ	quintilla	"le.Bo.Bos no ko.ra".ToN,	l	oN	o	False		ababa	ababa	lira	0.6333333333333333			-			
+284	6	11	Pedídelle á Dios por min	o	quintilla	pe".Di.De.Le a: di".os por "miN	m	iN	i	False		ababa	ababa	lira	0.6333333333333333			-			
+285	6	11	Miña Virxe d’ Asunción.	ñ	quintilla	"mi.Ja "bir.Se da.sun".TjoN.	l	oN	o	False		ababa	ababa	lira	0.6333333333333333			-			
+286	6	12	Xa s’ oyen lonxe, moy lonxe	p	cantar	"Sa "so.jeN "lon.Se, "moj "lon.Se	n	on.Se	o,e	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+287	6	12	As campanas do pomar,	q	cantar	as kam".pa.nas do po".mar,	ñ	ar	a	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+288	6	12	Para min ¡ay! coitadiño	r	cantar	"pa.ra "miN ¡"aj! koj.ta".Di.Jo	o	i.Jo	i,o	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+289	6	12	Nunca mais han de tocar.	q	cantar	"nuN.ka majs "aN de to".kar.	ñ	ar	a	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+290	6	13	Xa s’ oyen lonxe, mais lonxe,	p	cantar	"Sa "so.jeN "lon.Se, majs "lon.Se,	n	on.Se	o,e	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+291	6	13	Cada balada e un dolor,	s	cantar	"ka.Da ba".la.Da E "uN do".lor,	p	or	o	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+292	6	13	Voume soyo, sin arrimo,	r	cantar	"bow.me "so.jo, "siN a".Ri.mo,	o	i.mo	i,o	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+293	6	13	Miña terra, adiós! adiós!	s	cantar	"mi.Ja "tE.Ra, a".Djos! a".Djos!	p	os	o	False		abcb	-a-a	cuarteto_lira	0.8	estrofa_francisco_de_la_torre	0.8	-			
+294	6	14	Adios tamén, queridiña...	t	cantar	"a.Djos ta".mEN, ke.ri".Di.Ja...	q	i.Ja	i,a	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+295	6	14	Adios por sempre quizais!...	u	cantar	"a.Djos por "sEm.pre ki".Tajs!...	r	ajs	a	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+296	6	14	Dígoch' este adios chorando	0	cantar	"di.Go.tSes.te "a.Djos tSo".ran.do	-	an.do	a,o	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+297	6	14	Desd' á veiriña do mar.	u	cantar	des".Da bej".ri.Ja do "mar.	s	ar	a	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+298	6	15	Non m' olvides, queridiña,	t	cantar	"noN mol".Bi.Des, ke.ri".Di.Ja,	q	i.Ja	i,a	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+299	6	15	Si morro de soidás...	u	cantar	"si "mo.Ro de soj".Das...	r	as	a	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+300	6	15	Tantas legoas mar adentro...	0	cantar	"tan.tas le".Go.as "mar a".Den.tro...	-	en.tro	e,o	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
+301	6	15	¡Miña casiña! meu lar!	u	cantar	¡"mi.Ja ka".si.Ja! "mew "lar!	s	ar	a	False		ab-c	----	cuarteto_lira	0.6333333333333333	estrofa_francisco_de_la_torre	0.8	-			
 302	7	1	Meu santo San Antonio	0	seguidilla_composta	"mew "san.to "saN an".tO.njo	-	o.njo	o,o	False		-a-ab-b	-a-ab-b	setina	1	seguidilla_composta	1	Serie de setina			
 303	7	1	Dáime un homiño	a	seguidilla_composta	"daj.me "uN o".mi.Jo	a	i.Jo	i,o	False		-a-ab-b	-a-ab-b	setina	1	seguidilla_composta	1	Serie de setina			
 304	7	1	Anqu' ó tamaño teña	0	seguidilla_composta	aN".ko ta".ma.Jo "te.Ja	-	e.Ja	e,a	False		-a-ab-b	-a-ab-b	setina	1	seguidilla_composta	1	Serie de setina			
@@ -681,30 +681,30 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 680	35	1	I unhas zocas catro e media!.	a	none	"i "u.Nas "TO.kas "ka.tro E "me.Dja!.	a	e.Dja	e,a	False		-a-a	-a-a	cantar	1			cantar			
 681	35	1	Pois no-é milagre que tire	0	none	"pojs no".E mi".la.Gre ke "ti.re	-	i.re	i,e	False		-a-a	-a-a	cantar	1			cantar			
 682	35	1	Pol-os gallegos a térra.	a	none	po.los ga".Le.Gos a "te.Ra.	a	e.Ra	e,a	False		-a-a	-a-a	cantar	1			cantar			
-683	10	1	Dicen que con raposadas,	0	romance	"di.TeN ke koN Ra.po".sa.Das,	-	a.Das	a,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-684	10	1	Cando non por forza, pensas	a	romance	"kan.do "noN por "for.Ta, "pen.sas	a	en.sas	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-685	10	1	Pouquiño á pouco ir logrando	0	romance	pow".ki.Jo a: "pow.ko "ir lo".Gran.do	-	an.do	a,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-686	10	1	Facerte dona d'a térra!...	a	romance	fa".Ter.te "do.na da "te.Ra!...	a	e.Ra	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-687	10	1	Si, a quenes ti rogas botas	0	romance	"si, a "ke.nes "ti "RO.Gas "bo.tas	-	o.tas	o,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-688	10	1	Os pillara a mais pequeña,	a	romance	os pi".La.ra a majs pe".ke.Ja,	a	e.Ja	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-689	10	1	Poidera ser que eso viras,	0	romance	poj".De.ra "ser ke "e.so "bi.ras,	-	i.ras	i,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-690	10	1	Ou, de non, chegares cerca;	a	romance	"ow, de "noN, tSe".Ga.res "Ter.ka;	a	er.ka	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-691	10	1	Pro, nin d'os brazos se tollen,	0	romance	pro, niN dos "bra.Tos se "tO.LeN,	-	o.LeN	o,e	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-692	10	1	Nin se lies entala alengoa,	a	romance	niN se li".es en".ta.la a.leN".go.a,	-	o.a	o,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-693	10	1	Cando con paus ou razós.	0	romance	"kan.do koN "paws "ow Ra".Tos.	-	os	o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-694	10	1	Según do cadra ch'arrean.	a	romance	se".GuN do "ka.Dra tSa".Re.aN.	a	e.aN	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-695	10	1	I-han deixarte, e non tardando.	0	romance	i".aN dej".Sar.te, E "noN tar".Dan.do.	-	an.do	a,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-696	10	1	Sin a que tés, e sin sedas.	a	romance	"siN a ke "tEs, E "siN "se.Das.	a	e.Das	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-697	10	1	I aqui mesmo, onde ontes inda	0	romance	"i "a.ki "mEs.mo, "on.de "On.tes "in.da	-	in.da	i,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-698	10	1	Cuase canto hai que ser eras	a	romance	"kwa.se "kan.to "aj ke "ser "E.ras	a	e.ras	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-699	10	1	Logo nomais han lembrareche	0	romance	"lO.Go no".majs "aN lem.bra".re.tSe	-	e.tSe	e,e	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-700	10	1	Teu valer e tuas grandezas:	a	romance	"tew ba".ler E tu.as gran".de.Tas:	a	e.Tas	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-701	10	1	Unha mítola anarcada,	0	romance	"u.Na "mi.to.la a.nar".ka.Da,	-	a.Da	a,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-702	10	1	Que oxe xa ni o seu goberna,	a	romance	ke "o.Se "Sa "ni o "sew go".BEr.na,	a	er.na	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-703	10	1	I-o Cristo do Pasatempo,	0	romance	i".o "kris.to do pa.sa".tem.po,	-	em.po	e,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-704	10	1	Que; tamén, si dera â lengoa,	a	romance	ke; ta".mEN, "si "de.ra a leN".go.a,	-	o.a	o,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-705	10	1	D'os que alí o tempo pasaron	0	romance	dos ke a".li o "tEm.po pa".sa.roN	-	a.roN	a,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
-706	10	1	Diría: ¡malditos sexan!.	a	romance	di".ri.a: ¡mal".di.tos "se.SaN!.	a	e.SaN	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.8409090909090908			romance	1		
+683	10	1	Dicen que con raposadas,	0	romance	"di.TeN ke koN Ra.po".sa.Das,	-	a.Das	a,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+684	10	1	Cando non por forza, pensas	a	romance	"kan.do "noN por "for.Ta, "pen.sas	a	en.sas	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+685	10	1	Pouquiño á pouco ir logrando	0	romance	pow".ki.Jo a: "pow.ko "ir lo".Gran.do	-	an.do	a,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+686	10	1	Facerte dona d'a térra!...	a	romance	fa".Ter.te "do.na da "te.Ra!...	a	e.Ra	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+687	10	1	Si, a quenes ti rogas botas	0	romance	"si, a "ke.nes "ti "RO.Gas "bo.tas	-	o.tas	o,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+688	10	1	Os pillara a mais pequeña,	a	romance	os pi".La.ra a majs pe".ke.Ja,	a	e.Ja	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+689	10	1	Poidera ser que eso viras,	0	romance	poj".De.ra "ser ke "e.so "bi.ras,	-	i.ras	i,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+690	10	1	Ou, de non, chegares cerca;	a	romance	"ow, de "noN, tSe".Ga.res "Ter.ka;	a	er.ka	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+691	10	1	Pro, nin d'os brazos se tollen,	0	romance	pro, niN dos "bra.Tos se "tO.LeN,	-	o.LeN	o,e	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+692	10	1	Nin se lies entala alengoa,	a	romance	niN se li".es en".ta.la a.leN".go.a,	-	o.a	o,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+693	10	1	Cando con paus ou razós.	0	romance	"kan.do koN "paws "ow Ra".Tos.	-	os	o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+694	10	1	Según do cadra ch'arrean.	a	romance	se".GuN do "ka.Dra tSa".Re.aN.	a	e.aN	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+695	10	1	I-han deixarte, e non tardando.	0	romance	i".aN dej".Sar.te, E "noN tar".Dan.do.	-	an.do	a,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+696	10	1	Sin a que tés, e sin sedas.	a	romance	"siN a ke "tEs, E "siN "se.Das.	a	e.Das	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+697	10	1	I aqui mesmo, onde ontes inda	0	romance	"i "a.ki "mEs.mo, "on.de "On.tes "in.da	-	in.da	i,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+698	10	1	Cuase canto hai que ser eras	a	romance	"kwa.se "kan.to "aj ke "ser "E.ras	a	e.ras	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+699	10	1	Logo nomais han lembrareche	0	romance	"lO.Go no".majs "aN lem.bra".re.tSe	-	e.tSe	e,e	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+700	10	1	Teu valer e tuas grandezas:	a	romance	"tew ba".ler E tu.as gran".de.Tas:	a	e.Tas	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+701	10	1	Unha mítola anarcada,	0	romance	"u.Na "mi.to.la a.nar".ka.Da,	-	a.Da	a,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+702	10	1	Que oxe xa ni o seu goberna,	a	romance	ke "o.Se "Sa "ni o "sew go".BEr.na,	a	er.na	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+703	10	1	I-o Cristo do Pasatempo,	0	romance	i".o "kris.to do pa.sa".tem.po,	-	em.po	e,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+704	10	1	Que; tamén, si dera â lengoa,	a	romance	ke; ta".mEN, "si "de.ra a leN".go.a,	-	o.a	o,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+705	10	1	D'os que alí o tempo pasaron	0	romance	dos ke a".li o "tEm.po pa".sa.roN	-	a.roN	a,o	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
+706	10	1	Diría: ¡malditos sexan!.	a	romance	di".ri.a: ¡mal".di.tos "se.SaN!.	a	e.SaN	e,a	False		-a-a-a-a---a-a-a-a-a---a	-a-a-a-a-a-a-a-a-a-a-a-a	romance	0.6818181818181818			romance	1		
 707	11	1	Roxiña cál sol dourado,	a	setina	Ro".Si.Ja "kal "sOl dow".ra.Do,	a	a.Do	a,o	False		abbaa--	*	sétima	1	sétima_lira	0.96875	Serie de sétima			
 708	11	1	Garrida cál fresca rosa,	b	setina	ga".Ri.Da "kal "fres.ka "RO.sa,	b	o.sa	o,a	False		abbaa--	*	sétima	1	sétima_lira	0.96875	Serie de sétima			
 709	11	1	Iba pó lo monte hermosa	b	setina	"i.Ba "po "lO "mon.te er".mo.sa	b	o.sa	o,a	False		abbaa--	*	sétima	1	sétima_lira	0.96875	Serie de sétima			
@@ -1164,142 +1164,142 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1163	18	2	Farruco dó Pombal,	a	romancillo	fa".Ru.ko "dO pOm".bal,	a	al	a	False		abcbabcbdb-bdb-bdb-bdbebdbebeb-b	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	romance	1			romance	1		
 1164	18	2	Que donde moitos cospen,	0	romancillo	ke "don.de "moj.tos "kOs.peN,	-	os.peN	o,e	True		abcbabcbdb-bdb-bdb-bdbebdbebeb-b	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	romance	1			romance	1		
 1165	18	2	Lama fan.»	a	romancillo	"la.ma "faN. »	a	aN	a	True		abcbabcbdb-bdb-bdb-bdbebdbebeb-b	-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a-a	romance	1			romance	1		
-1166	19	1	-Costureiriña	0	cantar	kos.tu.rej".ri.Ja	-	i.Ja	i,a	True		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1167	19	1	comprimenteira,	a	cantar	kom.pri.men".tej.ra,	a	ej.ra	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1168	19	1	sacha no campo,	0	cantar	"sa.tSa no "kam.po,	-	am.po	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1169	19	1	malla na eira,	a	cantar	"ma.La na "ej.ra,	a	ej.ra	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1170	19	2	lava no río,	0	cantar	"la.Ba no "Ri.o,	-	i.o	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1171	19	2	vai apañar	b	cantar	"baj a.pa".Jar	b	ar	a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1172	19	2	toxinos secos	0	cantar	to".Si.nos "se.kos	-	e.kos	e,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1173	19	2	antre o pinar.	b	cantar	"an.tre o pi".nar.	b	ar	a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1174	19	3	Así a meniña	c	cantar	a".si a me".ni.Ja	c	i.Ja	i,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1175	19	3	traballadora	d	cantar	tra.Ba.La".Do.ra	d	o.ra	o,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1176	19	3	os punteados	0	cantar	os pun.te".a.Dos	-	a.Dos	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1177	19	3	deprende ora.	d	cantar	de".pren.de "O.ra.	d	o.ra	o,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1178	19	4	-Miña Santiña,	c	cantar	"mi.Ja san".ti.Ja,	c	i.Ja	i,a	True		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1179	19	4	mal me quixere	e	cantar	"mal me ki".Se.re	e	e.re	e,e	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1180	19	4	quen me aconsella	f	cantar	"kEN me a.kon".se.La	f	e.La	e,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1181	19	4	que tal fixere.	e	cantar	ke "tal fi".Se.re.	e	e.re	e,e	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1182	19	5	Mans de señora,	0	cantar	"maNs de se".Jo.ra,	-	o.ra	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1183	19	5	mans fidalgueiras	f	cantar	"maNs fi.Dal".Gej.ras	f	ej.ras	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1184	19	5	teñen todiñas	0	cantar	"tE.JeN to".Di.Jas	-	i.Jas	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1185	19	5	as costureiras;	f	cantar	as kos.tu".rej.ras;	f	ej.ras	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1166	19	1	-Costureiriña	0	cantar	kos.tu.rej".ri.Ja	-	i.Ja	i,a	True		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1167	19	1	comprimenteira,	a	cantar	kom.pri.men".tej.ra,	a	ej.ra	e,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1168	19	1	sacha no campo,	0	cantar	"sa.tSa no "kam.po,	-	am.po	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1169	19	1	malla na eira,	a	cantar	"ma.La na "ej.ra,	a	ej.ra	e,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1170	19	2	lava no río,	0	cantar	"la.Ba no "Ri.o,	-	i.o	i,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1171	19	2	vai apañar	b	cantar	"baj a.pa".Jar	b	ar	a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1172	19	2	toxinos secos	0	cantar	to".Si.nos "se.kos	-	e.kos	e,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1173	19	2	antre o pinar.	b	cantar	"an.tre o pi".nar.	b	ar	a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1174	19	3	Así a meniña	c	cantar	a".si a me".ni.Ja	c	i.Ja	i,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1175	19	3	traballadora	d	cantar	tra.Ba.La".Do.ra	d	o.ra	o,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1176	19	3	os punteados	0	cantar	os pun.te".a.Dos	-	a.Dos	a,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1177	19	3	deprende ora.	d	cantar	de".pren.de "O.ra.	d	o.ra	o,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1178	19	4	-Miña Santiña,	c	cantar	"mi.Ja san".ti.Ja,	c	i.Ja	i,a	True		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1179	19	4	mal me quixere	e	cantar	"mal me ki".Se.re	e	e.re	e,e	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1180	19	4	quen me aconsella	f	cantar	"kEN me a.kon".se.La	f	e.La	e,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1181	19	4	que tal fixere.	e	cantar	ke "tal fi".Se.re.	e	e.re	e,e	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1182	19	5	Mans de señora,	0	cantar	"maNs de se".Jo.ra,	-	o.ra	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1183	19	5	mans fidalgueiras	f	cantar	"maNs fi.Dal".Gej.ras	f	ej.ras	e,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1184	19	5	teñen todiñas	0	cantar	"tE.JeN to".Di.Jas	-	i.Jas	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1185	19	5	as costureiras;	f	cantar	as kos.tu".rej.ras;	f	ej.ras	e,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1186	19	6	boca de reina,	f	cantar	"bo.ka de "Rej.na,	f	ej.na	e,a	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1187	19	6	corpo de dama,	g	cantar	"kor.po de "da.ma,	g	a.ma	a,a	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1188	19	6	cómprelle a seda,	f	cantar	"kom.pre.Le a "se.Da,	f	e.Da	e,a	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1189	19	6	foxen da lama.	g	cantar	"fO.SeN da "la.ma.	g	a.ma	a,a	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1190	19	7	-¡Ai, rapaciña!	0	cantar	¡"aj, Ra.pa".Ti.Ja!	-	i.Ja	i,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1191	19	7	Ti te-lo teo:	h	cantar	"ti "te.lo "te.o:	h	e.o	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1192	19	7	¡Seda as que dormen	i	cantar	¡"se.Da as ke "dOr.meN	i	or.meN	o,e	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1193	19	7	antre o centeo!	h	cantar	"an.tre o Ten".te.o!	h	e.o	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1194	19	8	¡Fuxir da lama	0	cantar	¡fu".Sir da "la.ma	-	a.ma	a,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1195	19	8	quen naceu nela!	j	cantar	"kEN na".Tew "ne.la!	j	e.la	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1196	19	8	Dios cho perdone,	i	cantar	di".os tSo per".Do.ne,	i	o.ne	o,e	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1197	19	8	probre Manuela.	j	cantar	"pro.Bre ma.nu".E.la.	j	e.la	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1198	19	9	Lama con honra	0	cantar	"la.ma koN "on.Ra	-	on.Ra	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1199	19	9	non mancha nada,	k	cantar	"noN "man.tSa "na.Da,	k	a.Da	a,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1200	19	9	nin seda limpa	l	cantar	niN "se.Da "lim.pa	l	im.pa	i,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1201	19	9	honra emporcada.	k	cantar	"on.Ra em.por".ka.Da.	k	a.Da	a,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1202	19	10	-Santa, Santasa,	k	cantar	"san.ta, san".ta.sa,	k	a.sa	a,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1203	19	10	non sos comprida,	l	cantar	"noN "sos kom".pri.Da,	l	i.Da	i,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1204	19	10	decindo cousas	m	cantar	de".Tin.do "kow.sas	m	ow.sas	o,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1205	19	10	que fan ferida.	l	cantar	ke "faN fe".ri.Da.	l	i.Da	i,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1206	19	11	Falaime solo	0	cantar	fa".laj.me "sO.lo	-	o.lo	o,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1207	19	11	das muiñeiras,	n	cantar	das mu.i".Jej.ras,	n	ej.ras	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1208	19	11	daquelas voltas	m	cantar	da".kE.las "bOl.tas	m	ol.tas	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1209	19	11	revirandeiras,	n	cantar	Re.Bi.ran".dej.ras,	n	ej.ras	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1210	19	12	daqueles puntos	0	cantar	da".ke.les "pun.tos	-	un.tos	u,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1211	19	12	que fan agora,	ñ	cantar	ke "faN a".Go.ra,	ñ	o.ra	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1212	19	12	de afora adentro,	0	cantar	de a".fo.ra a".Den.tro,	-	en.tro	e,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1213	19	12	de adentro afora.	ñ	cantar	de a".Den.tro a".fo.ra.	ñ	o.ra	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1214	19	13	-Costureiriña	0	cantar	kos.tu.rej".ri.Ja	-	i.Ja	i,a	True		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1215	19	13	do carballal,	o	cantar	do kar.Ba".Lal,	o	al	a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1216	19	13	colle unha agulla,	0	cantar	"ko.Le "u.Na a".Gu.La,	-	u.La	u,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1217	19	13	colle un dedal;	o	cantar	"ko.Le "uN de".Dal;	o	al	a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1218	19	14	cose os buratos	0	cantar	"ko.se os bu".ra.tos	-	a.tos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1219	19	14	dese teu cós,	p	cantar	"de.se "tew kos,	p	os	o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1220	19	14	que andar rachada	0	cantar	ke an".dar Ra".tSa.Da	-	a.Da	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1221	19	14	non manda Dios.	p	cantar	"noN "man.da di".os.	p	os	o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1222	19	15	Cose, meniña,	q	cantar	"ko.se, me".ni.Ja,	-	i.Ja	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1223	19	15	tantos furados	r	cantar	"tan.tos fu".ra.Dos	q	a.Dos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1224	19	15	i ora non penses	0	cantar	"i "O.ra "noN "pen.ses	-	en.ses	e,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1225	19	15	nos punteados.	r	cantar	nos pun.te".a.Dos.	q	a.Dos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1226	19	16	-Miña Santasa,	0	cantar	"mi.Ja san".ta.sa,	-	a.sa	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1227	19	16	miña Santiña,	q	cantar	"mi.Ja san".ti.Ja,	r	i.Ja	i,a	True		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1228	19	16	nin teño agulla,	0	cantar	niN "te.Jo a".Gu.La,	-	u.La	u,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1229	19	16	nin teño liña,	q	cantar	niN "te.Jo "li.Ja,	r	i.Ja	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1230	19	17	nin dedal teño,	0	cantar	niN de".Dal "te.Jo,	-	e.Jo	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1231	19	17	que aló na feira	r	cantar	ke a".lo na "fej.ra	s	ej.ra	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1232	19	17	rouboumo un majo	s	cantar	Row".Bow.mo "uN "ma.xo	t	a.xo	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1233	19	17	da faltriqueira,	r	cantar	da fal.tri".kej.ra,	s	ej.ra	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1234	19	18	decindo: «As perdas	r	cantar	de".Tin.do: « as "pEr.Das	s	er.Das	e,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1235	19	18	dos descoidados	s	cantar	dos des.koj".Da.Dos	t	a.Dos	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1236	19	18	fan o lotiño	0	cantar	"faN o lO".ti.Jo	-	i.Jo	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1237	19	18	dos apañados».	s	cantar	dos a.pa".Ja.Dos ».	t	a.Dos	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1238	19	19	-¡Costureiriña	0	cantar	¡kos.tu.rej".ri.Ja	-	i.Ja	i,a	True		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1239	19	19	que a majos trata!	t	cantar	ke a "ma.xos "tra.ta!	u	a.ta	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1240	19	19	Alma de cobre,	0	cantar	"al.ma de "ko.Bre,	-	o.Bre	o,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1241	19	19	collar de prata,	t	cantar	ko".Lar de "pra.ta,	u	a.ta	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1242	19	20	mocidá rindo,	0	cantar	mo.Ti".Da "Rin.do,	-	in.do	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1243	19	20	vellez chorando...	u	cantar	bE".LeT tSo".ran.do...	v	an.do	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1244	19	20	Anda, meniña,	0	cantar	"an.da, me".ni.Ja,	-	i.Ja	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1245	19	20	coida do gando.	u	cantar	"koj.Da do "gan.do.	v	an.do	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1246	19	21	Coida das herbas	v	cantar	"koj.Da das "Er.Bas	w	er.Bas	e,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1247	19	21	de teu herbal:	w	cantar	de "tew Er".Bal:	x	al	a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1248	19	21	terás agulla,	0	cantar	te".ras a".Gu.La,	-	u.La	u,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1249	19	21	terás dedal.	w	cantar	te".ras de".Dal.	x	al	a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1250	19	22	-Deixade as herbas,	v	cantar	dej".Sa.De as "Er.Bas,	w	er.Bas	e,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1251	19	22	que o que eu quería	x	cantar	ke o ke "ew ke".ri.a	y	i.a	i,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1252	19	22	era ir cal todas	y	cantar	"E.ra "ir "kal "to.Das	z	o.Das	o,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1253	19	22	á romería.	x	cantar	a: Ro.me".ri.a.	y	i.a	i,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1254	19	23	¡I alí con aire	0	cantar	¡"i a".li koN "aj.re	-	aj.re	a,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1255	19	23	dar cada volta!	y	cantar	"dar "ka.Da "bOl.ta!	z	ol.ta	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1256	19	23	Os ollos baixos,	0	cantar	os "o.Los "baj.Sos,	-	aj.Sos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1257	19	23	a perna solta.	y	cantar	a "pEr.na "sOl.ta.	z	ol.ta	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1258	19	24	Pés lixeiriños,	0	cantar	"pEs li.Sej".ri.Jos,	-	i.Jos	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1259	19	24	corpo direito;	z	cantar	"kor.po di".rej.to;	aa	ej.to	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1260	19	24	¡pero, Santiña...,	aa	cantar	¡"pe.ro, san".ti.Ja...,	ab	i.Ja	i,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1261	19	24	non lle dou xeito!	z	cantar	"noN Le "dow "Sej.to!	aa	ej.to	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1262	19	25	Non vos metades	0	cantar	"noN bos me".ta.Des	-	a.Des	a,e	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1263	19	25	pedricadora;	ab	cantar	pe.Dri.ka".Do.ra;	ac	o.ra	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1264	19	25	bailadoriña	aa	cantar	baj.la.Do".ri.Ja	ab	i.Ja	i,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1265	19	25	facéme agora.	ab	cantar	fa".Te.me a".Go.ra.	ac	o.ra	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1266	19	26	Vós dende arriba	aa	cantar	"bOs "den.de a".Ri.Ba	ab	i.Ba	i,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1267	19	26	andá correndo;	ac	cantar	an".da ko".Ren.do;	ad	en.do	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1268	19	26	facede os puntos,	0	cantar	fa".Te.De os "pun.tos,	-	un.tos	u,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1269	19	26	i eu adeprendo.	ac	cantar	"i "ew a.De".pren.do.	ad	en.do	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1270	19	27	Andá que peno	ac	cantar	an".da ke "pe.no	ad	e.no	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1271	19	27	polos penares...	ad	cantar	po.los pe".na.res...	ae	a.res	a,e	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1272	19	27	Mirá que o pido	0	cantar	mi".ra ke o "pi.Do	-	i.Do	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1273	19	27	chorando a mares.	ad	cantar	tSo".ran.do a "ma.res.	ae	a.res	a,e	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1274	19	28	-¡Ai da meniña!	0	cantar	¡"aj da me".ni.Ja!	-	i.Ja	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1275	19	28	¡Ai da que chora!	ae	cantar	¡"aj da ke "tSo.ra!	af	o.ra	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1276	19	28	¡Ai, porque quere	0	cantar	¡"aj, "por.ke "kE.re	-	e.re	e,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1277	19	28	ser bailadora!	ae	cantar	"ser baj.la".Do.ra!	af	o.ra	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1278	19	29	Que cando durma	0	cantar	ke "kan.do "dur.ma	-	ur.ma	u,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1279	19	29	no camposanto,	af	cantar	no kam.po".san.to,	ag	an.to	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1280	19	29	os enemigos	0	cantar	os e.ne".mi.Gos	-	i.Gos	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1281	19	29	faránlle espanto,	af	cantar	fa".ran.Le es".pan.to,	ag	an.to	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1282	19	30	bailando enriba	0	cantar	baj".lan.do en".Ri.Ba	-	i.Ba	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1283	19	30	das herbas mudas,	ag	cantar	das "Er.Bas "mu.Das,	ah	u.Das	u,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1284	19	30	ó son da negra	0	cantar	O "soN da "ne.Gra	-	e.Gra	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1285	19	30	gaita de Xudas.	ag	cantar	"gaj.ta de "Su.Das.	ah	u.Das	u,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1286	19	31	I aquel corpiño	0	cantar	"i a".kel kor".pi.Jo	-	i.Jo	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1287	19	31	que noutros días	ah	cantar	ke "now.tros "di.as	ai	i.as	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1288	19	31	tanto truara	0	cantar	"tan.to tru".a.ra	-	a.ra	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1289	19	31	nas romerías,	ah	cantar	nas Ro.me".ri.as,	ai	i.as	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1290	19	32	ó son dos ventos	0	cantar	O "soN dos "ben.tos	-	en.tos	e,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1291	19	32	máis desatados	ai	cantar	"majs de.sa".ta.Dos	aj	a.Dos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1292	19	32	rolará logo	0	cantar	Ro.la".ra "lO.Go	-	o.Go	o,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1293	19	32	cos condenados.	ai	cantar	kos kon.de".na.Dos.	aj	a.Dos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1294	19	33	Costureiriña,	0	cantar	kos.tu.rej".ri.Ja,	-	i.Ja	i,a	True		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1295	19	33	n'hei de ser, n'hei,	aj	cantar	"nej de "ser, "nej,	ak	ej	e	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1296	19	33	quen che deprenda	ak	cantar	"kEN tSe de".pren.da	al	en.da	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1297	19	33	tan mala lei.	aj	cantar	"taN "ma.la "lej.	ak	ej	e	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1298	19	34	-¡Ai, que Santasa!	0	cantar	¡"aj, ke san".ta.sa!	-	a.sa	a,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1299	19	34	¡Ai, que Santona!	al	cantar	¡"aj, ke san".to.na!	am	o.na	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1300	19	34	Ollos de meiga,	ak	cantar	"o.Los de "mej.Ga,	al	ej.Ga	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1301	19	34	cara de mona,	al	cantar	"ka.ra de "mo.na,	am	o.na	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1190	19	7	-¡Ai, rapaciña!	0	cantar	¡"aj, Ra.pa".Ti.Ja!	-	i.Ja	i,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1191	19	7	Ti te-lo teo:	h	cantar	"ti "te.lo "te.o:	h	e.o	e,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1192	19	7	¡Seda as que dormen	i	cantar	¡"se.Da as ke "dOr.meN	i	or.meN	o,e	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1193	19	7	antre o centeo!	h	cantar	"an.tre o Ten".te.o!	h	e.o	e,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1194	19	8	¡Fuxir da lama	0	cantar	¡fu".Sir da "la.ma	-	a.ma	a,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1195	19	8	quen naceu nela!	j	cantar	"kEN na".Tew "ne.la!	j	e.la	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1196	19	8	Dios cho perdone,	i	cantar	di".os tSo per".Do.ne,	i	o.ne	o,e	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1197	19	8	probre Manuela.	j	cantar	"pro.Bre ma.nu".E.la.	j	e.la	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1198	19	9	Lama con honra	0	cantar	"la.ma koN "on.Ra	-	on.Ra	o,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1199	19	9	non mancha nada,	k	cantar	"noN "man.tSa "na.Da,	k	a.Da	a,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1200	19	9	nin seda limpa	l	cantar	niN "se.Da "lim.pa	l	im.pa	i,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1201	19	9	honra emporcada.	k	cantar	"on.Ra em.por".ka.Da.	k	a.Da	a,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1202	19	10	-Santa, Santasa,	k	cantar	"san.ta, san".ta.sa,	k	a.sa	a,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1203	19	10	non sos comprida,	l	cantar	"noN "sos kom".pri.Da,	l	i.Da	i,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1204	19	10	decindo cousas	m	cantar	de".Tin.do "kow.sas	m	ow.sas	o,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1205	19	10	que fan ferida.	l	cantar	ke "faN fe".ri.Da.	l	i.Da	i,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1206	19	11	Falaime solo	0	cantar	fa".laj.me "sO.lo	-	o.lo	o,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1207	19	11	das muiñeiras,	n	cantar	das mu.i".Jej.ras,	n	ej.ras	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1208	19	11	daquelas voltas	m	cantar	da".kE.las "bOl.tas	m	ol.tas	o,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1209	19	11	revirandeiras,	n	cantar	Re.Bi.ran".dej.ras,	n	ej.ras	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1210	19	12	daqueles puntos	0	cantar	da".ke.les "pun.tos	-	un.tos	u,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1211	19	12	que fan agora,	ñ	cantar	ke "faN a".Go.ra,	ñ	o.ra	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1212	19	12	de afora adentro,	0	cantar	de a".fo.ra a".Den.tro,	-	en.tro	e,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1213	19	12	de adentro afora.	ñ	cantar	de a".Den.tro a".fo.ra.	ñ	o.ra	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1214	19	13	-Costureiriña	0	cantar	kos.tu.rej".ri.Ja	-	i.Ja	i,a	True		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1215	19	13	do carballal,	o	cantar	do kar.Ba".Lal,	o	al	a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1216	19	13	colle unha agulla,	0	cantar	"ko.Le "u.Na a".Gu.La,	-	u.La	u,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1217	19	13	colle un dedal;	o	cantar	"ko.Le "uN de".Dal;	o	al	a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1218	19	14	cose os buratos	0	cantar	"ko.se os bu".ra.tos	-	a.tos	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1219	19	14	dese teu cós,	p	cantar	"de.se "tew kos,	p	os	o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1220	19	14	que andar rachada	0	cantar	ke an".dar Ra".tSa.Da	-	a.Da	a,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1221	19	14	non manda Dios.	p	cantar	"noN "man.da di".os.	p	os	o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1222	19	15	Cose, meniña,	q	cantar	"ko.se, me".ni.Ja,	-	i.Ja	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1223	19	15	tantos furados	r	cantar	"tan.tos fu".ra.Dos	q	a.Dos	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1224	19	15	i ora non penses	0	cantar	"i "O.ra "noN "pen.ses	-	en.ses	e,e	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1225	19	15	nos punteados.	r	cantar	nos pun.te".a.Dos.	q	a.Dos	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1226	19	16	-Miña Santasa,	0	cantar	"mi.Ja san".ta.sa,	-	a.sa	a,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1227	19	16	miña Santiña,	q	cantar	"mi.Ja san".ti.Ja,	r	i.Ja	i,a	True		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1228	19	16	nin teño agulla,	0	cantar	niN "te.Jo a".Gu.La,	-	u.La	u,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1229	19	16	nin teño liña,	q	cantar	niN "te.Jo "li.Ja,	r	i.Ja	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1230	19	17	nin dedal teño,	0	cantar	niN de".Dal "te.Jo,	-	e.Jo	e,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1231	19	17	que aló na feira	r	cantar	ke a".lo na "fej.ra	s	ej.ra	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1232	19	17	rouboumo un majo	s	cantar	Row".Bow.mo "uN "ma.xo	t	a.xo	a,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1233	19	17	da faltriqueira,	r	cantar	da fal.tri".kej.ra,	s	ej.ra	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1234	19	18	decindo: «As perdas	r	cantar	de".Tin.do: « as "pEr.Das	s	er.Das	e,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1235	19	18	dos descoidados	s	cantar	dos des.koj".Da.Dos	t	a.Dos	a,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1236	19	18	fan o lotiño	0	cantar	"faN o lO".ti.Jo	-	i.Jo	i,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1237	19	18	dos apañados».	s	cantar	dos a.pa".Ja.Dos ».	t	a.Dos	a,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1238	19	19	-¡Costureiriña	0	cantar	¡kos.tu.rej".ri.Ja	-	i.Ja	i,a	True		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1239	19	19	que a majos trata!	t	cantar	ke a "ma.xos "tra.ta!	u	a.ta	a,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1240	19	19	Alma de cobre,	0	cantar	"al.ma de "ko.Bre,	-	o.Bre	o,e	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1241	19	19	collar de prata,	t	cantar	ko".Lar de "pra.ta,	u	a.ta	a,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1242	19	20	mocidá rindo,	0	cantar	mo.Ti".Da "Rin.do,	-	in.do	i,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1243	19	20	vellez chorando...	u	cantar	bE".LeT tSo".ran.do...	v	an.do	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1244	19	20	Anda, meniña,	0	cantar	"an.da, me".ni.Ja,	-	i.Ja	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1245	19	20	coida do gando.	u	cantar	"koj.Da do "gan.do.	v	an.do	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1246	19	21	Coida das herbas	v	cantar	"koj.Da das "Er.Bas	w	er.Bas	e,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1247	19	21	de teu herbal:	w	cantar	de "tew Er".Bal:	x	al	a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1248	19	21	terás agulla,	0	cantar	te".ras a".Gu.La,	-	u.La	u,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1249	19	21	terás dedal.	w	cantar	te".ras de".Dal.	x	al	a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1250	19	22	-Deixade as herbas,	v	cantar	dej".Sa.De as "Er.Bas,	w	er.Bas	e,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1251	19	22	que o que eu quería	x	cantar	ke o ke "ew ke".ri.a	y	i.a	i,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1252	19	22	era ir cal todas	y	cantar	"E.ra "ir "kal "to.Das	z	o.Das	o,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1253	19	22	á romería.	x	cantar	a: Ro.me".ri.a.	y	i.a	i,a	False		abcb	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1254	19	23	¡I alí con aire	0	cantar	¡"i a".li koN "aj.re	-	aj.re	a,e	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1255	19	23	dar cada volta!	y	cantar	"dar "ka.Da "bOl.ta!	z	ol.ta	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1256	19	23	Os ollos baixos,	0	cantar	os "o.Los "baj.Sos,	-	aj.Sos	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1257	19	23	a perna solta.	y	cantar	a "pEr.na "sOl.ta.	z	ol.ta	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1258	19	24	Pés lixeiriños,	0	cantar	"pEs li.Sej".ri.Jos,	-	i.Jos	i,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1259	19	24	corpo direito;	z	cantar	"kor.po di".rej.to;	aa	ej.to	e,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1260	19	24	¡pero, Santiña...,	aa	cantar	¡"pe.ro, san".ti.Ja...,	ab	i.Ja	i,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1261	19	24	non lle dou xeito!	z	cantar	"noN Le "dow "Sej.to!	aa	ej.to	e,o	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1262	19	25	Non vos metades	0	cantar	"noN bos me".ta.Des	-	a.Des	a,e	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1263	19	25	pedricadora;	ab	cantar	pe.Dri.ka".Do.ra;	ac	o.ra	o,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1264	19	25	bailadoriña	aa	cantar	baj.la.Do".ri.Ja	ab	i.Ja	i,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1265	19	25	facéme agora.	ab	cantar	fa".Te.me a".Go.ra.	ac	o.ra	o,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1266	19	26	Vós dende arriba	aa	cantar	"bOs "den.de a".Ri.Ba	ab	i.Ba	i,a	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1267	19	26	andá correndo;	ac	cantar	an".da ko".Ren.do;	ad	en.do	e,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1268	19	26	facede os puntos,	0	cantar	fa".Te.De os "pun.tos,	-	un.tos	u,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1269	19	26	i eu adeprendo.	ac	cantar	"i "ew a.De".pren.do.	ad	en.do	e,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1270	19	27	Andá que peno	ac	cantar	an".da ke "pe.no	ad	e.no	e,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1271	19	27	polos penares...	ad	cantar	po.los pe".na.res...	ae	a.res	a,e	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1272	19	27	Mirá que o pido	0	cantar	mi".ra ke o "pi.Do	-	i.Do	i,o	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1273	19	27	chorando a mares.	ad	cantar	tSo".ran.do a "ma.res.	ae	a.res	a,e	False		ab-b	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1274	19	28	-¡Ai da meniña!	0	cantar	¡"aj da me".ni.Ja!	-	i.Ja	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1275	19	28	¡Ai da que chora!	ae	cantar	¡"aj da ke "tSo.ra!	af	o.ra	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1276	19	28	¡Ai, porque quere	0	cantar	¡"aj, "por.ke "kE.re	-	e.re	e,e	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1277	19	28	ser bailadora!	ae	cantar	"ser baj.la".Do.ra!	af	o.ra	o,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1278	19	29	Que cando durma	0	cantar	ke "kan.do "dur.ma	-	ur.ma	u,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1279	19	29	no camposanto,	af	cantar	no kam.po".san.to,	ag	an.to	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1280	19	29	os enemigos	0	cantar	os e.ne".mi.Gos	-	i.Gos	i,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1281	19	29	faránlle espanto,	af	cantar	fa".ran.Le es".pan.to,	ag	an.to	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1282	19	30	bailando enriba	0	cantar	baj".lan.do en".Ri.Ba	-	i.Ba	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1283	19	30	das herbas mudas,	ag	cantar	das "Er.Bas "mu.Das,	ah	u.Das	u,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1284	19	30	ó son da negra	0	cantar	O "soN da "ne.Gra	-	e.Gra	e,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1285	19	30	gaita de Xudas.	ag	cantar	"gaj.ta de "Su.Das.	ah	u.Das	u,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1286	19	31	I aquel corpiño	0	cantar	"i a".kel kor".pi.Jo	-	i.Jo	i,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1287	19	31	que noutros días	ah	cantar	ke "now.tros "di.as	ai	i.as	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1288	19	31	tanto truara	0	cantar	"tan.to tru".a.ra	-	a.ra	a,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1289	19	31	nas romerías,	ah	cantar	nas Ro.me".ri.as,	ai	i.as	i,a	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1290	19	32	ó son dos ventos	0	cantar	O "soN dos "ben.tos	-	en.tos	e,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1291	19	32	máis desatados	ai	cantar	"majs de.sa".ta.Dos	aj	a.Dos	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1292	19	32	rolará logo	0	cantar	Ro.la".ra "lO.Go	-	o.Go	o,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1293	19	32	cos condenados.	ai	cantar	kos kon.de".na.Dos.	aj	a.Dos	a,o	False		-a-a	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1294	19	33	Costureiriña,	0	cantar	kos.tu.rej".ri.Ja,	-	i.Ja	i,a	True		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1295	19	33	n'hei de ser, n'hei,	aj	cantar	"nej de "ser, "nej,	ak	ej	e	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1296	19	33	quen che deprenda	ak	cantar	"kEN tSe de".pren.da	al	en.da	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1297	19	33	tan mala lei.	aj	cantar	"taN "ma.la "lej.	ak	ej	e	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1298	19	34	-¡Ai, que Santasa!	0	cantar	¡"aj, ke san".ta.sa!	-	a.sa	a,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1299	19	34	¡Ai, que Santona!	al	cantar	¡"aj, ke san".to.na!	am	o.na	o,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1300	19	34	Ollos de meiga,	ak	cantar	"o.Los de "mej.Ga,	al	ej.Ga	e,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1301	19	34	cara de mona,	al	cantar	"ka.ra de "mo.na,	am	o.na	o,a	False		-aba	-a-a	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1302	19	35	pór n'hei de pórche	am	cantar	"por "nej de "por.tSe	an	or.tSe	o,e	True		abac	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1303	19	35	os meus pendentes,	an	cantar	os "mews pen".den.tes,	añ	en.tes	e,e	False		abac	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1304	19	35	pór n'hei de pórche	am	cantar	"por "nej de "por.tSe	an	or.tSe	o,e	True		abac	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
@@ -1308,70 +1308,70 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1307	19	36	xa que non sabes	0	cantar	"Sa ke "noN "sa.Bes	-	a.Bes	a,e	False		a-ab	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1308	19	36	adeprenderme	an	cantar	a.De.pren".der.me	añ	er.me	e,e	False		a-ab	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
 1309	19	36	a puntear.	añ	cantar	a pun.te".ar.	ao	ar	a	False		a-ab	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1310	20	1	¡Profanemos d’o bosque as umbrías!...	0	none	¡pro.fa".ne.mos do "bOs.ke as um".bri.as!...	-	i.as	i,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1311	20	1	E ante estes mudos testigos,	a	none	E "an.te "es.tes "mu.Dos tes".ti.Gos,	a	i.Gos	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1312	20	1	O rio, a fonte y os ceos,	b	none	o Ri".o, a "fon.te "j os "TE.os,	b	e.os	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1313	20	1	Qu’eu rompa os xa vellos vínculos.	a	none	"kew "Rom.pa os "Sa "bE.Los "biN.ku.los.	a	iN.ku.los	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1314	20	2	D’o pasado correron as horas,	0	none	do pa".sa.Do ko".Re.roN as "O.ras,	-	o.ras	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1315	20	2	Só Dios sabe antre que abismos,	a	none	"sO di".os "sa.Be "an.tre ke a".Bis.mos,	a	is.mos	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1316	20	2	¡Non tornarán... olvidemos!	b	none	¡"noN tor.na".raN... ol.Bi".De.mos!	b	e.mos	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1317	20	2	Que á recordanza é un martirio.	a	none	ke a: Re.kor".Dan.Ta "E "uN mar".ti.rjo.	a	i.rjo	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1318	20	3	Hay un niño de rosas silvestres	0	none	"aj "uN "ni.Jo de "RO.sas sil".BEs.tres	-	es.tres	e,e	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1319	20	3	Cabo d’a fonte escondido,	a	none	"ka.Bo da "fon.te es.kon".di.Do,	a	i.Do	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1320	20	3	E un prado de herba trebiña	c	none	E "uN "pra.Do de "Er.Ba tre".Bi.Ja	c	i.Ja	i,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1321	20	3	Alfombra ô arredor sombriso.	a	none	al".fom.bra o a.Re".Dor som".bri.so.	a	i.so	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1322	20	4	Cal un tempo, rebuldan as brisas,	c	none	"kal "uN "tEm.po, Re".Bul.daN as "bri.sas,	c	i.sas	i,a	False		a---	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1323	20	4	N’a fonda cantan os xilgaros,	a	none	na "fon.da "kan.taN os Sil".Ga.ros,	-	a.ros	a,o	False		a---	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1324	20	4	As margaridas sorinme,	0	none	as mar.Ga".ri.Das so".riN.me,	-	iN.me	i,e	False		a---	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1325	20	4	Y oyo ó marmurar d’o rio.	a	none	"j "o.jo O mar.mu".rar do Ri".o.	-	o	o	False		a---	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1326	20	5	Sin amar cal e negra esta vida	c	none	"siN a".mar "kal E "ne.Gra "es.ta "bi.Da	c	i.Da	i,a	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1327	20	5	E perde o sol o seu brilo,	a	none	E "per.De o "sOl o "sew "bri.lo,	d	i.lo	i,o	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1328	20	5	Deixa que o sorbo postreiro	d	none	"dej.Sa ke o "sor.Bo pos".trej.ro	e	ej.ro	e,o	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1329	20	5	Beba d’o celeste viño.	a	none	"be.Ba do Te".lEs.te "bi.Jo.	d	i.Jo	i,o	False		abcb	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1330	20	6	Din que dorme ó privado n’o leito	d	none	"diN ke "dOr.me O pri".Ba.Do no "lej.to	e	ej.to	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1331	20	6	Ancho d’os fondos olvidos,	a	none	"an.tSo dos "fon.dos ol".Bi.Dos,	d	i.Dos	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1332	20	6	Ambos pois, xuntos bebamos,	0	none	"am.bos "pojs, "Sun.tos be".Ba.mos,	-	a.mos	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1333	20	6	D’este bosque antr’os espinos.	a	none	"des.te "bOs.ke "an.tros es".pi.nos.	d	i.nos	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1334	20	7	¡Que armonioso n’altura resoa	0	none	¡ke ar.mo".njo.so nal".tu.ra Re".so.a	-	o.a	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1335	20	7	O zoar ronco d’os pinos!,	a	none	o To".ar "RoN.ko dos "pi.nos!,	d	i.nos	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1336	20	7	Mais maxino que nos miran	0	none	majs ma".Si.no ke nos "mi.raN	-	i.raN	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1337	20	7	Sereos dend’o monte arisco.	a	none	se".re.os "den.do "mon.te a".ris.ko.	d	is.ko	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1338	20	8	E parés que trasvexo antr’a brétema	0	none	E pa".res ke tras".Be.So "an.tra "brE.te.ma	-	e.te.ma	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1339	20	8	N’as vaguedás d’o infinito	a	none	nas ba.Ge".Das do iF.fi".ni.to	d	i.to	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1340	20	8	O perfil triste emborrado	e	none	o per".fil "tris.te em.bo".Ra.Do	f	a.Do	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1341	20	8	D’os meus ensoños perdidos.	a	none	dos "mews en".so.Jos per".Di.Dos.	d	i.Dos	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1342	20	9	E que adustas m’axexan as sombras	0	none	E ke a".Dus.tas ma".Se.SaN as "som.bras	-	om.bras	o,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1343	20	9	Tras d’esos coutos e riscos,	a	none	tras "de.sos "kow.tos E "Ris.kos,	d	is.kos	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1344	20	9	D’os meus mortos adorados	e	none	dos "mews "mOr.tos a.Do".ra.Dos	f	a.Dos	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1345	20	9	E d’os meus delores vivos.	a	none	E dos "mews de".lo.res "bi.Bos.	d	i.Bos	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1346	20	10	¡Mais n’importa! Da antigua devesa	0	none	¡majs nim".por.ta! da an".ti.Gwa de".Be.sa	-	e.sa	e,a	False		-a-b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1347	20	10	Profanemos os retiros...	a	none	pro.fa".ne.mos os Re".ti.ros...	d	i.ros	i,o	False		-a-b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1348	20	10	Séntate ó meu lado e dime,	0	none	"sen.ta.te O "mew "la.Do E "di.me,	-	i.me	i,e	False		-a-b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1349	20	10	Dime... o que tantas oiron.	a	none	"di.me... o ke "tan.tas "oj.roN.	g	oj.roN	o,o	False		-a-b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1350	20	11	Es garrido e lanzal y os teus ollos	0	none	"Es ga".Ri.Do E lan".Tal "j os "tews "o.Los	g	o.Los	o,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1351	20	11	N’os meus coma estrelas fixos,	a	none	nos "mews "ko.ma es".tre.las "fi.Sos,	d	i.Sos	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1352	20	11	Dormentes, din q’o amor n’eles	0	none	dor".men.tes, "diN "ko a".mor "ne.les	-	e.les	e,e	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1353	20	11	Pousa o seu dedo divino.	a	none	"pow.sa o "sew "de.Do di".Bi.no.	d	i.no	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1354	20	12	Eu contémprot’en tanto serea.	0	none	"ew kon".tem.pro.teN "tan.to se".re.a.	-	e.a	e,a	False		---a	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1355	20	12	Dura coma os seixos frios	a	none	"du.ra "ko.ma os "sej.Sos fri".os	-	os	o	False		---a	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1356	20	12	E d’o teu corazon conto	0	none	E do "tew ko".ra.ToN "kon.to	-	on.to	o,o	False		---a	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1357	20	12	Os turbulentos latidos.	a	none	os tur.Bu".len.tos la".ti.Dos.	d	i.Dos	i,o	False		---a	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1358	20	13	¡Faise á asmosfera densa ô redore...	0	none	¡"faj.se a: as.mos".fe.ra "den.sa o Re".Do.re...	-	o.re	o,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1359	20	13	Decote o mesmo camiño!	a	none	de".kO.te o "mEs.mo ka".mi.Jo!	d	i.Jo	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1360	20	13	Coma o seu cantar os paxaros	0	none	"ko.ma o "sew kan".tar os pa".Sa.ros	-	a.ros	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1361	20	13	Tés, corazon, ó teu ritmo.	a	none	"tEs, ko".ra.ToN, O "tew "Rit.mo.	d	it.mo	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1362	20	14	Mais de vagoas s’inunda o meu rostro	0	none	majs de ba".Go.as si".nun.da o "mew "Ros.tro	-	os.tro	o,o	False		-a--	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1363	20	14	E d’a yalma n’o mais intimo	a	none	E da "jal.ma no majs in".ti.mo	d	i.mo	i,o	False		-a--	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1364	20	14	O hastio lento penetra	0	none	o "as.tjo "len.to pe".ne.tra	-	e.tra	e,a	False		-a--	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1365	20	14	Com’espada de dous fios	a	none	ko.mes".pa.Da de "dows fi".os	-	os	o	False		-a--	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1366	20	15	¡Ea! apártate lonxe... non quero	0	none	¡"e.a! a".par.ta.te "lon.Se... "noN "kE.ro	-	e.ro	e,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1367	20	15	Profanar este retiro,	a	none	pro.fa".nar "es.te Re".ti.ro,	d	i.ro	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1368	20	15	Nin pode o corazon tolo	0	none	niN "po.De o ko".ra.ToN "to.lo	-	o.lo	o,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1369	20	15	Ser de sí mesmo asesino.	a	none	"ser de "si "mEs.mo a.se".si.no.	d	i.no	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1370	20	16	Sosegavos, ñas sombras airadas	0	none	so.se".Ga.Bos, "Jas "som.bras aj".ra.Das	-	a.Das	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1371	20	16	Qu’estou morta para os vivos.	a	none	kes".tow "mOr.ta "pa.ra os "bi.Bos.	d	i.Bos	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1372	20	16	¡Sagrado quedaches, bosque	0	none	¡sa".Gra.Do ke".Da.tSes, "bOs.ke	-	os.ke	o,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1373	20	16	¡Sin mancha ti, meu esprito!	a	none	¡"siN "man.tSa "ti, "mew es".pri.to!	d	i.to	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1310	20	1	¡Profanemos d’o bosque as umbrías!...	0	none	¡pro.fa".ne.mos do "bOs.ke as um".bri.as!...	-	i.as	i,a	False		-aba	-a-a	cantar	0.875			-			
+1311	20	1	E ante estes mudos testigos,	a	none	E "an.te "es.tes "mu.Dos tes".ti.Gos,	a	i.Gos	i,o	False		-aba	-a-a	cantar	0.875			-			
+1312	20	1	O rio, a fonte y os ceos,	b	none	o Ri".o, a "fon.te "j os "TE.os,	b	e.os	e,o	False		-aba	-a-a	cantar	0.875			-			
+1313	20	1	Qu’eu rompa os xa vellos vínculos.	a	none	"kew "Rom.pa os "Sa "bE.Los "biN.ku.los.	a	iN.ku.los	i,o	False		-aba	-a-a	cantar	0.875			-			
+1314	20	2	D’o pasado correron as horas,	0	none	do pa".sa.Do ko".Re.roN as "O.ras,	-	o.ras	o,a	False		-aba	-a-a	cantar	0.875			-			
+1315	20	2	Só Dios sabe antre que abismos,	a	none	"sO di".os "sa.Be "an.tre ke a".Bis.mos,	a	is.mos	i,o	False		-aba	-a-a	cantar	0.875			-			
+1316	20	2	¡Non tornarán... olvidemos!	b	none	¡"noN tor.na".raN... ol.Bi".De.mos!	b	e.mos	e,o	False		-aba	-a-a	cantar	0.875			-			
+1317	20	2	Que á recordanza é un martirio.	a	none	ke a: Re.kor".Dan.Ta "E "uN mar".ti.rjo.	a	i.rjo	i,o	False		-aba	-a-a	cantar	0.875			-			
+1318	20	3	Hay un niño de rosas silvestres	0	none	"aj "uN "ni.Jo de "RO.sas sil".BEs.tres	-	es.tres	e,e	False		-aba	-a-a	cantar	0.875			-			
+1319	20	3	Cabo d’a fonte escondido,	a	none	"ka.Bo da "fon.te es.kon".di.Do,	a	i.Do	i,o	False		-aba	-a-a	cantar	0.875			-			
+1320	20	3	E un prado de herba trebiña	c	none	E "uN "pra.Do de "Er.Ba tre".Bi.Ja	c	i.Ja	i,a	False		-aba	-a-a	cantar	0.875			-			
+1321	20	3	Alfombra ô arredor sombriso.	a	none	al".fom.bra o a.Re".Dor som".bri.so.	a	i.so	i,o	False		-aba	-a-a	cantar	0.875			-			
+1322	20	4	Cal un tempo, rebuldan as brisas,	c	none	"kal "uN "tEm.po, Re".Bul.daN as "bri.sas,	c	i.sas	i,a	False		a---	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1323	20	4	N’a fonda cantan os xilgaros,	a	none	na "fon.da "kan.taN os Sil".Ga.ros,	-	a.ros	a,o	False		a---	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1324	20	4	As margaridas sorinme,	0	none	as mar.Ga".ri.Das so".riN.me,	-	iN.me	i,e	False		a---	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1325	20	4	Y oyo ó marmurar d’o rio.	a	none	"j "o.jo O mar.mu".rar do Ri".o.	-	o	o	False		a---	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1326	20	5	Sin amar cal e negra esta vida	c	none	"siN a".mar "kal E "ne.Gra "es.ta "bi.Da	c	i.Da	i,a	False		abcb	-a-a	cantar	0.875			-			
+1327	20	5	E perde o sol o seu brilo,	a	none	E "per.De o "sOl o "sew "bri.lo,	d	i.lo	i,o	False		abcb	-a-a	cantar	0.875			-			
+1328	20	5	Deixa que o sorbo postreiro	d	none	"dej.Sa ke o "sor.Bo pos".trej.ro	e	ej.ro	e,o	False		abcb	-a-a	cantar	0.875			-			
+1329	20	5	Beba d’o celeste viño.	a	none	"be.Ba do Te".lEs.te "bi.Jo.	d	i.Jo	i,o	False		abcb	-a-a	cantar	0.875			-			
+1330	20	6	Din que dorme ó privado n’o leito	d	none	"diN ke "dOr.me O pri".Ba.Do no "lej.to	e	ej.to	e,o	False		ab-b	-a-a	cantar	0.875			-			
+1331	20	6	Ancho d’os fondos olvidos,	a	none	"an.tSo dos "fon.dos ol".Bi.Dos,	d	i.Dos	i,o	False		ab-b	-a-a	cantar	0.875			-			
+1332	20	6	Ambos pois, xuntos bebamos,	0	none	"am.bos "pojs, "Sun.tos be".Ba.mos,	-	a.mos	a,o	False		ab-b	-a-a	cantar	0.875			-			
+1333	20	6	D’este bosque antr’os espinos.	a	none	"des.te "bOs.ke "an.tros es".pi.nos.	d	i.nos	i,o	False		ab-b	-a-a	cantar	0.875			-			
+1334	20	7	¡Que armonioso n’altura resoa	0	none	¡ke ar.mo".njo.so nal".tu.ra Re".so.a	-	o.a	o,a	False		-a-a	-a-a	cantar	0.875			-			
+1335	20	7	O zoar ronco d’os pinos!,	a	none	o To".ar "RoN.ko dos "pi.nos!,	d	i.nos	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1336	20	7	Mais maxino que nos miran	0	none	majs ma".Si.no ke nos "mi.raN	-	i.raN	i,a	False		-a-a	-a-a	cantar	0.875			-			
+1337	20	7	Sereos dend’o monte arisco.	a	none	se".re.os "den.do "mon.te a".ris.ko.	d	is.ko	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1338	20	8	E parés que trasvexo antr’a brétema	0	none	E pa".res ke tras".Be.So "an.tra "brE.te.ma	-	e.te.ma	e,a	False		-aba	-a-a	cantar	0.875			-			
+1339	20	8	N’as vaguedás d’o infinito	a	none	nas ba.Ge".Das do iF.fi".ni.to	d	i.to	i,o	False		-aba	-a-a	cantar	0.875			-			
+1340	20	8	O perfil triste emborrado	e	none	o per".fil "tris.te em.bo".Ra.Do	f	a.Do	a,o	False		-aba	-a-a	cantar	0.875			-			
+1341	20	8	D’os meus ensoños perdidos.	a	none	dos "mews en".so.Jos per".Di.Dos.	d	i.Dos	i,o	False		-aba	-a-a	cantar	0.875			-			
+1342	20	9	E que adustas m’axexan as sombras	0	none	E ke a".Dus.tas ma".Se.SaN as "som.bras	-	om.bras	o,a	False		-aba	-a-a	cantar	0.875			-			
+1343	20	9	Tras d’esos coutos e riscos,	a	none	tras "de.sos "kow.tos E "Ris.kos,	d	is.kos	i,o	False		-aba	-a-a	cantar	0.875			-			
+1344	20	9	D’os meus mortos adorados	e	none	dos "mews "mOr.tos a.Do".ra.Dos	f	a.Dos	a,o	False		-aba	-a-a	cantar	0.875			-			
+1345	20	9	E d’os meus delores vivos.	a	none	E dos "mews de".lo.res "bi.Bos.	d	i.Bos	i,o	False		-aba	-a-a	cantar	0.875			-			
+1346	20	10	¡Mais n’importa! Da antigua devesa	0	none	¡majs nim".por.ta! da an".ti.Gwa de".Be.sa	-	e.sa	e,a	False		-a-b	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1347	20	10	Profanemos os retiros...	a	none	pro.fa".ne.mos os Re".ti.ros...	d	i.ros	i,o	False		-a-b	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1348	20	10	Séntate ó meu lado e dime,	0	none	"sen.ta.te O "mew "la.Do E "di.me,	-	i.me	i,e	False		-a-b	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1349	20	10	Dime... o que tantas oiron.	a	none	"di.me... o ke "tan.tas "oj.roN.	g	oj.roN	o,o	False		-a-b	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1350	20	11	Es garrido e lanzal y os teus ollos	0	none	"Es ga".Ri.Do E lan".Tal "j os "tews "o.Los	g	o.Los	o,o	False		ab-b	-a-a	cantar	0.875			-			
+1351	20	11	N’os meus coma estrelas fixos,	a	none	nos "mews "ko.ma es".tre.las "fi.Sos,	d	i.Sos	i,o	False		ab-b	-a-a	cantar	0.875			-			
+1352	20	11	Dormentes, din q’o amor n’eles	0	none	dor".men.tes, "diN "ko a".mor "ne.les	-	e.les	e,e	False		ab-b	-a-a	cantar	0.875			-			
+1353	20	11	Pousa o seu dedo divino.	a	none	"pow.sa o "sew "de.Do di".Bi.no.	d	i.no	i,o	False		ab-b	-a-a	cantar	0.875			-			
+1354	20	12	Eu contémprot’en tanto serea.	0	none	"ew kon".tem.pro.teN "tan.to se".re.a.	-	e.a	e,a	False		---a	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1355	20	12	Dura coma os seixos frios	a	none	"du.ra "ko.ma os "sej.Sos fri".os	-	os	o	False		---a	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1356	20	12	E d’o teu corazon conto	0	none	E do "tew ko".ra.ToN "kon.to	-	on.to	o,o	False		---a	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1357	20	12	Os turbulentos latidos.	a	none	os tur.Bu".len.tos la".ti.Dos.	d	i.Dos	i,o	False		---a	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1358	20	13	¡Faise á asmosfera densa ô redore...	0	none	¡"faj.se a: as.mos".fe.ra "den.sa o Re".Do.re...	-	o.re	o,e	False		-a-a	-a-a	cantar	0.875			-			
+1359	20	13	Decote o mesmo camiño!	a	none	de".kO.te o "mEs.mo ka".mi.Jo!	d	i.Jo	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1360	20	13	Coma o seu cantar os paxaros	0	none	"ko.ma o "sew kan".tar os pa".Sa.ros	-	a.ros	a,o	False		-a-a	-a-a	cantar	0.875			-			
+1361	20	13	Tés, corazon, ó teu ritmo.	a	none	"tEs, ko".ra.ToN, O "tew "Rit.mo.	d	it.mo	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1362	20	14	Mais de vagoas s’inunda o meu rostro	0	none	majs de ba".Go.as si".nun.da o "mew "Ros.tro	-	os.tro	o,o	False		-a--	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1363	20	14	E d’a yalma n’o mais intimo	a	none	E da "jal.ma no majs in".ti.mo	d	i.mo	i,o	False		-a--	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1364	20	14	O hastio lento penetra	0	none	o "as.tjo "len.to pe".ne.tra	-	e.tra	e,a	False		-a--	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1365	20	14	Com’espada de dous fios	a	none	ko.mes".pa.Da de "dows fi".os	-	os	o	False		-a--	----	cuarteto_lira	0.4583333333333333	estrofa_francisco_de_la_torre	0.625	-			
+1366	20	15	¡Ea! apártate lonxe... non quero	0	none	¡"e.a! a".par.ta.te "lon.Se... "noN "kE.ro	-	e.ro	e,o	False		-a-a	-a-a	cantar	0.875			-			
+1367	20	15	Profanar este retiro,	a	none	pro.fa".nar "es.te Re".ti.ro,	d	i.ro	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1368	20	15	Nin pode o corazon tolo	0	none	niN "po.De o ko".ra.ToN "to.lo	-	o.lo	o,o	False		-a-a	-a-a	cantar	0.875			-			
+1369	20	15	Ser de sí mesmo asesino.	a	none	"ser de "si "mEs.mo a.se".si.no.	d	i.no	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1370	20	16	Sosegavos, ñas sombras airadas	0	none	so.se".Ga.Bos, "Jas "som.bras aj".ra.Das	-	a.Das	a,a	False		-a-a	-a-a	cantar	0.875			-			
+1371	20	16	Qu’estou morta para os vivos.	a	none	kes".tow "mOr.ta "pa.ra os "bi.Bos.	d	i.Bos	i,o	False		-a-a	-a-a	cantar	0.875			-			
+1372	20	16	¡Sagrado quedaches, bosque	0	none	¡sa".Gra.Do ke".Da.tSes, "bOs.ke	-	os.ke	o,e	False		-a-a	-a-a	cantar	0.875			-			
+1373	20	16	¡Sin mancha ti, meu esprito!	a	none	¡"siN "man.tSa "ti, "mew es".pri.to!	d	i.to	i,o	False		-a-a	-a-a	cantar	0.875			-			
 1374	21	1	¡Adios! montes e prados, igrexas e campanas,	a	none	¡"a.Djos! "mon.tes E "pra.Dos, i".Gre.Sas E kam".pa.nas,	a	a.nas	a,a	False		aaaaaaaaaaa-a	-a-a-a-a-a-a-	romance	0.8333333333333333			romance	1		
 1375	21	1	¡Adios! Sar e Sarela, cubertos d’enramada,	a	none	¡"a.Djos! "sar E sa".rE.la, ku".BEr.tos den.Ra".ma.Da,	a	a.Da	a,a	False		aaaaaaaaaaa-a	-a-a-a-a-a-a-	romance	0.8333333333333333			romance	1		
 1376	21	1	¡Adios! Vidán alegre, moiños e hondanadas,	a	none	¡"a.Djos! bi".DaN a".lE.Gre, "moj.Jos E on.da".na.Das,	a	a.Das	a,a	False		aaaaaaaaaaa-a	-a-a-a-a-a-a-	romance	0.8333333333333333			romance	1		
@@ -1542,64 +1542,64 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1541	23	21	Os que viven torpemente	bc	estrofa_manriqueña	os ke "bi.BeN tOr.pe".men.te	ay	en.te	e,e	False		abcabc	abcabc	copla_de_pé_quebrado	0.9761904761904762	estrofa_manriqueña	0.9761904761904762	Serie de copla_de_pé_quebrado			
 1542	23	21	Vólvense todos borralla	bd	estrofa_manriqueña	"bol.Ben.se "to.Dos bo".Ra.La	az	a.La	a,a	False		abcabc	abcabc	copla_de_pé_quebrado	0.9761904761904762	estrofa_manriqueña	0.9761904761904762	Serie de copla_de_pé_quebrado			
 1543	23	21	Cheos de medo.	be	estrofa_manriqueña	"tSe.os de "me.Do.	ba	e.Do	e,o	False		abcabc	abcabc	copla_de_pé_quebrado	0.9761904761904762	estrofa_manriqueña	0.9761904761904762	Serie de copla_de_pé_quebrado			
-1544	24	1	Dourado pintor de natura no Ceo	A	serventesio	dow".ra.Do pin".tor de na".tu.ra no "TE.o	a	e.o	e,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1545	24	1	Cos ollos cravados en tí maginando	B	serventesio	kos "o.Los kra".Ba.Dos eN "ti ma.Gi".nan.do	b	an.do	a,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1546	24	1	Nin sei si te escribo, nin sei si te leo,	A	serventesio	niN "sej "si te es".kri.Bo, niN "sej "si te "le.o,	a	e.o	e,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1547	24	1	Nin si estou desperto nin sí estou soñando.	B	serventesio	niN "si es".tow des".per.to niN "si es".tow so".Jan.do.	b	an.do	a,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1548	24	2	Farasme ò favor de un cachiño de lume	C	serventesio	fa".ras.me o fa".Bor de "uN ka".tSi.Jo de "lu.me	c	u.me	u,e	False		a-a-	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1549	24	2	De aquel mais febeo das doce do dia,	D	serventesio	de a".kel majs fe".Be.o das "do.Te do di".a,	-	a	a	False		a-a-	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1550	24	2	Frangulla noviña do délfico nume	C	serventesio	fraN".gu.La nO".Bi.Ja do "dEl.fi.ko "nu.me	c	u.me	u,e	False		a-a-	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1551	24	2	Con celme que sale miña poesía?	D	serventesio	koN "TEl.me ke "sa.le "mi.Ja po.E".si.a?	-	i.a	i,a	False		a-a-	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1552	24	3	Os versos secainos sin esa lentura	E	serventesio	os "bEr.sos se".kaj.nos "siN "e.sa lEn".tu.ra	d	u.ra	u,a	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1553	24	3	Son aguas mui chirlas que causan arroyos	F	serventesio	"soN "a.Gwas "mu.i "tSir.las ke "kaw.saN a".Ro.jos	e	o.jos	o,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1554	24	3	E son carantoñas da literatura	E	serventesio	E "soN ka.ran".to.Jas da li.tE.ra".tu.ra	d	u.ra	u,a	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1555	24	3	Paxaros sin pruma con duros cañotos.	F	serventesio	pa".Sa.ros "siN "pru.ma koN "du.ros ka".Jo.tos.	e	o.tos	o,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1556	25	1	Oh quen poidera,	a	romancillo	"O "kEN poj".De.ra,	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1557	25	1	Pillárte soa,	b	romancillo	pi".Lar.te "sO.a,	b	o.a	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1558	25	1	No seo amigo,	0	romancillo	no "se.o a".mi.Go,	-	i.Go	i,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1559	25	1	D' escura cova!	b	romancillo	des".ku.ra "kO.Ba!	b	o.Ba	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1560	25	1	E como edra,	a	romancillo	E "ko.mo "e.Dra,	a	e.Dra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1561	25	1	Que cenguidora,	b	romancillo	ke TeN.gi".Do.ra,	b	o.ra	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1562	25	1	Branca coluna,	0	romancillo	"braN.ka ko".lu.na,	-	u.na	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1563	25	1	Premente enrosca;	b	romancillo	prE".men.te en".Ros.ka;	b	os.ka	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1564	25	1	Cos brazos dárche,	0	romancillo	kos "bra.Tos "dar.tSe,	-	ar.tSe	a,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1565	25	1	Mil tenras voltas;	b	romancillo	"mil "tEn.Ras "bOl.tas;	b	ol.tas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1566	25	1	Decirch' o oido,	0	romancillo	de".Tir.tSo "oj.Do,	-	oj.Do	o,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1567	25	1	Mil tenras cousas;	b	romancillo	"mil "tEn.Ras "kow.sas;	b	ow.sas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1568	25	1	E o término atopar da esquiva ruta,	0	romancillo	E o "ter.mi.no a.to".par da es".ki.Ba "Ru.ta,	-	u.ta	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1569	25	1	En breve hora!	b	romancillo	eN "brE.Be "O.ra!	b	o.ra	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9880952380952381			romance	0.9772727272727273		
-1570	26	1	Pol-o alto cantando,	0	romancillo	po.lo "al.to kan".tan.do,	-	an.do	a,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1571	26	1	O sonoroso vái;	a	romancillo	o so.no".ro.so "baj;	a	aj	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1572	26	1	Coa aguillada ó lombo,	0	romancillo	ko.a a.Gi".La.Da O "lom.bo,	-	om.bo	o,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1573	26	1	E garboso ademan;	a	romancillo	E gar".Bo.so a".De.maN;	-	e.maN	e,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1574	26	1	Tardío conducindo,	0	romancillo	tar".Di.o kon.du".Tin.do,	-	in.do	i,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1575	26	1	En nuite de luar,	a	romancillo	eN nu".i.te de lu".ar,	a	ar	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1576	26	1	Grave o carro de táboas,	0	romancillo	"gra.Be o "ka.Ro de "ta.Bo.as,	-	a.Bo.as	a,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1577	26	1	Anteposto quezáis;	a	romancillo	an.te".pOs.to ke".Tajs;	a	ajs	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1578	26	1	E cal quen non se cuide,	0	romancillo	E "kal "kEN "noN se "kwi.De,	-	i.De	i,e	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1579	26	1	Q' o poidan escuitar;	a	romancillo	"ko "pOj.DaN es.kwi".tar;	a	ar	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1580	26	1	Por cousas que n' esprica,	0	romancillo	por "kow.sas ke nes".pri.ka,	-	i.ka	i,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1581	26	1	D' un suïdoso afan,	a	romancillo	"duN su.i".Do.so "a.faN,	-	a.faN	a,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1582	26	1	Mil pungentes recordos,	0	romancillo	"mil puN".gen.tes Re".kor.Dos,	-	or.Dos	o,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1583	26	1	Se prace en espallar;	a	romancillo	se "pra.Te eN es.pa".Lar;	a	ar	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1584	26	1	Mil vagas suïdades,	0	romancillo	"mil "ba.Gas su.i".Da.Des,	-	a.Des	a,e	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1585	26	1	Ceiband' os ecos vai;	a	romancillo	Tej".Ban.dos "E.kos "baj;	a	aj	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			-			
-1586	26	2	E da pequena pátria a servidume,	0	romancillo	E da pe".ke.na "pa.trja a ser.Bi".Du.me,	-	u.me	u,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1587	26	2	Parece recordar...	a	romancillo	pa".re.Te Re.kor".Dar...	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1588	26	2	Ó pé do noto	0	romancillo	O "pE do "nO.to	-	o.to	o,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1589	26	2	Ben os mira ó pasar;	a	romancillo	"bEN os "mi.ra O pa".sar;	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1590	26	2	Q' en masa escura e infórme,	0	romancillo	"keN "ma.sa es".ku.ra E iF".for.me,	-	or.me	o,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1591	26	2	Ajuntados están;	a	romancillo	a.xun".ta.Dos es".taN;	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1592	26	2	E na nativa costa,	b	romancillo	E na na".ti.Ba "kOs.ta,	b	os.ta	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1593	26	2	Os escuita fungar:	a	romancillo	os es".kwi.ta fuN".gar:	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1594	26	2	Parécelle que soan,	b	romancillo	pa".re.Te.Le ke "so.aN,	b	o.aN	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1595	26	2	Intrépido compás,	a	romancillo	in".trE.pi.Do kom".pas,	a	as	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1596	26	2	Cuida, que do combate,	0	romancillo	"kwi.Da, ke do kom".ba.te,	-	a.te	a,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1597	26	2	Murmuran o siñal;	a	romancillo	mur".mu.raN o si".Jal;	a	al	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1598	26	2	En escadron formados,	0	romancillo	eN es".ka.DroN for".ma.Dos,	-	a.Dos	a,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1599	26	2	Cal gente de Breogán,	a	romancillo	"kal "gen.te de bre.o".GaN,	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			-			
-1600	26	3	En falange de ferro ben tecida,	0	romancillo	eN fa".laN.ge de "fE.Ro "bEN te".Ti.Da,	-	i.Da	i,a	False								-			
-1601	26	3	Que s' aprest' a luitar.	a	romancillo	ke sa".pres.ta lu.i".tar.	a	ar	a	False								-			
+1544	24	1	Dourado pintor de natura no Ceo	A	serventesio	dow".ra.Do pin".tor de na".tu.ra no "TE.o	a	e.o	e,o	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1545	24	1	Cos ollos cravados en tí maginando	B	serventesio	kos "o.Los kra".Ba.Dos eN "ti ma.Gi".nan.do	b	an.do	a,o	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1546	24	1	Nin sei si te escribo, nin sei si te leo,	A	serventesio	niN "sej "si te es".kri.Bo, niN "sej "si te "le.o,	a	e.o	e,o	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1547	24	1	Nin si estou desperto nin sí estou soñando.	B	serventesio	niN "si es".tow des".per.to niN "si es".tow so".Jan.do.	b	an.do	a,o	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1548	24	2	Farasme ò favor de un cachiño de lume	C	serventesio	fa".ras.me o fa".Bor de "uN ka".tSi.Jo de "lu.me	c	u.me	u,e	False		a-a-	----	cuarteto_lira	0.75	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1549	24	2	De aquel mais febeo das doce do dia,	D	serventesio	de a".kel majs fe".Be.o das "do.Te do di".a,	-	a	a	False		a-a-	----	cuarteto_lira	0.75	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1550	24	2	Frangulla noviña do délfico nume	C	serventesio	fraN".gu.La nO".Bi.Ja do "dEl.fi.ko "nu.me	c	u.me	u,e	False		a-a-	----	cuarteto_lira	0.75	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1551	24	2	Con celme que sale miña poesía?	D	serventesio	koN "TEl.me ke "sa.le "mi.Ja po.E".si.a?	-	i.a	i,a	False		a-a-	----	cuarteto_lira	0.75	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1552	24	3	Os versos secainos sin esa lentura	E	serventesio	os "bEr.sos se".kaj.nos "siN "e.sa lEn".tu.ra	d	u.ra	u,a	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1553	24	3	Son aguas mui chirlas que causan arroyos	F	serventesio	"soN "a.Gwas "mu.i "tSir.las ke "kaw.saN a".Ro.jos	e	o.jos	o,o	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1554	24	3	E son carantoñas da literatura	E	serventesio	E "soN ka.ran".to.Jas da li.tE.ra".tu.ra	d	u.ra	u,a	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1555	24	3	Paxaros sin pruma con duros cañotos.	F	serventesio	pa".Sa.ros "siN "pru.ma koN "du.ros ka".Jo.tos.	e	o.tos	o,o	False		abab	abab	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	0.8333333333333333	Serie de cuarteto_lira			
+1556	25	1	Oh quen poidera,	a	romancillo	"O "kEN poj".De.ra,	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1557	25	1	Pillárte soa,	b	romancillo	pi".Lar.te "sO.a,	b	o.a	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1558	25	1	No seo amigo,	0	romancillo	no "se.o a".mi.Go,	-	i.Go	i,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1559	25	1	D' escura cova!	b	romancillo	des".ku.ra "kO.Ba!	b	o.Ba	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1560	25	1	E como edra,	a	romancillo	E "ko.mo "e.Dra,	a	e.Dra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1561	25	1	Que cenguidora,	b	romancillo	ke TeN.gi".Do.ra,	b	o.ra	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1562	25	1	Branca coluna,	0	romancillo	"braN.ka ko".lu.na,	-	u.na	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1563	25	1	Premente enrosca;	b	romancillo	prE".men.te en".Ros.ka;	b	os.ka	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1564	25	1	Cos brazos dárche,	0	romancillo	kos "bra.Tos "dar.tSe,	-	ar.tSe	a,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1565	25	1	Mil tenras voltas;	b	romancillo	"mil "tEn.Ras "bOl.tas;	b	ol.tas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1566	25	1	Decirch' o oido,	0	romancillo	de".Tir.tSo "oj.Do,	-	oj.Do	o,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1567	25	1	Mil tenras cousas;	b	romancillo	"mil "tEn.Ras "kow.sas;	b	ow.sas	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1568	25	1	E o término atopar da esquiva ruta,	0	romancillo	E o "ter.mi.no a.to".par da es".ki.Ba "Ru.ta,	-	u.ta	u,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1569	25	1	En breve hora!	b	romancillo	eN "brE.Be "O.ra!	b	o.ra	o,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance	0.9761904761904762			romance	0.9772727272727273		
+1570	26	1	Pol-o alto cantando,	0	romancillo	po.lo "al.to kan".tan.do,	-	an.do	a,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1571	26	1	O sonoroso vái;	a	romancillo	o so.no".ro.so "baj;	a	aj	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1572	26	1	Coa aguillada ó lombo,	0	romancillo	ko.a a.Gi".La.Da O "lom.bo,	-	om.bo	o,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1573	26	1	E garboso ademan;	a	romancillo	E gar".Bo.so a".De.maN;	-	e.maN	e,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1574	26	1	Tardío conducindo,	0	romancillo	tar".Di.o kon.du".Tin.do,	-	in.do	i,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1575	26	1	En nuite de luar,	a	romancillo	eN nu".i.te de lu".ar,	a	ar	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1576	26	1	Grave o carro de táboas,	0	romancillo	"gra.Be o "ka.Ro de "ta.Bo.as,	-	a.Bo.as	a,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1577	26	1	Anteposto quezáis;	a	romancillo	an.te".pOs.to ke".Tajs;	a	ajs	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1578	26	1	E cal quen non se cuide,	0	romancillo	E "kal "kEN "noN se "kwi.De,	-	i.De	i,e	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1579	26	1	Q' o poidan escuitar;	a	romancillo	"ko "pOj.DaN es.kwi".tar;	a	ar	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1580	26	1	Por cousas que n' esprica,	0	romancillo	por "kow.sas ke nes".pri.ka,	-	i.ka	i,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1581	26	1	D' un suïdoso afan,	a	romancillo	"duN su.i".Do.so "a.faN,	-	a.faN	a,a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1582	26	1	Mil pungentes recordos,	0	romancillo	"mil puN".gen.tes Re".kor.Dos,	-	or.Dos	o,o	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1583	26	1	Se prace en espallar;	a	romancillo	se "pra.Te eN es.pa".Lar;	a	ar	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1584	26	1	Mil vagas suïdades,	0	romancillo	"mil "ba.Gas su.i".Da.Des,	-	a.Des	a,e	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1585	26	1	Ceiband' os ecos vai;	a	romancillo	Tej".Ban.dos "E.kos "baj;	a	aj	a	False		-a---a-a-a---a-a	-a-a-a-a-a-a-a-a	romance	0.7321428571428572			romance	0.875		
+1586	26	2	E da pequena pátria a servidume,	0	romancillo	E da pe".ke.na "pa.trja a ser.Bi".Du.me,	-	u.me	u,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1587	26	2	Parece recordar...	a	romancillo	pa".re.Te Re.kor".Dar...	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1588	26	2	Ó pé do noto	0	romancillo	O "pE do "nO.to	-	o.to	o,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1589	26	2	Ben os mira ó pasar;	a	romancillo	"bEN os "mi.ra O pa".sar;	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1590	26	2	Q' en masa escura e infórme,	0	romancillo	"keN "ma.sa es".ku.ra E iF".for.me,	-	or.me	o,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1591	26	2	Ajuntados están;	a	romancillo	a.xun".ta.Dos es".taN;	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1592	26	2	E na nativa costa,	b	romancillo	E na na".ti.Ba "kOs.ta,	b	os.ta	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1593	26	2	Os escuita fungar:	a	romancillo	os es".kwi.ta fuN".gar:	a	ar	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1594	26	2	Parécelle que soan,	b	romancillo	pa".re.Te.Le ke "so.aN,	b	o.aN	o,a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1595	26	2	Intrépido compás,	a	romancillo	in".trE.pi.Do kom".pas,	a	as	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1596	26	2	Cuida, que do combate,	0	romancillo	"kwi.Da, ke do kom".ba.te,	-	a.te	a,e	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1597	26	2	Murmuran o siñal;	a	romancillo	mur".mu.raN o si".Jal;	a	al	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1598	26	2	En escadron formados,	0	romancillo	eN es".ka.DroN for".ma.Dos,	-	a.Dos	a,o	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1599	26	2	Cal gente de Breogán,	a	romancillo	"kal "gen.te de bre.o".GaN,	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
+1600	26	3	En falange de ferro ben tecida,	0	romancillo	eN fa".laN.ge de "fE.Ro "bEN te".Ti.Da,	-	i.Da	i,a	False		-a	-a	romance	1			romance	0.875		
+1601	26	3	Que s' aprest' a luitar.	a	romancillo	ke sa".pres.ta lu.i".tar.	a	ar	a	False		-a	-a	romance	1			romance	0.875		
 1602	27	1	Xóven, c‘ un tesouro	0	romancillo	"So.BeN, "kuN te".sow.ro	-	ow.ro	o,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1603	27	1	desperanzas ledas,	a	romancillo	des.pe".ran.Tas "le.Das,	a	e.Das	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1604	27	1	dono d‘os amores	0	romancillo	"do.no dos a".mo.res	-	o.res	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
@@ -1750,10 +1750,10 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1749	27	19	y-as mortaxas deixan...,	a	romancillo	"jas mor".ta.Sas "dej.SaN...,	a	ej.SaN	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1750	27	19	¡Xesus, Dios te ‘axude!	0	romancillo	¡"Se.sus, di".os te a".Su.De!	-	u.De	u,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1751	27	19	Pode ser que as sexan!	a	romancillo	"po.De "ser ke as "se.SaN!	a	e.SaN	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1752	27	20	¿Serán d‘ a compaña	f	romancillo	¿se".raN da kom".pa.Ja	f	a.Ja	a,a	False		abca	----	cuarteto_lira	0.553030303030303	estrofa_francisco_de_la_torre	0.6363636363636364	romance_heroico	0.9772727272727273		
-1753	27	20	duas q‘ â desfeita	a	romancillo	du.as "ka des".fej.ta	a	ej.ta	e,a	False		abca	----	cuarteto_lira	0.553030303030303	estrofa_francisco_de_la_torre	0.6363636363636364	romance_heroico	0.9772727272727273		
-1754	27	20	andan, ou enfermos	0	romancillo	"an.daN, "ow eF".fer.mos	g	er.mos	e,o	False		abca	----	cuarteto_lira	0.553030303030303	estrofa_francisco_de_la_torre	0.6363636363636364	romance_heroico	0.9772727272727273		
-1755	27	20	n-a parroquea ventana	f	romancillo	na pa.Ro".ke.a ben".ta.na	f	a.na	a,a	False		abca	----	cuarteto_lira	0.553030303030303	estrofa_francisco_de_la_torre	0.6363636363636364	romance_heroico	0.9772727272727273		
+1752	27	20	¿Serán d‘ a compaña	f	romancillo	¿se".raN da kom".pa.Ja	f	a.Ja	a,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
+1753	27	20	duas q‘ â desfeita	a	romancillo	du.as "ka des".fej.ta	a	ej.ta	e,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
+1754	27	20	andan, ou enfermos	0	romancillo	"an.daN, "ow eF".fer.mos	g	er.mos	e,o	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
+1755	27	20	n-a parroquea ventana	f	romancillo	na pa.Ro".ke.a ben".ta.na	f	a.na	a,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
 1756	27	21	Almas d‘ outro mundo,	0	romancillo	"al.mas "dow.tro "mun.do,	-	un.do	u,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1757	27	21	luces que n-as tréboas	a	romancillo	"lu.Tes ke nas "tre.Bo.as	a	e.Bo.as	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
 1758	27	21	brilás cal lostregos;	0	romancillo	bri".las "kal los".tre.Gos;	g	e.Gos	e,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
@@ -1808,10 +1808,10 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1807	29	7	ter pan e roupas algo millores,	A	none	"ter "paN E "Row.pas "al.Go mi".Lo.res,	a	o.res	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1808	29	7	y-algús aforros que pr‘ el valian	0	none	jal".Gus a".fo.Ros ke "prel "ba.ljaN	c	a.ljaN	a,a	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
 1809	29	7	mais q‘ a fortua d‘ un rico prócer.	A	none	majs "ka "for.tu.a "duN "Ri.ko "prO.Ter.	a	o.Ter	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1810	29	8	¡Qué estrano, s‘ eles representaban	0	none	¡"ke es".tra.no, "se.les Re.pre.sen".ta.BaN	c	a.BaN	a,a	False		ab-c	----	cuarteto_lira	0.5256410256410257	estrofa_francisco_de_la_torre	0.6923076923076923	romance_heroico	0.9615384615384616		
-1811	29	8	un mundo inteiro do sinsabores,	A	none	"uN "mun.do in".tej.ro do sin.sa".Bo.res,	d	o.res	o,e	False		ab-c	----	cuarteto_lira	0.5256410256410257	estrofa_francisco_de_la_torre	0.6923076923076923	romance_heroico	0.9615384615384616		
-1812	29	8	o trunfo n-unha xigante loita,	0	none	o "truF.fo "nu.Na Si".Gan.te "loj.ta,	-	oj.ta	o,a	False		ab-c	----	cuarteto_lira	0.5256410256410257	estrofa_francisco_de_la_torre	0.6923076923076923	romance_heroico	0.9615384615384616		
-1813	29	8	o premio a un fondo delor sen nome!	A	none	o "pre.mjo a "uN "fon.do de".lor seN "no.me!	a	o.me	o,e	False		ab-c	----	cuarteto_lira	0.5256410256410257	estrofa_francisco_de_la_torre	0.6923076923076923	romance_heroico	0.9615384615384616		
+1810	29	8	¡Qué estrano, s‘ eles representaban	0	none	¡"ke es".tra.no, "se.les Re.pre.sen".ta.BaN	c	a.BaN	a,a	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
+1811	29	8	un mundo inteiro do sinsabores,	A	none	"uN "mun.do in".tej.ro do sin.sa".Bo.res,	d	o.res	o,e	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
+1812	29	8	o trunfo n-unha xigante loita,	0	none	o "truF.fo "nu.Na Si".Gan.te "loj.ta,	-	oj.ta	o,a	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
+1813	29	8	o premio a un fondo delor sen nome!	A	none	o "pre.mjo a "uN "fon.do de".lor seN "no.me!	a	o.me	o,e	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
 1814	29	9	Enton d‘ os tempos que xa fuxiran	C	none	"en.toN dos "tEm.pos ke "Sa fu".Si.raN	e	i.raN	i,a	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
 1815	29	9	as relembranzas erguendo fóronse	A	none	as Re.lem".bran.Tas er".Gen.do "fo.ron.se	a	o.ron.se	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
 1816	29	9	n-o seu doido corazon, morto	D	none	no "sew "doj.Do ko".ra.ToN, "mOr.to	f	or.to	o,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
@@ -1984,86 +1984,86 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1983	32	14	Nos perderemos,	0	none	nos per.De".re.mos,	-	e.mos	e,o	False		-ab-ab	*	sexteto	0.9285714285714286	sexteto_lira	0.9285714285714286	Serie de sexteto			
 1984	32	14	Do van collidos,	aa	none	do "baN ko".Li.Dos,	z	i.Dos	i,o	False		-ab-ab	*	sexteto	0.9285714285714286	sexteto_lira	0.9285714285714286	Serie de sexteto			
 1985	32	14	Dos pátrios ceos no brando azul.	AB	none	dos "pa.trjos "TE.os no "bran.do a".Tul.	aa	ul	u	False		-ab-ab	*	sexteto	0.9285714285714286	sexteto_lira	0.9285714285714286	Serie de sexteto			
-1986	33	1	San Benito de Coba de Lobo	0	none	"saN be".ni.to de "ko.Ba de "lo.Bo	-	o.Bo	o,o	True		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1987	33	1	Ten n 'o cume un penedo furado,	A	none	"teN no "ku.me "uN pe".ne.Do fu".ra.Do,	a	a.Do	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1988	33	1	De tan rara virtude ortopédeca	0	none	de "taN "Ra.ra bir".tu.De or.to".pe.De.ka	-	e.De.ka	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1989	33	1	Que é o asombro d'o mundo cristiano.	A	none	ke "E o a".som.bro do "mun.do kris.ti".a.no.	a	a.no	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1990	33	2	Cando nace un miniño tolleito	0	none	"kan.do "na.Te "uN mi".ni.Jo to".Lej.to	-	ej.to	e,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1991	33	2	Seus parentes oférceno ó santo,	A	none	"sews pa".ren.tes o".fer.Te.no O "san.to,	a	an.to	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1992	33	2	E mitido n'un queipo de vimio	0	none	E mi".ti.Do "nuN "kej.po de "bi.mjo	-	i.mjo	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1993	33	2	Alá o levan, a festa en chegando.	A	none	a".la o "le.BaN, a "fEs.ta eN tSe".Gan.do.	a	an.do	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1994	33	3	Y-aos dous lados d'a boca d'a pena,	0	none	"ja.os "dows "la.Dos da "bo.ka da "pe.na,	-	e.na	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1995	33	3	Que lle colle d un lado á outro lado,	A	none	ke Le "ko.Le "duN "la.Do a: "ow.tro "la.Do,	a	a.Do	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1996	33	3	Din a nay y-a madriña d'o renco	B	none	"diN a "naj "ja ma".Dri.Ja do "ReN.ko	b	eN.ko	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1997	33	3	Pol-a gorxa de pedra pasándo-o:	A	none	po.la "gOr.Sa de "pE.Dra pa".san.do.o:	a	an.do.o	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1998	33	4	—Ten conta, santiño,	0	none	— "teN "kon.ta, san".ti.Jo,	-	i.Jo	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-1999	33	4	D'o meu tangaraño:	a	none	do "mew taN.ga".ra.Jo:	a	a.Jo	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2000	33	4	Doente ch'o deixo	b	none	do".en.te tSo "dej.So	b	ej.So	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2001	33	4	Devólvemo sano.	a	none	de".Bol.Be.mo "sa.no.	a	a.no	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2002	33	5	Y-ésto dito tres veces arreo,	b	none	"jes.to "di.to "tres "be.Tes a".Re.o,	b	e.o	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2003	33	5	Sin refolgo tomar nin descanso,	A	none	"siN Re".fol.Go to".mar niN des".kan.so,	a	an.so	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2004	33	5	O coitado d'o entangarañido	0	none	o koj".ta.Do do en.taN.ga.ra".Ji.Do	-	i.Do	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2005	33	5	Queda xa desentangarañado.	A	none	"ke.Da "Sa de.sen.taN.ga.ra".Ja.Do.	a	a.Do	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2006	33	6	San Benito de Coba de Lobo,	0	none	"saN be".ni.to de "ko.Ba de "lo.Bo,	-	o.Bo	o,o	True		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2007	33	6	San Benito quirido, meu santo,	A	none	"saN be".ni.to ki".ri.Do, "mew "san.to,	a	an.to	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2008	33	6	Tamen eu, probe vella achacosa,	0	none	"ta.meN "ew, "pro.Be "bE.La a.tSa".ko.sa,	-	o.sa	o,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2009	33	6	Que xa tiven de fillos un fato,	A	none	ke "Sa "ti.BeN de "fi.Los "uN "fa.to,	a	a.to	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2010	33	7	Xorobados d'o corpo ou d'a y-alma	C	none	So.ro".Ba.Dos do "kor.po "ow da "jal.ma	c	al.ma	a,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2011	33	7	D'a concencia ou d'os membros baldados,	A	none	da kon".Ten.Tja "ow dos "mem.bros bal".da.Dos,	a	a.Dos	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2012	33	7	Tamen eu vin buscar mediciña	0	none	"ta.meN "ew "biN bus".kar me.Di".Ti.Ja	-	i.Ja	i,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2013	33	7	Pr'os meus nenos n'o voso santuario.	A	none	pros "mews "ne.nos no "bO.so san.tu".a.rjo.	a	a.rjo	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2014	33	8	E despois de deixarvos n'as aras	C	none	E des".pojs de dej".Sar.Bos nas "a.ras	c	a.ras	a,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2015	33	8	Seis perniles de porco cebado,	A	none	"sejs per".ni.les de "pOr.ko Te".Ba.Do,	a	a.Do	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2016	33	8	Eu tamen, eu tamen, de fe chea,	0	none	"ew "ta.meN, "ew "ta.meN, de "fE "tSe.a,	-	e.a	e,a	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2017	33	8	Repitin aquel místico ensalmo:	A	none	Re".pi.tiN a".kel "mis.ti.ko en".sal.mo:	a	al.mo	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2018	33	9	—Señor San Benito,	0	none	— se".Jor "saN be".ni.to,	-	i.to	i,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2019	33	9	Meus fillos vos trayo;	a	none	"mews "fi.Los bos "tra.jo;	a	a.jo	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2020	33	9	Doentel-os deixo,	d	none	do.en".te.los "dej.So,	d	ej.So	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2021	33	9	Volvédemos sanos.	a	none	bol".Be.De.mos "sa.nos.	a	a.nos	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2022	33	10	Por tres veces chorosa roguéivolo;	d	none	por "tres "be.Tes tSo".ro.sa Ro".Gej.Bo.lo;	d	ej.Bo.lo	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2023	33	10	Todas tres sin me dar resultado,	A	none	"to.Das "tres "siN me "dar Re.sul".ta.Do,	a	a.Do	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2024	33	10	Y-os meus nenos entangarañidos	0	none	"jos "mews "ne.nos en.taN.ga.ra".Ji.Dos	-	i.Dos	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2025	33	10	Morren todos entangarañados.	A	none	"mO.ReN "to.Dos en.taN.ga.ra".Ja.Dos.	a	a.Dos	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2026	33	11	Verbo ardente d'a gran Democracia,	0	none	"bEr.Bo ar".Den.te da "graN de.mo".kra.Tja,	-	a.Tja	a,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2027	33	11	Novo Cristo d'os povos escravos,	A	none	"nO.Bo "kris.to dos "pO.Bos es".kra.Bos,	a	a.Bos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2028	33	11	N'estes tempos nacido pra azoute	0	none	"nes.tes "tEm.pos na".Ti.Do pra a".Tow.te	-	ow.te	o,e	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2029	33	11	De verdugos, de reis é tiranos,	A	none	de ber".Du.Gos, de "Rejs "E ti".ra.nos,	a	a.nos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2030	33	12	Tí, que á miña profunda miseria	0	none	"ti, ke a: "mi.Ja pro".fun.da mi".sE.rja	-	e.rja	e,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2031	33	12	Vés traguer o consolo agardado,	A	none	"bEs tra".Ger o kon".sO.lo a.Gar".Da.Do,	a	a.Do	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2032	33	12	Sin cubiza de laude, seguro	0	none	"siN ku".Bi.Ta de "law.De, se".Gu.ro	-	u.ro	u,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2033	33	12	De ben probe e mizquiño agasallo,	A	none	de "bEN "pro.Be E miT".ki.Jo a.Ga".sa.Lo,	a	a.Lo	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2034	33	13	Quer con Dios teñas pauto, ou c'o Demo,	E	none	"kEr koN di".os "te.Jas "paw.to, "ow ko "dE.mo,	e	e.mo	e,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2035	33	13	Tí serás dende agora o meu santo,	A	none	"ti se".ras "den.de a".Go.ra o "mew "san.to,	a	an.to	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2036	33	13	A quen diga, poñendo os meus fillos	0	none	a "kEN "di.Ga, po".Jen.do os "mews "fi.Los	-	i.Los	i,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2037	33	13	Baixo ó teu proteutor patronado:	A	none	"baj.So O "tew pro.tew".tor pa.tro".na.Do:	a	a.Do	a,o	False		ab-b	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2038	33	14	—Tribuno d'os servos.	E	none	— tri".Bu.no dos "sEr.Bos.	e	er.Bos	e,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2039	33	14	Meus nenos che trayo;	a	none	"mews "ne.nos tSe "tra.jo;	a	a.jo	a,o	False		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2040	33	14	Doentes ch'os deixo,	e	none	do".en.tes tSos "dej.So,	e	ej.So	e,o	True		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2041	33	14	Devólvemos sanos.	a	none	de".Bol.Be.mos "sa.nos.	a	a.nos	a,o	True		abab	abab	cuarteto_lira	1	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2042	33	15	Pois cecais que tan pronto lles chegue	0	none	"pojs Te".kajs ke "taN "pron.to Les "tSE.Ge	-	e.Ge	e,e	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2043	33	15	O calor meciñal d'o teu bafo,	A	none	o ka".lor me.Ti".Jal do "tew "ba.fo,	a	a.fo	a,o	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2044	33	15	Os meus nenos entangarañidos	F	none	os "mews "ne.nos en.taN.ga.ra".Ji.Dos	f	i.Dos	i,o	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2045	33	15	Quedarán desentangarañados.	A	none	ke.Da".raN de.sen.taN.ga.ra".Ja.Dos.	g	a.Dos	a,o	False		-abc	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2046	33	16	Todos éles naceron saniños	F	none	"to.Dos "e.les na".Te.roN sa".ni.Jos	f	i.Jos	i,o	False		ab-c	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2047	33	16	Cal repôlos en horto pechado.	A	none	"kal Re".po.los eN "Or.to pe".tSa.Do.	a	a.Do	a,o	False		ab-c	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2048	33	16	Mais despois, non sey cómo, torcéronse	0	none	majs des".pojs, "noN "sej "ko.mo, tor".Te.ron.se	-	e.ron.se	e,e	False		ab-c	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2049	33	16	E tortiños están ¡mal pocados!	A	none	E tor".ti.Jos es".taN ¡"mal po".ka.Dos!	g	a.Dos	a,o	False		ab-c	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2050	33	17	Este é crego d'entrambol-os remos	0	none	"es.te "E "krE.Go den.tram".bo.los "Re.mos	-	e.mos	e,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2051	33	17	Aquel outro cacique d'o raño,	A	none	a".kel "ow.tro ka".Ti.ke do "Ra.Jo,	a	a.Jo	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2052	33	17	Este ten un Marat n'as costelas,	G	none	"es.te "teN "uN ma".rat nas kos".tE.las,	h	e.las	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2053	33	17	Dóise aquel d'un Sylock n'o espiñazo.	A	none	"doj.se a".kel "duN sj".lok no es.pi".Ja.To.	a	a.To	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2054	33	18	¡Troca en homes de ben estes mónstros,	0	none	¡"tro.ka eN "O.mes de "bEN "es.tes "mons.tros,	-	ons.tros	o,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2055	33	18	Que nin mesmo que os viran meigallos:	A	none	ke niN "mEs.mo ke os "bi.raN mej".Ga.Los:	a	a.Los	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2056	33	18	N'unha gran xuventude d'estrelas	G	none	"nu.Na "graN Su.Ben".tu.De des".tre.las	h	e.las	e,a	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2057	33	18	Esta gran xuventude de sapos!	A	none	"es.ta "graN Su.Ben".tu.De de "sa.pos!	a	a.pos	a,o	False		-aba	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2058	33	19	¡Que logre un xiquera	G	none	¡ke "lo.Gre "uN Si".ke.ra	h	e.ra	e,a	False		a--b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2059	33	19	D'os meus tangarañes!	a	none	dos "mews taN.ga".ra.Jes!	-	a.Jes	a,e	False		a--b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2060	33	19	Doentes ch'os deixo,	0	none	do".en.tes tSos "dej.So,	-	ej.So	e,o	True		a--b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2061	33	19	Devólvemos sanos.	a	none	de".Bol.Be.mos "sa.nos.	a	a.nos	a,o	True		a--b	----	cuarteto_lira	0.8333333333333333	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2062	33	20	Eu ben sey que por esta velliña,	0	none	"ew "bEN "sej ke por "es.ta bE".Li.Ja,	-	i.Ja	i,a	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2063	33	20	Como queiras farás o milagro;	A	none	"ko.mo "kej.ras fa".ras o mi".la.Gro;	a	a.Gro	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2064	33	20	Y-os gallegos entangarañidos	0	none	"jos ga".Le.Gos en.taN.ga.ra".Ji.Dos	-	i.Dos	i,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
-2065	33	20	Vivirán desentangarañados.	A	none	bi.Bi".raN de.sen.taN.ga.ra".Ja.Dos.	a	a.Dos	a,o	False		-a-a	----	cuarteto_lira	0.9166666666666667	estrofa_francisco_de_la_torre	1	Serie de cuarteto_lira			
+1986	33	1	San Benito de Coba de Lobo	0	none	"saN be".ni.to de "ko.Ba de "lo.Bo	-	o.Bo	o,o	True		-a-a	-a-a	cantar	0.925			-			
+1987	33	1	Ten n 'o cume un penedo furado,	A	none	"teN no "ku.me "uN pe".ne.Do fu".ra.Do,	a	a.Do	a,o	False		-a-a	-a-a	cantar	0.925			-			
+1988	33	1	De tan rara virtude ortopédeca	0	none	de "taN "Ra.ra bir".tu.De or.to".pe.De.ka	-	e.De.ka	e,a	False		-a-a	-a-a	cantar	0.925			-			
+1989	33	1	Que é o asombro d'o mundo cristiano.	A	none	ke "E o a".som.bro do "mun.do kris.ti".a.no.	a	a.no	a,o	False		-a-a	-a-a	cantar	0.925			-			
+1990	33	2	Cando nace un miniño tolleito	0	none	"kan.do "na.Te "uN mi".ni.Jo to".Lej.to	-	ej.to	e,o	False		-a-a	-a-a	cantar	0.925			-			
+1991	33	2	Seus parentes oférceno ó santo,	A	none	"sews pa".ren.tes o".fer.Te.no O "san.to,	a	an.to	a,o	False		-a-a	-a-a	cantar	0.925			-			
+1992	33	2	E mitido n'un queipo de vimio	0	none	E mi".ti.Do "nuN "kej.po de "bi.mjo	-	i.mjo	i,o	False		-a-a	-a-a	cantar	0.925			-			
+1993	33	2	Alá o levan, a festa en chegando.	A	none	a".la o "le.BaN, a "fEs.ta eN tSe".Gan.do.	a	an.do	a,o	False		-a-a	-a-a	cantar	0.925			-			
+1994	33	3	Y-aos dous lados d'a boca d'a pena,	0	none	"ja.os "dows "la.Dos da "bo.ka da "pe.na,	-	e.na	e,a	False		-aba	-a-a	cantar	0.925			-			
+1995	33	3	Que lle colle d un lado á outro lado,	A	none	ke Le "ko.Le "duN "la.Do a: "ow.tro "la.Do,	a	a.Do	a,o	False		-aba	-a-a	cantar	0.925			-			
+1996	33	3	Din a nay y-a madriña d'o renco	B	none	"diN a "naj "ja ma".Dri.Ja do "ReN.ko	b	eN.ko	e,o	False		-aba	-a-a	cantar	0.925			-			
+1997	33	3	Pol-a gorxa de pedra pasándo-o:	A	none	po.la "gOr.Sa de "pE.Dra pa".san.do.o:	a	an.do.o	a,o	False		-aba	-a-a	cantar	0.925			-			
+1998	33	4	—Ten conta, santiño,	0	none	— "teN "kon.ta, san".ti.Jo,	-	i.Jo	i,o	False		-aba	-a-a	cantar	0.925			-			
+1999	33	4	D'o meu tangaraño:	a	none	do "mew taN.ga".ra.Jo:	a	a.Jo	a,o	False		-aba	-a-a	cantar	0.925			-			
+2000	33	4	Doente ch'o deixo	b	none	do".en.te tSo "dej.So	b	ej.So	e,o	False		-aba	-a-a	cantar	0.925			-			
+2001	33	4	Devólvemo sano.	a	none	de".Bol.Be.mo "sa.no.	a	a.no	a,o	False		-aba	-a-a	cantar	0.925			-			
+2002	33	5	Y-ésto dito tres veces arreo,	b	none	"jes.to "di.to "tres "be.Tes a".Re.o,	b	e.o	e,o	False		ab-b	-a-a	cantar	0.925			-			
+2003	33	5	Sin refolgo tomar nin descanso,	A	none	"siN Re".fol.Go to".mar niN des".kan.so,	a	an.so	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2004	33	5	O coitado d'o entangarañido	0	none	o koj".ta.Do do en.taN.ga.ra".Ji.Do	-	i.Do	i,o	False		ab-b	-a-a	cantar	0.925			-			
+2005	33	5	Queda xa desentangarañado.	A	none	"ke.Da "Sa de.sen.taN.ga.ra".Ja.Do.	a	a.Do	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2006	33	6	San Benito de Coba de Lobo,	0	none	"saN be".ni.to de "ko.Ba de "lo.Bo,	-	o.Bo	o,o	True		-a-a	-a-a	cantar	0.925			-			
+2007	33	6	San Benito quirido, meu santo,	A	none	"saN be".ni.to ki".ri.Do, "mew "san.to,	a	an.to	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2008	33	6	Tamen eu, probe vella achacosa,	0	none	"ta.meN "ew, "pro.Be "bE.La a.tSa".ko.sa,	-	o.sa	o,a	False		-a-a	-a-a	cantar	0.925			-			
+2009	33	6	Que xa tiven de fillos un fato,	A	none	ke "Sa "ti.BeN de "fi.Los "uN "fa.to,	a	a.to	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2010	33	7	Xorobados d'o corpo ou d'a y-alma	C	none	So.ro".Ba.Dos do "kor.po "ow da "jal.ma	c	al.ma	a,a	False		ab-b	-a-a	cantar	0.925			-			
+2011	33	7	D'a concencia ou d'os membros baldados,	A	none	da kon".Ten.Tja "ow dos "mem.bros bal".da.Dos,	a	a.Dos	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2012	33	7	Tamen eu vin buscar mediciña	0	none	"ta.meN "ew "biN bus".kar me.Di".Ti.Ja	-	i.Ja	i,a	False		ab-b	-a-a	cantar	0.925			-			
+2013	33	7	Pr'os meus nenos n'o voso santuario.	A	none	pros "mews "ne.nos no "bO.so san.tu".a.rjo.	a	a.rjo	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2014	33	8	E despois de deixarvos n'as aras	C	none	E des".pojs de dej".Sar.Bos nas "a.ras	c	a.ras	a,a	False		ab-b	-a-a	cantar	0.925			-			
+2015	33	8	Seis perniles de porco cebado,	A	none	"sejs per".ni.les de "pOr.ko Te".Ba.Do,	a	a.Do	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2016	33	8	Eu tamen, eu tamen, de fe chea,	0	none	"ew "ta.meN, "ew "ta.meN, de "fE "tSe.a,	-	e.a	e,a	False		ab-b	-a-a	cantar	0.925			-			
+2017	33	8	Repitin aquel místico ensalmo:	A	none	Re".pi.tiN a".kel "mis.ti.ko en".sal.mo:	a	al.mo	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2018	33	9	—Señor San Benito,	0	none	— se".Jor "saN be".ni.to,	-	i.to	i,o	False		-aba	-a-a	cantar	0.925			-			
+2019	33	9	Meus fillos vos trayo;	a	none	"mews "fi.Los bos "tra.jo;	a	a.jo	a,o	False		-aba	-a-a	cantar	0.925			-			
+2020	33	9	Doentel-os deixo,	d	none	do.en".te.los "dej.So,	d	ej.So	e,o	False		-aba	-a-a	cantar	0.925			-			
+2021	33	9	Volvédemos sanos.	a	none	bol".Be.De.mos "sa.nos.	a	a.nos	a,o	False		-aba	-a-a	cantar	0.925			-			
+2022	33	10	Por tres veces chorosa roguéivolo;	d	none	por "tres "be.Tes tSo".ro.sa Ro".Gej.Bo.lo;	d	ej.Bo.lo	e,o	False		ab-b	-a-a	cantar	0.925			-			
+2023	33	10	Todas tres sin me dar resultado,	A	none	"to.Das "tres "siN me "dar Re.sul".ta.Do,	a	a.Do	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2024	33	10	Y-os meus nenos entangarañidos	0	none	"jos "mews "ne.nos en.taN.ga.ra".Ji.Dos	-	i.Dos	i,o	False		ab-b	-a-a	cantar	0.925			-			
+2025	33	10	Morren todos entangarañados.	A	none	"mO.ReN "to.Dos en.taN.ga.ra".Ja.Dos.	a	a.Dos	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2026	33	11	Verbo ardente d'a gran Democracia,	0	none	"bEr.Bo ar".Den.te da "graN de.mo".kra.Tja,	-	a.Tja	a,a	False		-a-a	-a-a	cantar	0.925			-			
+2027	33	11	Novo Cristo d'os povos escravos,	A	none	"nO.Bo "kris.to dos "pO.Bos es".kra.Bos,	a	a.Bos	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2028	33	11	N'estes tempos nacido pra azoute	0	none	"nes.tes "tEm.pos na".Ti.Do pra a".Tow.te	-	ow.te	o,e	False		-a-a	-a-a	cantar	0.925			-			
+2029	33	11	De verdugos, de reis é tiranos,	A	none	de ber".Du.Gos, de "Rejs "E ti".ra.nos,	a	a.nos	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2030	33	12	Tí, que á miña profunda miseria	0	none	"ti, ke a: "mi.Ja pro".fun.da mi".sE.rja	-	e.rja	e,a	False		-a-a	-a-a	cantar	0.925			-			
+2031	33	12	Vés traguer o consolo agardado,	A	none	"bEs tra".Ger o kon".sO.lo a.Gar".Da.Do,	a	a.Do	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2032	33	12	Sin cubiza de laude, seguro	0	none	"siN ku".Bi.Ta de "law.De, se".Gu.ro	-	u.ro	u,o	False		-a-a	-a-a	cantar	0.925			-			
+2033	33	12	De ben probe e mizquiño agasallo,	A	none	de "bEN "pro.Be E miT".ki.Jo a.Ga".sa.Lo,	a	a.Lo	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2034	33	13	Quer con Dios teñas pauto, ou c'o Demo,	E	none	"kEr koN di".os "te.Jas "paw.to, "ow ko "dE.mo,	e	e.mo	e,o	False		ab-b	-a-a	cantar	0.925			-			
+2035	33	13	Tí serás dende agora o meu santo,	A	none	"ti se".ras "den.de a".Go.ra o "mew "san.to,	a	an.to	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2036	33	13	A quen diga, poñendo os meus fillos	0	none	a "kEN "di.Ga, po".Jen.do os "mews "fi.Los	-	i.Los	i,o	False		ab-b	-a-a	cantar	0.925			-			
+2037	33	13	Baixo ó teu proteutor patronado:	A	none	"baj.So O "tew pro.tew".tor pa.tro".na.Do:	a	a.Do	a,o	False		ab-b	-a-a	cantar	0.925			-			
+2038	33	14	—Tribuno d'os servos.	E	none	— tri".Bu.no dos "sEr.Bos.	e	er.Bos	e,o	False		abab	-a-a	cantar	0.925			-			
+2039	33	14	Meus nenos che trayo;	a	none	"mews "ne.nos tSe "tra.jo;	a	a.jo	a,o	False		abab	-a-a	cantar	0.925			-			
+2040	33	14	Doentes ch'os deixo,	e	none	do".en.tes tSos "dej.So,	e	ej.So	e,o	True		abab	-a-a	cantar	0.925			-			
+2041	33	14	Devólvemos sanos.	a	none	de".Bol.Be.mos "sa.nos.	a	a.nos	a,o	True		abab	-a-a	cantar	0.925			-			
+2042	33	15	Pois cecais que tan pronto lles chegue	0	none	"pojs Te".kajs ke "taN "pron.to Les "tSE.Ge	-	e.Ge	e,e	False		-abc	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2043	33	15	O calor meciñal d'o teu bafo,	A	none	o ka".lor me.Ti".Jal do "tew "ba.fo,	a	a.fo	a,o	False		-abc	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2044	33	15	Os meus nenos entangarañidos	F	none	os "mews "ne.nos en.taN.ga.ra".Ji.Dos	f	i.Dos	i,o	False		-abc	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2045	33	15	Quedarán desentangarañados.	A	none	ke.Da".raN de.sen.taN.ga.ra".Ja.Dos.	g	a.Dos	a,o	False		-abc	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2046	33	16	Todos éles naceron saniños	F	none	"to.Dos "e.les na".Te.roN sa".ni.Jos	f	i.Jos	i,o	False		ab-c	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2047	33	16	Cal repôlos en horto pechado.	A	none	"kal Re".po.los eN "Or.to pe".tSa.Do.	a	a.Do	a,o	False		ab-c	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2048	33	16	Mais despois, non sey cómo, torcéronse	0	none	majs des".pojs, "noN "sej "ko.mo, tor".Te.ron.se	-	e.ron.se	e,e	False		ab-c	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2049	33	16	E tortiños están ¡mal pocados!	A	none	E tor".ti.Jos es".taN ¡"mal po".ka.Dos!	g	a.Dos	a,o	False		ab-c	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2050	33	17	Este é crego d'entrambol-os remos	0	none	"es.te "E "krE.Go den.tram".bo.los "Re.mos	-	e.mos	e,o	False		-aba	-a-a	cantar	0.925			-			
+2051	33	17	Aquel outro cacique d'o raño,	A	none	a".kel "ow.tro ka".Ti.ke do "Ra.Jo,	a	a.Jo	a,o	False		-aba	-a-a	cantar	0.925			-			
+2052	33	17	Este ten un Marat n'as costelas,	G	none	"es.te "teN "uN ma".rat nas kos".tE.las,	h	e.las	e,a	False		-aba	-a-a	cantar	0.925			-			
+2053	33	17	Dóise aquel d'un Sylock n'o espiñazo.	A	none	"doj.se a".kel "duN sj".lok no es.pi".Ja.To.	a	a.To	a,o	False		-aba	-a-a	cantar	0.925			-			
+2054	33	18	¡Troca en homes de ben estes mónstros,	0	none	¡"tro.ka eN "O.mes de "bEN "es.tes "mons.tros,	-	ons.tros	o,o	False		-aba	-a-a	cantar	0.925			-			
+2055	33	18	Que nin mesmo que os viran meigallos:	A	none	ke niN "mEs.mo ke os "bi.raN mej".Ga.Los:	a	a.Los	a,o	False		-aba	-a-a	cantar	0.925			-			
+2056	33	18	N'unha gran xuventude d'estrelas	G	none	"nu.Na "graN Su.Ben".tu.De des".tre.las	h	e.las	e,a	False		-aba	-a-a	cantar	0.925			-			
+2057	33	18	Esta gran xuventude de sapos!	A	none	"es.ta "graN Su.Ben".tu.De de "sa.pos!	a	a.pos	a,o	False		-aba	-a-a	cantar	0.925			-			
+2058	33	19	¡Que logre un xiquera	G	none	¡ke "lo.Gre "uN Si".ke.ra	h	e.ra	e,a	False		a--b	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2059	33	19	D'os meus tangarañes!	a	none	dos "mews taN.ga".ra.Jes!	-	a.Jes	a,e	False		a--b	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2060	33	19	Doentes ch'os deixo,	0	none	do".en.tes tSos "dej.So,	-	ej.So	e,o	True		a--b	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2061	33	19	Devólvemos sanos.	a	none	de".Bol.Be.mos "sa.nos.	a	a.nos	a,o	True		a--b	----	cuarteto_lira	0.4083333333333333	estrofa_francisco_de_la_torre	0.575	-			
+2062	33	20	Eu ben sey que por esta velliña,	0	none	"ew "bEN "sej ke por "es.ta bE".Li.Ja,	-	i.Ja	i,a	False		-a-a	-a-a	cantar	0.925			-			
+2063	33	20	Como queiras farás o milagro;	A	none	"ko.mo "kej.ras fa".ras o mi".la.Gro;	a	a.Gro	a,o	False		-a-a	-a-a	cantar	0.925			-			
+2064	33	20	Y-os gallegos entangarañidos	0	none	"jos ga".Le.Gos en.taN.ga.ra".Ji.Dos	-	i.Dos	i,o	False		-a-a	-a-a	cantar	0.925			-			
+2065	33	20	Vivirán desentangarañados.	A	none	bi.Bi".raN de.sen.taN.ga.ra".Ja.Dos.	a	a.Dos	a,o	False		-a-a	-a-a	cantar	0.925			-			
 2066	34	1	Baite noi-	a	none	"baj.te "noj	a	oj	o	False		a---a-b	*	sétima	0.625			-			
 2067	34	1	te—Bay fuxin-	b	none	te — "baj "fu.SiN	-	u.SiN	u,i	False		a---a-b	*	sétima	0.625			-			
 2068	34	1	do—Vent' auro-	a	none	do — ben".taw.ro	-	aw.ro	a,o	False		a---a-b	*	sétima	0.625			-			
@@ -2152,11 +2152,11 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 2151	34	8	Paxariño alegre	aa	none	pa.Sa".ri.Jo a".lE.Gre	y	e.Gre	e,e	False		abc-bdcdc-ece-ff-g-g	-a-a-a-a-a-a-a-a-a-a	romance	0.23055555555555557			-			
 2152	34	8	Canta,	0	none	"kan.ta,	-	an.ta	a,a	True		abc-bdcdc-ece-ff-g-g	-a-a-a-a-a-a-a-a-a-a	romance	0.23055555555555557			-			
 2153	34	8	Canta por qu' ó millo medre	aa	none	"kan.ta por "ko "mi.Lo "me.Dre	y	e.Dre	e,e	False		abc-bdcdc-ece-ff-g-g	-a-a-a-a-a-a-a-a-a-a	romance	0.23055555555555557			-			
-2154	34	9	Cantor	ab	none	kan".tor	-	or	o	True		--a-a	aabab	quinteto	0.2791666666666667			-			
-2155	34	9	D' aurora	0	none	daw".ro.ra	-	o.ra	o,a	False		--a-a	aabab	quinteto	0.2791666666666667			-			
-2156	34	9	Alegre namorado	ac	none	a".lE.Gre na.mo".ra.Do	z	a.Do	a,o	False		--a-a	aabab	quinteto	0.2791666666666667			-			
-2157	34	9	As meniñas dille	0	none	as me".ni.Jas "di.Le	-	i.Le	i,e	False		--a-a	aabab	quinteto	0.2791666666666667			-			
-2158	34	9	Que xa sal ó sol dourado.	ac	none	ke "Sa "sal O "sOl dow".ra.Do.	z	a.Do	a,o	False		--a-a	aabab	quinteto	0.2791666666666667			-			
+2154	34	9	Cantor	ab	none	kan".tor	-	or	o	True		--a-a	ababa	lira	0.2791666666666667			-			
+2155	34	9	D' aurora	0	none	daw".ro.ra	-	o.ra	o,a	False		--a-a	ababa	lira	0.2791666666666667			-			
+2156	34	9	Alegre namorado	ac	none	a".lE.Gre na.mo".ra.Do	z	a.Do	a,o	False		--a-a	ababa	lira	0.2791666666666667			-			
+2157	34	9	As meniñas dille	0	none	as me".ni.Jas "di.Le	-	i.Le	i,e	False		--a-a	ababa	lira	0.2791666666666667			-			
+2158	34	9	Que xa sal ó sol dourado.	ac	none	ke "Sa "sal O "sOl dow".ra.Do.	z	a.Do	a,o	False		--a-a	ababa	lira	0.2791666666666667			-			
 2159	34	10	Qu' ó gaiteiro	0	none	"ko gaj".tej.ro	-	ej.ro	e,o	False		-a-a-abb	*	octavilla	0.5833333333333334			-			
 2160	34	10	Ben lavado	ac	none	"bEN la".Ba.Do	z	a.Do	a,o	False		-a-a-abb	*	octavilla	0.5833333333333334			-			
 2161	34	10	Ben vestido	0	none	"bEN bes".ti.Do	-	i.Do	i,o	False		-a-a-abb	*	octavilla	0.5833333333333334			-			

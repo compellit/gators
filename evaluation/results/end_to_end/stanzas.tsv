@@ -1,6 +1,6 @@
 poem_id	stanza_n	line_count	gold_stanza	pred_stanza_type	pred_stanza_subtype	correct	rhyme_pattern	expected_pattern
 1	1	4	cuarteto	cuarteto		1	abba	abba
-1	2	4	cuarteto	romance_arte_maior		0	-aab	-a-a
+1	2	4	cuarteto			0		
 1	3	3	terceto	terceto		1	aba	a-a
 1	4	3	terceto	terceto		1	aba	a-a
 2	1	3	tercerilla	tercerilla		1	a-a	a-a

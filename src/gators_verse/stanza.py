@@ -217,7 +217,7 @@ def adjusted_score(score, key, poem_scores, stanza_length=None):
     return score
 
 
-def resolve_stanza_output(results, winner, poem_scores=None, adjust=False):
+def resolve_stanza_output(results, winner, poem_scores=None, adjust=False, adjust_reported=True):
     poem_scores = poem_scores or {}
     entry = winner["entry"]
     stanza_length = score_stanza_length(winner)
@@ -292,7 +292,7 @@ def resolve_stanza_output(results, winner, poem_scores=None, adjust=False):
                 stanza_length,
             )
 
-    if adjust:
+    if adjust and adjust_reported:
         stanza_score = adjusted_score(
             stanza_score,
             stanza_type,
@@ -483,6 +483,10 @@ def annotate_stanza_types(poem_data, stanza_patterns):
         [results for _, _, results in stanza_scores],
         len(stanza_scores),
     )
+    # With a single stanza, how often a type wins in the poem says nothing
+    # about the stanza: the poem part still breaks ties between candidates,
+    # as for longer poems, but the reported score is the stanza's own fit.
+    single_stanza = len(stanza_scores) == 1
 
     for stanza_n, stanza, results in stanza_scores:
         winner = max(
@@ -494,6 +498,7 @@ def annotate_stanza_types(poem_data, stanza_patterns):
             winner,
             poem_scores,
             adjust=True,
+            adjust_reported=not single_stanza,
         )
         winner = output["winner"]
 

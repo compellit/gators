@@ -1017,6 +1017,7 @@
   },
   {
     "stanza_type": "romance",
+    "notes": ["Blocks of two or three lines (and quatrains of romance de arte maior, see there) are this type only as part of a series (continuity_min_verses, continuity_max_lines; min_verses stays 4, the minimum for a block on its own, which rhyme detection also uses): at least one even line must share its assonance with a rhymed line of the previous or next block, and that block must be of this type in the first round. A romance printed in verse paragraphs can have two-line paragraphs; a two-line block with its own assonance is not a romance. Blocks of fewer than four lines must also have unrhymed odd lines, so that couplets such as ab ba ba ab do not make one another romances (decision of 2026-12-07)."],
     "meter": [
       8
     ],
@@ -1026,7 +1027,9 @@
       "-a"
     ],
     "repeat_pattern": true,
-    "min_verses": 4
+    "min_verses": 4,
+    "continuity_min_verses": 2,
+    "continuity_max_lines": 3
   },
   {
     "stanza_type": "romancillo",
@@ -1042,11 +1045,13 @@
       "-a"
     ],
     "repeat_pattern": true,
-    "min_verses": 4
+    "min_verses": 4,
+    "continuity_min_verses": 2,
+    "continuity_max_lines": 3
   },
   {
     "stanza_type": "romance_arte_maior",
-    "notes": ["A type of the romance family, not a subtype of oitava or sexteto. refines_type is a precedence rule, not a hierarchy: oitava and sexteto are broad types for 8 and 6 lines of 9 or more syllables with any rhyme scheme, so a romance_arte_maior stanza of 8 or 6 lines fits them well; when one of them wins and romance_arte_maior scores at least 0.8, the stanza is output as romance_arte_maior, and oitava or sexteto does not appear in the output."],
+    "notes": ["A type of the romance family, not a subtype of oitava or sexteto. refines_type is a precedence rule, not a hierarchy: oitava and sexteto are broad types for 8 and 6 lines of 9 or more syllables with any rhyme scheme, so a romance_arte_maior stanza of 8 or 6 lines fits them well; when one of them wins and romance_arte_maior scores at least 0.8, the stanza is output as romance_arte_maior, and oitava or sexteto does not appear in the output.", "Quatrains are also subject to continuity_max_lines (4 here, 3 for romance and romancillo): a quatrain of 9 or more syllables with assonance on its even lines is romance_arte_maior only when its assonance continues in a neighbouring romance_arte_maior block, as in a romance heroico printed in quatrains; with a new assonance in every quatrain it falls to other types or no_type. Octosyllabic quatrains with their own assonance have a type of their own (cuarteta_asonantada); see the romance entry for shorter blocks (decision of 2026-12-07)."],
     "refines_type": ["oitava", "sexteto"],
     "meter": [
       9
@@ -1058,7 +1063,9 @@
       "-a"
     ],
     "repeat_pattern": true,
-    "min_verses": 4
+    "min_verses": 4,
+    "continuity_min_verses": 2,
+    "continuity_max_lines": 4
   },
   {
     "stanza_type": "silva_arromanzada",

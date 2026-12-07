@@ -40,7 +40,13 @@ def stanza_verse_type_similarity(stanza, entry):
 
 def score_stanza_entry(stanza, entry):
     observed_length = len(stanza)
-    if not entry_allowed_for_length(entry, observed_length):
+    # Blocks shorter than min_verses can take a type with
+    # "continuity_min_verses" only as part of a series: see
+    # apply_assonance_continuity. Rhyme detection does not use them.
+    if not (
+        entry_allowed_for_length(entry, observed_length)
+        or observed_length >= entry.get("continuity_min_verses", observed_length + 1)
+    ):
         return None
 
     finals = [data["final"] for _, data in stanza]
@@ -372,6 +378,79 @@ def second_round_score(result, poem_scores):
     return average_available(result["score"], poem_score)
 
 
+def first_round_outputs(stanza_scores):
+    return [
+        [
+            resolve_stanza_output(results, winner)
+            for winner in tied_max(results, key=lambda result: result["score"])
+        ]
+        for _, _, results in stanza_scores
+    ]
+
+
+def stanza_assonances(stanza, even_lines_only=False):
+    lines = stanza[1::2] if even_lines_only else stanza
+    return {
+        tuple(data["vowels"])
+        for _, data in lines
+        if data["final"] is not None and data["vowels"]
+    }
+
+
+def continues_assonance(index, entry, stanza_scores, outputs_by_stanza):
+    """Whether stanza ``index`` continues a neighbouring block of the entry's type.
+
+    True when an even line of the stanza shares its assonance with a rhymed
+    line of the previous or next stanza, and that stanza's first-round output
+    is the entry's type.
+    """
+    stanza_type = entry["stanza_type"]
+    even_assonances = stanza_assonances(stanza_scores[index][1], even_lines_only=True)
+    for neighbour in (index - 1, index + 1):
+        if not 0 <= neighbour < len(stanza_scores):
+            continue
+        if stanza_scores[neighbour][0] - stanza_scores[index][0] != neighbour - index:
+            continue
+        neighbour_types = set()
+        for output in outputs_by_stanza[neighbour]:
+            neighbour_types.update(output_score_keys(output))
+        if stanza_type not in neighbour_types:
+            continue
+        if even_assonances & stanza_assonances(stanza_scores[neighbour][1]):
+            return True
+    return False
+
+
+def odd_lines_unrhymed(stanza):
+    return all(data["final"] is None for _, data in stanza[0::2])
+
+
+def apply_assonance_continuity(stanza_scores, outputs_by_stanza):
+    """Drop entries with "continuity_max_lines" from short blocks that do not continue them.
+
+    A short block of a romance (two lines, or a quatrain of romance de arte
+    maior) is that type only as part of a series: its even-line assonance
+    must continue in a neighbouring block of the same type. Otherwise the
+    block falls to its other candidates, or gets no type. A block of fewer
+    than four lines carries only that assonance: its odd lines do not rhyme
+    (so that couplets such as ab ba ba ab do not make one another romances).
+    """
+    filtered = []
+    for index, (stanza_n, stanza, results) in enumerate(stanza_scores):
+        kept = []
+        for result in results:
+            entry = result["entry"]
+            if len(stanza) <= entry.get("continuity_max_lines", 0) and not (
+                (len(stanza) >= 4 or odd_lines_unrhymed(stanza))
+                and continues_assonance(index, entry, stanza_scores, outputs_by_stanza)
+            ):
+                continue
+            kept.append(result)
+        if kept:
+            filtered.append((stanza_n, stanza, kept))
+    return filtered
+
+
 def annotate_stanza_types(poem_data, stanza_patterns):
     stanza_score_rows = []
     if not stanza_patterns:
@@ -391,20 +470,14 @@ def annotate_stanza_types(poem_data, stanza_patterns):
     if not stanza_scores:
         return stanza_score_rows
 
-    first_round_winners_by_stanza = [
-        tied_max(
-            results,
-            key=lambda result: result["score"],
-        )
-        for _, _, results in stanza_scores
-    ]
-    first_round_outputs_by_stanza = [
-        [
-            resolve_stanza_output(results, winner)
-            for winner in winners
-        ]
-        for (_, _, results), winners in zip(stanza_scores, first_round_winners_by_stanza)
-    ]
+    first_round_outputs_by_stanza = first_round_outputs(stanza_scores)
+    stanza_scores = apply_assonance_continuity(
+        stanza_scores,
+        first_round_outputs_by_stanza,
+    )
+    if not stanza_scores:
+        return stanza_score_rows
+    first_round_outputs_by_stanza = first_round_outputs(stanza_scores)
     poem_scores = poem_stanza_scores(
         first_round_outputs_by_stanza,
         [results for _, _, results in stanza_scores],

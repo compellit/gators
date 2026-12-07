@@ -71,6 +71,7 @@
       11
     ],
     "meter_kind": "mixed",
+    "min_lines_per_meter": 1,
     "rhyme_kind": "consonante",
     "min_verses": 2
   },

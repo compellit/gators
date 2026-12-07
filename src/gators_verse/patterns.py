@@ -15,6 +15,10 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 MIXED_METER_DOMINANCE_THRESHOLD = 0.8
+# Floor on the meter similarity of every stanza type with a meter, unless
+# the entry sets its own min_meter_similarity: a block far from a type's
+# meter is not that type (it falls to other types, or gets no type).
+DEFAULT_MIN_METER_SIMILARITY = 0.85
 
 
 def load_patterns(file_name):
@@ -121,9 +125,7 @@ def meets_min_meter_similarity(entry, meter_score):
     # rhyme alone.
     if meter_score is None:
         return not entry.get("requires_meter")
-    threshold = entry.get("min_meter_similarity")
-    if threshold is None:
-        return True
+    threshold = entry.get("min_meter_similarity", DEFAULT_MIN_METER_SIMILARITY)
     return meter_score >= threshold
 
 
@@ -217,7 +219,14 @@ def stanza_meter_similarity(observed_meter, entry):
             (count / len(observed_meter) for count in closest_counts.values()),
             reverse=True,
         )
-        if (
+        min_lines = entry.get("min_lines_per_meter")
+        if min_lines is not None:
+            # Instead of the dominance rule: every meter must be the closest
+            # one for at least min_lines lines (silva: one 7 and one 11;
+            # lira: two of each).
+            if any(count < min_lines for count in closest_counts.values()):
+                return 0
+        elif (
             support
             and support[0] > MIXED_METER_DOMINANCE_THRESHOLD
             and (len(support) == 1 or support[1] <= 1 - MIXED_METER_DOMINANCE_THRESHOLD)

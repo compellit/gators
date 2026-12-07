@@ -44,10 +44,11 @@
   },
   {
     "stanza_type": "soledad",
-    "notes": ["Loose definition as in Rodríguez Fer (p. 39)"],
+    "notes": ["Loose definition as in Rodríguez Fer (p. 39)", "meter_kind max, as for tercerilla (decision of 2026-12-07): a tercet of arte menor, up to 8 syllables. The meter was exactly 8, so tercets of 6-syllable lines scored 0.75 and fell below the default meter floor."],
     "meter": [
       8
     ],
+    "meter_kind": "max",
     "repeat_meter": true,
     "rhyme_kind": "asonante",
     "patterns": [
@@ -73,9 +74,10 @@
   },
   {
     "stanza_type": "cantar",
-    "notes": ["Consonante rhyme is accepted too (rhyme_kind both), although Domínguez Caparrós defines the cantar with asonante rhyme: octosyllabic -a-a quatrains whose rhyme happens to be consonante (it contains the assonance) are cantares here; otherwise they got no fitting type (decision of November 2026).", "min_pattern_similarity 1.0 (decision of November 2026): lines 2 and 4 must rhyme. Without it the cantar, which accepts any arte menor quatrain, took the quatrains that fit no type (octosyllabic -aab, abbc, aabb, abab with assonance, unrhymed), often visibly (cert >= 0.75), including those that the meter constraint on cuarteto and serventesio keeps out of those types. On the 33 corpus files tested (with 4,388 of the 5,726 cantares), it moved 94 visible off-definition cantares to hidden types, against 6 correct visible cantares changed."],
+    "notes": ["Consonante rhyme is accepted too (rhyme_kind both), although Domínguez Caparrós defines the cantar with asonante rhyme: octosyllabic -a-a quatrains whose rhyme happens to be consonante (it contains the assonance) are cantares here; otherwise they got no fitting type (decision of November 2026).", "min_pattern_similarity 1.0 (decision of November 2026): lines 2 and 4 must rhyme. Without it the cantar, which accepts any arte menor quatrain, took the quatrains that fit no type (octosyllabic -aab, abbc, aabb, abab with assonance, unrhymed), often visibly (cert >= 0.75), including those that the meter constraint on cuarteto and serventesio keeps out of those types. On the 33 corpus files tested (with 4,388 of the 5,726 cantares), it moved 94 visible off-definition cantares to hidden types, against 6 correct visible cantares changed.", "min_meter_similarity 0.85 (decision of 2026-12-07): the cantar is a quatrain of arte menor. Without a floor, quatrains of 10 to 12 syllables with assonance on lines 2 and 4 were cantares (178 corpus cantares with meter similarity below 0.9, nearly all of them of 10 or more syllables; and the 11-syllable quatrains that are not romance_arte_maior because their assonance does not continue). 0.85 keeps quatrains of 9-syllable lines (0.89).", "min_meter_similarity raised from 0.85 to 0.95 (decision of 2026-12-07, after the corpus review): 0.85 still let 11-7-11-7 quatrains in (0.86), and the review found them and other arte mayor quatrains as cantares. 0.95 allows about one line one syllable off, as for cuarteto and serventesio."],
     "sources": ["José Domínguez Caparrós, Métrica española, p. 187 (asonante rhyme)", "Isabel Paraíso, La métrica española en su contexto románico, pp. 234-235 (cuarteta asonantada is another name for cantar or copla popular)"],
     "refines_type": ["romance", "romancillo"],
+    "min_meter_similarity": 0.95,
     "min_pattern_similarity": 1.0,
     "meter": [
       8
@@ -151,7 +153,7 @@
   },
   {
     "stanza_type": "cuarteto_lira",
-    "notes": ["Caparrós _Métrica_ (10.2.3) lists {7,11} combination as only requirement and gives examples 11-7-11-7 and 7-11-7-11. Paraíso (6.7) gives examples 11-11-7-7 and 7-7-11-11, also 11-7-11-11 and 7-11-7-7", "min_meter_similarity raised from 0.8 to 0.95 (decision of November 2026): only lines of 7 and 11 syllables (Rantanplan checks this as a hard condition). With 0.8, 28 of the 80 visible (cert >= 0.75) cuarteto_lira stanzas in the corpus were below 0.95, with lines of other lengths (e.g. 9-12-10-10, 8-7-7-10). 0.95 still allows about one line one syllable off.", "Known limitation (November 2026): the meter similarity is an average, so one line two syllables off can still pass 0.95. przca1-01970 stanza 1 (\"O gaiteiro de San Xulián\", a popular aabb copla, 9-11-11-11) scores 0.955 and stays a visible cuarteto_lira (cert 0.82): its 9-syllable line is equidistant from 7 and 11 and the other candidates are penalised for rhyme type, which cuarteto_lira (rhyme_kind both) does not score. A count-based rule (every line within one syllable of 7 or 11, at most one line using that tolerance) would remove it and keep the correct curros-aires-00186 stanza 2, whose 2-4 rhyme (amen/ben) is not detected; min_pattern_similarity 1.0 would remove both. Not implemented: it fixed this one stanza only. Revisit if more cases appear."],
+    "notes": ["Caparrós _Métrica_ (10.2.3) lists {7,11} combination as only requirement and gives examples 11-7-11-7 and 7-11-7-11. Paraíso (6.7) gives examples 11-11-7-7 and 7-7-11-11, also 11-7-11-11 and 7-11-7-7", "min_meter_similarity raised from 0.8 to 0.95 (decision of November 2026): only lines of 7 and 11 syllables (Rantanplan checks this as a hard condition). With 0.8, 28 of the 80 visible (cert >= 0.75) cuarteto_lira stanzas in the corpus were below 0.95, with lines of other lengths (e.g. 9-12-10-10, 8-7-7-10). 0.95 still allows about one line one syllable off.", "Known limitation (November 2026): the meter similarity is an average, so one line two syllables off can still pass 0.95. przca1-01970 stanza 1 (\"O gaiteiro de San Xulián\", a popular aabb copla, 9-11-11-11) scores 0.955 and stays a visible cuarteto_lira (cert 0.82): its 9-syllable line is equidistant from 7 and 11 and the other candidates are penalised for rhyme type, which cuarteto_lira (rhyme_kind both) does not score. A count-based rule (every line within one syllable of 7 or 11, at most one line using that tolerance) would remove it and keep the correct curros-aires-00186 stanza 2, whose 2-4 rhyme (amen/ben) is not detected; min_pattern_similarity 1.0 would remove both. Not implemented: it fixed this one stanza only. Revisit if more cases appear.", "Pattern -a-a (decision of 2026-12-07, after the corpus review): Paraíso (p. 242) cites Bécquer's assonant quatrains (11- 7a 11- 7a) as cuartetos lira. Without it, 7/11 quatrains with assonance on the even lines had no fitting type and went to cantar, endecha_real (7-11-7-11) or romance_arte_maior. A poem made of such quatrains is what Paraíso (p. 183) calls silva estrófica arromanzada (cuartetos heterométricos cambiantes, Bécquer); not modelled as a poem type yet."],
     "min_meter_similarity": 0.95,
     "meter": [
       7,
@@ -161,7 +163,8 @@
     "rhyme_kind": "both",
     "patterns": [
       "abab",
-      "abba"
+      "abba",
+      "-a-a"
     ],
     "stanza_length": 4
   },
@@ -219,6 +222,9 @@
   },
   {
     "stanza_type": "endecha_real",
+    "refines_type": "cuarteto_lira",
+    "notes": ["min_meter_similarity 0.9 (decision of 2026-12-07): a type defined by its meter (7-7-7-11), like the lira family (0.95); 0.9, as for copla_de_pé_quebrado, keeps a Spanish test endecha real scanned 8-8-7-12 (0.906). Without it, quatrains of 11s with assonance on the even lines that are not romance_arte_maior (their assonance does not continue in a neighbouring block) scored about 0.9 as endecha_real: 92 of 94 corpus endecha_real stanzas had meter similarity below 0.9. With the floor, 1 of the 2 corpus endecha_real stanzas before that change is lost.", "refines_type cuarteto_lira (decision of 2026-12-07, after the corpus review): a precedence rule, not a hierarchy. With cuarteto_lira accepting -a-a, a 7-7-7-11 assonant quatrain fits both; the endecha real, with its fixed meter, wins.", "rhyme_kind stays asonante (tested 2026-12-07): with both, the refinement also took consonant cuartetos lira rhyming abAB in 7-7-11-11 (Spanish 90, 95), and 96 was lost; Spanish 104/1 (7-7-7-11, consonant compañía/día) stays cuarteto_lira, as it was cantar before."],
+    "min_meter_similarity": 0.9,
     "meter": [
       7,
       7,
@@ -314,17 +320,20 @@
   },
   {
     "stanza_type": "lira",
-    "notes": ["Paraíso mentions several 'typical' orderings between the short and long members: 7-11-7-7-11, 7-11-11-7-11, 11-7-7-11-11. Jauralde (2020), in his section about *Quinteto-lira* (which he considers equivalent to *lira*), lists 3 examples with 7-11-7-7-11, but also 7-11-7-11-7.", "Meter: any mix of 7- and 11-syllable lines (meter_kind mixed, as for cuarteto_lira), not the fixed order 7-11-7-7-11 (decision of November 2026, after the orderings above; Rantanplan requires exactly 7-11-7-7-11). min_meter_similarity 0.95: lines of other lengths are not a lira (with the fixed order and no floor, octosyllabic ababb stanzas of Follas novas and 7/8 coplas were visible liras); the mixed score is 0 when nearly all lines are closest to one length, so a stanza of octosyllables is excluded. 0.95 still allows about one line one syllable off."],
+    "notes": ["Paraíso mentions several 'typical' orderings between the short and long members: 7-11-7-7-11, 7-11-11-7-11, 11-7-7-11-11. Jauralde (2020), in his section about *Quinteto-lira* (which he considers equivalent to *lira*), lists 3 examples with 7-11-7-7-11, but also 7-11-7-11-7.", "Meter: any mix of 7- and 11-syllable lines (meter_kind mixed, as for cuarteto_lira), not the fixed order 7-11-7-7-11 (decision of November 2026, after the orderings above; Rantanplan requires exactly 7-11-7-7-11). min_meter_similarity 0.95: lines of other lengths are not a lira (with the fixed order and no floor, octosyllabic ababb stanzas of Follas novas and 7/8 coplas were visible liras); the mixed score is 0 when nearly all lines are closest to one length, so a stanza of octosyllables is excluded. 0.95 still allows about one line one syllable off.", "Rhyme schemes (decision of 2026-12-07): Paraíso (p. 249) gives the typical 7a-11B-7a-7b-11B (ababb) and the variants 7a-11B-11A-7a-11B (abaab) and 11A-7b-7a-11B-11A (ababa); all three are accepted. Rantanplan accepts only ababb.", "min_lines_per_meter 2 (decision of 2026-12-07): at least two lines closest to 7 and two closest to 11, as in every ordering in Paraíso (7-11-7-7-11, 7-11-11-7-11, 11-7-7-11-11) and in Jauralde's classical and Romantic liras (7-11-7-7-11, also 7-11-7-11-7). Jauralde's quintets with four 11s (Vallejo 11-11-11-7-11, assonant, 'nada clásico'; Rafael Núñez 7-11-11-11-11, which 'se aleja de la lira'; Cirlot 11-11-11-11-7, under the sapphic and alcaic varieties) are not liras here. Without it, the rhyme variants made 41 corpus quintets in four 11s and one 7 liras (avvalb-00376, iglmar-00670); with it they stay quinteto."],
     "meter": [
       7,
       11
     ],
     "meter_kind": "mixed",
+    "min_lines_per_meter": 2,
     "min_meter_similarity": 0.95,
     "repeat_meter": false,
     "rhyme_kind": "consonante",
     "patterns": [
-      "ababb"
+      "ababb",
+      "abaab",
+      "ababa"
     ],
     "stanza_length": 5
   },
@@ -423,7 +432,7 @@
   },
   {
     "stanza_type": "copla_de_pé_quebrado",
-    "notes": ["Spanish: copla de pie quebrado. Octosyllables combined with broken lines (pés quebrados), the tetrasyllable, half of the octosyllable; consonant rhyme. Paraíso: the copla de arte menor and the copla castellana admit broken lines, usually in symmetric positions but also elsewhere, and the medieval coplas de pie quebrado include stanzas of 8, 6, 10 or any other number of lines. Caparrós: the broken line has four metrical syllables, or five when the previous octosyllable is oxytone or there is synalepha between the lines (compensation).", "Our decisions, not from the sources: any number of lines from 4; rhyme scheme open (pattern '1' repeated: the pattern score is the share of lines that rhyme with another line of the stanza); broken lines of 4 or 5 syllables (a 5 scores 0.8 against 4); min_meter_similarity 0.9, lower than the lira family's 0.95 so that a manriqueña with two 5-syllable broken lines (0.93) passes; requires_meter, as for silva. Only octosyllables and their broken lines: heterometric sextets such as 12-12-5 or 14-14-7 (Curros) are not coplas de pie quebrado (Paraíso treats them as symmetric sextets, section 8.6).", "As a mixed-meter type, the 80% dominance rule applies: a stanza with only one broken line among five or more octosyllables scores 0 for meter.", "refines_type is a precedence rule, not a hierarchy: copla_de_pé_quebrado is a type of its own, not a subtype of octavilla or sextilla. Those accept any rhyme in 8 and 6 lines of up to 8 syllables, so a copla de pie quebrado of 8 or 6 lines fits them perfectly; when one of them wins and copla_de_pé_quebrado scores at least 0.8, the stanza is output as copla_de_pé_quebrado (with its subtype, e.g. estrofa_manriqueña), and octavilla or sextilla does not appear in the output."],
+    "notes": ["Spanish: copla de pie quebrado. Octosyllables combined with broken lines (pés quebrados), the tetrasyllable, half of the octosyllable; consonant rhyme. Paraíso: the copla de arte menor and the copla castellana admit broken lines, usually in symmetric positions but also elsewhere, and the medieval coplas de pie quebrado include stanzas of 8, 6, 10 or any other number of lines. Caparrós: the broken line has four metrical syllables, or five when the previous octosyllable is oxytone or there is synalepha between the lines (compensation).", "Our decisions, not from the sources: any number of lines from 4 (from 3 since the corpus review, see below); rhyme scheme open (pattern '1' repeated: the pattern score is the share of lines that rhyme with another line of the stanza); broken lines of 4 or 5 syllables (a 5 scores 0.8 against 4); min_meter_similarity 0.9, lower than the lira family's 0.95 so that a manriqueña with two 5-syllable broken lines (0.93) passes; requires_meter, as for silva. Only octosyllables and their broken lines: heterometric sextets such as 12-12-5 or 14-14-7 (Curros) are not coplas de pie quebrado (Paraíso treats them as symmetric sextets, section 8.6).", "As a mixed-meter type, the 80% dominance rule applies: a stanza with only one broken line among five or more octosyllables scores 0 for meter.", "refines_type is a precedence rule, not a hierarchy: copla_de_pé_quebrado is a type of its own, not a subtype of octavilla or sextilla. Those accept any rhyme in 8 and 6 lines of up to 8 syllables, so a copla de pie quebrado of 8 or 6 lines fits them perfectly; when one of them wins and copla_de_pé_quebrado scores at least 0.8, the stanza is output as copla_de_pé_quebrado (with its subtype, e.g. estrofa_manriqueña), and octavilla or sextilla does not appear in the output.", "min_verses 3 (decision of 2026-12-07, after the corpus review): Paraíso: the medieval coplas de pie quebrado include stanzas of 8, 6, 10 or any other number of lines. Tercets 8-8-4 printed as separate stanzas (lossoa-00943) were tercerillas."],
     "sources": ["Isabel Paraíso, La métrica española en su contexto románico, section 10.4, p. 269 (copla de pie quebrado); pp. 113 and 126 (the tetrasyllable as the pie quebrado of the octosyllable); section 12.2, pp. 278-279 (décima de pie quebrado)", "José Domínguez Caparrós, Métrica española, pp. 66-67 (the broken line: four metrical syllables, five with compensation)"],
     "refines_type": ["octavilla", "sextilla"],
     "meter": [
@@ -438,7 +447,7 @@
       "1"
     ],
     "repeat_pattern": true,
-    "min_verses": 4
+    "min_verses": 3
   },
   {
     "stanza_type": "estrofa_manriqueña",
@@ -967,7 +976,7 @@
   },
   {
     "stanza_type": "ovillejo",
-    "refines_type": "copla_de_pé_quebrado",
+        "refines_type": "copla_de_pé_quebrado",
     "min_pattern_similarity": 1.0,
     "meter": [
       8,
@@ -980,6 +989,29 @@
       8,
       8,
       8
+    ],
+    "repeat_meter": false,
+    "rhyme_kind": "consonante",
+    "patterns": [
+      "aabbcccddc"
+    ],
+    "stanza_length": 10
+  },
+  {
+    "stanza_type": "ovillejo",
+    "notes": ["Hendecasyllabic ovillejo (decision of 2026-12-07): the ovillejo scheme in arte mayor, with hendecasyllables and short broken lines, as in rare poem 308 (11-3-11-3-11-5-11-11-11-11). Added when the default meter floor left these stanzas below the octosyllabic entries."],
+    "min_pattern_similarity": 1.0,
+    "meter": [
+      11,
+      3,
+      11,
+      3,
+      11,
+      5,
+      11,
+      11,
+      11,
+      11
     ],
     "repeat_meter": false,
     "rhyme_kind": "consonante",
@@ -1017,7 +1049,11 @@
   },
   {
     "stanza_type": "romance",
-    "notes": ["Blocks of two or three lines (and quatrains of romance de arte maior, see there) are this type only as part of a series (continuity_min_verses, continuity_max_lines; min_verses stays 4, the minimum for a block on its own, which rhyme detection also uses): at least one even line must share its assonance with a rhymed line of the previous or next block, and that block must be of this type in the first round. A romance printed in verse paragraphs can have two-line paragraphs; a two-line block with its own assonance is not a romance. Blocks of fewer than four lines must also have unrhymed odd lines, so that couplets such as ab ba ba ab do not make one another romances (decision of 2026-12-07)."],
+    "refines_type": [
+      "octavilla",
+      "sextilla"
+    ],
+    "notes": ["Blocks of two or three lines (and quatrains of romance de arte maior, see there) are this type only as part of a series (continuity_min_verses, continuity_max_lines; min_verses stays 4, the minimum for a block on its own, which rhyme detection also uses): at least one even line must share its assonance with a rhymed line of the previous or next block, and that block must be of this type in the first round. A romance printed in verse paragraphs can have two-line paragraphs; a two-line block with its own assonance is not a romance. Blocks of fewer than four lines must also have unrhymed odd lines, so that couplets such as ab ba ba ab do not make one another romances (decision of 2026-12-07).", "refines_type octavilla, sextilla (decision of 2026-12-07, after the corpus review), as for romancillo: a precedence rule, not a hierarchy. Octavilla and sextilla accept any rhyme in 8 and 6 lines of up to 8 syllables, so an octosyllabic romance printed in 8- or 6-line blocks fits them perfectly. Before, such blocks were often refined to romancillo (an octosyllable scores 7/8 against it); with romancillo's floor of 0.9 they stayed octavilla."],
     "meter": [
       8
     ],
@@ -1033,12 +1069,13 @@
   },
   {
     "stanza_type": "romancillo",
-    "notes": ["A type of the romance family, not a subtype of octavilla or sextilla. refines_type is a precedence rule, not a hierarchy: octavilla and sextilla accept any rhyme in 8 and 6 lines of up to 8 syllables, so a romancillo of 8 or 6 lines fits them perfectly; when one of them wins and romancillo scores at least 0.8, the stanza is output as romancillo, and octavilla or sextilla does not appear in the output."],
+    "notes": ["A type of the romance family, not a subtype of octavilla or sextilla. refines_type is a precedence rule, not a hierarchy: octavilla and sextilla accept any rhyme in 8 and 6 lines of up to 8 syllables, so a romancillo of 8 or 6 lines fits them perfectly; when one of them wins and romancillo scores at least 0.8, the stanza is output as romancillo, and octavilla or sextilla does not appear in the output.", "min_meter_similarity 0.9 (decision of 2026-12-07, after the corpus review): with the default 0.85, blocks alternating 10s and 6s (10-6-10-6..., exactly 0.85) were romancillos; they are neither romancillo nor silva arromanzada. In rdrcos-04801 these blocks, as romancillos, pulled a textbook seguidilla real (10-6-10-6) to romancillo in the second round."],
     "refines_type": ["octavilla", "sextilla"],
     "meter": [
       7
     ],
     "meter_kind": "max",
+    "min_meter_similarity": 0.9,
     "repeat_meter": true,
     "rhyme_kind": "asonante",
     "patterns": [
@@ -1069,27 +1106,31 @@
   },
   {
     "stanza_type": "silva_arromanzada",
+    "notes": ["The 80% dominance rule stays here, unlike silva (min_lines_per_meter 1): with it, a romance de arte maior whose stanzas close with one 7 (11-11-11-11-11-11-11-7, assonant on the even lines) scored 1.0 as silva_arromanzada (decision of 2026-12-07). Like silva (decision of 2026-12-07): at least 9 lines (5 since the corpus review, see below), min_meter_similarity 0.95 and requires_meter, so that shorter 7/11 stanzas go to other types; without them, silva_arromanzada took quatrains that no other type fitted (367 corpus blocks of fewer than 9 lines, 441 once romance_arte_maior quatrains needed continuity).", "min_verses 5 (decision of 2026-12-07, after the corpus review): the 9-line minimum copied from silva removed real short silvas arromanzadas (6- and 8-line blocks of 7s and 11s with even-line assonance, e.g. mosmux-04668, castro-follas-novas-00047) and sent them to romancillo or octavilla. The reason for silva's minimum (short rhymed 7/11 blocks belong to the lira family) does not hold here: 5 lines and more have no other type for 7/11 with assonance, and quatrains go to cuarteto_lira (pattern -a-a) and endecha_real."],
     "meter": [
       7,
       11
     ],
     "meter_kind": "mixed",
+    "requires_meter": true,
+    "min_meter_similarity": 0.95,
     "rhyme_kind": "asonante",
     "patterns": [
       "-a"
     ],
     "repeat_pattern": true,
-    "min_verses": 4
+    "min_verses": 5
   },
   {
     "stanza_type": "silva",
-    "notes": ["A free series of 7- and 11-syllable lines in any order, with consonant rhyme in any order; some lines may stay unrhymed (sueltos). As a stanza type, a block of silva (Paraíso's paraestrofas, irregular groups of lines of a silva). Pattern '1' repeated: the pattern score is the share of lines that rhyme with another line of the stanza.", "Our decisions, not from the sources, to fit silva with the other types: at least 9 lines, so that shorter 7/11 stanzas go to the lira family (cuarteto_lira, lira, sexteto_lira, sétima_lira) and 7/11 octaves stay oitava (see the oitava lira point in the dev notes); min_meter_similarity 0.95, as for the lira family, so that stanzas in other meters (e.g. espinelas in octosyllables) are not silvas; requires_meter, so that without meter (no Gama) a fully rhymed stanza is not a silva on rhyme alone.", "Caparrós's definition also includes a combination of hendecasyllables only ('combinación asimétrica de endecasílabos, o de endecasílabos y heptasílabos'); with meter_kind mixed, a block of only 11s is not a silva here."],
+    "notes": ["A free series of 7- and 11-syllable lines in any order, with consonant rhyme in any order; some lines may stay unrhymed (sueltos). As a stanza type, a block of silva (Paraíso's paraestrofas, irregular groups of lines of a silva). Pattern '1' repeated: the pattern score is the share of lines that rhyme with another line of the stanza.", "Our decisions, not from the sources, to fit silva with the other types: at least 9 lines, so that shorter 7/11 stanzas go to the lira family (cuarteto_lira, lira, sexteto_lira, sétima_lira) and 7/11 octaves stay oitava (see the oitava lira point in the dev notes); min_meter_similarity 0.95, as for the lira family, so that stanzas in other meters (e.g. espinelas in octosyllables) are not silvas; requires_meter, so that without meter (no Gama) a fully rhymed stanza is not a silva on rhyme alone.", "Caparrós's definition also includes a combination of hendecasyllables only ('combinación asimétrica de endecasílabos, o de endecasílabos y heptasílabos'); with meter_kind mixed, a block of only 11s is not a silva here.", "min_lines_per_meter 1 (decision of 2026-12-07): the silva has no proportion between 7s and 11s, so instead of the 80% dominance rule it needs at least one line closest to 7 and one closest to 11. A block of 11s with a single 7 is a silva; a block of only 11s is still not one."],
     "sources": ["Isabel Paraíso, La métrica española en su contexto románico, pp. 174-176 (silva italiana: 11- and 7-syllable lines in the order the poet chooses, consonant rhyme with some unrhymed lines, usually more than twenty lines, unbroken or in irregular groups)", "José Domínguez Caparrós, Métrica española, section 11.2.2: 'combinación asimétrica de endecasílabos, o de endecasílabos y heptasílabos, con rima consonante libremente dispuesta, y con la posibilidad de dejar algunos versos sueltos'"],
     "meter": [
       7,
       11
     ],
     "meter_kind": "mixed",
+    "min_lines_per_meter": 1,
     "requires_meter": true,
     "min_meter_similarity": 0.95,
     "rhyme_kind": "consonante",

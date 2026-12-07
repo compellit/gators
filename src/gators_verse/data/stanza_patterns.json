@@ -999,7 +999,7 @@
   },
   {
     "stanza_type": "ovillejo",
-    "notes": ["Hendecasyllabic ovillejo (decision of 2026-12-07): the ovillejo scheme in arte mayor, with hendecasyllables and short broken lines, as in rare poem 308 (11-3-11-3-11-5-11-11-11-11). Added when the default meter floor left these stanzas below the octosyllabic entries."],
+    "notes": ["Hendecasyllabic ovillejo (decision of 2026-12-07): the ovillejo scheme in arte mayor, with hendecasyllables and short broken lines, as in rare poem 308, whose broken lines have 3 to 6 syllables (e.g. 11-3-11-3-11-5-11-11-11-11). Added when the default meter floor left these stanzas below the octosyllabic entries. The broken lines are given as 3, as in the octosyllabic entry; the meter score is an average, so lines of 2 to 6 pass."],
     "min_pattern_similarity": 1.0,
     "meter": [
       11,
@@ -1007,7 +1007,7 @@
       11,
       3,
       11,
-      5,
+      3,
       11,
       11,
       11,

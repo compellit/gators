@@ -87,7 +87,7 @@ and which work was preferred where they disagree.
 | `copla_real` | 10 | 8 | 25 schemes, e.g. `aababccdcd` | consonant | refines `décima_antiga` |
 | `décima_antiga` | 10 | 8 | two quintillas, which may share rhymes (175 schemes, e.g. `abaabcbccb`) | consonant |  |
 | `espinela` | 10 | 8 | `abbaaccddc` | consonant | refines `décima_antiga` |
-| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8, 8-3-8-3-8-3-8-8-8-8 or 11-3-11-3-11-5-11-11-11-11 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` |
+| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8, 8-3-8-3-8-3-8-8-8-8 or 11-3-11-3-11-3-11-11-11-11 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` |
 | `seguidilla_chamberga` | 10 | 7-5-7-5-3-7-3-7-3-7 | `-a-abbccdd` | per rhyme |  |
 | `romance` | 4 or more; 2 or 3 in a series | 8 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
 | `romancillo` | 4 or more; 2 or 3 in a series | up to 7 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |

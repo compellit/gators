@@ -4,12 +4,13 @@
 
 Galician Tool for Rhyme and Stanza · 🐊
 
-Gators finds the rhymes of Galician poems and assigns verse, stanza and
-poem types. It transcribes each line with [Trasgo](https://github.com/compellit/trasgo),
-takes the rhyme from the stressed vowel of the line's last word, groups lines
-into assonant and consonant rhymes, and scores each stanza and poem against
-51 stanza types and 10 poem types, defined in `src/gators_verse/data/` and
-listed in [`docs/STANZA_AND_POEM_TYPES.md`](docs/STANZA_AND_POEM_TYPES.md#types).
+Gators finds the rhymes of Galician poems and assigns verse, stanza and poem
+types. It transcribes each line with
+[Trasgo](https://github.com/compellit/trasgo), takes the rhyme from the
+stressed vowel of the line's last word, groups lines into assonant and
+consonant rhymes, and scores each stanza and poem against 52 stanza types and
+10 poem types, defined in `src/gators_verse/data/` and listed in
+[`docs/STANZA_AND_POEM_TYPES.md`](docs/STANZA_AND_POEM_TYPES.md#types).
 
 Stanza and poem types depend on meter (an `abba` quatrain is a redondilla in
 octosyllables and a cuarteto in hendecasyllables), and rhyme detection is more
@@ -121,20 +122,27 @@ Gators was evaluated on two sets of annotated poems:
   255 stanzas with a gold stanza type and gold rhyme. It covers 18 stanza
   types, but only 11 with five or more stanzas;
 - poems from a corpus of Galician poetry (about 155,000 lines, 1777-1908; not
-  redistributable): 73 poems, 356 stanzas with a gold stanza type, covering
-  36 stanza types.
+  redistributable): 117 poems, 445 stanzas with a gold stanza type, covering
+  45 stanza types.
 
-Together they cover 37 of the 49 stanza types. The other 12 are rare: in the
-whole corpus, Gators assigns them to 54 of 18,421 stanzas (0.3%).
+Together they cover 46 of the 52 stanza types. The other 6 are rare: in the
+whole corpus, Gators assigns them to 27 of 18,421 stanzas (0.15%).
 
 | End to end (Gama normalization and meter) | Rhyme F1, all pairs | Rhyme F1, mean per poem | Stanza type accuracy |
 |---|---|---|---|
 | Public test set | 98.24% | 96.89% | 97.25% |
-| Corpus | not evaluated | not evaluated | 86.1%* |
+| Corpus | not evaluated | not evaluated | 86.7%* |
 
-\* Estimated for the whole corpus from a sample of 61 of the 73 poems; the
-other 12 were chosen to cover stanza types missing from the sample, and
-Gators gets 86.7% of their stanzas right.
+\* Estimated for the whole corpus from a sample of 61 of the 117 poems, with
+the gold labels as first annotated. During error analysis of Gators's results,
+we revised 9 of these labels, 6 of them to new types added as a result of the
+error analysis (silva or oitava lira). Only stanzas where Gators and the gold
+disagreed were reviewed, and all 9 revised labels match Gators's prediction.
+With the revised labels, the estimate is 89.0%. The changes in version 1.2.0
+were developed on the other 56 poems, chosen to cover stanza types missing
+from the sample. On the sample, run once at the end, the code before these
+changes scores 86.0% and version 1.2.0 scores 86.7% (88.2% and 89.0% with the
+revised labels).
 
 Without Gama and without meter in the input, stanza type accuracy on the
 public test set falls to 32.94% (rhyme F1 94.30%).

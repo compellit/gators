@@ -3,8 +3,9 @@
 Gators assigns a stanza type to each stanza and a poem type to each poem
 by scoring them against the entries of two files:
 
-- `src/gators_verse/data/stanza_patterns.json` (52 stanza types; two
-  of them require two entries, for 54 entries in total)
+- `src/gators_verse/data/stanza_patterns.json` (52 stanza types; the
+  `ovillejo` has three entries and the `estrofa_manriqueña` two, for 55
+  entries in total)
 - `src/gators_verse/data/poem_patterns.json` (10 poem types)
 
 Each entry describes one type: its rhyme scheme, meter, rhyme type, and, for
@@ -44,31 +45,31 @@ and which work was preferred where they disagree.
 | `pareado` | 2 | 3 to 20 | `aa` | either |  |
 | `tercerilla` | 3 | up to 8 | `a-a` | consonant |  |
 | `terceto` | 3 | 9 or more | `-aa`, `a-a`, `aa-` | consonant |  |
-| `soledad` | 3 | 8 | `a-a` | assonant |  |
+| `soledad` | 3 | up to 8 | `a-a` | assonant |  |
 | `terceto_monorrimo` | 3 | 9 or more | `aaa` | consonant | refines `terceto` |
 | `cantar` | 4 | up to 8 | `-a-a` | either | refines `romance`, `romancillo` |
 | `cuaderna_vía` | 4 | 14 | `aaaa` | consonant |  |
 | `cuarteta` | 4 | up to 8 | `abab` | consonant | refines `cantar` |
 | `cuarteta_asonantada` | 4 | up to 8 | `abab` | assonant | refines `romance`, `romancillo` |
 | `cuarteto` | 4 | 9 or more | `abba` | consonant |  |
-| `cuarteto_lira` | 4 | 7 and 11 | `abab`, `abba` | either |  |
+| `cuarteto_lira` | 4 | 7 and 11 | `abab`, `abba`, `-a-a` | either |  |
 | `estrofa_francisco_de_la_torre` | 4 | 11-11-11-7 | `----` | any | subtype of `cuarteto_lira` |
 | `estrofa_sáfica` | 4 | 11-11-11-5 | `----` | any | subtype of `cuarteto_lira` |
 | `estrofa_alcaica` | 4 | 10-10-9-10 | `0000` | any | subtype of `cuarteto_lira` |
-| `endecha_real` | 4 | 7-7-7-11 | `-a-a` | assonant |  |
+| `endecha_real` | 4 | 7-7-7-11 | `-a-a` | assonant | refines `cuarteto_lira` |
 | `redondilla` | 4 | up to 8 | `abba` | either |  |
 | `seguidilla` | 4 | 7-5-7-5 | `-a-a` | either | subtype of `cantar` |
 | `seguidilla_real` | 4 | 10-6-10-6 | `-a-a` | either |  |
 | `seguidilla_xitana` | 4 | 6-6-11-6 | `-a-a` | assonant |  |
 | `serventesio` | 4 | 9 or more | `abab` | consonant |  |
-| `lira` | 5 | 7 and 11 | `ababb` | consonant |  |
+| `lira` | 5 | 7 and 11, at least two of each | `ababb`, `abaab`, `ababa` | consonant |  |
 | `quinteto` | 5 | 9 or more | 5 schemes, e.g. `aabab` | consonant |  |
 | `quintilla` | 5 | up to 8 | 5 schemes, e.g. `aabab` | consonant |  |
 | `sexteto` | 6 | 9 or more | any | consonant |  |
 | `sexta_rima` | 6 | 11 | `aabcbc`, `aabccb`, `ababcc` | consonant | subtype of `sexteto` |
 | `sexteto_lira` | 6 | 7 and 11 | any | consonant | subtype of `sexteto` |
 | `sextilla` | 6 | up to 8 | any | consonant |  |
-| `copla_de_pé_quebrado` | 4 or more | 8 and 4 | free; every line should rhyme (`1` repeated), some may not | consonant | refines `octavilla`, `sextilla` |
+| `copla_de_pé_quebrado` | 3 or more | 8 and 4 | free; every line should rhyme (`1` repeated), some may not | consonant | refines `octavilla`, `sextilla` |
 | `estrofa_manriqueña` | 6 or 12 | 8-8-4-8-8-4, twice in 12 lines | `abcabc`, `abcabcdefdef` | consonant | subtype of `copla_de_pé_quebrado` |
 | `copla_mixta` | 7 | up to 8 | `abbacca` | consonant |  |
 | `seguidilla_composta` | 7 | 7-5-7-5-5-7-5 | `-a-ab-b` | either | subtype of `setina` |
@@ -86,13 +87,21 @@ and which work was preferred where they disagree.
 | `copla_real` | 10 | 8 | 25 schemes, e.g. `aababccdcd` | consonant | refines `décima_antiga` |
 | `décima_antiga` | 10 | 8 | two quintillas, which may share rhymes (175 schemes, e.g. `abaabcbccb`) | consonant |  |
 | `espinela` | 10 | 8 | `abbaaccddc` | consonant | refines `décima_antiga` |
-| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8 or 8-3-8-3-8-3-8-8-8-8 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` |
+| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8, 8-3-8-3-8-3-8-8-8-8 or 11-3-11-3-11-5-11-11-11-11 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` |
 | `seguidilla_chamberga` | 10 | 7-5-7-5-3-7-3-7-3-7 | `-a-abbccdd` | per rhyme |  |
-| `romance` | 4 or more | 8 | `-a` repeated | assonant |  |
-| `romancillo` | 4 or more | up to 7 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
-| `romance_arte_maior` | 4 or more | 9 or more | `-a` repeated | assonant | refines `oitava`, `sexteto` |
-| `silva_arromanzada` | 4 or more | 7 and 11 | `-a` repeated | assonant |  |
-| `silva` | 9 or more | 7 and 11 | free; every line should rhyme (`1` repeated), some may not | consonant |  |
+| `romance` | 4 or more; 2 or 3 in a series | 8 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
+| `romancillo` | 4 or more; 2 or 3 in a series | up to 7 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
+| `romance_arte_maior` | 5 or more; 2 to 4 in a series | 9 or more | `-a` repeated | assonant | refines `oitava`, `sexteto` |
+| `silva_arromanzada` | 5 or more | 7 and 11 | `-a` repeated | assonant |  |
+| `silva` | 9 or more | 7 and 11, at least one of each | free; every line should rhyme (`1` repeated), some may not | consonant |  |
+
+"In a series": shorter blocks of a romance get the type only when they
+continue the romance in a neighbouring block; see [Short blocks of a
+romance](#short-blocks-of-a-romance).
+
+Every type with a meter has a minimum meter similarity, 0.85 unless the
+entry sets its own; see [Which entries are
+candidates](#which-entries-are-candidates).
 
 ### Poem types
 
@@ -115,9 +124,10 @@ more syllables, which the sources do not name otherwise. A romance is not
 stanzaic: its `romance`, `romancillo` or `romance_arte_maior` stanzas are the
 blocks the edition prints it in, such as the quatrains of Paraíso's "romance
 en cuartetas". The assonance stays the same through the whole poem, across
-these blocks. Gators does not check this: it scores each block on its own, so
-quatrains whose assonance changes from block to block can also be output as
-romance stanzas.
+these blocks. Gators checks this only for blocks shorter than its minimum
+(see [Short blocks of a romance](#short-blocks-of-a-romance)): it scores
+longer blocks on their own, so quatrains whose assonance changes from block
+to block can also be output as romance stanzas.
 
 ## Rhyme schemes
 
@@ -148,12 +158,31 @@ An entry is a candidate for a stanza when:
   `repeat_pattern: true`, at least `min_verses` lines (by default, the
   length of the pattern), the pattern being repeated to the stanza's length
   (`-a` gives `-a-a-a...`);
-- its meter similarity is at least `min_meter_similarity`, when the entry
-  has one;
+- its meter similarity is at least `min_meter_similarity`, or 0.85 when the
+  entry has a meter but no `min_meter_similarity` (a block far from a type's
+  meter is not that type: it falls to other types, or gets no type);
 - the stanza has meter, when the entry has `requires_meter: true` (types
   defined mainly by their meter, such as `silva`);
 - its rhyme scheme similarity is at least `min_pattern_similarity`, when the
   entry has one.
+
+### Short blocks of a romance
+
+A romance is often printed in blocks of two or three lines, or in quatrains.
+Such a block on its own says little: two octosyllables with an assonant
+second line are not a romance. Entries with `continuity_min_verses` and
+`continuity_max_lines` (`romance`, `romancillo`, `romance_arte_maior`) accept
+blocks from `continuity_min_verses` lines (below their `min_verses`), but a
+block of up to `continuity_max_lines` lines gets the type only when:
+
+- an even line shares its assonance with a rhymed line of the previous or
+  next stanza, and that stanza's first-round type (see [Two
+  rounds](#two-rounds)) is the same type;
+- for blocks of fewer than four lines, the odd lines do not rhyme (so that
+  couplets such as `ab ba ba ab` do not make one another romances).
+
+Otherwise the block falls to its other candidates, or gets no type. Rhyme
+detection does not use these shorter blocks.
 
 ### Score
 
@@ -186,8 +215,11 @@ the poem count:
    Each candidate's final score is the average of its own score and its poem
    score, and the best one is chosen.
 
-The output's `stanza_type_score` is this final score. There is no minimum:
-the best type is always output, and a stanza without candidates gets no type.
+The output's `stanza_type_score` is this final score, except in a poem of a
+single stanza: there the poem score only breaks ties between candidates, and
+the output score is the stanza's own score (how often a type wins in a
+one-stanza poem says nothing about the stanza). There is no minimum: the
+best type is always output, and a stanza without candidates gets no type.
 `--stanza-scores` shows both parts (`score`, `score_poem`) and the final score
 (`score_with_poem`).
 
@@ -236,7 +268,10 @@ read depends on `meter_kind` and `repeat_meter`:
 
 For `mixed`, each line is compared with its closest count, and the
 similarity is 0 if more than 80% of the lines are closest to the same count
-(a stanza of hendecasyllables is not a mix of 7 and 11).
+(a stanza of hendecasyllables is not a mix of 7 and 11). An entry can
+replace this rule with `min_lines_per_meter`: each count must be the closest
+one for at least that many lines (`silva`: 1, a single 7 among 11s is
+enough; `lira`: 2, as in every ordering given by the sources).
 
 ### Rhyme detection
 

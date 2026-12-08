@@ -45,10 +45,10 @@
     "length_multiple": 2
   },
   {
-    "poem_type": "romance_heroico",
+    "poem_type": "romance_arte_maior",
     "notes": [
-      "Caparrós and Paraíso call romance heroico only the romance in hendecasyllables. Gators uses the name for any romance in lines of 9 or more syllables (meter_kind min, as for its stanzas, romance_arte_maior): the sources give no name for romances in 9, 10 or 12 or more syllables, which Paraíso calls sporadic (e.g. Gerardo Diego's romance eneasílabo).",
-      "The romance is not stanzaic (both sources treat it among the non-stanzaic forms); its stanzas in the output are the blocks the edition divides it into. Paraíso's romance en cuartetas (romance heroico en cuartetas, in Noroña) is a romance printed in blocks of four lines, with a single assonance through the poem ('La rima sigue siendo única y asonante'), across the boundaries of the blocks. Gators does not check this: it scores each block on its own, and the poem score only counts the blocks with the type, so a series of quatrains with -a-a assonance that changes from block to block is also output as romance_arte_maior. In octosyllables, cantar catches such quatrains; there is no equivalent for 9 or more syllables."
+      "Named romance_arte_maior, like its stanza type and as in Rantanplan (called romance_heroico before version 1.3.0). Caparrós and Paraíso call the romance in hendecasyllables romance heroico. Gators uses romance_arte_maior for any romance in lines of 9 or more syllables (meter_kind min, as for its stanzas): the sources give no name for romances in 9, 10 or 12 or more syllables, which Paraíso calls sporadic (e.g. Gerardo Diego's romance eneasílabo).",
+      "The romance is not stanzaic (both sources treat it among the non-stanzaic forms); its stanzas in the output are the blocks the edition divides it into. Paraíso's romance en cuartetas (romance heroico en cuartetas, in Noroña) is a romance printed in blocks of four lines, with a single assonance through the poem ('La rima sigue siendo única y asonante'), across the boundaries of the blocks. Gators does not check this: it scores each block on its own, and the poem score only counts the blocks with the type, so a series of quatrains with -a-a assonance that changes from block to block is also output as romance_arte_maior stanzas. In octosyllables, cantar catches such quatrains; there is no equivalent for 9 or more syllables."
     ],
     "sources": [
       "José Domínguez Caparrós, Métrica española, section 11.2.1, p. 226: 'El romance en versos de once sílabas se llama romance heroico'",

@@ -176,44 +176,44 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 175	3	10	Qu' agora descrube, qu' agora s' entolda.	B	none	ka".Go.ra des".kru.Be, ka".Go.ra sen".tol.da.	b	ol.da	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
 176	3	10	Iguales semos,	0	none	i".Gwa.les "se.mos,	-	e.mos	e,o	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
 177	3	10	Nena fermosa.	b	none	"ne.na fer".mo.sa.	b	o.sa	o,a	False		-a-a-a	-a-a-a	romance	1			romance	0.9792531120331951		
-178	4	1	—Se astuto s’é que sabes,	a	none	— se as".tu.to "sE ke "sa.Bes,	a	a.Bes	a,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-179	4	1	Víngate d’as ofensas s’é que podes,	B	none	"biN.ga.te das O".fen.sas "sE ke "po.Des,	b	o.Des	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-180	4	1	Ô que che sirva, págalle,	a	none	o ke tSe "sir.Ba, "pa.Ga.Le,	a	a.Ga.Le	a,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-181	4	1	Mais a quen non che de, nunca lle dones;	B	none	majs a "kEN "noN tSe de, "nuN.ka Le "do.nes;	b	o.nes	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-182	4	1	Porque á moral d’os santos	0	none	"por.ke a: mO".ral dos "san.tos	-	an.tos	a,o	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-183	4	1	Non reza sempre c’á moral d’os homes.	B	none	"noN "RE.Ta "sEm.pre ka mO".ral dos "O.mes.	b	o.mes	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-184	4	2	Esto un gallego montañés e rudo	0	none	"es.to "uN ga".Le.Go mon.ta".Jes E "Ru.Do	-	u.Do	u,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-185	4	2	Farto d’humillaciós, e de rencores,	B	none	"far.to du.mi.La".Tjos, E de ReN".ko.res,	b	o.res	o,e	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-186	4	2	Ô agonizar ll’aconsellaba á un fillo,	c	none	o a.Go.ni".Tar La.kon.se".La.Ba a: "uN "fi.Lo,	c	i.Lo	i,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-187	4	2	Herdeiro d’os seus mals e de seu nome.	B	none	Er".Dej.ro dos "sews "mals E de "sew "no.me.	b	o.me	o,e	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-188	4	3	—Sé inxenuo e leal sempre,	0	none	— "sE in".SE.nu.o E le".al "sEm.pre,	-	em.pre	e,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-189	4	3	Perdoa a quen t’ofenda	d	none	per".Do.a a "kEN to".fen.da	d	en.da	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-190	4	3	Fay ben de cote á amigos y enemigos	c	none	"faj "bEN de "kO.te a: a".mi.Gos "j e.ne".mi.Gos	c	i.Gos	i,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-191	4	3	Y â porta franca, sin temor, espera,	D	none	"j a "pOr.ta "fraN.ka, "siN te".mor, es".pE.ra,	d	e.ra	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-192	4	3	N’hay mais que un Dios y un-ha moral que salve	0	none	"naj majs ke "uN di".os "j "u.Na mO".ral ke "sal.Be	-	al.Be	a,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-193	4	3	Ôs tristes fillos d’Eva.	d	none	os "tris.tes "fi.Los "de.Ba.	d	e.Ba	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-194	4	4	Esto á probe viuda	0	none	"es.to a: "pro.Be "bju.Da	-	u.Da	u,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-195	4	4	D’o montañés, morrendo antr’a miseria	D	none	do mon.ta".Jes, mo".Ren.do "an.tra mi".sE.rja	d	e.rja	e,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-196	4	4	Resinada ô seu fillo lle dicia...	0	none	Re.si".na.Da o "sew "fi.Lo Le "di.Tja...	-	i.Tja	i,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-197	4	4	Y á Dios o esprito ll’entregou serena.	D	none	"j a: di".os o es".pri.to Len.tre".Gow se".re.na.	d	e.na	e,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-198	4	5	E fixolle él as honras,	0	none	E fi".So.Le "el as "on.Ras,	e	on.Ras	o,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
-199	4	5	Mais tan só con xemidos e con bagoas;	E	none	majs "taN "sO koN Se".mi.Dos E koN ba".Go.as;	e	o.as	o,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
-200	4	5	Crego non houbo ô rededor, que â probe	0	none	"krE.Go "noN "ow.Bo o Re.De".Dor, ke a "pro.Be	-	o.Be	o,e	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
-201	4	5	O enterro de limosna lle cantara.	E	none	o en".tE.Ro de li".mos.na Le kan".ta.ra.	f	a.ra	a,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_heroico	0.9375		
-202	4	6	N’un corruncho d’o adro	0	none	"nuN ko".Run.tSo do "a.Dro	-	a.Dro	a,o	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-203	4	6	Ond’as ortigas ásperas medraban,	E	none	"on.das or".ti.Gas "as.pe.ras me".Dra.BaN,	f	a.BaN	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-204	4	6	Sin cruz, señal, nin lousa	0	none	"siN "kruT, se".Jal, niN "low.sa	-	ow.sa	o,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-205	4	6	Ali quedou perdida e sepultada;	E	none	"a.li ke".Dow per".Di.Da E se.pul".ta.Da;	f	a.Da	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-206	4	6	E triste ó fillo e soyo,	f	none	E "tris.te O "fi.Lo E "so.jo,	g	o.jo	o,o	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-207	4	6	Tornou sañudo á solitaria casa.	E	none	tor".now sa".Ju.Do a: sO.li".ta.rja "ka.sa.	f	a.sa	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-208	4	7	—Meu pai doum’un consello, iña pensando,	0	none	— "mew "paj "dow.muN kon".se.Lo, "i.Ja pen".san.do,	-	an.do	a,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-209	4	7	E miña nay dóum’outro;	f	none	E "mi.Ja "naj "dow.mow.tro;	g	ow.mow.tro	o,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-210	4	7	E s’ela tiña santidá e concencia,	g	none	E "sE.la "ti.Ja san.ti".Da E kon".Ten.Tja,	h	en.Tja	e,a	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-211	4	7	Esprencia el tiña e sabidá d’abondo.	F	none	es".pren.Tja "el "ti.Ja E sa.Bi".Da da".Bon.do.	g	on.do	o,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-212	4	8	Son fillo d’el e d’ela...	g	none	"soN "fi.Lo "del E "de.la...	h	e.la	e,a	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-213	4	8	Partirey pois á hirencia de dous modos;	F	none	par.ti".rej "pojs a: i".ren.Tja de "dows "mO.Dos;	g	o.Dos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-214	4	8	Ña nay, fareille ben á quen cho fixo...	0	none	"Ja "naj, fa".rej.Le "bEN a: "kEN tSo "fi.So...	-	i.So	i,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
-215	4	8	Meu pay, vinganza piden os teus osos.	F	none	"mew "paj, biN".gan.Ta "pi.DeN os "tews "o.sos.	g	o.sos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_heroico	0.9375		
+178	4	1	—Se astuto s’é que sabes,	a	none	— se as".tu.to "sE ke "sa.Bes,	a	a.Bes	a,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+179	4	1	Víngate d’as ofensas s’é que podes,	B	none	"biN.ga.te das O".fen.sas "sE ke "po.Des,	b	o.Des	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+180	4	1	Ô que che sirva, págalle,	a	none	o ke tSe "sir.Ba, "pa.Ga.Le,	a	a.Ga.Le	a,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+181	4	1	Mais a quen non che de, nunca lle dones;	B	none	majs a "kEN "noN tSe de, "nuN.ka Le "do.nes;	b	o.nes	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+182	4	1	Porque á moral d’os santos	0	none	"por.ke a: mO".ral dos "san.tos	-	an.tos	a,o	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+183	4	1	Non reza sempre c’á moral d’os homes.	B	none	"noN "RE.Ta "sEm.pre ka mO".ral dos "O.mes.	b	o.mes	o,e	False		abab-b	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+184	4	2	Esto un gallego montañés e rudo	0	none	"es.to "uN ga".Le.Go mon.ta".Jes E "Ru.Do	-	u.Do	u,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+185	4	2	Farto d’humillaciós, e de rencores,	B	none	"far.to du.mi.La".Tjos, E de ReN".ko.res,	b	o.res	o,e	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+186	4	2	Ô agonizar ll’aconsellaba á un fillo,	c	none	o a.Go.ni".Tar La.kon.se".La.Ba a: "uN "fi.Lo,	c	i.Lo	i,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+187	4	2	Herdeiro d’os seus mals e de seu nome.	B	none	Er".Dej.ro dos "sews "mals E de "sew "no.me.	b	o.me	o,e	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+188	4	3	—Sé inxenuo e leal sempre,	0	none	— "sE in".SE.nu.o E le".al "sEm.pre,	-	em.pre	e,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+189	4	3	Perdoa a quen t’ofenda	d	none	per".Do.a a "kEN to".fen.da	d	en.da	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+190	4	3	Fay ben de cote á amigos y enemigos	c	none	"faj "bEN de "kO.te a: a".mi.Gos "j e.ne".mi.Gos	c	i.Gos	i,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+191	4	3	Y â porta franca, sin temor, espera,	D	none	"j a "pOr.ta "fraN.ka, "siN te".mor, es".pE.ra,	d	e.ra	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+192	4	3	N’hay mais que un Dios y un-ha moral que salve	0	none	"naj majs ke "uN di".os "j "u.Na mO".ral ke "sal.Be	-	al.Be	a,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+193	4	3	Ôs tristes fillos d’Eva.	d	none	os "tris.tes "fi.Los "de.Ba.	d	e.Ba	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+194	4	4	Esto á probe viuda	0	none	"es.to a: "pro.Be "bju.Da	-	u.Da	u,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+195	4	4	D’o montañés, morrendo antr’a miseria	D	none	do mon.ta".Jes, mo".Ren.do "an.tra mi".sE.rja	d	e.rja	e,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+196	4	4	Resinada ô seu fillo lle dicia...	0	none	Re.si".na.Da o "sew "fi.Lo Le "di.Tja...	-	i.Tja	i,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+197	4	4	Y á Dios o esprito ll’entregou serena.	D	none	"j a: di".os o es".pri.to Len.tre".Gow se".re.na.	d	e.na	e,a	False		-a-a	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+198	4	5	E fixolle él as honras,	0	none	E fi".So.Le "el as "on.Ras,	e	on.Ras	o,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_arte_maior	0.9375		
+199	4	5	Mais tan só con xemidos e con bagoas;	E	none	majs "taN "sO koN Se".mi.Dos E koN ba".Go.as;	e	o.as	o,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_arte_maior	0.9375		
+200	4	5	Crego non houbo ô rededor, que â probe	0	none	"krE.Go "noN "ow.Bo o Re.De".Dor, ke a "pro.Be	-	o.Be	o,e	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_arte_maior	0.9375		
+201	4	5	O enterro de limosna lle cantara.	E	none	o en".tE.Ro de li".mos.na Le kan".ta.ra.	f	a.ra	a,a	False		aa-b	----	cuarteto_lira	0.3125	estrofa_francisco_de_la_torre	0.5625	romance_arte_maior	0.9375		
+202	4	6	N’un corruncho d’o adro	0	none	"nuN ko".Run.tSo do "a.Dro	-	a.Dro	a,o	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+203	4	6	Ond’as ortigas ásperas medraban,	E	none	"on.das or".ti.Gas "as.pe.ras me".Dra.BaN,	f	a.BaN	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+204	4	6	Sin cruz, señal, nin lousa	0	none	"siN "kruT, se".Jal, niN "low.sa	-	ow.sa	o,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+205	4	6	Ali quedou perdida e sepultada;	E	none	"a.li ke".Dow per".Di.Da E se.pul".ta.Da;	f	a.Da	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+206	4	6	E triste ó fillo e soyo,	f	none	E "tris.te O "fi.Lo E "so.jo,	g	o.jo	o,o	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+207	4	6	Tornou sañudo á solitaria casa.	E	none	tor".now sa".Ju.Do a: sO.li".ta.rja "ka.sa.	f	a.sa	a,a	False		-a-aba	-a-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+208	4	7	—Meu pai doum’un consello, iña pensando,	0	none	— "mew "paj "dow.muN kon".se.Lo, "i.Ja pen".san.do,	-	an.do	a,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+209	4	7	E miña nay dóum’outro;	f	none	E "mi.Ja "naj "dow.mow.tro;	g	ow.mow.tro	o,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+210	4	7	E s’ela tiña santidá e concencia,	g	none	E "sE.la "ti.Ja san.ti".Da E kon".Ten.Tja,	h	en.Tja	e,a	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+211	4	7	Esprencia el tiña e sabidá d’abondo.	F	none	es".pren.Tja "el "ti.Ja E sa.Bi".Da da".Bon.do.	g	on.do	o,o	False		-aba	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+212	4	8	Son fillo d’el e d’ela...	g	none	"soN "fi.Lo "del E "de.la...	h	e.la	e,a	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+213	4	8	Partirey pois á hirencia de dous modos;	F	none	par.ti".rej "pojs a: i".ren.Tja de "dows "mO.Dos;	g	o.Dos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+214	4	8	Ña nay, fareille ben á quen cho fixo...	0	none	"Ja "naj, fa".rej.Le "bEN a: "kEN tSo "fi.So...	-	i.So	i,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
+215	4	8	Meu pay, vinganza piden os teus osos.	F	none	"mew "paj, biN".gan.Ta "pi.DeN os "tews "o.sos.	g	o.sos	o,o	False		ab-b	-a-a	romance_arte_maior	0.9375			romance_arte_maior	0.9375		
 216	5	1	Un-ha vez tiven un cravo	a	none	"u.Na "beT "ti.BeN "uN "kra.Bo	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
 217	5	1	Cravado no corazon,	b	none	kra".Ba.Do no ko".ra.ToN,	a	a.ToN	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
 218	5	1	Y eu non m’acordo xa s’era aquel cravo,	A	none	"j "ew "noN ma".kor.Do "Sa "se.ra a".kel "kra.Bo,	a	a.Bo	a,o	False		aaab-b---b--cbcb-b-b-b	-a-a-a-a-a-a-a-a-a-a-a	romance	0.4636363636363636			romance	0.90625		
@@ -1600,262 +1600,262 @@ line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type	transcription	rhyme	rh
 1599	26	2	Cal gente de Breogán,	a	romancillo	"kal "gen.te de bre.o".GaN,	a	aN	a	False		-a-a-ababa-a-a	-a-a-a-a-a-a-a	romance	0.9523809523809523			romance	0.875		
 1600	26	3	En falange de ferro ben tecida,	0	romancillo	eN fa".laN.ge de "fE.Ro "bEN te".Ti.Da,	-	i.Da	i,a	False		-a	-a	romance	1			romance	0.875		
 1601	26	3	Que s' aprest' a luitar.	a	romancillo	ke sa".pres.ta lu.i".tar.	a	ar	a	False		-a	-a	romance	1			romance	0.875		
-1602	27	1	Xóven, c‘ un tesouro	0	romancillo	"So.BeN, "kuN te".sow.ro	-	ow.ro	o,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1603	27	1	desperanzas ledas,	a	romancillo	des.pe".ran.Tas "le.Das,	a	e.Das	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1604	27	1	dono d‘os amores	0	romancillo	"do.no dos a".mo.res	-	o.res	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1605	27	1	virxes d‘unha nena,	a	romancillo	"bir.Ses "du.Na "ne.na,	a	e.na	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1606	27	1	era ô tempo, cando	0	romancillo	"E.ra o "tEm.po, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1607	27	1	saindo d‘ aldea	a	romancillo	"sajn.do dal".de.a	a	e.a	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1608	27	1	pra facer fortua	0	romancillo	pra fa".Ter "for.tu.a	-	or.tu.a	o,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1609	27	1	fun á estranas terras.	a	romancillo	"fuN a: es".tra.nas "tE.Ras.	a	e.Ras	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1610	27	2	¡Nai que me criache,	0	romancillo	¡"naj ke me kri".a.tSe,	-	a.tSe	a,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1611	27	2	non me coneceras	a	romancillo	"noN me ko.ne".Te.ras	a	e.ras	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1612	27	2	se me vises cando	0	romancillo	se me "bi.ses "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1613	27	2	retornei pra ela...,	a	romancillo	Re.tor".nej pra "E.la...,	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1614	27	2	por que solo trouxen	0	romancillo	por ke "sO.lo "trow.SeN	-	ow.SeN	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1615	27	2	galayos e penas,	a	romancillo	ga".la.jos E "pe.nas,	a	e.nas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1616	27	2	angurras n-a frente,	0	romancillo	aN".gu.Ras na "fren.te,	-	en.te	e,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1617	27	2	canas n-a cabeza!	a	romancillo	"ka.nas na ka".Be.Ta!	a	e.Ta	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1618	27	3	Cheguei ô meu pobo	0	romancillo	tSe".Gej o "mew "pO.Bo	-	o.Bo	o,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1619	27	3	sendo noite pêcha,	a	romancillo	"sen.do "noj.te "pe.tSa,	a	e.tSa	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1620	27	3	noite com‘ as tumbas	0	romancillo	"noj.te "ko.mas "tum.bas	-	um.bas	u,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1621	27	3	caladiña e negra.	a	romancillo	ka.la".Di.Ja E "ne.Gra.	a	e.Gra	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1622	27	4	Os veciños cansos	0	romancillo	os be".Ti.Jos "kan.sos	-	an.sos	a,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1623	27	4	de cavar n-as terras,	a	romancillo	de ka".Bar nas "tE.Ras,	a	e.Ras	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1624	27	4	buscaban n-o sono	0	romancillo	bus".ka.BaN no "so.no	-	o.no	o,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1625	27	4	folganza compreta.	a	romancillo	fol".Gan.Ta kom".pre.ta.	a	e.ta	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1626	27	5	Non com‘outras noites	0	romancillo	"noN ko".mow.tras "noj.tes	-	oj.tes	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1627	27	5	soaban n-a serra	a	romancillo	so".a.BaN na "sE.Ra	a	e.Ra	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1628	27	5	alá lonxe... os ecos	0	romancillo	a".la "lon.Se... os "E.kos	-	e.kos	e,o	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1629	27	5	d‘ a gaita parleira,	a	romancillo	da "gaj.ta par".lej.ra,	a	ej.ra	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1630	27	5	nin os aturuxos	0	romancillo	niN os a.tu".ru.Sos	-	u.Sos	u,o	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1631	27	5	d‘ a trullada leda,	a	romancillo	da tru".La.Da "le.Da,	a	e.Da	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1632	27	5	e solo os ladridos	0	romancillo	E "sO.lo os la".Dri.Dos	-	i.Dos	i,o	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1633	27	5	d‘os cás d‘as facendas,	a	romancillo	dos kas das fa".Ten.das,	a	en.das	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1634	27	5	que ond‘ â porta dormen	0	romancillo	ke "on.da "pOr.ta "dOr.meN	-	or.meN	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1635	27	5	presos â cadéa,	a	romancillo	"pre.sos a ka".De.a,	a	e.a	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1636	27	5	por tempos turbaban	0	romancillo	por "tEm.pos tur".Ba.BaN	-	a.BaN	a,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1637	27	5	a calma solémnia.	a	romancillo	a "kal.ma so".leN.nja.	a	eN.nja	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1638	27	6	Pasei sunt‘ o vello	0	romancillo	pa".sej "sun.to "bE.Lo	-	e.Lo	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1639	27	6	cruceiro de pedra	a	romancillo	kru".Tej.ro de "pE.Dra	a	e.Dra	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1640	27	6	testigo d‘as miñas	0	romancillo	tes".ti.Go das "mi.Jas	-	i.Jas	i,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1641	27	6	amantes escenas;	a	romancillo	a".man.tes es".Te.nas;	a	e.nas	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1642	27	6	collin pol-o atallo,	0	romancillo	"ko.LiN po.lo a".ta.Lo,	-	a.Lo	a,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1643	27	6	y-âs apalpadelas,	a	romancillo	"jas a.pal.pa".DE.las,	a	e.las	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1644	27	6	pond‘ os pés n-os seixos.	0	romancillo	"pon.dos "pEs nos "sej.Sos.	-	ej.Sos	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1645	27	6	y-as mans n-as silveiras,	a	romancillo	"jas "maNs nas sil".Bej.ras,	a	ej.ras	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1646	27	6	fun á dar co-a casa	0	romancillo	"fuN a: "dar ko.a "ka.sa	-	a.sa	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1647	27	6	d‘ a miña Sabela..	a	romancillo	da "mi.Ja sa".BE.la..	a	e.la	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1648	27	7	Inda estaba â porta.	0	romancillo	"in.da es".ta.Ba a "pOr.ta.	-	or.ta	o,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1649	27	7	d‘o corral aberta;	a	romancillo	do ko".Ral a".BEr.ta;	a	er.ta	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1650	27	7	subin alancando	0	romancillo	"su.BiN a.laN".kan.do	-	an.do	a,o	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1651	27	7	pol-as escaleiras,	a	romancillo	po.las es.ka".lej.ras,	a	ej.ras	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1652	27	7	e ben pronto vínme	0	romancillo	E "bEN "pron.to "biN.me	-	iN.me	i,e	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1653	27	7	n-a solaina estensa.	a	romancillo	na so".laj.na es".ten.sa.	a	en.sa	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1654	27	8	Axexei d‘a porta	0	romancillo	a.Se".Sej da "pOr.ta	-	or.ta	o,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1655	27	8	pol-as rendixelas,	a	romancillo	po.las Ren.di".Se.las,	a	e.las	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1656	27	8	e cal fora, drento	0	romancillo	E "kal "fo.ra, "dren.to	-	en.to	e,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1657	27	8	vin as mesmas trévoas..	a	romancillo	"biN as "mEs.mas "tre.Bo.as..	a	e.Bo.as	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1658	27	9	Enton, pol-a mente	0	romancillo	"en.toN, po.la "men.te	-	en.te	e,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1659	27	9	pasoume unha idea;	a	romancillo	pa".sow.me "u.Na i".DE.a;	a	e.a	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1660	27	9	lembreime d‘as suas	0	romancillo	lem".brej.me das su.as	-	u.as	u,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1661	27	9	palabras postreiras:	a	romancillo	pa".la.Bras pos".trej.ras:	a	ej.ras	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1662	27	9	«váste, mais ben pode	0	romancillo	« "bas.te, majs "bEN "po.De	-	o.De	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1663	27	9	ser que cando veñas,	a	romancillo	"ser ke "kan.do "be.Jas,	a	e.Jas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1664	27	9	que m‘ atopes morta,	0	romancillo	ke ma".to.pes "mOr.ta,	-	or.ta	o,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1665	27	9	que non mais me vexas.»	a	romancillo	ke "noN majs me "be.Sas. »	a	e.Sas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1666	27	10	¡Non toleo, cando	0	romancillo	¡"noN to".le.o, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1667	27	10	non toleei d‘ aquela!	a	romancillo	"noN to.le".ej da".kE.la!	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1668	27	10	fun car‘ ô palleiro,	0	romancillo	"fuN "ka.ro pa".Lej.ro,	-	ej.ro	e,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1669	27	10	e dínme tal presa	a	romancillo	E "diN.me "tal "pre.sa	a	e.sa	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1670	27	10	que d‘ ali á ben pouco,	0	romancillo	ke "da.li a: "bEN "pow.ko,	-	ow.ko	o,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1671	27	10	nin feito por méigas,	a	romancillo	niN "fej.to por "mej.Gas,	a	ej.Gas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1672	27	10	xa tiña un fachuco	0	romancillo	"Sa "ti.Ja "uN fa".tSu.ko	-	u.ko	u,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1673	27	10	de pallas acesas.	a	romancillo	de "pa.Las a".Te.sas.	a	e.sas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1674	27	11	Volvinme pra porta,	0	romancillo	bol".BiN.me pra "pOr.ta,	-	or.ta	o,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1675	27	11	logo arrempuxéina;	a	romancillo	"lO.Go a.Rem.pu".Sej.na;	a	ej.na	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1676	27	11	berrei canto puden	0	romancillo	be".Rej "kan.to "pu.DeN	-	u.DeN	u,e	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1677	27	11	chamando á Sabela,	a	romancillo	tSa".man.do a: sa".BE.la,	a	e.la	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1678	27	11	¡e nada... o silencio	0	romancillo	¡E "na.Da... o si".lEn.Tjo	-	en.Tjo	e,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1679	27	11	y-a quietude mesma!	a	romancillo	"ja kjE".tu.De "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1680	27	11	Tentei a ventana	0	romancillo	ten".tej a ben".ta.na	-	a.na	a,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1681	27	11	onde a luz puxera	a	romancillo	"on.de a "luT pu".SE.ra	a	e.ra	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1682	27	11	ô mediar a noite	0	romancillo	o me".Djar a "noj.te	-	oj.te	o,e	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1683	27	11	cando sain d‘ aldea,	a	romancillo	"kan.do "sajN dal".de.a,	a	e.a	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1684	27	11	e nada tampouco...	b	romancillo	E "na.Da tam".pow.ko...	b	ow.ko	o,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1685	27	11	hachábase pêcha,	a	romancillo	a".tSa.Ba.se "pe.tSa,	a	e.tSa	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1686	27	11	pêcha... ¡e mal agoiro!	b	romancillo	"pe.tSa... ¡E "mal a".Goj.ro!	b	oj.ro	o,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1687	27	11	de froles deserta...	a	romancillo	de "fro.les de".sEr.ta...	a	er.ta	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1688	27	12	¡Ollos que tal virón,	0	romancillo	¡"o.Los ke "tal bi".roN,	-	oN	o	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1689	27	12	nunca Dios me dera!	a	romancillo	"nuN.ka di".os me "de.ra!	a	e.ra	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1690	27	12	¿como vivo agora?	0	romancillo	¿"ko.mo "bi.Bo a".Go.ra?	-	o.ra	o,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1691	27	12	¿que farei sen ela?	a	romancillo	¿ke fa".rej seN "E.la?	a	e.la	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1692	27	12	está morta ou viva?	c	romancillo	es".ta "mOr.ta "ow "bi.Ba?	c	i.Ba	i,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1693	27	12	e cal si quixera	a	romancillo	E "kal "si ki".SE.ra	a	e.ra	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1694	27	12	perguntarlle ó ceo	0	romancillo	per.Gun".tar.Le O "TE.o	-	e.o	e,o	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1695	27	12	pol-a miña prenda,	a	romancillo	po.la "mi.Ja "pren.da,	a	en.da	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1696	27	12	a atóneta vista	c	romancillo	a a".to.ne.ta "bis.ta	c	is.ta	i,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1697	27	12	n‘ altura fixéina.	a	romancillo	nal".tu.ra fi".Sej.na.	a	ej.na	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1698	27	13	Estaba muy triste,	0	romancillo	es".ta.Ba "muj "tris.te,	-	is.te	i,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1699	27	13	de loito coberta,	a	romancillo	de "loj.to ko".Ber.ta,	a	er.ta	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1700	27	13	faltáballe o vago	0	romancillo	fal".ta.Ba.Le o "ba.Go	-	a.Go	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1701	27	13	fulgor d‘as estrelas,	a	romancillo	ful".Gor das es".tre.las,	a	e.las	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1702	27	13	que son o feitizo	0	romancillo	ke "soN o fej".ti.To	-	i.To	i,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1703	27	13	d‘as noites sereas,	a	romancillo	das "noj.tes se".re.as,	a	e.as	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1704	27	13	n-as que s'ademira	0	romancillo	nas ke sa.De".mi.ra	-	i.ra	i,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1705	27	13	de Dios a grandeza.	a	romancillo	de di".os a gran".de.Ta.	a	e.Ta	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1706	27	14	Inda vive—dixen—	d	romancillo	"in.da "bi.Be — "di.SeN —	d	i.SeN	i,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1707	27	14	curazon, alenta,	a	romancillo	ku".ra.ToN, a".len.ta,	a	en.ta	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1708	27	14	que s‘ el a morrese	0	romancillo	ke "sel a mo".Re.se	-	e.se	e,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1709	27	14	non ansi estiveran	a	romancillo	"noN "an.si es.ti".BE.raN	a	e.raN	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1710	27	14	o ceo tan triste	d	romancillo	o "TE.o "taN "tris.te	d	is.te	i,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1711	27	14	y-a noite tan negra;	a	romancillo	"ja "noj.te "taN "ne.Gra;	a	e.Gra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1712	27	14	pois o verme solo	0	romancillo	"pojs o "bEr.me "sO.lo	-	o.lo	o,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1713	27	14	dempois d‘ unha ausencia,	a	romancillo	dem".pojs "du.Na aw".sEn.Tja,	a	en.Tja	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1714	27	14	ô ver o profundo	0	romancillo	o "ber o pro".fun.do	-	un.do	u,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1715	27	14	delor que m‘ apena,	a	romancillo	de".lor ke ma".pe.na,	a	e.na	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1716	27	14	pra darme esperanza,	0	romancillo	pra "dar.me es.pe".ran.Ta,	-	an.Ta	a,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1717	27	14	meu ánxel, collera	a	romancillo	"mew "an.Sel, ko".Le.ra	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1718	27	14	forza, voz e vida	0	romancillo	"for.Ta, "bOT E "bi.Da	-	i.Da	i,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1719	27	14	n-a luz d‘ unha estrela.	a	romancillo	na "luT "du.Na es".tre.la.	a	e.la	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1720	27	15	Pensando estas cousas	0	romancillo	pen".san.do "es.tas "kow.sas	-	ow.sas	o,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1721	27	15	demais pracenteiras,	a	romancillo	de".majs pra.Ten".tej.ras,	a	ej.ras	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1722	27	15	pra quen nunca sorte	0	romancillo	pra "kEN "nuN.ka "sOr.te	-	or.te	o,e	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1723	27	15	nin pracer tivera,	a	romancillo	niN pra".Ter ti".BE.ra,	a	e.ra	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1724	27	15	pousei os meus ollos	0	romancillo	pow".sej os "mews "o.Los	-	o.Los	o,o	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1725	27	15	n-a estension d‘ a veiga.	a	romancillo	na es".ten.sjoN da "bej.Ga.	a	ej.Ga	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1726	27	16	¡Cal non foi meu pasmo	0	romancillo	¡"kal "noN "foj "mew "pas.mo	-	as.mo	a,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1727	27	16	y-a miña sorpresa,	a	romancillo	"ja "mi.Ja sor".pre.sa,	a	e.sa	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1728	27	16	cando vin no escuro	0	romancillo	"kan.do "biN no es".ku.ro	-	u.ro	u,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1729	27	16	blanquexar a cirexa,	a	romancillo	blaN.ke".Sar a Ti".re.Sa,	a	e.Sa	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1730	27	16	e no adro, onde	0	romancillo	E no "a.Dro, "on.de	-	on.de	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1731	27	16	os mortos enterran,	a	romancillo	os "mOr.tos en".te.RaN,	a	e.RaN	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1732	27	16	vag-ar pol-os ventos	0	romancillo	ba".Gar po.los "ben.tos	-	en.tos	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1733	27	16	duas luces intensas,	a	romancillo	du.as "lu.Tes in".ten.sas,	a	en.sas	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1734	27	16	brancas, pero brancas	0	romancillo	"braN.kas, "pe.ro "braN.kas	-	aN.kas	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1735	27	16	com‘ a neve mesma!	a	romancillo	"ko.ma "nE.Be "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1736	27	17	Corren moito, voan...	e	romancillo	"kO.ReN "moj.to, "bo.aN...	e	o.aN	o,a	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1737	27	17	¿serán volvoretas?	a	romancillo	¿se".raN bol.Bo".re.tas?	a	e.tas	e,a	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1738	27	17	non: que pol-a noite	0	romancillo	"noN: ke po.la "noj.te	-	oj.te	o,e	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1739	27	17	non se pode vêlas.	a	romancillo	"noN se "po.De "bE.las.	a	e.las	e,a	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1740	27	18	Unha vay â outra	e	romancillo	"u.Na "baj a "ow.tra	e	ow.tra	o,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1741	27	18	siguindo lixeira,	a	romancillo	si".Gin.do li".Sej.ra,	a	ej.ra	e,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1742	27	18	como si fuxira	0	romancillo	"ko.mo "si fu".Si.ra	-	i.ra	i,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1743	27	18	e quixer collêla...	a	romancillo	E ki".SEr ko".Le.la...	a	e.la	e,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1744	27	18	¿si serán cicaes	0	romancillo	¿"si se".raN Ti".ka.es	-	a.es	a,e	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1745	27	18	duas almas en pena?	a	romancillo	du.as "al.mas eN "pe.na?	a	e.na	e,a	True		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1746	27	19	No adro..., entr‘as tumbas...	0	romancillo	no "a.Dro..., "en.tras "tum.bas...	-	um.bas	u,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1747	27	19	n-a hora suprema	a	romancillo	na "O.ra su".pre.ma	a	e.ma	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1748	27	19	en que os mortos falan	f	romancillo	eN ke os "mOr.tos "fa.laN	f	a.laN	a,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1749	27	19	y-as mortaxas deixan...,	a	romancillo	"jas mor".ta.Sas "dej.SaN...,	a	ej.SaN	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1750	27	19	¡Xesus, Dios te ‘axude!	0	romancillo	¡"Se.sus, di".os te a".Su.De!	-	u.De	u,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1751	27	19	Pode ser que as sexan!	a	romancillo	"po.De "ser ke as "se.SaN!	a	e.SaN	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1752	27	20	¿Serán d‘ a compaña	f	romancillo	¿se".raN da kom".pa.Ja	f	a.Ja	a,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
-1753	27	20	duas q‘ â desfeita	a	romancillo	du.as "ka des".fej.ta	a	ej.ta	e,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
-1754	27	20	andan, ou enfermos	0	romancillo	"an.daN, "ow eF".fer.mos	g	er.mos	e,o	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
-1755	27	20	n-a parroquea ventana	f	romancillo	na pa.Ro".ke.a ben".ta.na	f	a.na	a,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_heroico	0.9772727272727273		
-1756	27	21	Almas d‘ outro mundo,	0	romancillo	"al.mas "dow.tro "mun.do,	-	un.do	u,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1757	27	21	luces que n-as tréboas	a	romancillo	"lu.Tes ke nas "tre.Bo.as	a	e.Bo.as	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1758	27	21	brilás cal lostregos;	0	romancillo	bri".las "kal los".tre.Gos;	g	e.Gos	e,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1759	27	21	¿sondes aparencia	a	romancillo	¿"son.des a.pa".rEn.Tja	a	en.Tja	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1760	27	21	ou de cert-o sondes	0	romancillo	"ow de "TEr.to "son.des	-	on.des	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1761	27	21	duas almas en pena?	a	romancillo	du.as "al.mas eN "pe.na?	a	e.na	e,a	True		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1762	27	22	Cand‘ eu tal falaba,	0	romancillo	kan".dew "tal fa".la.Ba,	-	a.Ba	a,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1763	27	22	xa despareceran,	a	romancillo	"Sa des.pa.re".Te.raN,	a	e.raN	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1764	27	22	espritus ou bruxas,	0	romancillo	es".pri.tus "ow "bru.Sas,	-	u.Sas	u,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1765	27	22	as luces aquelas.	a	romancillo	as "lu.Tes a".ke.las.	a	e.las	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_heroico	0.9772727272727273		
-1766	29	1	Os infortunios o ser lle deron,	0	none	os iF.for".tu.njos o "ser Le "de.roN,	-	e.roN	e,o	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1767	29	1	sen luz n-os ollos naceue probe,	A	none	seN "luT nos "o.Los na".Tew.e "pro.Be,	a	o.Be	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1768	29	1	o de farrapos coberto sempre,	0	none	o de fa".Ra.pos ko".Ber.to "sEm.pre,	-	em.pre	e,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1769	29	1	famento e falto d‘ amor crióuse.	A	none	fa".men.to E "fal.to da".mor kri".ow.se.	a	ow.se	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1770	29	2	Namentres outros nenos d‘ aldea	0	none	na".men.tres "ow.tros "ne.nos dal".de.a	-	e.a	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1771	29	2	ledos xogaban n-os alredores,	A	none	"le.Dos So".Ga.BaN nos al.Re".Do.res,	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1772	29	2	buscando grilos entr‘os centeos,	0	none	bus".kan.do "gri.los "en.tros Ten".te.os,	-	e.os	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1773	29	2	vend‘ os cabildos brincar n-o monte,	A	none	"ben.dos ka".Bil.dos briN".kar no "mon.te,	a	on.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1774	29	2	as volvoretas siguindo tolos,	0	none	as bol.Bo".re.tas si".Gin.do "to.los,	-	o.los	o,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1775	29	2	ou ben collendo niños e froles;	A	none	"ow "bEN ko".Len.do "ni.Jos E "fro.les;	a	o.les	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1776	29	2	él, n-un curruncho d‘ a humilde chouza	0	none	"el, "nuN ku".Run.tSo da u".mil.de "tSow.Ta	-	ow.Ta	o,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1777	29	2	vivia a solas cos seus delores,	A	none	"bi.Bja a "sO.las kos "sews de".lo.res,	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1778	29	2	calado e quedo com‘ un calávre,	0	none	ka".la.Do E "ke.Do "ko.muN ka".la.Bre,	-	a.Bre	a,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1779	29	2	envolto en negras sombras de cote.	A	none	em".bOl.to eN "ne.Gras "som.bras de "kO.te.	a	o.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1780	29	3	Non pr‘el tiveron nunc‘ as mulleres	0	none	"noN "prel ti".BE.roN "nuN.kas mu".LE.res	-	e.res	e,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1781	29	3	tenras palabras, promesas dolces,	A	none	"tEn.Ras pa".la.Bras, pro".me.sas "dol.Tes,	a	ol.Tes	o,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1782	29	3	nin d‘ amistade n-o seu espritu	0	none	niN da.mis".ta.De no "sew es".pri.tu	-	i.tu	i,u	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1783	29	3	a voz deixaron oubir os homes,	A	none	a "bOT dej".Sa.roN ow".Bir os "O.mes,	a	o.mes	o,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1784	29	3	que orfo de todo cariño triste	B	none	ke "Or.fo de "to.Do ka".ri.Jo "tris.te	b	is.te	i,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1785	29	3	o neno cego chegou á xóven.	A	none	o "ne.no "TE.Go tSe".Gow a: "So.BeN.	a	o.BeN	o,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1786	29	4	As saudades que o consomian,	0	none	as saw".Da.Des ke o kon".so.mjaN,	-	o.mjaN	o,a	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1787	29	4	mais s‘ afondaron, foron mais fortes,	A	none	majs sa.fon".da.roN, "fo.roN majs "fOr.tes,	a	or.tes	o,e	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1788	29	4	cand‘ ós lostregos d‘ a razon, víuse	B	none	kan".dos los".tre.Gos da "Ra.ToN, "bi.u.se	b	i.u.se	i,e	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1789	29	4	sen agarimo, sen luz e probe.	A	none	seN a.Ga".ri.mo, seN "luT E "pro.Be.	a	o.Be	o,e	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1790	29	5	O Prometeo que en si levaba,	0	none	o pro.me".te.o ke eN "si le".Ba.Ba,	-	a.Ba	a,a	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1791	29	5	fixo un esforzo supremo estonces,	A	none	"fi.So "uN es".for.To su".pre.mo es".ton.Tes,	a	on.Tes	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1792	29	5	e brazo a brazo, n-a escuridade,	0	none	E "bra.To a "bra.To, na es.ku.ri".Da.De,	-	a.De	a,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1793	29	5	púxose en fero loitar co-a sorte.	A	none	"pu.So.se eN "fE.ro loj".tar ko.a "sOr.te.	a	or.te	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1794	29	6	Deixou a aldea; por compañeiro	0	none	dej".Sow a al".de.a; por kom.pa".Jej.ro	-	ej.ro	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1795	29	6	un cadeliño levou, e fóise	A	none	"uN ka.DE".li.Jo le".Bow, E "foj.se	a	oj.se	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1796	29	6	aventureiro correndo o mundo,	0	none	a.Ben.tu".rej.ro ko".Ren.do o "mun.do,	-	un.do	u,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1797	29	6	entoando ledas cancios acordes,	A	none	en.to".an.do "le.Das "kan.Tjos a".kOr.Des,	a	or.Des	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1798	29	6	n-as barulleiras prazas d‘ o pobo	0	none	nas ba.ru".Lej.ras "pra.Tas do "pO.Bo	-	o.Bo	o,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1799	29	6	e n-as romaxes d‘ os labradores;	A	none	E nas Ro".ma.Ses dos la.Bra".Do.res;	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1800	29	6	y-o que abondosas vágoas de sangue	0	none	"jo ke a.Bon".do.sas "ba.Go.as de "saN.ge	-	aN.ge	a,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1801	29	6	vertia ô verse solo de noite,	A	none	"ber.tja o "ber.se "sO.lo de "noj.te,	a	oj.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1802	29	6	pasaba os dias enteiros, sendo	0	none	pa".sa.Ba os di".as en".tej.ros, "sen.do	-	en.do	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1803	29	6	causa de risa, xúbilo e goce.	A	none	"kaw.sa de "Ri.sa, "Su.Bi.lo E "go.Te.	a	o.Te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1804	29	7	Co-este sarcasmo d‘ a sua desgracia,	0	none	ko".es.te sar".kas.mo da su.a des".Gra.Tja,	c	a.Tja	a,a	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1805	29	7	á costa d‘ este supricio enorme,	A	none	a: "kOs.ta "des.te su".pri.Tjo E".nOr.me,	a	or.me	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1806	29	7	pasados anos, o cego poido	0	none	pa".sa.Dos "a.nos, o "TE.Go "poj.Do	-	oj.Do	o,o	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1807	29	7	ter pan e roupas algo millores,	A	none	"ter "paN E "Row.pas "al.Go mi".Lo.res,	a	o.res	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1808	29	7	y-algús aforros que pr‘ el valian	0	none	jal".Gus a".fo.Ros ke "prel "ba.ljaN	c	a.ljaN	a,a	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1809	29	7	mais q‘ a fortua d‘ un rico prócer.	A	none	majs "ka "for.tu.a "duN "Ri.ko "prO.Ter.	a	o.Ter	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1810	29	8	¡Qué estrano, s‘ eles representaban	0	none	¡"ke es".tra.no, "se.les Re.pre.sen".ta.BaN	c	a.BaN	a,a	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
-1811	29	8	un mundo inteiro do sinsabores,	A	none	"uN "mun.do in".tej.ro do sin.sa".Bo.res,	d	o.res	o,e	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
-1812	29	8	o trunfo n-unha xigante loita,	0	none	o "truF.fo "nu.Na Si".Gan.te "loj.ta,	-	oj.ta	o,a	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
-1813	29	8	o premio a un fondo delor sen nome!	A	none	o "pre.mjo a "uN "fon.do de".lor seN "no.me!	a	o.me	o,e	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_heroico	0.9615384615384616		
-1814	29	9	Enton d‘ os tempos que xa fuxiran	C	none	"en.toN dos "tEm.pos ke "Sa fu".Si.raN	e	i.raN	i,a	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1815	29	9	as relembranzas erguendo fóronse	A	none	as Re.lem".bran.Tas er".Gen.do "fo.ron.se	a	o.ron.se	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1816	29	9	n-o seu doido corazon, morto	D	none	no "sew "doj.Do ko".ra.ToN, "mOr.to	f	or.to	o,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1817	29	9	a todo afeuto, pasion e goce,	A	none	a "to.Do a".few.to, "pa.sjoN E "go.Te,	a	o.Te	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1818	29	9	e por primeira vez n-a sua vida	C	none	E por pri".mej.ra "beT na su.a "bi.Da	e	i.Da	i,a	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1819	29	9	foi os empulsos d‘ un amor dócil.	A	none	"foj os em".pul.sos "duN a".mor "dO.Til.	-	o.Til	o,i	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1820	29	9	Pensou n-a patria, por mais q‘ abroxos	D	none	pen".sow na "pa.trja, por majs ka".Bro.Sos	f	o.Sos	o,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1821	29	9	lle dera solo de neno e xóven,	A	none	Le "de.ra "sO.lo de "ne.no E "So.BeN,	a	o.BeN	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1822	29	9	y-ô seu recordo, ¡cantos sospiros	0	none	"jo "sew Re".kor.Do, ¡"kan.tos sos".pi.ros	-	i.ros	i,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1823	29	9	custoulle estare d‘ ela tan lonxe!	A	none	kus".tow.Le es".ta.re "de.la "taN "lon.Se!	a	on.Se	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1824	29	10	Por un canciño guiado, marcha	0	none	por "uN kan".Ti.Jo gi".a.Do, "mar.tSa	-	ar.tSa	a,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1825	29	10	o triste cego, ben sabe, pr‘ onde,	A	none	o "tris.te "TE.Go, "bEN "sa.Be, "pron.de,	a	on.de	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1826	29	10	que anque seus ollos non ven, sacreto	E	none	ke "aN.ke "sews "o.Los "noN "beN, sa".kre.to	g	e.to	e,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1827	29	10	poder o leva de car‘ os montes	A	none	po".Der o "lE.Ba de "ka.ros "mon.tes	a	on.tes	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1828	29	10	d‘acurrunchada mísera aldea	0	none	da.ku.Run".tSa.Da "mi.se.ra al".de.a	-	e.a	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1829	29	10	que fora limbo d‘ os seus delores.	A	none	ke "fo.ra "lim.bo dos "sews de".lo.res.	a	o.res	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1830	29	11	Non vai buscando n-ela un achego,	E	none	"noN "baj bus".kan.do "ne.la "uN a".tSe.Go,	g	e.Go	e,o	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1831	29	11	q‘ os desenganos dícenlle a voces,	A	none	"kos de.seN".ga.nos "di.Ten.Le a "bO.Tes,	a	o.Tes	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1832	29	11	que non-o lembran nin ten amigos,	0	none	ke "no.no "lem.braN niN "teN a".mi.Gos,	-	i.Gos	i,o	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1833	29	11	que non hay alma q‘ alí o recordé;	A	none	ke "noN "aj "al.ma ka".li o Re.kor".De;	-	e	e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1834	29	11	vai, por que sede sinte d‘ as augas	0	none	"baj, por ke "se.De "sin.te das "aw.Gas	-	aw.Gas	a,a	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1835	29	11	puras e frescas d‘ aquelas fontes,	A	none	"pu.ras E "fres.kas da".kE.las "fon.tes,	a	on.tes	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1836	29	11	afan d‘ os bicos d‘ aqueles aires	0	none	"a.faN dos "bi.kos da".ke.les "aj.res	-	aj.res	a,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1837	29	11	qu‘ ecos y-aromas d‘ o val recolle,	A	none	"ke.kos ja".ro.mas do "bal Re".ko.Le,	a	o.Le	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1838	29	11	aires d‘ a terra natal que teñen	0	none	"aj.res da "tE.Ra na".tal ke "tE.JeN	-	e.JeN	e,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1839	29	11	cantos feitizos soñan os homes.	A	none	"kan.tos fej".ti.Tos "so.JaN os "O.mes.	a	o.mes	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_heroico	0.9615384615384616		
-1840	29	12	Por eso cando preto d‘ aldea	0	none	por "e.so "kan.do "prE.to dal".de.a	-	e.a	e,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1841	29	12	soar as ledas campanas oye,	A	none	so".ar as "le.Das kam".pa.nas "o.je,	a	o.je	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1842	29	12	estremecido deténse...., e chora...,	0	none	es.tre.me".Ti.Do de".ten.se...., E "tSo.ra...,	-	o.ra	o,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1843	29	12	cicaes de pena, porque non pode	A	none	Ti".ka.es de "pe.na, "por.ke "noN "po.De	a	o.De	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1844	29	12	ver os destelos d‘ o sol que brila	0	none	"ber os des".tE.los do "sOl ke "bri.la	-	i.la	i,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1845	29	12	con fogo d‘ ouro n-os hourizontes;	A	none	koN "fO.Go "dow.ro nos ow.ri".Ton.tes;	a	on.tes	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1846	29	12	cicaes de gozo, por que ‘os seus lares,	0	none	Ti".ka.es de "go.To, por ke os "sews "la.res,	-	a.res	a,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1847	29	12	â sua terriña de novo volve,	A	none	a su.a tE".Ri.Ja de "nO.Bo "bol.Be,	a	ol.Be	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1848	29	12	y-entenrecido, chorando, escrama:	0	none	jen.ten.Re".Ti.Do, tSo".ran.do, es".kra.ma:	-	a.ma	a,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1849	29	12	«¡Querida pátria d‘ os meus amores	A	none	« ¡ke".ri.Da "pa.trja dos "mews a".mo.res	a	o.res	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1850	29	12	anque non vexo ben te conozo,	0	none	"aN.ke "noN "be.So "bEN te ko".no.To,	-	o.To	o,o	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1851	29	12	meiga que todo meu ser conmoves!	A	none	"mej.Ga ke "to.Do "mew "ser koN".mO.Bes!	a	o.Bes	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1852	29	12	¡Ben te conozo..., úneca estrela	0	none	¡"bEN te ko".no.To..., "u.ne.ka es".tre.la	-	e.la	e,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1853	29	12	que vin n-a miña perpétoa noite!»	A	none	ke "biN na "mi.Ja per".pe.to.a "noj.te! »	a	oj.te	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1854	29	13	¡Amor d‘ a terra, ben haxas sempre!	0	none	¡a".mor da "tE.Ra, "bEN "a.Sas "sEm.pre!	-	em.pre	e,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1855	29	13	¡Ou sentemento subrime e dolce,	A	none	¡"ow sen.te".men.to su".Bri.me E "dol.Te,	a	ol.Te	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1856	29	13	ti non nos deixas nin n-a desgracia;	0	none	"ti "noN nos "dej.Sas niN na des".Gra.Tja;	-	a.Tja	a,a	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
-1857	29	13	n-as nosas almas, ti nunca morres!	A	none	nas "nO.sas "al.mas, "ti "nuN.ka "mO.Res!	a	o.Res	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_heroico	0.9615384615384616		
+1602	27	1	Xóven, c‘ un tesouro	0	romancillo	"So.BeN, "kuN te".sow.ro	-	ow.ro	o,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1603	27	1	desperanzas ledas,	a	romancillo	des.pe".ran.Tas "le.Das,	a	e.Das	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1604	27	1	dono d‘os amores	0	romancillo	"do.no dos a".mo.res	-	o.res	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1605	27	1	virxes d‘unha nena,	a	romancillo	"bir.Ses "du.Na "ne.na,	a	e.na	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1606	27	1	era ô tempo, cando	0	romancillo	"E.ra o "tEm.po, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1607	27	1	saindo d‘ aldea	a	romancillo	"sajn.do dal".de.a	a	e.a	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1608	27	1	pra facer fortua	0	romancillo	pra fa".Ter "for.tu.a	-	or.tu.a	o,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1609	27	1	fun á estranas terras.	a	romancillo	"fuN a: es".tra.nas "tE.Ras.	a	e.Ras	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1610	27	2	¡Nai que me criache,	0	romancillo	¡"naj ke me kri".a.tSe,	-	a.tSe	a,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1611	27	2	non me coneceras	a	romancillo	"noN me ko.ne".Te.ras	a	e.ras	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1612	27	2	se me vises cando	0	romancillo	se me "bi.ses "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1613	27	2	retornei pra ela...,	a	romancillo	Re.tor".nej pra "E.la...,	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1614	27	2	por que solo trouxen	0	romancillo	por ke "sO.lo "trow.SeN	-	ow.SeN	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1615	27	2	galayos e penas,	a	romancillo	ga".la.jos E "pe.nas,	a	e.nas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1616	27	2	angurras n-a frente,	0	romancillo	aN".gu.Ras na "fren.te,	-	en.te	e,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1617	27	2	canas n-a cabeza!	a	romancillo	"ka.nas na ka".Be.Ta!	a	e.Ta	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1618	27	3	Cheguei ô meu pobo	0	romancillo	tSe".Gej o "mew "pO.Bo	-	o.Bo	o,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1619	27	3	sendo noite pêcha,	a	romancillo	"sen.do "noj.te "pe.tSa,	a	e.tSa	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1620	27	3	noite com‘ as tumbas	0	romancillo	"noj.te "ko.mas "tum.bas	-	um.bas	u,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1621	27	3	caladiña e negra.	a	romancillo	ka.la".Di.Ja E "ne.Gra.	a	e.Gra	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1622	27	4	Os veciños cansos	0	romancillo	os be".Ti.Jos "kan.sos	-	an.sos	a,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1623	27	4	de cavar n-as terras,	a	romancillo	de ka".Bar nas "tE.Ras,	a	e.Ras	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1624	27	4	buscaban n-o sono	0	romancillo	bus".ka.BaN no "so.no	-	o.no	o,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1625	27	4	folganza compreta.	a	romancillo	fol".Gan.Ta kom".pre.ta.	a	e.ta	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1626	27	5	Non com‘outras noites	0	romancillo	"noN ko".mow.tras "noj.tes	-	oj.tes	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1627	27	5	soaban n-a serra	a	romancillo	so".a.BaN na "sE.Ra	a	e.Ra	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1628	27	5	alá lonxe... os ecos	0	romancillo	a".la "lon.Se... os "E.kos	-	e.kos	e,o	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1629	27	5	d‘ a gaita parleira,	a	romancillo	da "gaj.ta par".lej.ra,	a	ej.ra	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1630	27	5	nin os aturuxos	0	romancillo	niN os a.tu".ru.Sos	-	u.Sos	u,o	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1631	27	5	d‘ a trullada leda,	a	romancillo	da tru".La.Da "le.Da,	a	e.Da	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1632	27	5	e solo os ladridos	0	romancillo	E "sO.lo os la".Dri.Dos	-	i.Dos	i,o	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1633	27	5	d‘os cás d‘as facendas,	a	romancillo	dos kas das fa".Ten.das,	a	en.das	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1634	27	5	que ond‘ â porta dormen	0	romancillo	ke "on.da "pOr.ta "dOr.meN	-	or.meN	o,e	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1635	27	5	presos â cadéa,	a	romancillo	"pre.sos a ka".De.a,	a	e.a	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1636	27	5	por tempos turbaban	0	romancillo	por "tEm.pos tur".Ba.BaN	-	a.BaN	a,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1637	27	5	a calma solémnia.	a	romancillo	a "kal.ma so".leN.nja.	a	eN.nja	e,a	False		-a-a-a-a-a-a	-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1638	27	6	Pasei sunt‘ o vello	0	romancillo	pa".sej "sun.to "bE.Lo	-	e.Lo	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1639	27	6	cruceiro de pedra	a	romancillo	kru".Tej.ro de "pE.Dra	a	e.Dra	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1640	27	6	testigo d‘as miñas	0	romancillo	tes".ti.Go das "mi.Jas	-	i.Jas	i,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1641	27	6	amantes escenas;	a	romancillo	a".man.tes es".Te.nas;	a	e.nas	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1642	27	6	collin pol-o atallo,	0	romancillo	"ko.LiN po.lo a".ta.Lo,	-	a.Lo	a,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1643	27	6	y-âs apalpadelas,	a	romancillo	"jas a.pal.pa".DE.las,	a	e.las	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1644	27	6	pond‘ os pés n-os seixos.	0	romancillo	"pon.dos "pEs nos "sej.Sos.	-	ej.Sos	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1645	27	6	y-as mans n-as silveiras,	a	romancillo	"jas "maNs nas sil".Bej.ras,	a	ej.ras	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1646	27	6	fun á dar co-a casa	0	romancillo	"fuN a: "dar ko.a "ka.sa	-	a.sa	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1647	27	6	d‘ a miña Sabela..	a	romancillo	da "mi.Ja sa".BE.la..	a	e.la	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1648	27	7	Inda estaba â porta.	0	romancillo	"in.da es".ta.Ba a "pOr.ta.	-	or.ta	o,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1649	27	7	d‘o corral aberta;	a	romancillo	do ko".Ral a".BEr.ta;	a	er.ta	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1650	27	7	subin alancando	0	romancillo	"su.BiN a.laN".kan.do	-	an.do	a,o	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1651	27	7	pol-as escaleiras,	a	romancillo	po.las es.ka".lej.ras,	a	ej.ras	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1652	27	7	e ben pronto vínme	0	romancillo	E "bEN "pron.to "biN.me	-	iN.me	i,e	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1653	27	7	n-a solaina estensa.	a	romancillo	na so".laj.na es".ten.sa.	a	en.sa	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1654	27	8	Axexei d‘a porta	0	romancillo	a.Se".Sej da "pOr.ta	-	or.ta	o,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1655	27	8	pol-as rendixelas,	a	romancillo	po.las Ren.di".Se.las,	a	e.las	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1656	27	8	e cal fora, drento	0	romancillo	E "kal "fo.ra, "dren.to	-	en.to	e,o	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1657	27	8	vin as mesmas trévoas..	a	romancillo	"biN as "mEs.mas "tre.Bo.as..	a	e.Bo.as	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1658	27	9	Enton, pol-a mente	0	romancillo	"en.toN, po.la "men.te	-	en.te	e,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1659	27	9	pasoume unha idea;	a	romancillo	pa".sow.me "u.Na i".DE.a;	a	e.a	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1660	27	9	lembreime d‘as suas	0	romancillo	lem".brej.me das su.as	-	u.as	u,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1661	27	9	palabras postreiras:	a	romancillo	pa".la.Bras pos".trej.ras:	a	ej.ras	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1662	27	9	«váste, mais ben pode	0	romancillo	« "bas.te, majs "bEN "po.De	-	o.De	o,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1663	27	9	ser que cando veñas,	a	romancillo	"ser ke "kan.do "be.Jas,	a	e.Jas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1664	27	9	que m‘ atopes morta,	0	romancillo	ke ma".to.pes "mOr.ta,	-	or.ta	o,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1665	27	9	que non mais me vexas.»	a	romancillo	ke "noN majs me "be.Sas. »	a	e.Sas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1666	27	10	¡Non toleo, cando	0	romancillo	¡"noN to".le.o, "kan.do	-	an.do	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1667	27	10	non toleei d‘ aquela!	a	romancillo	"noN to.le".ej da".kE.la!	a	e.la	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1668	27	10	fun car‘ ô palleiro,	0	romancillo	"fuN "ka.ro pa".Lej.ro,	-	ej.ro	e,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1669	27	10	e dínme tal presa	a	romancillo	E "diN.me "tal "pre.sa	a	e.sa	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1670	27	10	que d‘ ali á ben pouco,	0	romancillo	ke "da.li a: "bEN "pow.ko,	-	ow.ko	o,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1671	27	10	nin feito por méigas,	a	romancillo	niN "fej.to por "mej.Gas,	a	ej.Gas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1672	27	10	xa tiña un fachuco	0	romancillo	"Sa "ti.Ja "uN fa".tSu.ko	-	u.ko	u,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1673	27	10	de pallas acesas.	a	romancillo	de "pa.Las a".Te.sas.	a	e.sas	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1674	27	11	Volvinme pra porta,	0	romancillo	bol".BiN.me pra "pOr.ta,	-	or.ta	o,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1675	27	11	logo arrempuxéina;	a	romancillo	"lO.Go a.Rem.pu".Sej.na;	a	ej.na	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1676	27	11	berrei canto puden	0	romancillo	be".Rej "kan.to "pu.DeN	-	u.DeN	u,e	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1677	27	11	chamando á Sabela,	a	romancillo	tSa".man.do a: sa".BE.la,	a	e.la	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1678	27	11	¡e nada... o silencio	0	romancillo	¡E "na.Da... o si".lEn.Tjo	-	en.Tjo	e,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1679	27	11	y-a quietude mesma!	a	romancillo	"ja kjE".tu.De "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1680	27	11	Tentei a ventana	0	romancillo	ten".tej a ben".ta.na	-	a.na	a,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1681	27	11	onde a luz puxera	a	romancillo	"on.de a "luT pu".SE.ra	a	e.ra	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1682	27	11	ô mediar a noite	0	romancillo	o me".Djar a "noj.te	-	oj.te	o,e	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1683	27	11	cando sain d‘ aldea,	a	romancillo	"kan.do "sajN dal".de.a,	a	e.a	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1684	27	11	e nada tampouco...	b	romancillo	E "na.Da tam".pow.ko...	b	ow.ko	o,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1685	27	11	hachábase pêcha,	a	romancillo	a".tSa.Ba.se "pe.tSa,	a	e.tSa	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1686	27	11	pêcha... ¡e mal agoiro!	b	romancillo	"pe.tSa... ¡E "mal a".Goj.ro!	b	oj.ro	o,o	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1687	27	11	de froles deserta...	a	romancillo	de "fro.les de".sEr.ta...	a	er.ta	e,a	False		-a-a-a-a-ababa	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1688	27	12	¡Ollos que tal virón,	0	romancillo	¡"o.Los ke "tal bi".roN,	-	oN	o	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1689	27	12	nunca Dios me dera!	a	romancillo	"nuN.ka di".os me "de.ra!	a	e.ra	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1690	27	12	¿como vivo agora?	0	romancillo	¿"ko.mo "bi.Bo a".Go.ra?	-	o.ra	o,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1691	27	12	¿que farei sen ela?	a	romancillo	¿ke fa".rej seN "E.la?	a	e.la	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1692	27	12	está morta ou viva?	c	romancillo	es".ta "mOr.ta "ow "bi.Ba?	c	i.Ba	i,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1693	27	12	e cal si quixera	a	romancillo	E "kal "si ki".SE.ra	a	e.ra	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1694	27	12	perguntarlle ó ceo	0	romancillo	per.Gun".tar.Le O "TE.o	-	e.o	e,o	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1695	27	12	pol-a miña prenda,	a	romancillo	po.la "mi.Ja "pren.da,	a	en.da	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1696	27	12	a atóneta vista	c	romancillo	a a".to.ne.ta "bis.ta	c	is.ta	i,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1697	27	12	n‘ altura fixéina.	a	romancillo	nal".tu.ra fi".Sej.na.	a	ej.na	e,a	False		-a-aba-aba	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1698	27	13	Estaba muy triste,	0	romancillo	es".ta.Ba "muj "tris.te,	-	is.te	i,e	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1699	27	13	de loito coberta,	a	romancillo	de "loj.to ko".Ber.ta,	a	er.ta	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1700	27	13	faltáballe o vago	0	romancillo	fal".ta.Ba.Le o "ba.Go	-	a.Go	a,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1701	27	13	fulgor d‘as estrelas,	a	romancillo	ful".Gor das es".tre.las,	a	e.las	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1702	27	13	que son o feitizo	0	romancillo	ke "soN o fej".ti.To	-	i.To	i,o	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1703	27	13	d‘as noites sereas,	a	romancillo	das "noj.tes se".re.as,	a	e.as	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1704	27	13	n-as que s'ademira	0	romancillo	nas ke sa.De".mi.ra	-	i.ra	i,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1705	27	13	de Dios a grandeza.	a	romancillo	de di".os a gran".de.Ta.	a	e.Ta	e,a	False		-a-a-a-a	-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1706	27	14	Inda vive—dixen—	d	romancillo	"in.da "bi.Be — "di.SeN —	d	i.SeN	i,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1707	27	14	curazon, alenta,	a	romancillo	ku".ra.ToN, a".len.ta,	a	en.ta	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1708	27	14	que s‘ el a morrese	0	romancillo	ke "sel a mo".Re.se	-	e.se	e,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1709	27	14	non ansi estiveran	a	romancillo	"noN "an.si es.ti".BE.raN	a	e.raN	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1710	27	14	o ceo tan triste	d	romancillo	o "TE.o "taN "tris.te	d	is.te	i,e	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1711	27	14	y-a noite tan negra;	a	romancillo	"ja "noj.te "taN "ne.Gra;	a	e.Gra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1712	27	14	pois o verme solo	0	romancillo	"pojs o "bEr.me "sO.lo	-	o.lo	o,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1713	27	14	dempois d‘ unha ausencia,	a	romancillo	dem".pojs "du.Na aw".sEn.Tja,	a	en.Tja	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1714	27	14	ô ver o profundo	0	romancillo	o "ber o pro".fun.do	-	un.do	u,o	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1715	27	14	delor que m‘ apena,	a	romancillo	de".lor ke ma".pe.na,	a	e.na	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1716	27	14	pra darme esperanza,	0	romancillo	pra "dar.me es.pe".ran.Ta,	-	an.Ta	a,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1717	27	14	meu ánxel, collera	a	romancillo	"mew "an.Sel, ko".Le.ra	a	e.ra	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1718	27	14	forza, voz e vida	0	romancillo	"for.Ta, "bOT E "bi.Da	-	i.Da	i,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1719	27	14	n-a luz d‘ unha estrela.	a	romancillo	na "luT "du.Na es".tre.la.	a	e.la	e,a	False		ab-bab-b-b-b-b	-a-a-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1720	27	15	Pensando estas cousas	0	romancillo	pen".san.do "es.tas "kow.sas	-	ow.sas	o,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1721	27	15	demais pracenteiras,	a	romancillo	de".majs pra.Ten".tej.ras,	a	ej.ras	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1722	27	15	pra quen nunca sorte	0	romancillo	pra "kEN "nuN.ka "sOr.te	-	or.te	o,e	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1723	27	15	nin pracer tivera,	a	romancillo	niN pra".Ter ti".BE.ra,	a	e.ra	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1724	27	15	pousei os meus ollos	0	romancillo	pow".sej os "mews "o.Los	-	o.Los	o,o	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1725	27	15	n-a estension d‘ a veiga.	a	romancillo	na es".ten.sjoN da "bej.Ga.	a	ej.Ga	e,a	False		-a-a-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1726	27	16	¡Cal non foi meu pasmo	0	romancillo	¡"kal "noN "foj "mew "pas.mo	-	as.mo	a,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1727	27	16	y-a miña sorpresa,	a	romancillo	"ja "mi.Ja sor".pre.sa,	a	e.sa	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1728	27	16	cando vin no escuro	0	romancillo	"kan.do "biN no es".ku.ro	-	u.ro	u,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1729	27	16	blanquexar a cirexa,	a	romancillo	blaN.ke".Sar a Ti".re.Sa,	a	e.Sa	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1730	27	16	e no adro, onde	0	romancillo	E no "a.Dro, "on.de	-	on.de	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1731	27	16	os mortos enterran,	a	romancillo	os "mOr.tos en".te.RaN,	a	e.RaN	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1732	27	16	vag-ar pol-os ventos	0	romancillo	ba".Gar po.los "ben.tos	-	en.tos	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1733	27	16	duas luces intensas,	a	romancillo	du.as "lu.Tes in".ten.sas,	a	en.sas	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1734	27	16	brancas, pero brancas	0	romancillo	"braN.kas, "pe.ro "braN.kas	-	aN.kas	a,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1735	27	16	com‘ a neve mesma!	a	romancillo	"ko.ma "nE.Be "mEs.ma!	a	es.ma	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1736	27	17	Corren moito, voan...	e	romancillo	"kO.ReN "moj.to, "bo.aN...	e	o.aN	o,a	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1737	27	17	¿serán volvoretas?	a	romancillo	¿se".raN bol.Bo".re.tas?	a	e.tas	e,a	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1738	27	17	non: que pol-a noite	0	romancillo	"noN: ke po.la "noj.te	-	oj.te	o,e	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1739	27	17	non se pode vêlas.	a	romancillo	"noN se "po.De "bE.las.	a	e.las	e,a	False		ab-b	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1740	27	18	Unha vay â outra	e	romancillo	"u.Na "baj a "ow.tra	e	ow.tra	o,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1741	27	18	siguindo lixeira,	a	romancillo	si".Gin.do li".Sej.ra,	a	ej.ra	e,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1742	27	18	como si fuxira	0	romancillo	"ko.mo "si fu".Si.ra	-	i.ra	i,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1743	27	18	e quixer collêla...	a	romancillo	E ki".SEr ko".Le.la...	a	e.la	e,a	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1744	27	18	¿si serán cicaes	0	romancillo	¿"si se".raN Ti".ka.es	-	a.es	a,e	False		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1745	27	18	duas almas en pena?	a	romancillo	du.as "al.mas eN "pe.na?	a	e.na	e,a	True		ab-b-b	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1746	27	19	No adro..., entr‘as tumbas...	0	romancillo	no "a.Dro..., "en.tras "tum.bas...	-	um.bas	u,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1747	27	19	n-a hora suprema	a	romancillo	na "O.ra su".pre.ma	a	e.ma	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1748	27	19	en que os mortos falan	f	romancillo	eN ke os "mOr.tos "fa.laN	f	a.laN	a,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1749	27	19	y-as mortaxas deixan...,	a	romancillo	"jas mor".ta.Sas "dej.SaN...,	a	ej.SaN	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1750	27	19	¡Xesus, Dios te ‘axude!	0	romancillo	¡"Se.sus, di".os te a".Su.De!	-	u.De	u,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1751	27	19	Pode ser que as sexan!	a	romancillo	"po.De "ser ke as "se.SaN!	a	e.SaN	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1752	27	20	¿Serán d‘ a compaña	f	romancillo	¿se".raN da kom".pa.Ja	f	a.Ja	a,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_arte_maior	0.9772727272727273		
+1753	27	20	duas q‘ â desfeita	a	romancillo	du.as "ka des".fej.ta	a	ej.ta	e,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_arte_maior	0.9772727272727273		
+1754	27	20	andan, ou enfermos	0	romancillo	"an.daN, "ow eF".fer.mos	g	er.mos	e,o	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_arte_maior	0.9772727272727273		
+1755	27	20	n-a parroquea ventana	f	romancillo	na pa.Ro".ke.a ben".ta.na	f	a.na	a,a	False		abca	----	cuarteto_lira	0.4393939393939394	estrofa_francisco_de_la_torre	0.5227272727272727	romance_arte_maior	0.9772727272727273		
+1756	27	21	Almas d‘ outro mundo,	0	romancillo	"al.mas "dow.tro "mun.do,	-	un.do	u,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1757	27	21	luces que n-as tréboas	a	romancillo	"lu.Tes ke nas "tre.Bo.as	a	e.Bo.as	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1758	27	21	brilás cal lostregos;	0	romancillo	bri".las "kal los".tre.Gos;	g	e.Gos	e,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1759	27	21	¿sondes aparencia	a	romancillo	¿"son.des a.pa".rEn.Tja	a	en.Tja	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1760	27	21	ou de cert-o sondes	0	romancillo	"ow de "TEr.to "son.des	-	on.des	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1761	27	21	duas almas en pena?	a	romancillo	du.as "al.mas eN "pe.na?	a	e.na	e,a	True		-aba-a	-a-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1762	27	22	Cand‘ eu tal falaba,	0	romancillo	kan".dew "tal fa".la.Ba,	-	a.Ba	a,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1763	27	22	xa despareceran,	a	romancillo	"Sa des.pa.re".Te.raN,	a	e.raN	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1764	27	22	espritus ou bruxas,	0	romancillo	es".pri.tus "ow "bru.Sas,	-	u.Sas	u,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1765	27	22	as luces aquelas.	a	romancillo	as "lu.Tes a".ke.las.	a	e.las	e,a	False		-a-a	-a-a	romance_arte_maior	0.9772727272727273			romance_arte_maior	0.9772727272727273		
+1766	29	1	Os infortunios o ser lle deron,	0	none	os iF.for".tu.njos o "ser Le "de.roN,	-	e.roN	e,o	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1767	29	1	sen luz n-os ollos naceue probe,	A	none	seN "luT nos "o.Los na".Tew.e "pro.Be,	a	o.Be	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1768	29	1	o de farrapos coberto sempre,	0	none	o de fa".Ra.pos ko".Ber.to "sEm.pre,	-	em.pre	e,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1769	29	1	famento e falto d‘ amor crióuse.	A	none	fa".men.to E "fal.to da".mor kri".ow.se.	a	ow.se	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1770	29	2	Namentres outros nenos d‘ aldea	0	none	na".men.tres "ow.tros "ne.nos dal".de.a	-	e.a	e,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1771	29	2	ledos xogaban n-os alredores,	A	none	"le.Dos So".Ga.BaN nos al.Re".Do.res,	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1772	29	2	buscando grilos entr‘os centeos,	0	none	bus".kan.do "gri.los "en.tros Ten".te.os,	-	e.os	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1773	29	2	vend‘ os cabildos brincar n-o monte,	A	none	"ben.dos ka".Bil.dos briN".kar no "mon.te,	a	on.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1774	29	2	as volvoretas siguindo tolos,	0	none	as bol.Bo".re.tas si".Gin.do "to.los,	-	o.los	o,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1775	29	2	ou ben collendo niños e froles;	A	none	"ow "bEN ko".Len.do "ni.Jos E "fro.les;	a	o.les	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1776	29	2	él, n-un curruncho d‘ a humilde chouza	0	none	"el, "nuN ku".Run.tSo da u".mil.de "tSow.Ta	-	ow.Ta	o,a	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1777	29	2	vivia a solas cos seus delores,	A	none	"bi.Bja a "sO.las kos "sews de".lo.res,	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1778	29	2	calado e quedo com‘ un calávre,	0	none	ka".la.Do E "ke.Do "ko.muN ka".la.Bre,	-	a.Bre	a,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1779	29	2	envolto en negras sombras de cote.	A	none	em".bOl.to eN "ne.Gras "som.bras de "kO.te.	a	o.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1780	29	3	Non pr‘el tiveron nunc‘ as mulleres	0	none	"noN "prel ti".BE.roN "nuN.kas mu".LE.res	-	e.res	e,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1781	29	3	tenras palabras, promesas dolces,	A	none	"tEn.Ras pa".la.Bras, pro".me.sas "dol.Tes,	a	ol.Tes	o,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1782	29	3	nin d‘ amistade n-o seu espritu	0	none	niN da.mis".ta.De no "sew es".pri.tu	-	i.tu	i,u	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1783	29	3	a voz deixaron oubir os homes,	A	none	a "bOT dej".Sa.roN ow".Bir os "O.mes,	a	o.mes	o,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1784	29	3	que orfo de todo cariño triste	B	none	ke "Or.fo de "to.Do ka".ri.Jo "tris.te	b	is.te	i,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1785	29	3	o neno cego chegou á xóven.	A	none	o "ne.no "TE.Go tSe".Gow a: "So.BeN.	a	o.BeN	o,e	False		-a-aba	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1786	29	4	As saudades que o consomian,	0	none	as saw".Da.Des ke o kon".so.mjaN,	-	o.mjaN	o,a	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1787	29	4	mais s‘ afondaron, foron mais fortes,	A	none	majs sa.fon".da.roN, "fo.roN majs "fOr.tes,	a	or.tes	o,e	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1788	29	4	cand‘ ós lostregos d‘ a razon, víuse	B	none	kan".dos los".tre.Gos da "Ra.ToN, "bi.u.se	b	i.u.se	i,e	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1789	29	4	sen agarimo, sen luz e probe.	A	none	seN a.Ga".ri.mo, seN "luT E "pro.Be.	a	o.Be	o,e	False		-aba	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1790	29	5	O Prometeo que en si levaba,	0	none	o pro.me".te.o ke eN "si le".Ba.Ba,	-	a.Ba	a,a	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1791	29	5	fixo un esforzo supremo estonces,	A	none	"fi.So "uN es".for.To su".pre.mo es".ton.Tes,	a	on.Tes	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1792	29	5	e brazo a brazo, n-a escuridade,	0	none	E "bra.To a "bra.To, na es.ku.ri".Da.De,	-	a.De	a,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1793	29	5	púxose en fero loitar co-a sorte.	A	none	"pu.So.se eN "fE.ro loj".tar ko.a "sOr.te.	a	or.te	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1794	29	6	Deixou a aldea; por compañeiro	0	none	dej".Sow a al".de.a; por kom.pa".Jej.ro	-	ej.ro	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1795	29	6	un cadeliño levou, e fóise	A	none	"uN ka.DE".li.Jo le".Bow, E "foj.se	a	oj.se	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1796	29	6	aventureiro correndo o mundo,	0	none	a.Ben.tu".rej.ro ko".Ren.do o "mun.do,	-	un.do	u,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1797	29	6	entoando ledas cancios acordes,	A	none	en.to".an.do "le.Das "kan.Tjos a".kOr.Des,	a	or.Des	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1798	29	6	n-as barulleiras prazas d‘ o pobo	0	none	nas ba.ru".Lej.ras "pra.Tas do "pO.Bo	-	o.Bo	o,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1799	29	6	e n-as romaxes d‘ os labradores;	A	none	E nas Ro".ma.Ses dos la.Bra".Do.res;	a	o.res	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1800	29	6	y-o que abondosas vágoas de sangue	0	none	"jo ke a.Bon".do.sas "ba.Go.as de "saN.ge	-	aN.ge	a,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1801	29	6	vertia ô verse solo de noite,	A	none	"ber.tja o "ber.se "sO.lo de "noj.te,	a	oj.te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1802	29	6	pasaba os dias enteiros, sendo	0	none	pa".sa.Ba os di".as en".tej.ros, "sen.do	-	en.do	e,o	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1803	29	6	causa de risa, xúbilo e goce.	A	none	"kaw.sa de "Ri.sa, "Su.Bi.lo E "go.Te.	a	o.Te	o,e	False		-a-a-a-a-a	-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1804	29	7	Co-este sarcasmo d‘ a sua desgracia,	0	none	ko".es.te sar".kas.mo da su.a des".Gra.Tja,	c	a.Tja	a,a	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1805	29	7	á costa d‘ este supricio enorme,	A	none	a: "kOs.ta "des.te su".pri.Tjo E".nOr.me,	a	or.me	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1806	29	7	pasados anos, o cego poido	0	none	pa".sa.Dos "a.nos, o "TE.Go "poj.Do	-	oj.Do	o,o	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1807	29	7	ter pan e roupas algo millores,	A	none	"ter "paN E "Row.pas "al.Go mi".Lo.res,	a	o.res	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1808	29	7	y-algús aforros que pr‘ el valian	0	none	jal".Gus a".fo.Ros ke "prel "ba.ljaN	c	a.ljaN	a,a	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1809	29	7	mais q‘ a fortua d‘ un rico prócer.	A	none	majs "ka "for.tu.a "duN "Ri.ko "prO.Ter.	a	o.Ter	o,e	False		ab-bab	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1810	29	8	¡Qué estrano, s‘ eles representaban	0	none	¡"ke es".tra.no, "se.les Re.pre.sen".ta.BaN	c	a.BaN	a,a	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_arte_maior	0.9615384615384616		
+1811	29	8	un mundo inteiro do sinsabores,	A	none	"uN "mun.do in".tej.ro do sin.sa".Bo.res,	d	o.res	o,e	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_arte_maior	0.9615384615384616		
+1812	29	8	o trunfo n-unha xigante loita,	0	none	o "truF.fo "nu.Na Si".Gan.te "loj.ta,	-	oj.ta	o,a	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_arte_maior	0.9615384615384616		
+1813	29	8	o premio a un fondo delor sen nome!	A	none	o "pre.mjo a "uN "fon.do de".lor seN "no.me!	a	o.me	o,e	False		ab-c	----	cuarteto_lira	0.3717948717948718	estrofa_francisco_de_la_torre	0.5384615384615384	romance_arte_maior	0.9615384615384616		
+1814	29	9	Enton d‘ os tempos que xa fuxiran	C	none	"en.toN dos "tEm.pos ke "Sa fu".Si.raN	e	i.raN	i,a	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1815	29	9	as relembranzas erguendo fóronse	A	none	as Re.lem".bran.Tas er".Gen.do "fo.ron.se	a	o.ron.se	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1816	29	9	n-o seu doido corazon, morto	D	none	no "sew "doj.Do ko".ra.ToN, "mOr.to	f	or.to	o,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1817	29	9	a todo afeuto, pasion e goce,	A	none	a "to.Do a".few.to, "pa.sjoN E "go.Te,	a	o.Te	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1818	29	9	e por primeira vez n-a sua vida	C	none	E por pri".mej.ra "beT na su.a "bi.Da	e	i.Da	i,a	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1819	29	9	foi os empulsos d‘ un amor dócil.	A	none	"foj os em".pul.sos "duN a".mor "dO.Til.	-	o.Til	o,i	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1820	29	9	Pensou n-a patria, por mais q‘ abroxos	D	none	pen".sow na "pa.trja, por majs ka".Bro.Sos	f	o.Sos	o,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1821	29	9	lle dera solo de neno e xóven,	A	none	Le "de.ra "sO.lo de "ne.no E "So.BeN,	a	o.BeN	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1822	29	9	y-ô seu recordo, ¡cantos sospiros	0	none	"jo "sew Re".kor.Do, ¡"kan.tos sos".pi.ros	-	i.ros	i,o	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1823	29	9	custoulle estare d‘ ela tan lonxe!	A	none	kus".tow.Le es".ta.re "de.la "taN "lon.Se!	a	on.Se	o,e	False		abcba-cb-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1824	29	10	Por un canciño guiado, marcha	0	none	por "uN kan".Ti.Jo gi".a.Do, "mar.tSa	-	ar.tSa	a,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1825	29	10	o triste cego, ben sabe, pr‘ onde,	A	none	o "tris.te "TE.Go, "bEN "sa.Be, "pron.de,	a	on.de	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1826	29	10	que anque seus ollos non ven, sacreto	E	none	ke "aN.ke "sews "o.Los "noN "beN, sa".kre.to	g	e.to	e,o	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1827	29	10	poder o leva de car‘ os montes	A	none	po".Der o "lE.Ba de "ka.ros "mon.tes	a	on.tes	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1828	29	10	d‘acurrunchada mísera aldea	0	none	da.ku.Run".tSa.Da "mi.se.ra al".de.a	-	e.a	e,a	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1829	29	10	que fora limbo d‘ os seus delores.	A	none	ke "fo.ra "lim.bo dos "sews de".lo.res.	a	o.res	o,e	False		-aba-a	-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1830	29	11	Non vai buscando n-ela un achego,	E	none	"noN "baj bus".kan.do "ne.la "uN a".tSe.Go,	g	e.Go	e,o	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1831	29	11	q‘ os desenganos dícenlle a voces,	A	none	"kos de.seN".ga.nos "di.Ten.Le a "bO.Tes,	a	o.Tes	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1832	29	11	que non-o lembran nin ten amigos,	0	none	ke "no.no "lem.braN niN "teN a".mi.Gos,	-	i.Gos	i,o	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1833	29	11	que non hay alma q‘ alí o recordé;	A	none	ke "noN "aj "al.ma ka".li o Re.kor".De;	-	e	e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1834	29	11	vai, por que sede sinte d‘ as augas	0	none	"baj, por ke "se.De "sin.te das "aw.Gas	-	aw.Gas	a,a	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1835	29	11	puras e frescas d‘ aquelas fontes,	A	none	"pu.ras E "fres.kas da".kE.las "fon.tes,	a	on.tes	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1836	29	11	afan d‘ os bicos d‘ aqueles aires	0	none	"a.faN dos "bi.kos da".ke.les "aj.res	-	aj.res	a,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1837	29	11	qu‘ ecos y-aromas d‘ o val recolle,	A	none	"ke.kos ja".ro.mas do "bal Re".ko.Le,	a	o.Le	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1838	29	11	aires d‘ a terra natal que teñen	0	none	"aj.res da "tE.Ra na".tal ke "tE.JeN	-	e.JeN	e,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1839	29	11	cantos feitizos soñan os homes.	A	none	"kan.tos fej".ti.Tos "so.JaN os "O.mes.	a	o.mes	o,e	False		ab---b-b-b	-a-a-a-a-a	romance_arte_maior	0.7615384615384615			romance_arte_maior	0.9615384615384616		
+1840	29	12	Por eso cando preto d‘ aldea	0	none	por "e.so "kan.do "prE.to dal".de.a	-	e.a	e,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1841	29	12	soar as ledas campanas oye,	A	none	so".ar as "le.Das kam".pa.nas "o.je,	a	o.je	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1842	29	12	estremecido deténse...., e chora...,	0	none	es.tre.me".Ti.Do de".ten.se...., E "tSo.ra...,	-	o.ra	o,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1843	29	12	cicaes de pena, porque non pode	A	none	Ti".ka.es de "pe.na, "por.ke "noN "po.De	a	o.De	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1844	29	12	ver os destelos d‘ o sol que brila	0	none	"ber os des".tE.los do "sOl ke "bri.la	-	i.la	i,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1845	29	12	con fogo d‘ ouro n-os hourizontes;	A	none	koN "fO.Go "dow.ro nos ow.ri".Ton.tes;	a	on.tes	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1846	29	12	cicaes de gozo, por que ‘os seus lares,	0	none	Ti".ka.es de "go.To, por ke os "sews "la.res,	-	a.res	a,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1847	29	12	â sua terriña de novo volve,	A	none	a su.a tE".Ri.Ja de "nO.Bo "bol.Be,	a	ol.Be	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1848	29	12	y-entenrecido, chorando, escrama:	0	none	jen.ten.Re".Ti.Do, tSo".ran.do, es".kra.ma:	-	a.ma	a,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1849	29	12	«¡Querida pátria d‘ os meus amores	A	none	« ¡ke".ri.Da "pa.trja dos "mews a".mo.res	a	o.res	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1850	29	12	anque non vexo ben te conozo,	0	none	"aN.ke "noN "be.So "bEN te ko".no.To,	-	o.To	o,o	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1851	29	12	meiga que todo meu ser conmoves!	A	none	"mej.Ga ke "to.Do "mew "ser koN".mO.Bes!	a	o.Bes	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1852	29	12	¡Ben te conozo..., úneca estrela	0	none	¡"bEN te ko".no.To..., "u.ne.ka es".tre.la	-	e.la	e,a	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1853	29	12	que vin n-a miña perpétoa noite!»	A	none	ke "biN na "mi.Ja per".pe.to.a "noj.te! »	a	oj.te	o,e	False		-a-a-a-a-a-a-a	-a-a-a-a-a-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1854	29	13	¡Amor d‘ a terra, ben haxas sempre!	0	none	¡a".mor da "tE.Ra, "bEN "a.Sas "sEm.pre!	-	em.pre	e,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1855	29	13	¡Ou sentemento subrime e dolce,	A	none	¡"ow sen.te".men.to su".Bri.me E "dol.Te,	a	ol.Te	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1856	29	13	ti non nos deixas nin n-a desgracia;	0	none	"ti "noN nos "dej.Sas niN na des".Gra.Tja;	-	a.Tja	a,a	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
+1857	29	13	n-as nosas almas, ti nunca morres!	A	none	nas "nO.sas "al.mas, "ti "nuN.ka "mO.Res!	a	o.Res	o,e	False		-a-a	-a-a	romance_arte_maior	0.9615384615384616			romance_arte_maior	0.9615384615384616		
 1858	30	1	Á sombra tecida,	0	romancillo	a: "som.bra te".Ti.Da,	-	i.Da	i,a	False		-a-aba-aba	-a-a-a-a-a	romance	1			romance	1		
 1859	30	1	D' espeso zreixal,	a	romancillo	des".pe.so Trej".Sal,	a	al	a	False		-a-aba-aba	-a-a-a-a-a	romance	1			romance	1		
 1860	30	1	Muy ledo e folloso,	0	romancillo	"muj "le.Do E fo".Lo.so,	-	o.so	o,o	False		-a-aba-aba	-a-a-a-a-a	romance	1			romance	1		

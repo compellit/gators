@@ -7,7 +7,7 @@
   that already has its meter or transcription.
 """
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 
 from .annotation import annotate  # noqa: E402
 from .pipeline import analyze  # noqa: E402

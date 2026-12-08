@@ -388,7 +388,7 @@ with a type that Gators gets correct.
 | `romance` | 10 | 12 | 9 | 75.0% | 90.0% | 81.8% |
 | `romance_arte_maior` | 0 | 12 | 0 | 0.0% | – | – |
 | `romancillo` | 9 | 10 | 9 | 90.0% | 100.0% | 94.7% |
-| `seguidilla_composta` | 7 | 6 | 6 | 100.0% | 85.7% | 92.3% |
+| `seguidilla_composta`† | 7 | 6 | 6 | 100.0% | 85.7% | 92.3% |
 | `serventesio` | 65 | 54 | 54 | 100.0% | 83.1% | 90.8% |
 | `sétima` | 3 | 3 | 3 | 100.0% | 100.0% | 100.0% |
 | `sétima_lira` | 1 | 1 | 1 | 100.0% | 100.0% | 100.0% |
@@ -406,6 +406,10 @@ with a type that Gators gets correct.
 \* Poem type, counted in poems (inner stanza types not evaluated here), on 60
 corpus poems of sonnet length whose stanzas are not used elsewhere in the
 evaluation.
+
+† The only seguidilla variant in the evaluation sample. `seguidilla` and
+`seguidilla_real` are in the targeted poems, `seguidilla_xitana` in the
+rare-type poems.
 
 As in the rest of the evaluation, a stanza is correct when its gold label is
 either the type or the subtype Gators assigns. A correct prediction is counted

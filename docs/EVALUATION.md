@@ -346,6 +346,15 @@ not counted):
 
 In all, 27 of the 18,421 stanzas in the corpus (0.15%).
 
+Of the 10 poem types, only the sonnet (`soneto`) is evaluated as a poem (see
+[Results per type](#results-per-type)). Five are evaluated through the stanza
+type each is built on: `romance`, `romancillo`, `romance_heroico` (stanza type
+`romance_arte_maior`), `silva` and `silva_arromanzada`.
+`soneto_con_estrambote`, `haiku` and `cosaute` are not evaluated because we
+found no examples in the corpus. We found no `sonetillo` either: none of the
+corpus's 23 poems of 14 lines in lines of 8 syllables or fewer has a sonnet
+rhyme scheme.
+
 ### Results per type
 
 Results for each stanza type on the corpus sample (296 stanzas), with version
@@ -354,7 +363,7 @@ stanzas, not weighted by bin. Precision is the share of the stanzas Gators
 assigns a type to that are correct; recall is the share of the stanzas annotated
 with a type that Gators gets correct.
 
-| Stanza type | Gold stanzas | Predicted | Correct | Precision | Recall | F1 |
+| Type | Gold | Predicted | Correct | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
 | `cantar` | 5 | 4 | 4 | 100.0% | 80.0% | 88.9% |
 | `copla_castelá` | 1 | 1 | 1 | 100.0% | 100.0% | 100.0% |
@@ -389,9 +398,14 @@ with a type that Gators gets correct.
 | `sextilla` | 6 | 6 | 6 | 100.0% | 100.0% | 100.0% |
 | `silva` | 4 | 4 | 4 | 100.0% | 100.0% | 100.0% |
 | `silva_arromanzada` | 2 | 4 | 1 | 25.0% | 50.0% | 33.3% |
+| `soneto`\* | 40 | 37 | 37 | 100.0% | 92.5% | 96.1% |
 | `tercerilla` | 9 | 8 | 8 | 100.0% | 88.9% | 94.1% |
 | `terceto` | 8 | 10 | 8 | 80.0% | 100.0% | 88.9% |
 | `no_type` | 34 | 12 | 10 | 83.3% | 29.4% | 43.5% |
+
+\* Poem type, counted in poems (inner stanza types not evaluated here), on 60
+corpus poems of sonnet length whose stanzas are not used elsewhere in the
+evaluation.
 
 As in the rest of the evaluation, a stanza is correct when its gold label is
 either the type or the subtype Gators assigns. A correct prediction is counted

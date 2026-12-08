@@ -348,8 +348,8 @@ In all, 27 of the 18,421 stanzas in the corpus (0.15%).
 
 Of the 10 poem types, only the sonnet (`soneto`) is evaluated as a poem (see
 [Results per type](#results-per-type)). Five are evaluated through the stanza
-type each is built on: `romance`, `romancillo`, `romance_heroico` (stanza type
-`romance_arte_maior`), `silva` and `silva_arromanzada`.
+type each is built on: `romance`, `romancillo`, `romance_arte_maior`, `silva`
+and `silva_arromanzada`.
 `soneto_con_estrambote`, `haiku` and `cosaute` are not evaluated because we
 found no examples in the corpus. We found no `sonetillo` either: none of the
 corpus's 23 poems of 14 lines in lines of 8 syllables or fewer has a sonnet

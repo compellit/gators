@@ -110,7 +110,7 @@ candidates](#which-entries-are-candidates).
 | `haiku` | 3 | one, 3 lines | 5-7-5 | none |
 | `romance` | 4 or more, even | `romance` | 8 | assonant |
 | `romancillo` | 4 or more, even | `romancillo` | up to 7 | assonant |
-| `romance_heroico` | 4 or more, even | `romance_arte_maior` | 9 or more | assonant |
+| `romance_arte_maior` | 4 or more, even | `romance_arte_maior` | 9 or more | assonant |
 | `silva` | 2 or more | `silva` | 7 and 11 | consonant |
 | `silva_arromanzada` | 4 or more | `silva_arromanzada` | 7 and 11 | assonant |
 | `soneto` | 14 | 4-4-3-3: `cuarteto` or `serventesio` twice, `terceto` twice | 9 or more | consonant |
@@ -118,9 +118,10 @@ candidates](#which-entries-are-candidates).
 | `sonetillo` | 14 | 4-4-3-3: `redondilla` or `cuarteta` twice, `tercerilla` twice | up to 8 | consonant |
 | `cosaute` | 6 or more, multiple of 3 | `aab` repeated, refrain in the third line | any | either |
 
-Caparrós and Paraíso call romance heroico only the romance in
-hendecasyllables. Gators uses `romance_heroico` for romances in lines of 9 or
-more syllables, which the sources do not name otherwise. A romance is not
+Caparrós and Paraíso call the romance in hendecasyllables romance heroico.
+Gators uses `romance_arte_maior` (the name of its stanza type, also used by
+Rantanplan; `romance_heroico` before version 1.3.0) for romances in lines of 9
+or more syllables, which the sources do not name otherwise. A romance is not
 stanzaic: its `romance`, `romancillo` or `romance_arte_maior` stanzas are the
 blocks the edition prints it in, such as the quatrains of Paraíso's "romance
 en cuartetas". The assonance stays the same through the whole poem, across

@@ -340,11 +340,11 @@ not counted):
 
 | Stanza type | Corpus stanzas |
 |---|---|
-| `endecha_real` | 26 |
+| `endecha_real` | 3 |
 | `cuaderna_vía` | 1 |
 | `copla_mixta`, `estrofa_alcaica`, `seguidilla_chamberga`, `terceto_monorrimo` | 0 |
 
-In all, 27 of the 18,421 stanzas in the corpus (0.15%).
+In all, 4 of the 18,421 stanzas in the corpus (0.02%).
 
 Of the 10 poem types, only the sonnet (`soneto`) is evaluated as a poem (see
 [Results per type](#results-per-type)). Five are evaluated through the stanza

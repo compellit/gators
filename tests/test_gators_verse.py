@@ -323,6 +323,14 @@ def test_endecha_real_takes_precedence_over_cuarteto_lira():
     assert stanza_types([endecha]) == ["endecha_real"]
 
 
+def test_assonant_quatrain_in_seven_eleven_is_not_an_endecha_real():
+    # Rosalía de Castro, "Ruinas", in Follas novas (1880), stanza 5:
+    # 7-11-7-11, meter similarity 0.91 against the endecha real's 7-7-7-11.
+    quatrain = [("Xa n'o lare sagrado", 7), ("Lume n'encende a nay ô son d'un rezo,", 11),
+                ("E d'a tisnada pedra", 7), ("A borralliña os ventos xa barreron;", 11)]
+    assert stanza_types([quatrain]) == ["cuarteto_lira"]
+
+
 def test_short_silva_arromanzada():
     # Rosalía de Castro, Follas novas (1880), "XIV", stanza 1: eight lines.
     silva = [("Aquel romor de cántigas e risas", 11), ("Ir, vir, algarear,", 7),

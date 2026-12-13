@@ -4,8 +4,8 @@ Reads the summary.tsv files written by run_all.sh (open set) and
 tilg/run_tilg.sh (TILG sets) and prints one table: rhyme and stanza type
 results on the open set in its three settings, and stanza type
 accuracy (no minimum score, 0.4 and 0.75) on the TILG sets, with the sonnet
-results and the inter-annotator agreement. Missing summaries (for example the held-out run outside a git clone)
-are reported as such.
+results and the inter-annotator agreement. Missing summaries (for example
+the held-out run outside a git clone) are reported as such.
 
 Usage: python figures.py
 """

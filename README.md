@@ -183,11 +183,12 @@ Gators is licensed under GPLv3; see [LICENSE](LICENSE). The evaluation data
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); for
 the provenance of the TILG data, see
 [`evaluation/tilg/README.md`](evaluation/tilg/README.md). Of the texts of the
-open set, 19 of the 33 poems (1,497 of the 2,188 lines) come from the
-editions in Galiciana's collection *Clásicos da literatura galega* (CC BY
-4.0), also used in [gl-corpus-public](https://github.com/compellit/gl-corpus-public):
-Rosalía de Castro, *Cantares gallegos* (1863) and *Follas novas* (1880);
-Manuel Curros Enríquez, *O divino sainete* (1888); Valentín Lamas Carvajal,
-*Saudades gallegas* (1880); Eduardo Pondal, *Queixumes dos pinos* (1886).
-The `digitalSource` column of `evaluation/test_corpus.tsv` gives the source
-of some of the others.
+open set, 22 of the 33 poems (1,686 of the 2,188 lines) come from Galiciana,
+Biblioteca Dixital de Galicia: from the editions in its collection *Clásicos
+da literatura galega* (CC BY 4.0) of Rosalía de Castro, *Cantares gallegos*
+(1863) and *Follas novas* (1880); Manuel Curros Enríquez, *O divino sainete*
+(1888); Valentín Lamas Carvajal, *Saudades gallegas* (1880); and Eduardo
+Pondal, *Queixumes dos pinos* (1886); and from its public-domain ebook of
+Manuel Curros Enríquez, *Aires d'a miña terra* (2nd ed., 1881). The
+`digitalSource` column of `evaluation/test_corpus.tsv` gives the source of
+some of the others.

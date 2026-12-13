@@ -14,8 +14,8 @@ Galega) of the Instituto da Lingua Galega (ILG), Universidade de Santiago de
 Compostela. All the poems of `stanzas.tsv` and 59 of the 65 poems of
 `sonnets.tsv` are from TILG works; the other 6 sonnets are from public
 sources (`source_kind` in `sonnets_info.tsv`). The ILG gave permission in
-2026 to publish the TILG lines of TILG sample, targeted and rare. The `source` column gives
-each poem's identifier in the corpus.
+2026 to publish the TILG lines of TILG sample, targeted and rare. The
+`source` column gives each poem's identifier in the corpus.
 
 The annotations (stanza types, poem types and the poem metadata in the
 `*_info.tsv` files) were made for the evaluation of Gators.

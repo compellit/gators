@@ -1,0 +1,37 @@
+type	gold	predicted	correct	precision	recall	f1
+cantar	5	4	4	1.0000	0.8000	0.8889
+copla_castelá	1	1	1	1.0000	1.0000	1.0000
+copla_de_pé_quebrado	0	4	0	0.0000		
+cuarteta	7	7	7	1.0000	1.0000	1.0000
+cuarteto	7	7	7	1.0000	1.0000	1.0000
+cuarteto_lira	6	7	6	0.8571	1.0000	0.9231
+décima_antiga	0	1	0	0.0000		
+espinela	7	7	7	1.0000	1.0000	1.0000
+estrofa_francisco_de_la_torre	1	3	1	0.3333	1.0000	0.5000
+estrofa_sáfica	8	5	4	0.8000	0.5000	0.6154
+lira	4	1	1	1.0000	0.2500	0.4000
+novena	3	3	3	1.0000	1.0000	1.0000
+octavilla	17	18	17	0.9444	1.0000	0.9714
+oitava	14	14	14	1.0000	1.0000	1.0000
+oitava_lira	1	2	1	0.5000	1.0000	0.6667
+oitava_real	4	4	4	1.0000	1.0000	1.0000
+pareado	5	5	5	1.0000	1.0000	1.0000
+quinteto	2	4	2	0.5000	1.0000	0.6667
+quintilla	11	10	10	1.0000	0.9091	0.9524
+redondilla	23	23	23	1.0000	1.0000	1.0000
+romance	12	12	9	0.7500	0.7500	0.7500
+romance_arte_maior	0	12	0	0.0000		
+romancillo	9	10	9	0.9000	1.0000	0.9474
+seguidilla_composta	7	6	6	1.0000	0.8571	0.9231
+serventesio	64	54	53	0.9815	0.8281	0.8983
+sétima	2	3	2	0.6667	1.0000	0.8000
+sétima_lira	2	1	1	1.0000	0.5000	0.6667
+setina	5	6	5	0.8333	1.0000	0.9091
+sexteto	7	16	6	0.3750	0.8571	0.5217
+sexteto_lira	11	2	1	0.5000	0.0909	0.1538
+sextilla	5	6	5	0.8333	1.0000	0.9091
+silva	2	4	1	0.2500	0.5000	0.3333
+silva_arromanzada	1	4	1	0.2500	1.0000	0.4000
+tercerilla	9	8	8	1.0000	0.8889	0.9412
+terceto	8	10	8	0.8000	1.0000	0.8889
+no_type	26	12	9	0.7500	0.3462	0.4737

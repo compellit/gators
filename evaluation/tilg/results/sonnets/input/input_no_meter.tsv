@@ -1,0 +1,947 @@
+line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
+1	401	1	¡Hay n’as ribeiras verdes, hay n’as risoñas prayas		none
+2	401	1	E n’os penedos ásperos, d’o noso inmenso mar,		none
+3	401	1	Fadas d’estraño nome, d’encantos non sabidos		none
+4	401	1	Que sô con nos comparten seu prácido folgar.		none
+5	401	2	Hay antr’a sombr’a amante d’as nosas carballeiras,		none
+6	401	2	E d’as curtiñas frescas, no vívid’esprendor,		none
+7	401	2	E n’o romor d’as fontes, espritos cariñosos		none
+8	401	2	Que só ôs qu’aquí naceron, lles dan falas d’amor.		none
+9	401	3	Y hay n’as montañas nosas, e n’estes nosos ceos		none
+10	401	3	En canto aqui ten vida, en canto aqui ten ser,		none
+11	401	3	Cores de brilo soave, de trasparencia húmida,		none
+12	401	3	De vaguedad’incerta, qu’á nos só da pracer.		none
+13	401	4	Vos pois, os que naceches, n’a orela d’outros mares,		none
+14	401	4	Que vos quentás á llama de vivos lumiares,		none
+15	401	4	E só vivir vos compre, baix’un ardente sol;		none
+16	401	4	Calá se n’entendedes encantos d’estos lares,		none
+17	401	4	Cal n’entendend’os vosos, tamen calamos nos.		none
+18	402	1	—Anque me des viño d’o Riveiro d’Avia,		none
+19	402	1	Todo-l-os almibres, e toda-l-as viandas,		none
+20	402	1	D’as que os reises comen e no mundo haxa,		none
+21	402	1	Na madre querida, non sey que me falta.		none
+22	402	2	Anque me trayades com’un santo en palmas,		none
+23	402	2	E que me poñades de toda-l-as galas,		none
+24	402	2	E que me levedes a corte de España,		none
+25	402	2	Ña madre querida, non sey que me falta.		none
+26	402	3	E anque me des ouro, e anque me des prata		none
+27	402	3	Diamantes e alxofres, pelras e esmeraldas		none
+28	402	3	E canto hay n’o mundo, non me dades nada,		none
+29	402	3	Por que, ña madriña, non sey que me falta.		none
+30	402	3	D’a esperanza hermosa cortaronm’as alas		none
+31	402	3	E n’hay alegría si n’hay esperanza.		none
+32	403	1	Leutores, s'olvidando d'o mund'os traballiños		none
+33	403	1	Vos fordes de paseo de Vilanova ó val,		none
+34	403	1	Entrade respetosos, entrade caladiños		none
+35	403	1	N'a primoros'ermida d'a Virxe d'o Cristal.		none
+36	403	2	S'escasos de fortuna bicades a sua pranta,		none
+37	403	2	Si á visitála vades faltiños de salú,		none
+38	403	2	Secorrerávos logo a milagrosa Santa;		none
+39	403	2	N'o mundo non hay outra que teña máis virtú.		none
+40	403	3	De tristes agarimo, de probes esperanza,		none
+41	403	3	D'os namorados guia, sostén d'o labrador,		none
+42	403	3	Canto de Dios quixere, tanto de Dios alcanza;		none
+43	403	3	Non hai quen lle non deba consolos e favor.		none
+44	403	4	Cand'eu era pequeno, por miña nai levado,		none
+45	403	4	D'a aparicion pedinlle a lenda celestial;		none
+46	403	4	Si cal a deixo escrita non for d'o vos'agrado,		none
+47	403	4	A culpa non botedes á Virxe d'o Cristal.		none
+48	404	1	A ira de Dios, en labarada ardente,		none
+49	404	1	Cinguíu d'o Vaticano a cima escura		none
+50	404	1	Y-endómeta, estralante, xorda, dura,		none
+51	404	1	Prendéu d'o falso Cristo n'aspra frente.		none
+52	404	2	Queimad'o altar, sin sólio en que s'asente,		none
+53	404	2	Rodóu por terra o ídolo d'altura,		none
+54	404	2	Y-a boca abrindo desdentada e impura		none
+55	404	2	«Valéime aquí!» berróull'á turba crênte.		none
+56	404	3	Romeiros, acudí!... Sinistro e fosco,		none
+57	404	3	O incendio crece q'a razon atiza;		none
+58	404	3	Cai o Papado, a Fe cheir'á chamosco!		none
+59	404	4	Acudí, pelegrinos!... que n'a liza		none
+60	404	4	Que contr'a Libertade abríu con vosco,		none
+61	404	4	A besta apocalíutica... aguniza.		none
+62	405	1	Sóla!... tan sola cando todos antes		none
+63	405	1	Tras d'ela viñan con lascivo ollar		none
+64	405	1	D'os seus beizos purísimos y-amantes		none
+65	405	1	A virxinal surrisa por buscar.		none
+66	405	2	Tan sóla... cando todo parecia		none
+67	405	2	Un concerto inmortal d'éla arredor,		none
+68	405	2	Unha celest'e branda sinfunía		none
+69	405	2	De garruleiros páxaros d'amor!		none
+70	405	3	Morrer n'o fogo d'a ilusion primeira,		none
+71	405	3	N'esa mañan azul d'a mocedá!...		none
+72	405	3	Ver nacer unha fror n'a primaveira		none
+73	405	3	E vela morta pol-o outono xa!...		none
+74	405	4	Ai! Será a morte nada máis q'un sono?		none
+75	405	4	Tras d'o outono d'a vida qué hai pra nos?		none
+76	405	4	Colombo topa un mundo n'un outono...		none
+77	405	4	¡Quén tan dichoso que topase á Dios!		none
+78	406	1	A místeca alegría n'o sembrante,		none
+79	406	1	N'o peito a ira, o sono n'a mirada,		none
+80	406	1	Ben te conezo, Euménide sagrada,		none
+81	406	1	Trenca virtú, católico vergante.		none
+82	406	2	Treidora d'o Evanxelio á lei amante,		none
+83	406	2	A esposa d'os Cantares, desleigada,		none
+84	406	2	Tivo tratos c'o demo, e d'esta hallada		none
+85	406	2	Naciches tí,—parásito trunfante!		none
+86	406	3	Mais ¿qué fas n'ese altar roubando preces,		none
+87	406	3	Xenio d'a intolerancia soberano,		none
+88	406	3	Ti que tan sólo maldiciós mereces?		none
+89	406	4	¡Ti, que trocache á Cristo n'un tirano,		none
+90	406	4	Os sayós y-os verdugos en xueces,		none
+91	406	4	Y-en fouce á Dios d'o pensamento humano?		none
+92	407	1	Mirachesme, mireiche, nos miramos;		none
+93	407	1	Sorricheste, sorrínme, os dous sorrimos;		none
+94	407	1	Nos nosos ollos nosa imaxen vimos:		none
+95	407	1	Ti nos meus, eu nos teus nos retratamos.		none
+96	407	1	Desde entonces d' amor nos abrasamos;		none
+97	407	1	Un mesmo gusto ou pena os dous sentimos,		none
+98	407	1	E anque a paraxes diferentes imos,		none
+99	407	1	Decote no camiño tropezamos.		none
+100	407	1	Xa que do corazón libres dispomos,		none
+101	407	1	ós páxaros dos bosques imitemos,		none
+102	407	1	Que os niños fan entre ramaxe e gomos;		none
+103	407	1	Nosa doce ventura apresuremos,		none
+104	407	1	Que a vida é curta e responsables somos		none
+105	407	1	Do tempo tan precioso que perdemos.		none
+106	408	1	─Eu teño un mal que nin Xúncra-lo entende:		none
+107	408	1	a anacos eu río; e a anacos eu choro:		none
+108	408	1	tan pronto contenta de risa me parto,		none
+109	408	1	coma se me ienchen de bágoas os ollos.		none
+110	408	1	Hai días que canto e paseo e barullo,		none
+111	408	1	namentras que outros nin durmo nin como.		none
+112	408	1	Ás veces parésme qu'estou moi ben sana;		none
+113	408	1	i ás veces eu quedo pasmada de todo.		none
+114	408	1	Unha hora estou fría coma a neve; e outra		none
+115	408	1	sinto calorazos que queiman o rostro.		none
+116	408	1	Tembrame a carne e dormecense as pernas,		none
+117	408	1	buligame a sangre, formigame o corpo...		none
+118	408	1	Diga, Señore, ¿qué demo qu'é iesto?		none
+119	408	1	─Pois eso... «éche o demo que funga no toxo».		none
+120	409	1	Qu'eres home de ben? Ten deprendido		none
+121	409	1	que digao quen o diga		none
+122	409	1	por ninguén dos mortales é creído;		none
+123	409	1	pois a maldade obriga		none
+124	409	1	de tal cousa a dudar; mais ten de certo		none
+125	409	1	que se a homía de ben vires negada,		none
+126	409	1	tódo-los nados lle darán aserto,		none
+127	409	1	e n'habrá quen che tire a mala fada.		none
+128	409	2	¿Qu'é fulana unha santa? Tolería.		none
+129	409	2	¿Santas hoxe as mulleres?		none
+130	409	2	Solmente nas do altare xuraría.		none
+131	409	2	Mais minte que fulana tén ou tivo		none
+132	409	2	non sei que aquela que non fai favore:		none
+133	409	2	daquela danche creto, é positivo...		none
+134	409	2	e rola a sona e se murcha o honore.		none
+135	410	1	Us tras dos outros, todos van caíndo		none
+136	410	1	sin veren preto o termo do combate;		none
+137	410	1	mais nas ringleiras nin se aniña o medo		none
+138	410	1	nin importa o caer, van sempre avante.		none
+139	410	2	Ninguén se arreda ni'o perigo foxe:		none
+140	410	2	antes que a vida é salvá-la patria,		none
+141	410	2	que de peitos fidalgos é comprido		none
+142	410	2	morrer loitando non vivir cal parias.		none
+143	410	3	Nin se conta o enemigo nin pon medo		none
+144	410	3	que seian moitos e o combate duro:		none
+145	410	3	é mais nobre morrer loitando libres,		none
+146	410	3	que a fostregazos no afrentoso xugo.		none
+147	410	4	E sigue a loita: e loitaráse arreo		none
+148	410	4	namentres haxa escravitú nos pobos;		none
+149	410	4	us tras dos outros seguirán caíndo		none
+150	410	4	e os que veñan atrás enchendo os ocos.		none
+151	411	1	Dende o berce seguindo meu camiño		none
+152	411	1	levo arreo tras min, aparelladas,		none
+153	411	1	unha branca, outra moura, dúas fadas		none
+154	411	1	facendome compaña dende o niño.		none
+155	411	2	Da triste noite no loitoso siño		none
+156	411	2	vexo á moura nas brétemas molladas:		none
+157	411	2	e nos campos, do Sol ás raioladas,		none
+158	411	2	á branca vexo da color do liño.		none
+159	411	3	Esta pola xornada delorida		none
+160	411	3	arredase de min: en troque forte,		none
+161	411	3	aquela sono e pas ofrés comprida.		none
+162	411	4	─¿Quén sodes ─falo─ pra faguer tal sorte?		none
+163	411	4	─Eu ─respondeme a branca─ son a vida─.		none
+164	411	4	─Eu ─respondeme a moura─ son a morte─.		none
+165	412	1	Teño tres lindas rosas nunha ponla,		none
+166	412	1	que contempro de amor esmorecido:		none
+167	412	1	a miña doce nai, a dona amada		none
+168	412	1	i a tenra filla de un querer bendito.		none
+169	412	2	Nas tres se pecha o rescendente aroma		none
+170	412	2	que leda fai tornare a miña ialma:		none
+171	412	2	se da ponla arrincada fose algunha,		none
+172	412	2	a ponla cedo se ollará murchada.		none
+173	412	3	Eu as rego co orballo do agarimo;		none
+174	412	3	eu gardoas no máis fondo do meu peito;		none
+175	412	3	e o serán, arrandeandoas, ao bicá-las		none
+176	412	3	co meu doce salaio, di sí as quero.		none
+177	412	4	Son as tres meu encanto, meu tesouro,		none
+178	412	4	cal é das nenas a sinxela pomba.		none
+179	412	4	Sin elas ca door me morrería:		none
+180	412	4	¡dademe a morte se murchare a ponla!		none
+181	413	1	Se hoxe, cal daquela, a man armada,		none
+182	413	1	diante as muralas da cibdade invicta,		none
+183	413	1	ousados veñen, a cobrá-la deuda,		none
+184	413	1	os descendentes dos que entón fuxiran:		none
+185	413	2	Cal daquela verán que inda perdura		none
+186	413	2	a raza forte, endexamais vencida,		none
+187	413	2	que denantes, que presa dos alleos,		none
+188	413	2	os seus fogares tornaran en cinza.		none
+189	413	3	Cal daquela verán que nosos homes		none
+190	413	3	morren primeiro que o seu rostro viran;		none
+191	413	3	e aos ocos dos varós van as mulleres		none
+192	413	3	loitando arreo mentras teñan vida.		none
+193	413	4	E hoxe, cal daquela, no perigo,		none
+194	413	4	antre a metrala, na esplotada mina,		none
+195	413	4	tapando a brecha co seu nobre peito		none
+196	413	4	rexurdirá de novo Maior Pita .		none
+197	414	1	Erguede os corazós! Haxa esperanza,		none
+198	414	1	non todo morto está, inda hai quen loite:		none
+199	414	1	se os primates ao frente non os vedes		none
+200	414	1	n'esmorecer, avante, non importe.		none
+201	414	2	Se as dozuras de Capua os han eivado,		none
+202	414	2	se hoxe esquenceron as lecciós donadas,		none
+203	414	2	se teñen medo... ao menos que se calen		none
+204	414	2	e deixen laborar aos que traballan.		none
+205	414	3	Se os grandes tremen aos impulsos dados,		none
+206	414	3	se ven que van quedando á derradeira,		none
+207	414	3	¿a que viren trabar aos que camiñan		none
+208	414	3	se ben pequenos e humildosos seian?		none
+209	414	4	Para á patria servir, tedes abondo		none
+210	414	4	como teñades fe, sendo quen sodes:		none
+211	414	4	¡para que ao mundo enchera o cristianismo,		none
+212	414	4	non buscou Xesucristo grandes homes!		none
+213	415	1	Vedeos alí: preto da mar bravía		none
+214	415	1	mortos están aqueles que quixeron		none
+215	415	1	honra nos daren, e coa morte deron		none
+216	415	1	almas ao Ceo, a España nombradía.		none
+217	415	2	Ansia de patria e libertade enchía		none
+218	415	2	os nobres peitos dos que non temeron,		none
+219	415	2	e nas costas de Málaga morreron,		none
+220	415	2	cal sol de gloria, nun tristeiro día.		none
+221	415	3	españoles, chorai; e voso pranto,		none
+222	415	3	bágoas de sangue e de dolore seian;		none
+223	415	3	sangue que afogue a servos e opresores;		none
+224	415	4	e os covardes tirás, con fero espanto,		none
+225	415	4	diante os seus ollos sanguinosos veian		none
+226	415	4	erguerse os seus espectros vengadores.		none
+227	416	1	Espréndedo astro que brilas no ceo		none
+228	416	1	i ó mund'alomeas con práceda luz:		none
+229	416	1	antorcha radiante qu'alcende no seo		none
+230	416	1	o místeco raio qu'irradia na cruz		none
+231	416	1	n'hai sombras na ialma que ti n'esparexas		none
+232	416	1	n'hai penas tan fondas, tan negro door,		none
+233	416	1	que ti non espalles en canto crarexas		none
+234	416	1	as almas enchendo de luz e calor;		none
+235	416	1	enriba da cova te mira o cristiano		none
+236	416	1	mostrandoll'o ceo con luz imortal:		none
+237	416	1	nos probes infundes valor soberano		none
+238	416	1	e santa alegría, virtú celesteal;		none
+239	416	1	os héroes cristianos, da súa viutoria		none
+240	416	1	a ti son deudores, ¡ou filla da fe!		none
+241	416	1	que ningún arriba ó porto da groria		none
+242	416	1	sin ter esperanza no Dios en que cre.		none
+243	417	1	Casta com'a luz, com'a luz pura,		none
+244	417	1	e, com'a luz tamén, esprendorosa,		none
+245	417	1	inda pode que foses máis hermosa		none
+246	417	1	si non tiveses xa tanta hermosura;		none
+247	417	2	Non cabe, n'ollos negros, máis negrura,		none
+248	417	2	e, náiade ou muller, sílfide ou diosa,		none
+249	417	2	con dous pétalos soilos dunha rosa		none
+250	417	2	tes pra darlle tres voltas á cintura;		none
+251	417	3	Si a Pradilla quixeras ver nun brete,		none
+252	417	3	e fuxir, fu facendo, com'o gato		none
+253	417	3	qu'en aceite rustrido as patas mete;		none
+254	417	4	encargalle que faga o teu retrato,		none
+255	417	4	e verás cómo creba o cabalete,		none
+256	417	4	e se queda, ó mirarte, turulato;		none
+257	418	1	Tiñámo-lo telefro polo diaño		none
+258	418	1	Que sòlo maas novas a esta terra		none
+259	418	1	Nos podía traguer: fames e guerra,		none
+260	418	1	Pestes e todo mal ruín e estraño.		none
+261	418	2	Pro cando vin que polo fío d'estaño		none
+262	418	2	A nova que guindou pormeiro a serra		none
+263	418	2	Foi o ferrocarril con que se cerra		none
+264	418	2	O tempo que de xuncras era amaño;		none
+265	418	3	Digo que xa é un anxo o telefriño		none
+266	418	3	E que se fala así como escomenza,		none
+267	418	3	A esa gran invención xa non lle temo.		none
+268	418	4	Digo máis: traguerá cartos e viño,		none
+269	418	4	Pan e cocho tamén a toda tenza,		none
+270	418	4	E que si o demo o fixo, era un bo demo.		none
+271	419	1	¡Raiou por fin o venturoso día!		none
+272	419	1	¡Sol brilante d'amor e donosura!		none
+273	419	1	¡A Cruña en esprendor, fausto e hermosura		none
+274	419	1	Non cabe en sí de grande e d'alegría!		none
+275	419	2	¿Nesas rúas vistosas, qué madía		none
+276	419	2	xa millor pode haber nin galanura		none
+277	419	2	Nos xardís,... das lamedas na espesura,...		none
+278	419	2	Nesa soñada e sin igual baía?		none
+279	419	3	¡Todo gala e primor! ¡sentir profundo!		none
+280	419	3	¡Antusiasmo e gozar! ¡paz e delicia!		none
+281	419	3	¡Vivas e acramaciós á gran vitoria!		none
+282	419	4	¡ Galicia queda unida co ancho mundo!		none
+283	419	4	O que ve tal ventura na Galicia		none
+284	419	4	xa pode hoxe morrer... ¡d'aquí á groria!		none
+285	420	1	¡Ide ó Ferrol , gallegos! ¡tod'a Cruña !		none
+286	420	1	¡Deprendé desa raza xenerosa!		none
+287	420	1	¡Así é como se fai! ¡así s'endiosa		none
+288	420	1	O nome de Galicia e súa alcuña!		none
+289	420	2	¡ Ferrol ! ¡ti es vida! ¡ti a bandeira empuña		none
+290	420	2	Desta abafada terra, desastrosa,		none
+291	420	2	Por míngoa d'unión! ¡e asaz medosa		none
+292	420	2	Para abranguer do ben palanca e cuña!		none
+293	420	3	¿Qué rosmás, d'egoísmo vils escravos?		none
+294	420	3	¿A qué trunfo nos leva a vosa obra		none
+295	420	3	De perdición, de morte e d'inmundicia?...		none
+296	420	4	¡Calá, pobos cativos! ¡enterrávos		none
+297	420	4	Que xa mortos estades!... ¡ Ferrol sobra		none
+298	420	4	Para ceibar da escravitú a Galicia !		none
+299	421	1	De min non se lembraron, Rosalía		none
+300	421	1	No teu gran popular trasladamento		none
+301	421	1	Pra ese out'ollival, sagro convento		none
+302	421	1	De Bonaval , que foi Santa María .		none
+303	421	2	Faixas, bastós e borlas a porfía		none
+304	421	2	Convidados con fino acatamento,		none
+305	421	2	Acodiron a pórte no moimento		none
+306	421	2	Que xa esqueceron no siguente día.		none
+307	421	3	Tal foi, xa o viche sempre, a triste groria		none
+308	421	3	Do mundano barullo e vanidade,		none
+309	421	3	Que non sab'ensinar máis alto enxempro.		none
+310	421	4	¡Corazón, e ti buscas a memoria!		none
+311	421	4	O meu non che ha faltar na soedade		none
+312	421	4	Da sempiterna noite dese tempro.		none
+313	422	1	Repochadiño foi o mausoleo		none
+314	422	1	De Bonaval , amante Rosalía ,		none
+315	422	1	Deixaras sí ó morrer menos valía		none
+316	422	1	Nos tesouros que piden deletreo.		none
+317	422	2	Tesouros doutra clas quer Amodeo		none
+318	422	2	Deses que fan miragres sen falía		none
+319	422	2	Cad'ano, cada mes e cada día,		none
+320	422	2	E trasforman en santo a un vil xudeo.		none
+321	422	3	Se m'apuran, volvemos a Iria Flavia		none
+322	422	3	Baixo da sombra da oliveir'amiga		none
+323	422	3	En paz e libertad'e aire sereno,		none
+324	422	4	Que val mil veces aquel aura e savia		none
+325	422	4	Aquel sol, luna, strelas, campa antiga		none
+326	422	4	Ca todo ese aparato, si é veneno.		none
+327	423	1	Bastan Na Catredal e San Lourenzo		none
+328	423	1	xoias de cristianismo augusto e santo,		none
+329	423	1	Pra ensalzá-la poetisa tanto, tanto,		none
+330	423	1	Que dos héroes da pruma dea comenzo.		none
+331	423	2	Só vend'o que hoxe pasa me convenzo		none
+332	423	2	Que anda Xuncras na igrexa; pon espanto:		none
+333	423	2	¡Nin letras nin virtudes tèn encanto		none
+334	423	2	Pra pintá-las, do púlpito no lenzo!		none
+335	423	3	Pobre naceche, ilustre Rosalía ,		none
+336	423	3	De pouco che valiu virtú e primores		none
+337	423	3	Prós fantásticos deuses d'ambos mundos.		none
+338	423	4	No da verdá, bo é, s'estreit'a vía		none
+339	423	4	Pr'onde van acañádo-los pastores...		none
+340	423	4	¡Oí, qué deles s'afonden nos profundos!		none
+341	424	1	Aló en Montevideo un galleguiño		none
+342	424	1	Recibiu unha carta da súa nai,		none
+343	424	1	Abriuna, leeu e diulle un bico tenro,		none
+344	424	1	E volveuna bicar.		none
+345	424	1	Mirou dempois de cara pra Galicia		none
+346	424	1	E viu, o mar, o ceo, e nada máis,		none
+347	424	1	I atopandose soilo, chorou triste,		none
+348	424	1	E volveu a chorar.		none
+349	424	1	Tiña aquel home, que pouquiño a pouco		none
+350	424	1	Morrería de coitas e pesar,		none
+351	424	1	Aas no pensamento, máis non tiña		none
+352	424	1	Aas no corpo pra poder voar;		none
+353	424	1	¡Ai do paxaro que no inverno emigra,		none
+354	424	1	Ledo daquil que volve polo vran!		none
+355	424	1	¡Ai do que deixa a terra onde nacera		none
+356	424	1	Pra non vé-la xamais!		none
+357	425	1	Nos murallós da Cruña ergueo airosa		none
+358	425	1	A frente súa diante do estranxeiro		none
+359	425	1	Sostiña nunha mao, taxante aceiro,		none
+360	425	1	Noutra mao, a bandeira victoriosa:		none
+361	425	2	Así loitou valente e xenerosa		none
+362	425	2	Corpo a corpo co ingrés que osou primeiro,		none
+363	425	2	Domeñar o valor do chan Ibeiro,		none
+364	425	2	Pra mor iniquidá na terra nosa;		none
+365	425	3	Ó fin venceo; a causa da xusticia		none
+366	425	3	Contra a torpe invasión forza é que venza;		none
+367	425	3	Trunfou o patriotismo da codicia:		none
+368	425	4	Sepian cantos nos ven con indifrenza,		none
+369	425	4	Que tamén hai mulleres en Galicia		none
+370	425	4	Que loitan pola nosa Independenza.		none
+371	426	1	Hai unha cova nesta patria hermosa,		none
+372	426	1	Prá vergonza do pobo escarnecida;		none
+373	426	1	Nesa cova que fai sempre esquecida,		none
+374	426	1	Pardo de Cela , o mariscal, reposa,		none
+375	426	2	Xenio leial da independenza nosa,		none
+376	426	2	Por ela batallou; man homicida		none
+377	426	2	Con infame treición quitoulle a vida:		none
+378	426	2	¡Mártir foi nista terra xenerosa!		none
+379	426	3	A sangre do infelís Pardo de Cela ,		none
+380	426	3	Crama venganza a Dios pola inxusticia;		none
+381	426	3	Aquil que a derramou ten que bebé-la:		none
+382	426	4	Anque a cova escarnezan, a xusticia		none
+383	426	4	Ha de facer que rezusiten dela		none
+384	426	4	A Independenza e groria de Galicia .		none
+385	427	1	Saúda viaxeiro reverente		none
+386	427	1	As cinsas adouradas diste home;		none
+387	427	1	No letreiro da groria, ten seu nome		none
+388	427	1	Posto pra relembranza eternamente;		none
+389	427	2	Il venceu no Callao como valente,		none
+390	427	2	E deulle a España trunfos e renome;		none
+391	427	2	En vano o tempo con furor consome		none
+392	427	2	A cova diste xenio refulxente:		none
+393	427	3	Mendez Núñez morreu; pero non chega		none
+394	427	3	A facer que se perda da mamoria		none
+395	427	3	Dos nobres fillos da nación gallega,		none
+396	427	4	O tempo nin a morte transitoria:		none
+397	427	4	Cal bril' a lus na noite en que lostrega,		none
+398	427	4	Así brila o recordo da súa groria.		none
+399	428	1	Galicia , esperta i erguete lixeira,		none
+400	428	1	Cobra loitando a libertá perdida		none
+401	428	1	Que mellor é morrer, que confundida		none
+402	428	1	Vivir co a que é pra ti como extranxeira;		none
+403	428	2	Ti que fuches dos pobos a lumbreira,		none
+404	428	2	¿Pra qué fas aldraxada i esquecida?		none
+405	428	2	Sea a groria o teu sol, a pas túa vida,		none
+406	428	2	Deus #fratresque #gallaicae, a túa bandeira:		none
+407	428	3	Fai un esforzo pátrea, mostra forte		none
+408	428	3	Ise valor que sempre foi túa herdanza;		none
+409	428	3	Eres dina, Galicia , doutra sorte;		none
+410	428	4	O día da túa groria xa comenza:		none
+411	428	4	¡Loitade irmaos! ¿E qué val a morte		none
+412	428	4	Si logramos a nosa independenza?		none
+413	429	1	Mainiñas cal as pombas das ribeiras,		none
+414	429	1	Xeitosas cal os xuncos das cañadas,		none
+415	429	1	Subrimes, vaporosas com' as fadas,		none
+416	429	1	Tal son as aureanas feiticeiras;		none
+417	429	2	Aluma o sol o val, doura as pradeiras,		none
+418	429	2	I elas buscan nas augas sosegadas		none
+419	429	2	As areas de ouro cobizadas;		none
+420	429	2	Mais vén a noite, e fuxen pesareiras;		none
+421	429	3	O Sil é seu amor, a súa legría,		none
+422	429	3	Teñen nel sempre fixo o pensamento,		none
+423	429	3	Canto pracer seu corazón ansía;		none
+424	429	4	Lonxe d' alí, de triste acabamento		none
+425	429	4	A garrida aureana morrería;		none
+426	429	4	Cal morre a fror sin o arrolar do vento.		none
+427	430	1	Tiveron que pasar douscentos anos		none
+428	430	1	Pra qu'en Ourense honrasen a túa hestoria;		none
+429	430	1	¡Dous sigros pra facer xusticia á groria,		none
+430	430	1	Que limpa ven brilar pobos estranos!		none
+431	430	2	Naciche eiquí: os ceos soberanos		none
+432	430	2	Deronche, pra que fose mor vitoria,		none
+433	430	2	Fonda cencia, vertú, xenio e mamoria		none
+434	430	2	Pra escoller as verdás entr'os enganos;		none
+435	430	3	Teu xeneral saber dabondo proba,		none
+436	430	3	Que de Dios á túa cencia recibiche,		none
+437	430	3	Sendo luceiro dunha idea nova,		none
+438	430	4	Adiantandote ó sigro en que viviche:		none
+439	430	4	¡¡Que non teñas túas cinsas nunha cova		none
+440	430	4	D'acurrunchada aldea onde naciche!!		none
+441	431	1	Cand'estea noutro pobo forasteiro		none
+442	431	1	cumprindo co deber do meu estado		none
+443	431	1	sin achar un descanso cobizado		none
+444	431	1	pr'est'amor que che teño, verdadeiro;		none
+445	431	2	cando mire de noite pró luceiro		none
+446	431	2	qu'outras veces, xuntiños, no sobrado		none
+447	431	2	sorprendeunos mainiño e sosegado		none
+448	431	2	xurandonos amor impercedeiro;		none
+449	431	3	volvendo car'a terra os meus olliños		none
+450	431	3	cansados de verter ardentes bágoas		none
+451	431	3	por nela tu quedar, rico tesouro,		none
+452	431	4	Alí soilo lembrand'aquels tempiños		none
+453	431	4	co celebro e co esprito cheo de mágoas		none
+454	431	4	decot'escramarei: «¡¡Sempre t'adouro!!»		none
+455	432	1	Arriba, compañeiros; nunca esmaio		none
+456	432	1	se sinte cand'a Patria é quen nos chama:		none
+457	432	1	dos eidos a rastreira e verde grama		none
+458	432	1	empez'a despuntar no mes de maio;		none
+459	432	2	Pro vén do sol d'agosto o quente raio		none
+460	432	2	i o fogo entr'os parásitos derrama		none
+461	432	2	e sirvelles a area d'eterna cama		none
+462	432	2	ou levaos pra facer o niño un gaio;		none
+463	432	3	Siguid'a vosa empresa qu'unha pedra		none
+464	432	3	habrá na frolecente Pontevedra		none
+465	432	3	onde podian grabar vosa mamoria;		none
+466	432	4	Seguí, seguí; nin un istante soilo		none
+467	432	4	trégoas des, qu'a merescida groria		none
+468	432	4	non vola lixa algún rastreiro Zoilo.		none
+469	433	1	Si desexas que viva moi contento		none
+470	433	1	si desexas qu'a vida pase rindo		none
+471	433	1	e que, legres praceres eu sintindo,		none
+472	433	1	me recost'ond'a ti a cada momento;		none
+473	433	2	si todo esto non queres sea o vento,		none
+474	433	2	si queres qu'ond'a ti chegue surrindo,		none
+475	433	2	si queres qu'ond'a ti vaia dicindo		none
+476	433	2	mil contiños con gracia e con... pemento;		none
+477	433	3	si queres que che sea moi formal,		none
+478	433	3	si queres que non merm'o meu querer		none
+479	433	3	e qu'á postre i ó fin che non dé mico,		none
+480	433	4	hasme de dar probas d'amor... ¡cabal!		none
+481	433	4	e queroche ademais, dolce muller,		none
+482	433	4	que me des unh'aperta e mais un bico.		none
+483	434	1	Botaránme dos bes e mais da casa,		none
+484	434	1	Levaránme os alhaxes i os paxelos,		none
+485	434	1	Roubaránme a saúde e mais a vida;		none
+486	434	1	Mais non me levarán a fe qu'eu teño;		none
+487	434	2	Deixaránme despido e sin ter nada		none
+488	434	2	Con que cubrí-lo corpo alá no inverno,		none
+489	434	2	Quitaránm'os recordos da famílea;		none
+490	434	2	Mais non me han d'arrincar a fe do peito;		none
+491	434	3	Bulraránse de min ó verme probe,		none
+492	434	3	Sin amigos, sin casa e sin alento,		none
+493	434	3	Bulraránse de min, que agora altivo,		none
+494	434	3	Hei de ter que pidir o pan alleo;		none
+495	434	4	Bulraránse de min... mais hei de rirme		none
+496	434	4	E tratá-los tamén hei con despréceo;		none
+497	434	4	Que soceda o que queira, na miñ'alma		none
+498	434	4	Da dinidade o lum'hei ter alceso.		none
+499	435	1	Xa non s'ouven as férreas armaduras		none
+500	435	1	I o rinchar dos cabalos non s'escoita,		none
+501	435	1	Xa non preséncean fratricida loita		none
+502	435	1	Istas verdes e prácidas llanuras;		none
+503	435	2	Ó subir dend'o foso astr'as alturas		none
+504	435	2	Da castillana o peito non enloita,		none
+505	435	2	Do amante trobador a triste coita		none
+506	435	2	Con acento de tristes amarguras;		none
+507	435	3	Todo o tempo varreu: cal cintinela		none
+508	435	3	Soilo ti, torre altiva, ergueste agora,		none
+509	435	3	Mudo tistigo dunha edá pasada;		none
+510	435	4	Todo o tempo varreu e drento aquela		none
+511	435	4	Ildara tan fermosa xa non mora		none
+512	435	4	Pra escoitar esta queixa ó vento dada.		none
+513	436	1	Hermitiñas : non queiras home honrado,		none
+514	436	1	E fai dos máis tamén por desviarte;		none
+515	436	1	O pequeno filliña, ha de bourarte,		none
+516	436	1	O alto, anda decote encabuxado,		none
+517	436	2	O de core morena é solapado,		none
+518	436	2	O roxo o seu amor c'outras comparte,		none
+519	436	2	O coxo, torto ou mudo, has de lembrarte		none
+520	436	2	Que por bo x'o señor o ten marcado.		none
+521	436	3	Arroutadas ten o home habilidoso		none
+522	436	3	O parvo ten a sona de burrico.		none
+523	436	3	Fuxe do qu'é infelís, salche tramposo,		none
+524	436	4	Non te fíes do pobre. Puf... ¿i o rico?...		none
+525	436	4	Non fíes de ningún, qu'o máis xeitoso		none
+526	436	4	Dos homes erach'eu, e máis dei mico.		none
+527	437	1	Fidalgo capitán, bon compañeiro		none
+528	437	1	do triste rei D. Pedro malfadado,		none
+529	437	1	que antes fixera anacos seu aceiro,		none
+530	437	1	que rendí-lo a Caín mal coroado.		none
+531	437	2	Ti, que deixaches, fiel e cabaleiro,		none
+532	437	2	teu couto señorial, teu eido amado,		none
+533	437	2	pra coa sangre regar trono extranxeiro		none
+534	437	2	nos brazos dunha reina asesinado.		none
+535	437	3	Xan Fernandez d' Andeiro , alta figura		none
+536	437	3	de grandeza, de amor, de desventura,		none
+537	437	3	mártir da unión d'Iberia; a túa lousa,		none
+538	437	4	qu'inda a gloria pra ti foi triste cousa,		none
+539	437	4	¡qué olvidada ch'está! tan soo murmura		none
+540	437	4	teu nome quen o herdou, na iglesia escura!		none
+541	438	1	Sobr'a cume do Pindo refulxente		none
+542	438	1	cinguir coroas de loureiro e flores		none
+543	438	1	ó son das trompas d'ouro, n'alta frente		none
+544	438	1	das aigas de Suevia e reiseñores;		none
+545	438	2	co'o lábaro na man, en voz podente		none
+546	438	2	proclamar estrondoso «os precursores»		none
+547	438	2	certo é, de fidalga e grande xente,		none
+548	438	2	que n'a cegan alleos esplendores.		none
+549	438	3	Mais ¡ai! Galicia miña, se chegaran		none
+550	438	3	da boa nova os cobizados días,		none
+551	438	3	s'o prometido viran e escoitaran,		none
+552	438	4	un Pedro, que o negase, atoparías,		none
+553	438	4	e fariseos e escribas, que o clavaran,		none
+554	438	4	como fixeron onte co'o Mesías .		none
+555	439	1	Endiosada a razón, borra do esprito		none
+556	439	1	O tesouro da fe que nel ardía;		none
+557	439	1	N'hai misterios prás cencias; a herexía		none
+558	439	1	Nega a ialma inmortal, neg'o infinito.		none
+559	439	1	Da concencia sin Dios, nac'o delito;		none
+560	439	1	Da razón sin moral, surx'a anarquía;		none
+561	439	1	E inmoral e sin Dios, a turba impía		none
+562	439	1	Tén das bestas feroces o apetito...		none
+563	439	1	─¿Sementach'a impiedá, sigro imprudente?		none
+564	439	1	Pois contén o desorden qu'esbarata,		none
+565	439	1	Rompe, fire, acoitela, estronda, mata,		none
+566	439	1	E no sangue s'enzoufa do inocente:		none
+567	439	1	¡Quén os ventos escolle pra semente,		none
+568	439	1	Recolla a tempestá que se desata!		none
+569	440	1	Lonxe da rula dos meus amores,		none
+570	440	1	Triste m'alcontro, dorido e solo;		none
+571	440	1	Sin os seus bicos murchans'as frores,		none
+572	440	1	Sin os seus ollos n'hai esprendores,		none
+573	440	1	Nin brando leito sin o seu colo.		none
+574	440	2	Cego, sin rumbo, louco, perdido,		none
+575	440	2	Busco nos montes prácedo olvido,		none
+576	440	2	Busco nos soutos lángueda calma:		none
+577	440	2	Eiquí das follas sinto o ruxido,		none
+578	440	2	Alí os remorsos topo da ialma...		none
+579	440	3	Pomba, pombiña, ben adourado,		none
+580	440	3	Ven nun correndo, ven ó meu lado		none
+581	440	3	Calmá-las ansias deste cariño:		none
+582	440	3	¡De ti cen légoas asuparado,		none
+583	440	3	Choro por verte, coma un meniño!		none
+584	441	1	Vai atufado e barullante o río;		none
+585	441	1	Trocase en loito a esprendidez do ceo;		none
+586	441	1	Perden vida e color follas e prantas,		none
+587	441	1	E funga airado e rencoroso o vento.		none
+588	441	1	Mirans'os montes, i os chouzás, i os agros,		none
+589	441	1	D'amarillenta palidez cubertos;		none
+590	441	1	I o pomposo roupaxe das umbrías		none
+591	441	1	Cai aterido, esfarrapado e seco...		none
+592	441	1	Todo cámbea na vida; mainamente		none
+593	441	1	Pasase dun, hastr'o contrario estremo;		none
+594	441	1	E nin hai primaveira sin outono,		none
+595	441	1	Nin chega vran que non espere inverno.		none
+596	441	1	¡Solo nós, os ilotas, imos fóra		none
+597	441	1	Deste grandioso, universal concerto!		none
+598	441	1	¿Durará sempre, non terá mudanza		none
+599	441	1	Deste pobo infeliz o cautiverio?		none
+600	442	1	Cando te vexo nesa cruz pendente		none
+601	442	1	deitando sangre do costado e fridas,		none
+602	442	1	mazad'as carnes tenras, denegridas,		none
+603	442	1	manso cordeiro, sendo omnipotente!		none
+604	442	2	E considero que a teu Pai cremente		none
+605	442	2	ó escurecerse o sol, cando cumpridas		none
+606	442	2	iban a ser as cousas prometidas,		none
+607	442	2	lle deche un grito compasivo e ardente!		none
+608	442	3	Señor me abismo e cuido verdadeiro		none
+609	442	3	que un pobo ingrato que a seu Pai matou		none
+610	442	3	único rei divino, e xusticieiro,		none
+611	442	4	pola mesma súa man se castigou		none
+612	442	4	encravando a virtú nese madeiro,		none
+613	442	4	e sin ela este mundo se quedou.		none
+614	443	1	Ou Galicia , Galicia boi de palla		none
+615	443	1	canta lástima tén de ti o Gaiteiro!		none
+616	443	1	o aguillón que che meten é de aceiro		none
+617	443	1	e con el muita forza te asoballa.		none
+618	443	2	No lombo teu zorrega, bate e malla		none
+619	443	2	fasta o máis monicreque ferrancheiro,		none
+620	443	2	e calesquer podenco forasteiro		none
+621	443	2	te bafa de vergonza sin migalla!		none
+622	443	3	Agarima alleeira eses ingratos		none
+623	443	3	ou víboras que postas ó teu peito		none
+624	443	3	co ferrete che rompen mil buratos!		none
+625	443	4	Si o sangre teu refugas do teu leito		none
+626	443	4	malas novas madrasta de insensatos		none
+627	443	4	dos fillos teus ó amor non tés direito.		none
+628	444	1	Queira Dios que esta Gaita ben tocada		none
+629	444	1	un recordo lle valla ó bon Gaiteiro,		none
+630	444	1	e que millenta máis unda o primeiro		none
+631	444	1	veñan tocar tamén a Gaita amada.		none
+632	444	2	Inda premita Dios que sea soada		none
+633	444	2	voando mui vistoso o meu prumeiro		none
+634	444	2	arrolado cos chíos do punteiro		none
+635	444	2	garrido se mostrando coa alborada.		none
+636	444	3	Avante vaia en tod'as romerías		none
+637	444	3	levada polas vilas e arredores.		none
+638	444	3	Inda sea a maestra das folías.		none
+639	444	4	Calada nunca estea. E de primores		none
+640	444	4	inzando os sons preñados, e alegrías,		none
+641	444	4	a busquen homes legos e doutores.		none
+642	445	1	O xenio é ser estrano e vagabundo		none
+643	445	1	e do alto obtén súas soberbias galas,		none
+644	445	1	trae as saudades dun ignoto mundo		none
+645	445	1	agarimadas nas xigantes alas.		none
+646	445	2	Seu gran xenio levouno. O luminoso		none
+647	445	2	mundo do ocaso demandou fervente		none
+648	445	2	para avivar seu estro poderoso		none
+649	445	2	nos fulgores do trópico candente.		none
+650	445	3	Apricou sobre o círculo abrasado		none
+651	445	3	súa frente ansiosa; mais con forza dura		none
+652	445	3	da inspiración o raio sublimado		none
+653	445	3	abrasou súa mísera envoltura.		none
+654	445	4	E pois seu xenio estremio xa perdemos,		none
+655	445	4	seu resto honrare como honor demande;		none
+656	445	4	e o seu xácigo ilustre señalemos		none
+657	445	4	dicindo a todos con orgullo: un grande.		none
+658	446	1	Como pinal salvaxe que bruando		none
+659	446	1	mil soños formosísimos evoca;		none
+660	446	1	como a voz do regueiro derivando		none
+661	446	1	de montesía e cóncava furoca;		none
+662	446	1	tal do boo Brandomil o acento brando,		none
+663	446	1	tal o discurso sai da nobre boca.		none
+664	446	1	Este tenro Brandoñas aconsella		none
+665	446	1	a luitar pola patria doce e bella.		none
+666	446	2	Oh, Brandoñas , dos celtas tan querido,		none
+667	446	2	dos teus avoos garrida semellanza;		none
+668	446	2	esvelto coma piño ben seguido,		none
+669	446	2	airoso no brandir a dura lanza,		none
+670	446	2	lixeiro cal os corzos e garrido		none
+671	446	2	coma os lirios da gandra en comparanza.		none
+672	446	2	Quen ben luita, a groriosa vida corre;		none
+673	446	2	quen morre pola patria, ese non morre.		none
+674	447	1	¡Ai, que triste é voar nun ceo estraño		none
+675	447	1	de mundos de pracer que en soños vemos		none
+676	447	1	lumioso encanto! ¡Pasaxeiro amaño...		none
+677	447	1	co que ben presto o corazón perdemos!		none
+678	447	2	Decote nos dormenta o seu engaño,		none
+679	447	2	facendonos gozar; sin que coidemos		none
+680	447	2	qu'as negras alas bate o desengaño		none
+681	447	2	sempre carón de nós pra que espertemos:		none
+682	447	3	que nesta vida que voando pasa		none
+683	447	3	doce ilusión soñando cobizosa,		none
+684	447	3	todos se esquecen do trebón qu'arrasa,		none
+685	447	4	¡e alguén qu'iñora qu'o pracer é rosa		none
+686	447	4	que tén na aroma do seu cález tasa...		none
+687	447	4	Iñora... a condición da vida nosa!		none
+688	448	1	Non sei que ventos rixen pola altura		none
+689	448	1	Da dicha, do pracer, da benandanza,		none
+690	448	1	Que ó se alcontrar da sorte na privanza		none
+691	448	1	Se esquence da probeza na fartura.		none
+692	448	2	O que nasceu vulgar xamais percura		none
+693	448	2	Lembrar ó infertunado, e non alcanza		none
+694	448	2	A ver que ó que consumese na espranza		none
+695	448	2	A morte é preferibre á súa tortura.		none
+696	448	3	Pro aquel que en nobre peito lle latexa		none
+697	448	3	Bondoso corazón, e non é tardo		none
+698	448	3	En prodigá-lo ben, cal vós facedes,		none
+699	448	4	O lle adicar un libro que refrexa		none
+700	448	4	A gratitú da ialma, é pouco, Eduardo ,		none
+701	448	4	Que máis que eu dar non poido, merecedes.		none
+702	449	1	Famoso artista, labrame de prata		none
+703	449	1	Un vaso de bon fondo e rolocente,		none
+704	449	1	E gravalle por fóra unhos debuxos		none
+705	449	1	Que a estación das rosas representen,		none
+706	449	1	E nada de cruentos sacrificios		none
+707	449	1	Nen sacras pompas d'estranxeiras xentes;		none
+708	449	1	Grava a Diosa do amor que é de himeneos		none
+709	449	1	A autora máis amabre e dilixente;		none
+710	449	1	Ao fillo do gran Xove , o bon de Baco		none
+711	449	1	Como do seu licor os vasos enche;		none
+712	449	1	Á sombra de unha parra ben cargada		none
+713	449	1	De follas e de piñas, grava inermes		none
+714	449	1	Cupidos, mái-las Gracias sedutoras,		none
+715	449	1	E de mozos un corro, e en medio d'eles,		none
+716	449	1	Tamén o roxo Apolo , adivirtindose,		none
+717	449	1	Gozando dos seus xogos e praceres.		none
+718	450	1	Tras importantes chuvias amanece,		none
+719	450	1	coroando os montíos o sol claro;		none
+720	450	1	salta do leito o labrador avaro;		none
+721	450	1	que da folganza as horas aborrece.		none
+722	450	2	A torva frente ao duro xugo ofrece		none
+723	450	2	o animal que a Europa foi tan caro;		none
+724	450	2	e sal, da súa familia firme amparo,		none
+725	450	2	e que os furcos solícito enriquece.		none
+726	450	3	Volve de noite á súa muller honesta,		none
+727	450	3	que lume, mesa e leito lle apercibe,		none
+728	450	3	e o enxame dos filliños o arrodea.		none
+729	450	4	Fáciles cousas cena con gran festa,		none
+730	450	4	o sono sin cobiza lle recibe:		none
+731	450	4	¡Ou corte, ou confusión! ¿quén te desea?		none
+732	451	1	As bágoas, ollos meus, que derramastes		none
+733	451	1	nun espacio tan longo e tan sostido,		none
+734	451	1	o pranto nos demais tiñan movido		none
+735	451	1	apiedados de vós, cal ouservastes.		none
+736	451	2	Polo dagora cuido no olvidastes,		none
+737	451	2	porque fun en extremo precavido		none
+738	451	2	facendovos saír do voso olvido,		none
+739	451	2	vos lembrando daquela a quen chorastes.		none
+740	451	3	A vosa vanidá me fai pensar,		none
+741	451	3	e me espanta, que non me atopo forte		none
+742	451	3	pra non temer á dama que vos mira.		none
+743	451	4	Non deberedes nunca, só por morte,		none
+744	451	4	da nosa morta dama os olvidar,		none
+745	451	4	meu corazón me di despois suspira.		none
+746	452	1	Pensamento xentil, que vos memora,		none
+747	452	1	vén a cabo de min frecuentemente,		none
+748	452	1	e razona de amor tan docemente,		none
+749	452	1	que presto o corazón del se namora.		none
+750	452	2	Ao corazón a ialma dille agora:		none
+751	452	2	─¿Quen é o que vén a consolá-la mente,		none
+752	452	2	e ten unha virtude tan podente		none
+753	452	2	que aos outros pensamentos bota fóra?		none
+754	452	3	El lle responde: ─¡Oh alma pensativa!		none
+755	452	3	aqueste é un novo espíritu de amor,		none
+756	452	3	que amorosos desexos me pon diante;		none
+757	452	4	e a vida súa, e todo o seu valor,		none
+758	452	4	parten dos ollos da que compasiva		none
+759	452	4	chorou de nós martirio tan costante.		none
+760	453	1	¡Ai! ¡cómo os vates choran! dáme pena,		none
+761	453	1	E a miña mor á deles acompaña		none
+762	453	1	Remembrando a un home da calaña		none
+763	453	1	D' Azara , en Roma loado e máis no Sena ;		none
+764	453	2	¡Si virades alí con que faena		none
+765	453	2	Ós Papas lles falaba en pro da España		none
+766	453	2	E canto consiguiu coa súa maña		none
+767	453	2	E do caletre seu, coa súa vena!		none
+768	453	3	E en París , cando mozos descreídos		none
+769	453	3	Botan o trono ó chao, poñendo medo		none
+770	453	3	Á Europa toda, a quen declaran guerra,		none
+771	453	4	Gritou Azara , e quedan aturdidos;		none
+772	453	4	E o Corso paladín dixolle ledo:		none
+773	453	4	Nada é contigo nin coa túa terra;		none
+774	454	1	A benvida dareiche, Sabeliña ,		none
+775	454	1	Mais non podo falarche alegremente,		none
+776	454	1	Que teño que pensare tristemente,		none
+777	454	1	Cando falo de ti, miña xoíña;		none
+778	454	2	Non penses que é do trono a fala miña,		none
+779	454	2	Que anque Reina non seias desta xente,		none
+780	454	2	Tes que reinar por forza eternamente		none
+781	454	2	Nos nosos corazós, miña vidiña;		none
+782	454	3	Triste m'eu poño, cando estou mirando		none
+783	454	3	Esas gracias que tes, hoxe as primeiras,		none
+784	454	3	E que xa nosa terra está admirando;		none
+785	454	4	Doime que en tendo algunhas primaveiras,		none
+786	454	4	Te leve, súa ventura apregoando,		none
+787	454	4	Algunha desas cortes estranxeiras;		none
+788	455	1	Falade sempre así, lingua gallega,		none
+789	455	1	Sanademe o meu peito coa alegría;		none
+790	455	1	S'eu nunca vos oíse, vos morría		none
+791	455	1	Na terra en que esa gracia se atafega;		none
+792	455	2	A soedá de vós decote rega		none
+793	455	2	Os ollos do que en vós súa nai vía		none
+794	455	2	Cariño, amor, pasión e poesía		none
+795	455	2	Que vén da celta, e da latina, e grega;		none
+796	455	3	Pro máis que ela viñera doutra xente		none
+797	455	3	Non de nobres avós cal voso pai,		none
+798	455	3	Que achadiza forás antre do millo;		none
+799	455	4	Escoitaravos sempre alegremente:		none
+800	455	4	Que o linguaxe tenriño dunha nai		none
+801	455	4	Sempre é grato ós oídos dun bon fillo;		none
+802	456	1	Ou Galicia , Galicia , terra amada,		none
+803	456	1	Fruto de bendición; filla do ceo,		none
+804	456	1	¿Por qué o peitiño de dolor tes cheo,		none
+805	456	1	E do mundo te encontras despreciada?		none
+806	456	2	¿Por qué vives tan triste e calumniada,		none
+807	456	2	E un puñal tes clavado no teu seo,		none
+808	456	2	E como humilde, enmudecido reo,		none
+809	456	2	Olvidas a túa gloria celebrada?		none
+810	456	3	Alza, Galicia , a frente dolorida,		none
+811	456	3	Esperta xa de ese dormir profundo		none
+812	456	3	Que eres terra de amor apetecida;		none
+813	456	4	Asombra ó mundo, grande, ennoblecida,		none
+814	456	4	Que eres fermoso reino, sin segundo,		none
+815	456	4	E enche a túa fe a inmensidá do mundo;		none
+816	457	1	no desgraciado suceso da súa amada Reina		none
+817	457	1	Moi garrida, placenteira e confiada		none
+818	457	1	Sin catarse que cerca de si tiña		none
+819	457	1	A uña do Miñato, aceirada;		none
+820	457	1	Armado de pezoña endiantrada		none
+821	457	1	Satanás descargou a súa fouciña		none
+822	457	1	E pegou ¡ai! na nosa Sabeliña		none
+823	457	1	Puxo Dios súa man, quedouse en nada:		none
+824	457	2	Nada ó que pudo ser, pero por eso		none
+825	457	2	Sangre Real preciosa foi vertida		none
+826	457	2	Por un fero... ¡non sei cómo apodá-lo!		none
+827	457	3	Lastimounos a todos este esceso:		none
+828	457	3	¡A nosa amada Reina mal ferida!		none
+829	457	3	¡Quixera morrer antes que acordá-lo!		none
+830	458	1	Non aquí hei de chorar... ¡medrada sorte!		none
+831	458	1	¡Sorte dura e cruele!... ¡Ai nai querida!		none
+832	458	1	O que nin ti, que dechesme unha vida,		none
+833	458	1	Nin Dios podeme dar... ¿e non vés, morte?		none
+834	458	2	Eu son avelaíña que en man forte		none
+835	458	2	Descoidada caeu, e que fuxida		none
+836	458	2	Co'o moito door vai esquencida,		none
+837	458	2	Deixando o ouro que do sol foi corte;		none
+838	458	3	¡Ai! non o culpo a el... culpo ás chusqueiras		none
+839	458	3	Brisas da noite... e a vós atreizoados		none
+840	458	3	Árbores vellos... fontes paroleiras...		none
+841	458	4	¡Morto axiña quedou!... non, non culpados		none
+842	458	4	Serán seus pensamentos... ¡murmuleiras!		none
+843	458	4	¡Calade, que é dos mozos máis prantados!		none
+844	459	1	O xílgaro calou... Xa non cediño		none
+845	459	1	A brétema crarea co'o seu canto;		none
+846	459	1	Nin ledo xa o sol madruga tanto		none
+847	459	1	E laiase o pinal cal un meniño;		none
+848	459	2	O niño vai cachear, ti, picariño,		none
+849	459	2	Que chantame no chan non sei qué espanto		none
+850	459	2	¡Era, ó nacer do sol, do ceo encanto!		none
+851	459	2	¡Era a groria do prado, o amoriño!		none
+852	459	3	Non leves pau nin pedra, vai baleiro		none
+853	459	3	E cal a picafolla pintarada		none
+854	459	3	Sube agachado ben ó limoeiro...		none
+855	459	4	¿Por qué choras rapaz? ¡Ai sorte airada!		none
+856	459	4	─¡O xílgaro morreu! ─Noite ó rueiro,		none
+857	459	4	Inverno sempre, e brétema, e xiada;		none
+858	460	1	Pretendía a raposa moi travesa		none
+859	460	1	vivir á conta do sudor alleo,		none
+860	460	1	e finxeu hepoteca alá... no ceo		none
+861	460	1	con tal de ter acó ben chea a mesa;		none
+862	460	1	─Pouco tedes que dar por tan groria,		none
+863	460	1	─dicía ó tempo de botar o anzolo─		none
+864	460	1	a cresta ou a pechuga, a pruma sola		none
+865	460	1	vos costará a esquirtura posesoria;		none
+866	460	2	Cuaxou o enredo e tivo deste xeito		none
+867	460	2	tendendose á bartola, a panza chea,		none
+868	460	2	e mentras no outro mundo ela preitea		none
+869	460	2	o tributo das máis recolle á feito;		none
+870	460	3	E com'o engano está tan arraigado,		none
+871	460	3	si ós máis o adivirte un zorro estuto,		none
+872	460	3	ó querer redimir «pópulo» bruto		none
+873	460	3	morre, por redentor, crucificado.		none
+874	461	1	Sabese qu'hai ratiños e rateiros:		none
+875	461	1	aqueles, que no pan nos fan buracos,		none
+876	461	1	o queixo desmigallan,		none
+877	461	1	o úneco calzón roen arteiros		none
+878	461	1	ou a fe de bautismo fan anacos;		none
+879	461	2	Pro máis cobizosos os qu'afanan		none
+880	461	2	fincan uñas en canto se presenta,		none
+881	461	2	astra o promo aproveita		none
+882	461	2	e arañando xa nunha ou noutra casa		none
+883	461	2	a costa allea quer poñer imprenta;		none
+884	461	3	Ollo co'el, señores impresores:		none
+885	461	3	este ratón d'imprenta élles un neno		none
+886	461	3	qu'en comisión coas uñas fai primores		none
+887	461	3	ó qu'hai que poñer freno		none
+888	461	3	e saber por quen fai esos favores.		none
+889	462	1	Si visto ben, me chaman presomido:		none
+890	462	1	Si de calquera xeito, son baldragas;		none
+891	462	1	Si como axiña, son un tragaldabas,		none
+892	462	1	E si como a modiño son finxido;		none
+893	462	2	Si vou á Igrexia din que son beato		none
+894	462	2	E si deixo d'ir son un xudío,		none
+895	462	2	Chamanme tolo s'a meúdo río,		none
+896	462	2	Si son serio ninguén quer'o meu trato;		none
+897	462	3	Cando m'esprimo por falar ó direito,		none
+898	462	3	Soe dicir a xente que m'escoito,		none
+899	462	3	E son burro ó falar de calquer xeito;		none
+900	462	4	Hanme de marmular faga o que queira,		none
+901	462	4	E así, pra estar groso e vivir moito,		none
+902	462	4	Hai que poñers'o mundo por monteira.		none
+903	463	1	¿Que máxicos subrimes, que agoreiros		none
+904	463	1	O sacreto che deron de xuntarse		none
+905	463	1	Ós remores que gardan os pinares		none
+906	463	1	O cantar harmonioso d'os silgueiros?		none
+907	463	2	¿Quén ch'ispira eses cantos feiticeiros		none
+908	463	2	Que ritratan tan ben nosos penares		none
+909	463	2	Ou qu'asomellan d'os leixanos mares		none
+910	463	2	Os ecos qu'hastra nós chegan tristeiros?		none
+911	463	3	Mais ¿á que perguntar cando conozo		none
+912	463	3	O tenro amor que sempre lle mostraches		none
+913	463	3	Á terra en que naciches, dende mozo?		none
+914	463	4	Por ese amor sin trégoa traballaches		none
+915	463	4	Y-o pobo que te quere ver con gozo		none
+916	463	4	N-a tua frente os laurés que conquistaches		none
+917	464	1	«Soilo túa» dicíasme unha tarde		none
+918	464	1	en que amargores rebousaba o peito;		none
+919	464	1	e como si eu dudase daquel dito		none
+920	464	1	fixechesmo creer cun xuramento.		none
+921	464	2	«Soilo túa» outro día marmurabas		none
+922	464	2	poñendo en min os churrusqueiros ollos;		none
+923	464	2	mais volvía a dudar e ti volvías		none
+924	464	2	a prenunciar un xuramento novo.		none
+925	464	3	«Soilo túa» outra vez asegurache		none
+926	464	3	e logo por meu mal non tiven duda...		none
+927	464	3	qu'a outro rapaz unha mañán cediño		none
+928	464	3	o mesmo lle dicías diante o Cura.		none
+929	464	4	Desque pasou aquelo teño en mentres		none
+930	464	4	un probrema pranteado desta sorte:		none
+931	464	4	¿na defícil endrómena d'amores		none
+932	464	4	engananse as mulleres ou os homes?		none
+933	465	1	Fun unha vez á beira do camiño		none
+934	465	1	Onde as hedras co muro se abrazaban		none
+935	465	1	E uns paxaros ouvindo que piaban,		none
+936	465	1	Mirando as follas, alcontrei un niño;		none
+937	465	2	Leveino á miña casa caladiño,		none
+938	465	2	Púxe-no á porta logo, pos chiaban,		none
+939	465	2	E os pais a mesma xaula lles portaban		none
+940	465	2	A comida no seu tenro piquiño;		none
+941	465	3	Creceron, emplumaron, libertade		none
+942	465	3	Dinlles do seu encerro pesaroso,		none
+943	465	3	E voando, e voando en soledade,		none
+944	465	3	Deixaron os seus pais no calaboso		none
+945	465	3	Sin lembrarse, nin terlles caridade;		none
+946	465	3	¡Fillos que fan así tamén conoso!		none

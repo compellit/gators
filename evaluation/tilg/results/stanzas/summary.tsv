@@ -1,0 +1,31 @@
+set	min_score	stanzas	correct	accuracy
+open	0.0000	255	248	0.9725
+open	0.4000	255	248	0.9725
+open	0.7500	255	239	0.9373
+sample	0.0000	296	241	0.8142
+sample	0.4000	296	245	0.8277
+sample	0.7500	296	209	0.7061
+sample_low	0.0000	122	95	0.7787
+sample_low	0.4000	122	99	0.8115
+sample_low	0.7500	122	71	0.5820
+sample_mid	0.0000	126	101	0.8016
+sample_mid	0.4000	126	101	0.8016
+sample_mid	0.7500	126	93	0.7381
+sample_high	0.0000	48	45	0.9375
+sample_high	0.4000	48	45	0.9375
+sample_high	0.7500	48	45	0.9375
+sample_blind	0.0000	72	55	0.7639
+sample_blind	0.4000	72	56	0.7778
+sample_blind	0.7500	72	49	0.6806
+sample_pre_annotated	0.0000	224	186	0.8304
+sample_pre_annotated	0.4000	224	189	0.8438
+sample_pre_annotated	0.7500	224	160	0.7143
+corpus_estimate	0.0000	296		0.8824
+corpus_estimate	0.4000	296		0.8873
+corpus_estimate	0.7500	296		0.8388
+targeted	0.0000	60	54	0.9000
+targeted	0.4000	60	54	0.9000
+targeted	0.7500	60	51	0.8500
+rare	0.0000	89	60	0.6742
+rare	0.4000	89	63	0.7079
+rare	0.7500	89	51	0.5730

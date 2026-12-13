@@ -1,0 +1,2813 @@
+line_id	poem_id	stanza_n	text	gold_rhyme	gold_stanza_type
+1	101	1	Erte, Monteira, do sono		cantar
+2	101	1	en que dormich'astr'agora,		cantar
+3	101	1	que xa queren os galegos		cantar
+4	101	1	honrar contigo a cachola;		cantar
+5	101	2	Ti, que cobrich'os cabelos		romance
+6	101	2	que tantos días de groria		romance
+7	101	2	deron á nosa terriña		romance
+8	101	2	a esta terra garimosa,		romance
+9	101	2	erte do sono en que vives		romance
+10	101	2	e desperta xa orgullosa		romance
+11	101	2	pois xa s'esquirb'outro pródico		romance
+12	101	2	que vén uní-la súa forza,		romance
+13	101	2	o seu antuseasmo nobre		romance
+14	101	2	ó antoseasmo dos que loitan		romance
+15	101	2	pra que séxa-lo que fuches:		romance
+16	101	2	dos bos galegos coroa.		romance
+17	102	1	Chegandose aló en Sobrado		romance
+18	102	1	Ó mosteiro un organista,		romance
+19	102	1	Por súa cencia recramado,		romance
+20	102	1	Viuse d'un acompañado		romance
+21	102	1	Que nada tiña de artista;		romance
+22	102	1	Era lego, i un día, aldraxado		romance
+23	102	1	Polo périto en bemoles,		romance
+24	102	1	Repricou todo atufado:		romance
+25	102	1	«¡Naide é vosté no tecrado		romance
+26	102	1	Mentres eu non dou ós foles!»		romance
+27	103	1	Xan d' Outeiro ten un can		no_type
+28	103	1	que lle chaman ├Capitán┤,		no_type
+29	103	1	tamén ten unha cadela		no_type
+30	103	1	que lle chaman ├ Micaela┤.		no_type
+31	103	1	tamén ten un boi		no_type
+32	103	1	que lle chaman ├ Turroi┤,		no_type
+33	103	1	tamén ten un galo		no_type
+34	103	1	que lle chaman ├ Santiago┤,		no_type
+35	103	1	tamén ten un gato		no_type
+36	103	1	que lle chaman ├Escribano┤,		no_type
+37	103	1	tamén ten unha galiña		no_type
+38	103	1	que lle chaman ├ Mariquiña┤,		no_type
+39	103	1	tamén ten unha ovella		no_type
+40	103	1	que lle chaman ├ Cotorella┤.		no_type
+41	104	1	Corte Momo perpara seu viaxe,		quintilla
+42	104	1	todos teñen xa pósta-las polainas;		quintilla
+43	104	1	diñeiro pouco, menos equipaxe,		quintilla
+44	104	1	que non están os tempos pr'andainas;		quintilla
+45	104	2	Leva Antroido este ano pouca pringue,		serventesio
+46	104	2	humor cativo, faltan os cadelos;		serventesio
+47	104	2	si atopan primos qu'a xantar lles brinden		serventesio
+48	104	2	collan ben a ocasión polos cabelos;		serventesio
+49	104	3	Perparen aloxamento		quintilla
+50	104	3	Palacio monicipal		quintilla
+51	104	3	e coiden con moito tento		quintilla
+52	104	3	que Súa Alteza o Carnaval		quintilla
+53	104	3	non vex'o qu'hai alí drento;		quintilla
+54	104	4	Lev'a carantoña fea;		quintilla
+55	104	4	non quer comparsas de xeito		quintilla
+56	104	4	senón máscaras d'aldea,		quintilla
+57	104	4	e si alguén sal ó direito,		quintilla
+58	104	4	non pase por dond'estea;		quintilla
+59	104	5	Moito roído e poucas noces		quintilla
+60	104	5	dispoñan nesa cibdá,		quintilla
+61	104	5	algús soltos dando couces		quintilla
+62	104	5	co' aquelo tan vello xa		quintilla
+63	104	5	de «¿máscara, me conoces?»		quintilla
+64	105	1	─Hola, Tomasa .─Hola, Xaniño .		serventesio
+65	105	1	─Tras moita présa, ¿pra dónde vas?		serventesio
+66	105	1	─Teño unha pouca de gra no muíño.		serventesio
+67	105	1	I eiquí parado, tamén, ¿qué fas?		serventesio
+68	105	2	─Andaba en busca dunha navalla		serventesio
+69	105	2	qu'aquí na fonte debín perder.		serventesio
+70	105	2	─Pois outra cousa che fai máis falla		serventesio
+71	105	2	buscar axiña sin te deter.		serventesio
+72	105	3	─Muller, qu'eu sepa non perdín nada.		serventesio
+73	105	3	─¿Nin te decatas? ─Xuro que non.		serventesio
+74	105	3	─O que ti buscas pola Labrada		serventesio
+75	105	3	caeuche seica, do corazón.		serventesio
+76	105	4	─Pois non t'entendo, miña Tomasa .		serventesio
+77	105	4	─O que non queres é ti entender.		serventesio
+78	105	4	¿Estarás triste porque se casa		serventesio
+79	105	4	a que lle tiñas tanto querer?		serventesio
+80	105	5	─¿E quén é ela? Eu ás amigas		serventesio
+81	105	5	queroas a todas por un igual.		serventesio
+82	105	5	─Mentes, qu'a Rosa , por máis que digas,		serventesio
+83	105	5	sempre a quixeches a principal.		serventesio
+84	105	6	─¿Casase Rosa ? ¡Mira qué boba!		serventesio
+85	105	6	¿E non se pode saber con quén?		serventesio
+86	105	6	─Casa con Roque de Casanova ,		serventesio
+87	105	6	i está mui leda porque vai ben.		serventesio
+88	105	7	─Madia che leva, vai cun herdeiro.		serventesio
+89	105	7	¿E dende cándo tén relaceón?		serventesio
+90	105	7	─Xa che fai anos; foi o pormeiro,		serventesio
+91	105	7	e sempre o quixo de corazón.		serventesio
+92	105	8	Por eso Rosa non che deu sorte,		serventesio
+93	105	8	por máis que eu sempre volvín por ti.		serventesio
+94	105	8	─Pois moitas gracias; pero astr'a morte		serventesio
+95	105	8	hei de queré-la. ─¿Aínda? ─Si.		serventesio
+96	105	9	─Serás ben burro, pois si se casa		serventesio
+97	105	9	que busques outra éche millor.		serventesio
+98	105	9	─O que ben quixo, miña Tomasa ,		serventesio
+99	105	9	nunca s'olvida do seu amor.		serventesio
+100	105	10	─Non sei qué deños viches en Rosa ,		serventesio
+101	105	10	que, ben mirado, non che convén,		serventesio
+102	105	10	pois tén mal xenio, é preguizosa,		serventesio
+103	105	10	e tés como ela, si queres, cen.		serventesio
+104	105	11	─Pois non te canses, porqu'así e todo,		serventesio
+105	105	11	nunca outra quixen nin hei querer:		serventesio
+106	105	11	s'ela con Roque busca acomodo,		serventesio
+107	105	11	eu solteiriño penso morrer;		serventesio
+108	105	12	e d'hoxe en diante non che consinto		serventesio
+109	105	12	falarme dela nin ben nin mal,		serventesio
+110	105	12	pois non che digo tod'o que sinto,		serventesio
+111	105	12	tén qued'a lingua que che máis val.		serventesio
+112	105	13	─Xa que te enfadas, adiós, Xaniño .		serventesio
+113	105	13	─Antes de irte vasm'a decir:		serventesio
+114	105	13	¿fuches á festa do San Martiño ?		serventesio
+115	105	13	─Fun. E ti logo, ¿non poideche ir?		serventesio
+116	105	14	─Non, e seica houbo gran romaría.		serventesio
+117	105	14	─Como nunca outra podo acordar,		serventesio
+118	105	14	pois abofellas, non se podía		serventesio
+119	105	14	con tanta xente no campo andar.		serventesio
+120	105	15	Tocou a múseca d'aló da vila,		serventesio
+121	105	15	pero muiñeiras poucas tocou;		serventesio
+122	105	15	din qu'agora eso xa non se estila;		serventesio
+123	105	15	tocante á xente, pouca bailou.		serventesio
+124	105	16	Agora bailase o agarradiño,		serventesio
+125	105	16	que mesmo anoxa vé-lo beilar.		serventesio
+126	105	16	Com'a muñeira non hai, Xaniño ,		serventesio
+127	105	16	cousa qu'a ialma poida alegrar.		serventesio
+128	105	17	─Nesas costumes qu'agora rixen,		serventesio
+129	105	17	tés, Tomasiña , moita razón.		serventesio
+130	105	17	Trata de té-la no que che dixen.		serventesio
+131	105	17	Adiós i astra outra nova ocasión.		serventesio
+132	106	1	Ramón pergunt'á súa novia:		tercerilla
+133	106	1	-¿Por qué t'estás sempre páleda?		tercerilla
+134	106	1	¿Cicais un delor t'agobia?		tercerilla
+135	106	2	-É que, como son tan cáleda,		tercerilla
+136	106	2	en estas noites que hela		tercerilla
+137	106	2	non me proba ben a vela.		tercerilla
+138	107	1	Unha devota, casada		romance
+139	107	1	con un fero melitar		romance
+140	107	1	que por seu xenio rabiado		romance
+141	107	1	era máis malo que un can,		romance
+142	107	1	a San Inacio en novena		romance
+143	107	1	puxo pra lle sopricar		romance
+144	107	1	que reformás'en seguida		romance
+145	107	1	do seu marid'o xenial;		romance
+146	107	2	Ó cabo de tres somanas		romance
+147	107	2	─dun ataque pulmonar─		romance
+148	107	2	o marido da devota		romance
+149	107	2	enterrado estaba xa;		romance
+150	107	2	e cando amigos e amigas		romance
+151	107	2	o pésame ll'iban dar,		romance
+152	107	2	dicíalles: «Non hai santo		romance
+153	107	2	como San Inacio ... Máis		romance
+154	107	2	do que lle pidía... deume...		romance
+155	107	2	i esto... só tal Santo fai».		romance
+157	161	1	Onte de noite saín,		cuarteta
+158	161	1	contr'a lameda marchei,		cuarteta
+159	161	1	do reuma mal me sintín		cuarteta
+160	161	1	i axiñ'á cas regresei;		cuarteta
+161	161	2	No meu durmitóreo entrando,		cuarteta
+162	161	2	i un mal cascante alcendendo,		cuarteta
+163	161	2	estaban as once dando...		cuarteta
+164	161	2	dempois ¡ouh! durmínme lendo;		cuarteta
+165	161	3	O sono que tiven onte		cuarteta
+166	161	3	foi unha escea d'amor:		cuarteta
+167	161	3	nun xardín, unha gran fonte,		cuarteta
+168	161	3	unha hourí i un trobador.		cuarteta
+169	161	4	Da fonte, pro do máis alto,		cuarteta
+170	161	4	por crara lus deslombrados,		cuarteta
+171	161	4	gozaban sin sobresalto		cuarteta
+172	161	4	meus personaxes soñados;		cuarteta
+173	161	5	De súpeto... nun istante,		cuarteta
+174	161	5	vin, cal unha eisalación,		cuarteta
+175	161	5	ó trobador xadeante		cuarteta
+176	161	5	que se baixaba ó pilón;		cuarteta
+177	161	6	«Insensato» ─lle berrei─		quintilla
+178	161	6	que te vas lixar no fango...		quintilla
+179	161	6	Do meu sono máis non sei,		quintilla
+180	161	6	pois ó punto despertei		quintilla
+181	161	6	tararexand'o fandango.		quintilla
+182	108	1	Todo ás leis obedece		no_type
+183	108	1	de un profundo destino:		no_type
+184	108	1	morre todo o que é feble,		no_type
+185	108	1	todo o que é fuxitivo;		no_type
+186	108	1	mas de certo non pasa, non morre		no_type
+187	108	1	das almas sublimes o grande sonido.		no_type
+188	108	2	Morren os vanos ecos		no_type
+189	108	2	do século engreído,		no_type
+190	108	2	dos necios e pigmeos		no_type
+191	108	2	morre o estrépito indigno;		no_type
+192	108	2	mas non morre, por sempre resoa		no_type
+193	108	2	das almas sublimes o grande sonido.		no_type
+194	108	3	Dos bárbaros tiranos		no_type
+195	108	3	morre o violento erro,		no_type
+196	108	3	morre o tormento esquivo,		no_type
+197	108	3	morre o robusto ferro,		no_type
+198	108	3	mais nos séculos futuros retumba		no_type
+199	108	3	das almas sublimes o grande sonido.		no_type
+200	109	1	Das africanas prayas vecinas,		sextilla
+201	109	1	Como costuman,		sextilla
+202	109	1	Retornarán,		sextilla
+203	109	1	As amabres e doces anduriñas;		sextilla
+204	109	1	E pol-o bardo,		sextilla
+205	109	1	Preguntarán.		sextilla
+206	109	2	Mais os curutos,		octavilla
+207	109	2	En donde os pinos		octavilla
+208	109	2	Queixárse sóen,		octavilla
+209	109	2	C'o vento soán,		octavilla
+210	109	2	Já sabedores		octavilla
+211	109	2	Dos seus destinos,		octavilla
+212	109	2	Cal quen teme decir esquiva nova.		octavilla
+213	109	2	Nada dirán.		octavilla
+214	110	1	Roque de Casanova en certa tarde		no_type
+215	110	1	dempois qu'houbo xantado,		no_type
+216	110	1	ergueuse de contado,		no_type
+217	110	1	porque en deseos arde		no_type
+218	110	1	de falarlle a seu pai algunhas cousas		no_type
+219	110	1	que lle pesan na alma como lousas.		no_type
+220	110	1	─¿E logo escarolamos nese millo?		no_type
+221	110	1	Dixolle ó pai o fillo.		no_type
+222	110	1	─Pois no forno están rastras a quencer		no_type
+223	110	1	vamos logo, pois eso hai que o facer.		no_type
+224	110	1	Entonces foi sacar Roque do forno		no_type
+225	110	1	o millo que xa estaba máis que morno.		no_type
+226	110	1	Encima dunha sábana estendida		no_type
+227	110	1	as espigas entrambos debullaban,		no_type
+228	110	1	buscando Roque modo a dar salida		no_type
+229	110	1	ás ánseas amorosas qu'o ocupaban.		no_type
+230	110	1	Mais notando seu pai con estrañeza		no_type
+231	110	1	tanto tempo calado e distraído:		no_type
+232	110	1	─¿Ti que tràs, lle falou, nesa cabeza,		no_type
+233	110	1	qué negocios che rouban o sentido		no_type
+234	110	1	pra quedar tan calado,		no_type
+235	110	1	e pra verte fai tempo tan vareado?		no_type
+236	110	1	─Xa lle andaba, meu pai, buscando xeito		no_type
+237	110	1	pra contarlle o que sinto no meu peito.		no_type
+238	110	1	A min gustame Rosa da Labrada :		no_type
+239	110	1	xa fai tempo que a busco con empeño,		no_type
+240	110	1	pero a desgrácea teño		no_type
+241	110	1	de qu'ela nin me cre, nin me quer nada.		no_type
+242	110	1	Eu faleille nas dúas romerías		no_type
+243	110	1	qu'houbo no mes pasado,		no_type
+244	110	1	pero non a namoran tonterías,		no_type
+245	110	1	que é nena de xuicio mui sentado.		no_type
+246	110	1	Unha vez que lle dixen		no_type
+247	110	1	que quería facé-la muller miña,		no_type
+248	110	1	escapou do meu lado cal da tiña,		no_type
+249	110	1	i eu propóseto fixen		no_type
+250	110	1	de pedirll'a seu pai en casamento;		no_type
+251	110	1	mais quixera hoxe o seu consentemento.		no_type
+252	110	1	─Aló ti, meu filliño, eu non cho privo,		no_type
+253	110	1	pois gustame a familia da rapaza,		no_type
+254	110	1	pero tén seica un peto algo cativo,		no_type
+255	110	1	e pra ti lograrías millor caza.		no_type
+256	110	1	Eres ti hoxe o heredeiro desta casa		no_type
+257	110	1	e convénche casar cunha máis rica.		no_type
+258	110	1	Aí na cas do Fidalgo tés Tomasa ,		no_type
+259	110	1	que vexo eu que contigo ben palica,		no_type
+260	110	1	e ha de ter catro veces máis que Rosa .		no_type
+261	110	1	Todas che son o mesmo: o ser hermosa		no_type
+262	110	1	da cara unha muller		no_type
+263	110	1	non val nada sinón hai que comer.		no_type
+264	110	1	Pro alá ti. Eu non quero que me digas		no_type
+265	110	1	que che tiven a culpa, hoxe ou mañá.		no_type
+266	110	1	si polo qu'é de caso ti non ligas		no_type
+267	110	1	coa muller que tal ansia hoxe che dá;		no_type
+268	110	1	mira ben o que fas antes d'atarte		no_type
+269	110	1	con un nudo que solo rompe a morte,		no_type
+270	110	1	pois dempois de casarte		no_type
+271	110	1	xa non val que renegues da túa sorte.		no_type
+272	110	1	─Si ela quer, eu xa o teño ben mirado:		no_type
+273	110	1	con ningunha ou con ela hei ser casado.		no_type
+274	110	1	Tomasa do Fidalgo tén empeño		no_type
+275	110	1	en que eu case con Rosa da Labrada ,		no_type
+276	110	1	e fixo o que non fai o mesmo deño		no_type
+277	110	1	porque se morra un alma condanada,		no_type
+278	110	1	pra qu'eu m'enamorase		no_type
+279	110	1	i en casarme con Rosa m'empeñase.		no_type
+280	110	1	─Pois que mire Tomasa		no_type
+281	110	1	o que tén que rascar pola súa casa.		no_type
+282	110	1	¿Ou que lle intresa a ela		no_type
+283	110	1	que cases ou non cases		no_type
+284	110	1	coa filla de Sabela ?		no_type
+285	110	1	S'o xuíceo que perdes non apousas		no_type
+286	110	1	e fías da muller zaramelleira,		no_type
+287	110	1	has de ver que, por ela, farás cousas		no_type
+288	110	1	que che van a pesar a vida enteira.		no_type
+289	110	2	Eu non podo decir que máis falaron		serventesio
+290	110	2	porque o conto máis desto non di nada;		serventesio
+291	110	2	solo di que por fin os dous petaron		serventesio
+292	110	2	unha noite na casa da Labrada .		serventesio
+293	111	1	Elvira , de ollos azules,		no_type
+294	111	1	A máis garrida de Aldán ,		no_type
+295	111	1	Entre uns olmos e abedules		no_type
+296	111	1	Mui sentadiña no chan,		no_type
+297	111	1	Aflixida,		no_type
+298	111	1	Dolorida,		no_type
+299	111	1	Pois de seguro penaba,		no_type
+300	111	1	Así consigo falaba;		no_type
+301	111	2	Son desgraciada, desgraciadiña,		serventesio
+302	111	2	Eu vivo, eu morro, toda de amor:		serventesio
+303	111	2	¿Por qué te fuches miña vidiña?;		serventesio
+304	111	2	¿Por qué, me deixas en tal dolor?		serventesio
+305	111	3	¡ Rosendo hermoso, cántas contigo		serventesio
+306	111	3	Noites de luna vinas pasar		serventesio
+307	111	3	En falas dulces!... ¡ai, meu amigo,		serventesio
+308	111	3	Qué triste ahora vexo o lunar!...		serventesio
+309	111	4	En este souto, no vran pasado,		serventesio
+310	111	4	Sobre estas herbas e flores, si,		serventesio
+311	111	4	Ti me decías «¡meu ben amado,		serventesio
+312	111	4	Eu vivo, eu morro, todo por ti!		serventesio
+313	111	5	De esta rosiña que tanto quero		serventesio
+314	111	5	Nunca me aparto, ni apartarei:		serventesio
+315	111	5	Sempre contigo vivir espero,		serventesio
+316	111	5	Rula, ruliña, rula do rei»;		serventesio
+317	111	6	¡Quén te oíra,		no_type
+318	111	6	Almiña que amor me chama!		no_type
+319	111	6	¡Quén te vira		no_type
+320	111	6	Xunto de min nesta grama!...		no_type
+321	111	7	Sale a luna...		no_type
+322	111	7	N'é blanca ahora, Rosendo ...		no_type
+323	111	7	¡Ai, fortuna		no_type
+324	111	7	Que aquí me tes padecendo!...		no_type
+325	111	8	Quizá mira		no_type
+326	111	8	Esa luna en tal instante		no_type
+327	111	8	E de Elvira		no_type
+328	111	8	Se acordará, meu amante...		no_type
+329	111	9	¡Quizá non sea		pareado
+330	111	9	Cal meu corazón desea!...		pareado
+331	111	10	¡Lexos vai, tan lexos, tanto!...		redondilla
+332	111	10	Máis alá do mar profundo...,		redondilla
+333	111	10	Alá no cabo do mundo;		redondilla
+334	111	10	E si me olvida n'é espanto;		redondilla
+335	111	11	Pero é dolor para min:		redondilla
+336	111	11	¿Quén meu amor te levou?:		redondilla
+337	111	11	Si ti non te vés, eu vou		redondilla
+338	111	11	Do mesmo mundo hasta o fin:		redondilla
+339	111	12	¿Mais como vou?... son doncella,		redondilla
+340	111	12	Son filla de bendición...		redondilla
+341	111	12	¡Ai, qué dolor! ¡qué pasión		redondilla
+342	111	12	Nacida con mala estrella!		redondilla
+343	111	13	Conque, ¡adiós!...		no_type
+344	111	14	─«Adiós» oieu,		redondilla
+345	111	14	Sin ver quén... se espavoriza...		redondilla
+346	111	14	Corre... e encontra a Pastoriza,		redondilla
+347	111	14	Que foi a que respondeu;		redondilla
+348	111	15	Pois creera		pareado
+349	111	15	Que Elvira adiós lle dixera;		pareado
+350	112	1	Si visto ben, me chaman presomido:		cuarteto
+351	112	1	Si de calquera xeito, son baldragas;		cuarteto
+352	112	1	Si como axiña, son un tragaldabas,		cuarteto
+353	112	1	E si como a modiño son finxido;		cuarteto
+354	112	2	Si vou á Igrexia din que son beato		cuarteto
+355	112	2	E si deixo d'ir son un xudío,		cuarteto
+356	112	2	Chamanme tolo s'a meúdo río,		cuarteto
+357	112	2	Si son serio ninguén quer'o meu trato;		cuarteto
+358	112	3	Cando m'esprimo por falar ó direito,		terceto
+359	112	3	Soe dicir a xente que m'escoito,		terceto
+360	112	3	E son burro ó falar de calquer xeito;		terceto
+361	112	4	Hanme de marmular faga o que queira,		terceto
+362	112	4	E así, pra estar groso e vivir moito,		terceto
+363	112	4	Hai que poñers'o mundo por monteira.		terceto
+364	113	1	Con Dios m'acosto		no_type
+365	113	1	Con Dios me levanto		no_type
+366	113	1	Coa gracia de Dios		no_type
+367	113	1	E do Espíritu Santo;		no_type
+368	113	1	Que nos cubra co seu manto,		no_type
+369	113	1	Co seu manto de color		no_type
+370	113	1	Onde eu vivín sempre a fror		no_type
+371	113	1	Nesta cama me deitei		no_type
+372	113	1	Set'ánxeles encontrei		no_type
+373	113	1	Ós pés e á cabeceira,		no_type
+374	113	1	Nosa señora á dianteira;		no_type
+375	113	2	Agora nos deitamos		setina
+376	113	2	A Dios nos encomendamos		setina
+377	113	2	A Dios nuestro Señor		setina
+378	113	2	Que non houbo outro mellor		setina
+379	113	2	Nin o houbo nin habrá		setina
+380	113	2	E bendito sea aquel		setina
+381	113	2	Que a vidiña nos dá.		setina
+382	113	3	Amén.		no_type
+383	113	4	Jesús sea en miña alma,		cantar
+384	113	4	Jesús no meu corazón,		cantar
+385	113	4	Si esta noite me morrere		cantar
+386	113	4	Sirvame de confesión.		cantar
+387	113	5	Amén.		no_type
+388	114	1	Por emprear en compoñerse o tempo,		sexteto
+389	114	1	ten a cachola Andrés chea... de vento,		sexteto
+390	114	1	e Pedro , qu'é estudioso e apricado,		sexteto
+391	114	1	por sé-lo moito, vai desaliñado,		sexteto
+392	114	1	mais algúns que se gaban de ter tino,		sexteto
+393	114	1	xuzgan a Pedro basto e a Andrés mui fino		sexteto
+394	114	2	Quen queira ser das xentes estimado,		pareado
+395	114	2	coide sòlo d'ir sempre «engomado».		pareado
+396	115	1	Ergome ó abrir do día;		setina
+397	115	1	Inda alumía o luceiro,		setina
+398	115	1	E en chegando a algún regueiro,		setina
+399	115	1	Bautizo con agua fría		setina
+400	115	1	O leite do meu pucheiro,		setina
+401	115	1	Porque millor aproveite...		setina
+402	115	1	¡Quén merca o leite!		setina
+403	115	2	Madrugueiros estudiantes		setina
+404	115	2	Acho ó pasar pola veiga:		setina
+405	115	2	E deteñenme os tunantes,		setina
+406	115	2	Pedindo nata, manteiga,		setina
+407	115	2	¿E qué sei eu? ¡Badanantes!		setina
+408	115	2	¡Mal fogo de Dió─los deite!		setina
+409	115	2	¡Quén merca o leite!.		setina
+410	115	3	Cando eu entro pola vila,		setina
+411	115	3	Todos inda están na cama		setina
+412	115	3	En doce calma tranquila...		setina
+413	115	3	¿Quén do sono os espabila?		setina
+414	115	3	Eu que vou chama que chama,		setina
+415	115	3	Astra qu' alguén se endereite		setina
+416	115	3	¡Quén merca o leite!		setina
+417	115	4	E recorda algún señor,		sextilla
+418	115	4	Abrazando á compañeira		sextilla
+419	115	4	Entre suspiros d' amor;		sextilla
+420	115	4	Pero gracias á leiteira		sextilla
+421	115	4	Que entre seus brazos a estreite		sextilla
+422	115	4	¡Quen merca o leite!		sextilla
+423	115	5	Corro a vila sin parar,		sextilla
+424	115	5	Na cabeza posta a cesta,		sextilla
+425	115	5	Que relouco por mercar		sextilla
+426	115	5	Un adrezo para a festa,		sextilla
+427	115	5	Figa, rosario e pieite		sextilla
+428	115	5	¡Quén merca o leite!		sextilla
+429	115	6	Tamén hei mercar xabrón		sextilla
+430	115	6	E unha cartilla d' aceite;		sextilla
+431	115	6	Mais ai dou un tropezón...		sextilla
+432	115	6	¡Adiós figa, adiós pieite!		sextilla
+433	115	6	¡Dios mío! ¡qué compasión!		sextilla
+434	115	6	¡Adiós adrezo, adiós leite!		sextilla
+435	116	1	Escoitade! De fondas queixas cheo		no_type
+436	116	1	Brota d'a terra un misterioso canto;		no_type
+437	116	1	Rayos de branca lus tinxen o ceo,		no_type
+438	116	1	Rompe a mañá d'o celestial encanto.		no_type
+439	116	1	D'a caixa de Pandora		no_type
+440	116	1	Sobr'a patria deitada,		no_type
+441	116	1	Que peste e mónstros gomitóu cad'hora,		no_type
+442	116	1	Vai a Espranza surxir consoladora		no_type
+443	116	1	Que quedaba n'o fondo acurrunchada..		no_type
+444	116	2	¡Ouh, Libertá sagrada,		no_type
+445	116	2	Alba de groria pr'o oprimido mundo,		no_type
+446	116	2	D'os povos deseada		no_type
+447	116	2	Que escravos viven en dolor profundo!		no_type
+448	116	2	Esparéxe, querida,		no_type
+449	116	2	D'escura noite as trévoas cenizentas,		no_type
+450	116	2	De verdugos e déspotas garida,		no_type
+451	116	2	E fuxan medoñentas,		no_type
+452	116	2	Seguidas d'o seu lívido aparello,		no_type
+453	116	2	Diante de tí as visiós d'o mundo vello!		no_type
+454	116	3	Águia d'áureo piteiro,		quinteto
+455	116	3	D'ese mundo d'horror sobr'os escombros		quinteto
+456	116	3	Bate xa as álas ó Porvir lixeiro...		quinteto
+457	116	3	¡Xunta esas forzas, mozedá, d'aceiro,		quinteto
+458	116	3	Si queres que se pouse n'os teus hombros!		quinteto
+459	116	4	Dispoñei, dispoñeivos pr'a seitura,		quinteto
+460	116	4	Cansados labradores;		quinteto
+461	116	4	E si frutos queredes de dozura,		quinteto
+462	116	4	Dond'agora herba ruin e grama dura		quinteto
+463	116	4	Ceibai novas ideas, novas frores.		quinteto
+464	117	1	¡Un mundo de ilusiós! Subrime encanto		no_type
+465	117	1	o que diant'os meus ollos se presenta,		no_type
+466	117	1	foco deslumbrador de poesía,		no_type
+467	117	1	dolce querub de céleca hermosura,		no_type
+468	117	1	fonte de ispiración, virxe soñada		no_type
+469	117	1	nas mentres de Sakespeare e Víctor Hugo ,		no_type
+470	117	1	aborto dos pinceles subrimados		no_type
+471	117	1	de Velázquez , Rafael e de Murillo ;		no_type
+472	117	1	feitiza mensaxeira das venturas		no_type
+473	117	1	que Dios depositou na súa ialma,		no_type
+474	117	1	ondina qu'ó calor de tenro bico		no_type
+475	117	1	que se deron os céferos i as brisas		no_type
+476	117	1	despertou feiticeira, deslumbrante		no_type
+477	117	1	nos verxeles qu'adornan a este mundo,		no_type
+478	117	1	nos seus beizos coa risa encantadora		no_type
+479	117	1	que tras si tantos corazós arrastra		no_type
+480	117	1	e nos seus ollos coas miradas dolces		no_type
+481	117	1	que destellan amor e qu'enlouquecen.		no_type
+482	117	2	¡A muller! Un paraíso		espinela
+483	117	2	de venturas e d'amores		espinela
+484	117	2	que pinta de bellos coores		espinela
+485	117	2	a códea térrea que piso;		espinela
+486	117	2	faro qu'ó perto diviso		espinela
+487	117	2	d'a soñada salvación,		espinela
+488	117	2	foco d'imensa pasión		espinela
+489	117	2	qu'ó meu peito lle dá vida,		espinela
+490	117	2	ribeira dolce, frolida		espinela
+491	117	2	que dá calma ó corazón;		espinela
+492	117	3	¡A muller! Céleco encanto		espinela
+493	117	3	que Dios entre nós pousou,		espinela
+494	117	3	ser a quen soilo dotou		espinela
+495	117	3	d'amor e cariño tanto;		espinela
+496	117	3	de tenrura arcano santo,		espinela
+497	117	3	mananteal de sentemento,		espinela
+498	117	3	tesouro d'arroubamento,		espinela
+499	117	3	ser fermoso e virxinal		espinela
+500	117	3	que da lira celestial		espinela
+501	117	3	brotou nun dolce concento;		espinela
+502	117	4	¡A muller! Ser mensaxeiro		espinela
+503	117	4	que prós nosos corazós		espinela
+504	117	4	trouxo das altas rexiós		espinela
+505	117	4	néutar do Dios xusticieiro;		espinela
+506	117	4	arcánxele falangueiro		espinela
+507	117	4	qu'a misión prá terra trai		espinela
+508	117	4	máis subrime (s'é qu'as hai),		espinela
+509	117	4	máis divina, máis sagrada		espinela
+510	117	4	i é o estarll'encomendada		espinela
+511	117	4	o deber santo de nai.		espinela
+512	117	5	O praneta radeante d'hermosura		no_type
+513	117	5	qu'encantos dolces ante nós persenta,		no_type
+514	117	5	eses coores qu'admiran nosos ollos		no_type
+515	117	5	i eses montes, e veigas i eses vales		no_type
+516	117	5	arrecendendo olor alxofarado,		no_type
+517	117	5	qu'aparecen vistidos cos coores		no_type
+518	117	5	que lles prestan as froles cimbradoras;		no_type
+519	117	5	eso todo qu'ollamos en un día		no_type
+520	117	5	polo sol alumado, craro, límpedo,		no_type
+521	117	5	é tan soilo da luz efecto vario		no_type
+522	117	5	qu'alá drento s'imprime na ritina;		no_type
+523	117	5	I es'arcanxe, esa virxe qu'adimiro		no_type
+524	117	5	chea de tanta gracia e de belleza		no_type
+525	117	5	a ilusión é tan soilo do momento		no_type
+526	117	5	qu'este fugaz praneta atravesamos;		no_type
+527	117	5	é perfeución somentes da matérea		no_type
+528	117	5	¡ai! qu'un día gadañado pola Parca		no_type
+529	117	5	da súa eisistencia o fío tan sinxelo,		no_type
+530	117	5	descende muscha, sin color e fría		no_type
+531	117	5	da negra tomba ás lúgubres soedades;		no_type
+532	117	5	i aquelas perfeuciós adimiradas		no_type
+533	117	5	iránse desprendendo pouco a pouco		no_type
+534	117	5	com'as follas qu'ós árbores xigantes		no_type
+535	117	5	enantes revistían d'hermosura,		no_type
+536	117	5	qu'ó sopro tumecente do inverno		no_type
+537	117	5	van caíndo muschadas, marillentas...		no_type
+538	117	5	¡Todos eses encantos qu'atesoura		no_type
+539	117	5	encerraránse baix'a fría tomba,		no_type
+540	117	5	quedando soilamente neste mundo		no_type
+541	117	5	un recordo nos fillos, nos parentes		no_type
+542	117	5	e nalgún qu'admirás'a súa belleza!...		no_type
+543	118	1	Vedeos alí: preto da mar bravía		cuarteto
+544	118	1	mortos están aqueles que quixeron		cuarteto
+545	118	1	honra nos daren, e coa morte deron		cuarteto
+546	118	1	almas ao Ceo, a España nombradía.		cuarteto
+547	118	2	Ansia de patria e libertade enchía		cuarteto
+548	118	2	os nobres peitos dos que non temeron,		cuarteto
+549	118	2	e nas costas de Málaga morreron,		cuarteto
+550	118	2	cal sol de gloria, nun tristeiro día.		cuarteto
+551	118	3	españoles, chorai; e voso pranto,		terceto
+552	118	3	bágoas de sangue e de dolore seian;		terceto
+553	118	3	sangue que afogue a servos e opresores;		terceto
+554	118	4	e os covardes tirás, con fero espanto,		terceto
+555	118	4	diante os seus ollos sanguinosos veian		terceto
+556	118	4	erguerse os seus espectros vengadores.		terceto
+557	119	1	Ó siñor Direutor d' O Galiciano ,		no_type
+558	119	1	que sempre un home foi moi campechano,		no_type
+559	119	1	dirixe seu saúdo con respeto		no_type
+560	119	1	un rústico, iñorante e mal paleto;		no_type
+561	119	2	Meu ouxeto ó esquirbirlle neste día,		oitava
+562	119	2	é cumprir un deber de curtisía		oitava
+563	119	2	co moi fino e defrente deputado		oitava
+564	119	2	qu'ós versos do peródico pasado		oitava
+565	119	2	contestou cunha carta tan ben posta,		oitava
+566	119	2	que non debo deixá-la sin remposta;		oitava
+567	119	2	Si me fai a mercede d'insertá-la,		oitava
+568	119	2	é gracia que xamais hei d'olvidá-la;		oitava
+569	119	3	Meu quirido siñor don Aduardo		sexteto
+570	119	3	─perdoe si o apellido hoxe lle gardo:─		sexteto
+571	119	3	Recibín súa carta, e moi contento		sexteto
+572	119	3	a contestá-la vou neste momento,		sexteto
+573	119	3	porque, feitas as cousas así en quente,		sexteto
+574	119	3	millor saen, falando francamente;		sexteto
+575	119	4	Estoulle sumamente agradecido		sexteto
+576	119	4	por haberme tal carta dirixido;		sexteto
+577	119	4	pois sendo, como son un iñorante,		sexteto
+578	119	4	só fai eso siñor quen n'é farsante;		sexteto
+579	119	4	Non ten qu'agradecerme o que lle dixen		sexteto
+580	119	4	porque sempre a vosté xusticia fixen;		sexteto
+581	119	5	E tocante ó que me di da emigración,		oitava
+582	119	5	respeto, si siñor, súa opinión:		oitava
+583	119	5	Rebaixa nos consumos... é probado...		oitava
+584	119	5	co'esto o labrador sai ben librado;		oitava
+585	119	5	Qu'os foros se rediman sin tardar...		oitava
+586	119	5	¡ogallá se poidera eso alcanzar!...		oitava
+587	119	5	E podendo libre a pesca tamén ser,		oitava
+588	119	5	veríase a Galicia frolecer;		oitava
+589	119	6	Si o desexo que ten, a cumprir chega,		oitava
+590	119	6	xamais lle pagará a rexión gallega;		oitava
+591	119	6	Conezo seu xenial, súa pericia		oitava
+592	119	6	e sei que loitará, si, por Galicia ;		oitava
+593	119	6	e saíndo, como espero, vencedor,		oitava
+594	119	6	de groria cobriráse meu siñor;		oitava
+595	119	6	¡Qué día de tan gran satisfaución		oitava
+596	119	6	aquil en que tal vexa esta rexión!...		oitava
+597	119	7	Repitolle qu'estou agradecido		no_type
+598	119	7	e perdoe por habé-lo enterrumpido,		no_type
+599	119	7	quedando a tal mercé sempre deudor		no_type
+600	119	7	o labrego		no_type
+601	120	1	—Eu volvo par’á terra,		silva
+602	120	1	A tua muller Antona, ¿qué lle digo?		silva
+603	120	2	—Pois, pra non meter guerra,		sétima_lira
+604	120	2	Por que non veñan á petar conmigo,		sétima_lira
+605	120	2	Olvidarás que foches meu testigo.		sétima_lira
+606	120	2	Ó demais... boy á libertade adoito...		sétima_lira
+607	120	2	Xa sabes o refrán, meu compañeiro,		sétima_lira
+608	120	2	A libertá primeiro,		sétima_lira
+609	120	2	E mellor que alá bróa, é aquí bizcoito.		sétima_lira
+610	120	3	—Mais val aqui, coma quen di solteiro,		cuarteto_lira
+611	120	3	Que casado e con fillos		cuarteto_lira
+612	120	3	Andar alá, sudando aqueles millos...		cuarteto_lira
+613	120	3	¡Entendo, compañeiro!		cuarteto_lira
+614	120	4	—Que como poida se goberne Antona,		silva
+615	120	4	E anque d’ela me doyo,		silva
+616	120	4	Como de lonxe nada sey nin oyo...		silva
+617	120	4	Quen non sabe, nin ve... sempre perdona.		silva
+618	120	4	Cando xa vello sea,		silva
+619	120	4	Tornarey c’os meus ósos para á aldea,		silva
+620	120	4	Que algo ll’ey de levar â terra nosa:		silva
+621	120	4	Mais mentras mozo son, non pode sere		silva
+622	120	4	Por que s’é por mullere,		silva
+623	120	4	S’é que Antona está ala, teño aquí á Rosa.		silva
+624	120	5	—Esa ch’é á nay d’o año		oitava_lira
+625	120	5	Bon Antón de Riaño,		oitava_lira
+626	120	5	Pero en verdad che digo		oitava_lira
+627	120	5	Que as mulleres son toda-l-o enemigo,		oitava_lira
+628	120	5	E xa qu’esto asi o sea,		oitava_lira
+629	120	5	Antr’a nosa y á allea		oitava_lira
+630	120	5	Mais ou menos graciosa,		oitava_lira
+631	120	5	Pois... muller por muller, val mais á nosa.		oitava_lira
+632	120	6	—A nosa é a que nos quer e nós queremos		cuarteto_lira
+633	120	6	Que si falta o cariño		cuarteto_lira
+634	120	6	Coidando que un-ha pomba tés n’o niño		cuarteto_lira
+635	120	6	Un-ha cróbega tés, filla d’os demos.		cuarteto_lira
+636	120	7	—A cróbega á cabeza se ll’esmaga		lira
+637	120	7	E c’o á sua vida paga.		lira
+638	120	7	¿Mais d’Antona á pacencia,		lira
+639	120	7	Con que lle paga, dime, á tua concencia?		lira
+640	120	7	¿Que cura d’o seu dor á fonda llaga?		lira
+641	120	8	—Deixate de concencias e delores		sétima_lira
+642	120	8	Que non teñen lugare		sétima_lira
+643	120	8	Tratando de mulleres e d’amores.		sétima_lira
+644	120	8	Qu’ela vexa, se quer, de se curare:		sétima_lira
+645	120	8	E cóntalle que cando eu o tibere		sétima_lira
+646	120	8	Xa lle darey con que se precurare,		sétima_lira
+647	120	8	Y agora, ¡adiós! ¡hastra que Dios quixere!		sétima_lira
+648	121	1	Solen os cregos ¡Dios lles dé xuicio!		no_type
+649	121	1	tomá-lo sacerdóceo por oficio,		no_type
+650	121	1	qu'os hai nas ecreseástecas xornadas		no_type
+651	121	1	que s'axuntan a secas ou molladas...		no_type
+652	121	2	O crego de Balferro ,		sexteto
+653	121	2	sin ir máis lonxe, cando ten enterro,		sexteto
+654	121	2	s'acabou de cear e vai prá cama,		sexteto
+655	121	2	dille, dandolles as noites, á súa ama,		sexteto
+656	121	2	(e no seu dito o meu aserto apoio)		sexteto
+657	121	2	que o chame cedo porque tén un choio...		sexteto
+658	121	3	Se a un cornista lle sirve de descanso		sexteto
+659	121	3	falar por boca, como din, de ganso,		sexteto
+660	121	3	gabome eu da verdá desta esquirtura		sexteto
+661	121	3	pois refiro o que dixo o señor cura,		sexteto
+662	121	3	que fala do de Dios tan de lixeiro		sexteto
+663	121	3	como fala do seu calquer pedreiro...		sexteto
+664	121	4	E pra que formen o cabal xuicio		sexteto
+665	121	4	de qu'o altar pr'algús cregos é un oficio,		sexteto
+666	121	4	direilles desta histórea por remate,		sexteto
+667	121	4	(e si minto qu'a morte non me mate)		sexteto
+668	121	4	qu'acostuma chamarlle o de Balfenta		sexteto
+669	121	4	ó cális i ó misal, a ferramenta.		sexteto
+670	122	1	Ó pé dunha fresca fonte		octavilla
+671	122	1	De froliñas rodeada,		octavilla
+672	122	1	E na que agua prateada		octavilla
+673	122	1	Se sente grata bulir;		octavilla
+674	122	1	Un tenro pastor alembra		octavilla
+675	122	1	Brandamente recostado,		octavilla
+676	122	1	Sobre do musgo dourado		octavilla
+677	122	1	Súas penas, seu sufrir;		octavilla
+678	122	2	Bágoas mil verte decindo:		octavilla
+679	122	2	«¿Dónde van aqueles días		octavilla
+680	122	2	De contentos, d'alegrías		octavilla
+681	122	2	Qué puden eu disfrutar?		octavilla
+682	122	2	¡Quén, si non ti nos levou		octavilla
+683	122	2	Ó decir que me querías		octavilla
+684	122	2	E que por min morrerías		octavilla
+685	122	2	Xa na terra, xa no mar?»		octavilla
+686	122	3	Para min non hai consolo		redondilla
+687	122	3	Nin nunca xa o pode haber		redondilla
+688	122	3	Para min non hai pracer,		redondilla
+689	122	3	Tristeza haberá tan solo;		redondilla
+690	122	4	Retirome á soedade		octavilla
+691	122	4	Por ver si me acho ben nela,		octavilla
+692	122	4	Mais a túa imaxen, Carmela ,		octavilla
+693	122	4	Inda aquí me veu tentar,		octavilla
+694	122	4	Roubando dun coitadiño		octavilla
+695	122	4	Os poucos días da vida		octavilla
+696	122	4	E abrindo doente frida		octavilla
+697	122	4	Nun peito que soupo amar,		octavilla
+699	122	5	Non, non choredes, meus ollos,		octavilla
+700	122	5	Pola que en min xa non pensa,		octavilla
+701	122	5	Mais... imposibre ¡ai! que vensa		octavilla
+702	122	5	O fogo desta pasión,		octavilla
+703	122	5	Que sinto ferver no sangre		octavilla
+704	122	5	Que corre nas miñas venas		octavilla
+705	122	5	Negra polas muitas penas		octavilla
+706	122	5	Que afrixen o corazón;		octavilla
+708	122	6	¿Cántas veces te chamaba		octavilla
+709	122	6	Ó mirarte tan garrida		octavilla
+710	122	6	Espello da miña vida		octavilla
+711	122	6	Prendiña do meu querer?		octavilla
+712	122	6	Mentras que acaso ti en outro		octavilla
+713	122	6	Pensabas sin eu sabé-lo,		octavilla
+714	122	6	Nada che costou facé-lo,		octavilla
+715	122	6	Basta que seas muller,		octavilla
+717	122	7	Maliña a sorte que eu teño,		octavilla
+718	122	7	Amar, e non ser amado,		octavilla
+719	122	7	Chorar e non ser chorado,		octavilla
+720	122	7	Este ha de ser o meu fin,		octavilla
+721	122	7	¡Ai! devolveme, Carmela ,		octavilla
+722	122	7	Xa que de min te olvidache		octavilla
+723	122	7	A paz que ti me furtache		octavilla
+724	122	7	Desque aquel día te vin;		octavilla
+725	123	1	Teñ'o peito doído ¡miña rula!		estrofa_sáfica
+726	123	1	Perdín da relixón a dolce fe;		estrofa_sáfica
+727	123	1	Sint'un cansancio que me vai matando...		estrofa_sáfica
+728	123	1	Consolame;		estrofa_sáfica
+729	123	2	Consolame co lume dos teus ollos		estrofa_sáfica
+730	123	2	Derret'a neve que por min caeu;		estrofa_sáfica
+731	123	2	Cur'a melanconía que na ialma		estrofa_sáfica
+732	123	2	Se me meteu;		estrofa_sáfica
+733	123	3	Consolame cos bicos que pormeten		estrofa_sáfica
+734	123	3	Os teus beiciños roxos, de coral,		estrofa_sáfica
+735	123	3	Recolle, amorosiña, os meus sospiros,		estrofa_sáfica
+736	123	3	Calm'o meu mal;		estrofa_sáfica
+737	123	4	Deixa qu'a miña frente no teu seo		estrofa_francisco_de_la_torre
+738	123	4	Descáns'un pouco, deixa, corazón...		estrofa_francisco_de_la_torre
+739	123	4	-Señor, «#déijeme» en paz, que ferv'o pote		estrofa_francisco_de_la_torre
+740	123	4	i faltall'o melón.		estrofa_francisco_de_la_torre
+741	124	1	Qu'eres home de ben? Ten deprendido		no_type
+742	124	1	que digao quen o diga		no_type
+743	124	1	por ninguén dos mortales é creído;		no_type
+744	124	1	pois a maldade obriga		no_type
+745	124	1	de tal cousa a dudar; mais ten de certo		no_type
+746	124	1	que se a homía de ben vires negada,		no_type
+747	124	1	tódo-los nados lle darán aserto,		no_type
+748	124	1	e n'habrá quen che tire a mala fada.		no_type
+749	124	2	¿Qu'é fulana unha santa? Tolería.		sétima
+750	124	2	¿Santas hoxe as mulleres?		sétima
+751	124	2	Solmente nas do altare xuraría.		sétima
+752	124	2	Mais minte que fulana tén ou tivo		sétima
+753	124	2	non sei que aquela que non fai favore:		sétima
+754	124	2	daquela danche creto, é positivo...		sétima
+755	124	2	e rola a sona e se murcha o honore.		sétima
+756	125	1	Doce veciño da verdeante selva,		estrofa_sáfica
+757	125	1	Hóspede eterno do Abril florido,		estrofa_sáfica
+758	125	1	Vital alento da naiciña Venus ,		estrofa_sáfica
+759	125	1	Céfiro brando.		estrofa_sáfica
+760	125	2	Se d'ansias miñá-lo amor soubeche,		estrofa_sáfica
+761	125	2	Ti, que as queixas de ña voz levache,		estrofa_sáfica
+762	125	2	Oie, non temas, dill'á Ninfa miña,		estrofa_sáfica
+763	125	2	Dille que morro.		estrofa_sáfica
+764	125	3	Filis un tempo meu delor sabía		estrofa_sáfica
+765	125	3	Filis un tempo meu delor choraba,		estrofa_sáfica
+766	125	3	Quixome un tempo; mais agora temo,		estrofa_sáfica
+767	125	3	Temo súas iras.		estrofa_sáfica
+768	125	4	Así os Dioses con amor paterno,		estrofa_sáfica
+769	125	4	Así os ceos con amor benigno		estrofa_sáfica
+770	125	4	Neguen, ó tempo que feliz voares,		estrofa_sáfica
+771	125	4	Neves á terra.		estrofa_sáfica
+772	125	5	Xamái-lo peso dunha nube parda,		estrofa_sáfica
+773	125	5	Cando amañece na elevada cume,		estrofa_sáfica
+774	125	5	Toque os teus ombros, nin seu mal granizo		estrofa_sáfica
+775	125	5	Fira túas alas.		estrofa_sáfica
+776	126	1	.─Para alá de Cabanas		cantar
+777	126	1	ás catorce semanas		cantar
+778	126	1	unha porca trouxo		cantar
+779	126	1	catorce marranas.		cantar
+780	126	2	.─Tres porcos		octavilla
+781	126	2	seis touciños,		octavilla
+782	126	2	doce patas		octavilla
+783	126	2	e tres fociños,		octavilla
+784	126	2	seis orellas		octavilla
+785	126	2	e tres rabos		octavilla
+786	126	2	bicame no cu		octavilla
+787	126	2	por moitos anos.		octavilla
+788	127	1	Soa, non pares, gaitiña;		romance
+789	127	1	Soa ben, lira dos celtas,		romance
+790	127	1	Coas túas brandas harmunías,		romance
+791	127	1	Coas túas notas lastimeiras,		romance
+792	127	1	Co acento teu queixumbroso		romance
+793	127	1	Dá ispiración ó poeta		romance
+794	127	1	Que quer cantar de Galicia		romance
+795	127	1	As tristes e amargas penas;		romance
+796	127	1	Soa, qu'ouvirte parezme		romance
+797	127	1	Qu'a miña ialma s'alegra,		romance
+798	127	1	Que no peito entran espranzas		romance
+799	127	1	Douradas e bulideiras		romance
+800	127	1	Qu'anuncian días filices		romance
+801	127	1	Prá miña querida terra,		romance
+802	127	1	Días en qu'o sol qu'alume		romance
+803	127	1	O sol da xusticia sexa;		romance
+804	127	2	Se cando t'oigo xemer		romance
+805	127	2	─Cal rula que na ribeira		romance
+806	127	2	Do rego que cruz'o val		romance
+807	127	2	marmura sentidas queixas─,		romance
+808	127	2	Parésme que do pasado		romance
+809	127	2	As lembranzas desenterras		romance
+810	127	2	E que choras o abandono		romance
+811	127	2	E as penas da nosa terra;		romance
+812	127	2	Cando cantas com'o merlo		romance
+813	127	2	Aculto na caxigueira,		romance
+814	127	2	Xuzgo que ves o porvir		romance
+815	127	2	Qu'a nosa Galicia espera,		romance
+816	127	2	E qu'a saúdas alegre		romance
+817	127	2	E, facendo de profeta,		romance
+818	127	2	Ll'anuncias días millores		romance
+819	127	2	De satisfauciós compretas;		romance
+820	127	3	E do pasado co porvir		romance
+821	127	3	Facendo estrana xunteira,		romance
+822	127	3	Ó tempo que resocitas		romance
+823	127	3	Nosas gróreas e grandezas,		romance
+824	127	3	E os feitos sempre brilantes		romance
+825	127	3	Dos nosos pais en cen guerras,		romance
+826	127	3	E o moito qu'a eles lles deben		romance
+827	127	3	Tanto as artes com'as cencias		romance
+828	127	3	Parés que nos diz: «Adiante:		romance
+829	127	3	A recoller a cosecha		romance
+830	127	3	Que sementada deixaron		romance
+831	127	3	Da humanidade na leira;		romance
+832	127	3	O froito xa está ben seco:		romance
+833	127	3	¡Ei xa, lacazás, á sega!»		romance
+834	127	4	¿É certo? ─Soa, gaitiña;		romance
+835	127	4	Mais anque certo non sexa		romance
+836	127	4	Soa, e alegría dálles		romance
+837	127	4	Ós labregos das aldeas		romance
+838	127	4	Cas cánimas recargados,		romance
+839	127	4	Estruxados polas rendas,		romance
+840	127	4	Sempre pra manter a outros		romance
+841	127	4	Co sudor regando a terra,		romance
+842	127	4	Non hai pr'eles máis festexos		romance
+843	127	4	Qu'ouvirte no adro da eirexa		romance
+844	127	4	Cando ximes ronquexando		romance
+845	127	4	A amorosiña muiñeira;		romance
+846	127	5	Soa pois; soa, gaitiña,		romance
+847	127	5	xa pra ispirar ó poeta		romance
+848	127	5	Que quere cantá-las gróreas		romance
+849	127	5	Da nobre pátrea gallega		romance
+850	127	5	Xa pra darlles alegría		romance
+851	127	5	Ós probiños das aldeas		romance
+852	127	5	Qu'outro consó non atopan		romance
+853	127	5	Qu'ouvirte soar nas festas.		romance
+854	128	1	Eu non o nego...		romancillo
+855	128	1	¡quixente moito!		romancillo
+856	128	1	Hox'estou canso,		romancillo
+857	128	1	non sinto fogo,		romancillo
+858	128	1	e si te vexo		romancillo
+859	128	1	cuasque m'anoxo...		romancillo
+860	128	2	¡Ben din os sabios		no_type
+861	128	2	qu'o amor é tolo!		no_type
+862	128	3	Lume do peito,		romancillo
+863	128	3	bágoas dos ollos,		romancillo
+864	128	3	pra ti, neniña,		romancillo
+865	128	3	decote foron...		romancillo
+866	128	4	Hox'estou canso,		romancillo
+867	128	4	non sinto fogo,		romancillo
+868	128	4	e si te vexo		romancillo
+869	128	4	cuasque m'anoxo...		romancillo
+870	128	5	¡Ben din os sabios		no_type
+871	128	5	qu'o amor é tolo!		no_type
+872	128	6	Foi pola páscoa,		romancillo
+873	128	6	¡ben che m'acordo!		romancillo
+874	128	6	cando en Pereira		romancillo
+875	128	6	fixenche o óso.		romancillo
+876	128	6	Tod'o vrau fumos		romancillo
+877	128	6	ti e mais eu noivos;		romancillo
+878	128	6	de festa en festa		romancillo
+879	128	6	viunos o pobo		romancillo
+880	128	6	xuntiños sempre		romancillo
+881	128	6	com'a dous rolos...		romancillo
+882	128	6	¡Ou, si falasen		romancillo
+883	128	6	aqueles soutos		romancillo
+884	128	6	i aqueles freixos		romancillo
+885	128	6	de val de Loiro !		romancillo
+886	128	6	Hox'estou canso,		romancillo
+887	128	6	non sinto fogo,		romancillo
+888	128	6	e si te vexo		romancillo
+889	128	6	cuasque m'anoxo...		romancillo
+890	128	7	¡Ben din os sabios		no_type
+891	128	7	qu'o amor é tolo!		no_type
+892	128	8	Escomenzaron		romancillo
+893	128	8	chuvas d'outono,		romancillo
+894	128	8	càn as folliñas		romancillo
+895	128	8	no eido lixoso,		romancillo
+896	128	8	i as neboeiras		romancillo
+897	128	8	bulen nos cotos		romancillo
+898	128	8	e polas rúas		romancillo
+899	128	8	ciscan os toxos...		romancillo
+900	128	8	Tén cor o ceo		romancillo
+901	128	8	de pel de lobo,		romancillo
+902	128	8	e vai un frío		romancillo
+903	128	8	que tolle os ósos...		romancillo
+904	128	9	¡Saudiña! Eu fuxo...		romancillo
+905	128	9	Nena... ¡astra logo!		romancillo
+906	128	9	Si polo maio		romancillo
+907	128	9	cicais non volvo,		romancillo
+908	128	9	pola miñ'alma		romancillo
+909	128	9	bota un responso...		romancillo
+910	128	10	¡Ben din os sabios		cantar
+911	128	10	qu'o amor é tolo!		cantar
+912	128	10	Vén coas cereixas,		cantar
+913	128	10	vai cos morogos...		cantar
+914	129	1	Por máis que sexa probe a miña pruma		no_type
+915	129	1	pra honrá-la túa lembranza tan quirida,		no_type
+916	129	1	perdoa si o teu sono eterno, hoxe,		no_type
+917	129	1	enterrumpo, cantora de Galicia ;		no_type
+918	129	2	Ofercerche, de Estrugas , unha folla		no_type
+919	129	2	é soio Rosalía meu desexo...		no_type
+920	129	2	o que dá do que tén, fai xa dabondo...		no_type
+921	129	2	Eu frores con que honrarte non as teño;		no_type
+922	129	3	Pra sempre a voz se apagou,		quintilla
+923	129	3	nista rexión feiticeira,		quintilla
+924	129	3	da aveciña máis palreira		quintilla
+925	129	3	que Dios no mundo creou		quintilla
+926	129	3	pra trinar, do Sar , á beira;		quintilla
+927	129	4	Por iso os campos tristeiros		quintilla
+928	129	4	están e múcha-las frores...		quintilla
+929	129	4	calaron os reiseñores		quintilla
+930	129	4	e os labregos nos turreiros		quintilla
+931	129	4	non beilan cos seus amores;		quintilla
+932	129	5	A gaita, os mélidos sons		quintilla
+933	129	5	trocou por tristes xemidos...		quintilla
+934	129	5	chegan ós nosos ouvidos		quintilla
+935	129	5	─dos galaicos curazóns─		quintilla
+936	129	5	os postrimeiros laídos;		quintilla
+937	129	6	Tal perda é de lamentar...		quintilla
+938	129	6	pois morta, xa, Rosalía ,		quintilla
+939	129	6	no ceo da Poesía		quintilla
+940	129	6	deixa un astro de alumar		quintilla
+941	129	6	que a moitos ecriusaría;		quintilla
+942	129	7	¿Quén, de hoxe máis, as súas trobas		quintilla
+943	129	7	oucirá sen saloucar		quintilla
+944	129	7	nin lerá, sen esbagoar,		quintilla
+945	129	7	as sintidas Follas Novas		quintilla
+946	129	7	que deixou pra nos honrar?.		quintilla
+947	129	8	A galaica rexión, berce de frores		no_type
+948	129	8	da que foi ispirada poetisa,		no_type
+949	129	8	xamais volverá a oucire, por desgrácea,		no_type
+950	129	8	os sobrimes acordes da súa lira;		no_type
+951	129	9	¡Descansa, Reiseñor, que a vella Soevia		no_type
+952	129	9	no'esquence os teus Cantares predileutos,		no_type
+953	129	9	e a seguranza tén, de que seus fillos		no_type
+954	129	9	alaudan túa lembranza con respeto.		no_type
+955	130	1	Quén me dera volverme anduriña		serventesio
+956	130	1	pra lixeiro esas terras traspor,		serventesio
+957	130	1	e pousar o meu niño en Galicia ,		serventesio
+958	130	1	que de Pintos o berce arrolou...		serventesio
+959	130	2	Quén me dera, lixeiro voare,		serventesio
+960	130	2	prá terriña dó espalla ese sol...		serventesio
+961	130	2	lús brilante qu'o mundo alumea,		serventesio
+962	130	2	i en Galicia despide esprendor...		serventesio
+963	130	3	Quén me dera tornar pra esa patria		serventesio
+964	130	3	dos ilustres Sarmento e Feixó ;		serventesio
+965	130	3	dos Nodales irmáns, Mendes Nuñes ,		serventesio
+966	130	3	de Vesteiro , de Aguirre , e de Añón ...		serventesio
+967	130	4	Quén me dera voar pra ese Lerés ,		serventesio
+968	130	4	palorama d'encantos i amor...		serventesio
+969	130	4	a Suíza do mundo, máis linda...		serventesio
+970	130	4	a delicia do pobo español...		serventesio
+971	130	5	E alí, sentadiño ás orelas		serventesio
+972	130	5	daquel río tan marmurador,		serventesio
+973	130	5	aspirar as brisiñas saudabres,		serventesio
+974	130	5	¡pois sin elas morrendom'estou!		serventesio
+975	130	6	¡Quén me dera volverme paxaro		serventesio
+976	130	6	e lixeiro prá terra voar!...		serventesio
+977	130	6	Porqu'eiquí non atopo alegrías,		serventesio
+978	130	6	i as soedades muchandome van...		serventesio
+979	130	7	Todo é farsa, mintira, ingañifa,		serventesio
+980	130	7	egoísmo, falsía, ruindá...		serventesio
+981	130	7	todo, todo, se volve aparencia,		serventesio
+982	130	7	¡i escondido no fondo está o mal!...		serventesio
+983	130	8	A usura, o serrallo, o ingaño...		serventesio
+984	130	8	i as altezas, serpentes, feroces,		serventesio
+985	130	8	¡ó labrego huchandolle están!...		serventesio
+986	130	9	Neste foco do vicio maldito,		serventesio
+987	130	9	a esistencia minandose vai,		serventesio
+988	130	9	porqu'ás cobras ruíns, ponzoñentas,		serventesio
+989	130	9	chaman todos a gran Sociedá...		serventesio
+990	130	10	Quén me dera volverme anduriña		serventesio
+991	130	10	pra lixeiro a Galicia voar		serventesio
+992	130	10	¡Quén me dera volver, Pontevedra !		serventesio
+993	130	10	¡Quén me dera voar, miña nai!		serventesio
+994	131	1	Tocadora da pandeira,		cuarteta
+995	131	1	dálle máis unha pancada;		cuarteta
+996	131	1	dálle coa man direita		cuarteta
+997	131	1	que coa outra non val nada,		cuarteta
+998	132	1	Ten Adelaid' un corpo moi garrido,		cuarteto_lira
+999	132	1	Corpo dun serafín;		cuarteto_lira
+1000	132	1	Ten un cabelo limp'e relumbrante		cuarteto_lira
+1001	132	1	Com'ó mesmo robí;		cuarteto_lira
+1002	132	2	Son os seus ollos bálsamo que cura		cuarteto_lira
+1003	132	2	D'amor o frenesí;		cuarteto_lira
+1004	132	2	Per'as súas miradas qu'astr'escaldan...		cuarteto_lira
+1005	132	2	Non che son para ti;		cuarteto_lira
+1006	132	3	Ten unhas maus tan brancas com'a neve,		cuarteto_lira
+1007	132	3	Uns labios de carmín,		cuarteto_lira
+1008	132	3	Unhas mexillas que parecen froles,		cuarteto_lira
+1009	132	3	Un aire de alelí...		cuarteto_lira
+1010	132	4	Son dun ánxel do ceo os seus modales;		cuarteto_lira
+1011	132	4	Ela é unh'estrel'en fin;		cuarteto_lira
+1012	132	4	Pero tóda-las prendas qu'ela teña...		cuarteto_lira
+1013	132	4	Non che son para ti.		cuarteto_lira
+1014	133	1	¡Resolla, Galicia !		octavilla
+1015	133	1	que o ánxel da fama		octavilla
+1016	133	1	teus fastos procrama		octavilla
+1017	133	1	nos campos da honor;		octavilla
+1018	133	1	empina túa testa		octavilla
+1019	133	1	que a groria abrilanta.		octavilla
+1020	133	1	As sombras espanta		octavilla
+1021	133	1	do teu arredor.		octavilla
+1022	133	2	¡Impávidos celtas!,		octavilla
+1023	133	2	s'a patria padece		octavilla
+1024	133	2	¿Qué fillo s'esquece		octavilla
+1025	133	2	d'erguer seu valer?...		octavilla
+1026	133	2	¡Cál zoan os raios,		octavilla
+1027	133	2	corred'á vitoria,		octavilla
+1028	133	2	qu'esperta na groria		octavilla
+1029	133	2	quen sabe morrer!...		octavilla
+1030	133	3	¡Gallegos! ¡ás armas!		setina
+1031	133	3	¡ós campos voemos!		setina
+1032	133	3	con sangue afoguemos		setina
+1033	133	3	o impuro tirán.		setina
+1034	133	3	Da santa Xustiza		setina
+1035	133	3	o himno entonado		setina
+1036	133	3	de mostros o chan.		setina
+1037	133	4	¡Erguede a bandeira		octavilla
+1038	133	4	escadras de Brigo !		octavilla
+1039	133	4	¡Non conte o enemigo		octavilla
+1040	133	4	quen seipa lidar!		octavilla
+1041	133	4	O lume dos héroes		octavilla
+1042	133	4	resgarde na mente		octavilla
+1043	133	4	quen queira súa frente		octavilla
+1044	133	4	cun lauro entrenzar.		octavilla
+1045	133	5	¡Primeiro que nada		octavilla
+1046	133	5	gallegos sexamos!		octavilla
+1047	133	5	¡en pouco teñamos		octavilla
+1048	133	5	a vida, por Dios!...		octavilla
+1049	133	5	Si a sorte treidora		octavilla
+1050	133	5	nos fose este día;		octavilla
+1051	133	5	¿Quen sofr'a estranxía?		octavilla
+1052	133	5	¡ Medúleo con nós!		octavilla
+1053	134	1	¡Grandes son os delors, oh miñ'amiga,		serventesio
+1054	134	1	Con que prob'a túa alm'o amor de Deus!		serventesio
+1055	134	1	¡Bo torrente de penas te castiga		serventesio
+1056	134	1	Por ver si son máis fort'os bríos teus!		serventesio
+1057	134	2	¡Croa d'espiñas no cravar moi fonda,		serventesio
+1058	134	2	A frente che cinguiu co seu tormento!		serventesio
+1059	134	2	¿Qu'estrañ' é no arrugar somelle a onda		serventesio
+1060	134	2	Sucada un día invernal por aspro vento?		serventesio
+1061	134	3	¡Oh sí! ben proba o ceo; ben purifica		serventesio
+1062	134	3	No cruxol do penar teu pobre cor;		serventesio
+1063	134	3	Teu corazón que acaso non s'esprica		serventesio
+1064	134	3	Como en quen ama tanto hai tal rigor.		serventesio
+1065	134	4	Cans'o teu corazón, que ó golpeá-lo		serventesio
+1066	134	4	O ceo cal se golpea un diamante,		serventesio
+1067	134	4	Cre de véra-lo fai por estrozá-lo,		serventesio
+1068	134	4	Non pra saír dos golpes máis brilante.		serventesio
+1069	134	5	Cor teu, que com'un'harp'abandonada		serventesio
+1070	134	5	Nunha noite de vento en tronco ardido,		serventesio
+1071	134	5	Sospirar xa n'acerta outra tonada		serventesio
+1072	134	5	Que a do trist'e pranxidor xemido.		serventesio
+1073	134	6	¡Cómo é cruel, oh amiga, esa desgracia!		serventesio
+1074	134	6	¡Dempois que foll'a foll'arrapañoute		serventesio
+1075	134	6	Fragantes ilusións, cal dunh'acacia		serventesio
+1076	134	6	Roub'as flóre-lo vento nunha noite:		serventesio
+1077	134	7	Desque amigos, e amor, e poesía		serventesio
+1078	134	7	No fondo do teu peito s'arraigaran,		serventesio
+1079	134	7	Tres fosas cabo ti nun mes abría,		serventesio
+1080	134	7	Tres corazóns ch'en sól'un, mes roubaran!		serventesio
+1081	134	8	¿Qu'estrañ'é que, perdid'os que na terra		serventesio
+1082	134	8	Súa dicha foran, seu escud'erguido,		serventesio
+1083	134	8	Exposto á sorte que lle fai tal guerra,		serventesio
+1084	134	8	Teu cor se desfalleza cal vencido?		serventesio
+1085	134	9	Mais non; no'stá vencido, é mais valente		serventesio
+1086	134	9	Túa alma grande que a funesta sorte.		serventesio
+1087	134	9	Teu cor no'stá vencido: embraza ardente		serventesio
+1088	134	9	Sant'o escudo da fe, máis que ela forte.		serventesio
+1089	134	10	¿Qué importa que no medi'o mar instabre		serventesio
+1090	134	10	Destroce o vento as velas da nau túa?		serventesio
+1091	134	10	Fiada en Deus, ó tempo que a onda s'abre,		serventesio
+1092	134	10	Mais remas canto máis ese mar brúa.		serventesio
+1093	134	11	¿Qué importa que ante ti estrale airada		serventesio
+1094	134	11	A tempestá, si baix'o santo emparo		serventesio
+1095	134	11	Da esperanza te cres máis resgardada		serventesio
+1096	134	11	Que do cierzo no niño está o paxaro?		serventesio
+1097	134	12	¿Qué val que do delor a noit'escura		serventesio
+1098	134	12	Te sorprenda en mitá do teu andar,		serventesio
+1099	134	12	Si no ce'ó buscar en túa amargura		serventesio
+1100	134	12	Do norte a'strela, sempr'alí ha d'estar?		serventesio
+1101	134	13	¡Oh bendito sea Deus, pois ó lanzarte,		serventesio
+1102	134	13	Cal náufraga nun mar sempr'axitado,		serventesio
+1103	134	13	Unha man te alargaba ond'agarrarte		serventesio
+1104	134	13	Vindo a porto tranquilo e resgardado.		serventesio
+1105	134	14	¡Bendito Deus! caer ós teus pés fixo		serventesio
+1106	134	14	Rómo-los tiros dese fado cruel,		serventesio
+1107	134	14	Deus que ós lións que fosen mansos dixo		serventesio
+1108	134	14	E homíldel'ós pés caen de Daniel .		serventesio
+1109	134	15	¡En medio do pesar serán, amiga		serventesio
+1110	134	15	Doses chor'os que manen do teu cor,		serventesio
+1111	134	15	Membrando ser un pai quen te fustiga,		serventesio
+1112	134	15	E non coñece un pai senón o amor!		serventesio
+1113	134	16	¡Sabid'é'n cada dor que a sen che queima		serventesio
+1114	134	16	Contas por sucos qu'en túa frente fai;		serventesio
+1115	134	16	Pra máis flors añedir á túa diadeima,		serventesio
+1116	134	16	Dios contandoos no ceo tamén vai!		serventesio
+1117	134	17	Serena, pois, teu cor, amiga, e fía;		serventesio
+1118	134	17	Ti sabes duran pouco los delores,		serventesio
+1119	134	17	Ti que sabes que a noite porta o día,		serventesio
+1120	134	17	Ti sabes que do fango nacen flores.		serventesio
+1121	134	18	E si os ollos acaso ves que molla		serventesio
+1122	134	18	De túa mai unha bágoa doente,		serventesio
+1123	134	18	Recollea cun beixo, cal da folla		serventesio
+1124	134	18	Recolle a do recio sol nacente,		serventesio
+1125	134	19	E dille: Non chorés, naiciñ'amada,		serventesio
+1126	134	19	Se non témo-los sers que amamos tanto,		serventesio
+1127	134	19	Un día os acharemos na morada		serventesio
+1128	134	19	Ond'eterno é o goz', o amor máis santo.		serventesio
+1129	135	1	O siñor Farruco Leiros ,		redondilla
+1130	135	1	a San Crispín da Gorrina		redondilla
+1131	135	1	foi quen mais devoción tiña		redondilla
+1132	135	1	antre tod'os zapateiros;		redondilla
+1133	135	2	O luns, pola mañán cedo,		redondilla
+1134	135	2	vistía limp'a camisa		redondilla
+1135	135	2	e marchaba ouxir a misa		redondilla
+1136	135	2	ó San Baco do Penedo ;		redondilla
+1137	135	3	I o tal día festexaba		redondilla
+1138	135	3	con augardente d'anís,		redondilla
+1139	135	3	e tamén da do País		redondilla
+1140	135	3	dende que viño tomaba;		redondilla
+1141	135	4	I así con grande pracer,		redondilla
+1142	135	4	na compañía cicais		redondilla
+1143	135	4	doutros camaradas máis,		redondilla
+1144	135	4	pasaba o día en beber;		redondilla
+1145	135	5	Pro, querendo celebrar		redondilla
+1146	135	5	certa vez o dito santo,		redondilla
+1147	135	5	contan qu'empinara tanto		redondilla
+1148	135	5	qu'os boches poido abrasar;		redondilla
+1149	135	6	I ó vé-lo calamucano,		redondilla
+1150	135	6	case qu'os pulmós vertendo,		redondilla
+1151	135	6	a muller marchou correndo		redondilla
+1152	135	6	na busca do ceruxano		redondilla
+1153	135	7	I o físeco de contado		redondilla
+1154	135	7	qu'o veu de tal modo, dixo:		redondilla
+1155	135	7	─Non hai remédeo; de fixo		redondilla
+1156	135	7	que desta morre queimado.		redondilla
+1157	135	8	Mais o borracho que tiña		copla_castelá
+1158	135	8	de eisistencia algúns momentos,		copla_castelá
+1159	135	8	acabandolle os alentos		copla_castelá
+1160	135	8	dixolle ó médeco eixiña:		copla_castelá
+1161	135	8	─Premitame lle decir...		copla_castelá
+1162	135	8	que non me importa morrer;		copla_castelá
+1163	135	8	¡O que sinto é non poder		copla_castelá
+1164	135	8	xa por máis tempo vivir!		copla_castelá
+1165	136	1	Escritores d'afora que ó gallego		oitava
+1166	136	1	como tipo de mofa presentades,		oitava
+1167	136	1	e saber a verdá non precurades		oitava
+1168	136	1	antes de darlle á pruma un vil emprego,		oitava
+1169	136	1	vide aquí, a aprender que vos guiades		oitava
+1170	136	1	por un rutinarismo falso e cego;		oitava
+1171	136	1	O gallego, xa fóra, xa en Galicia ,		oitava
+1172	136	1	gana honores con quen lle fai xusticia;		oitava
+1173	136	2	Ao burlarvos dun probe que precura		oitava_real
+1174	136	2	traballar pra vivir nalgún ofíceo,		oitava_real
+1175	136	2	¿ó traballo, queredes por ventura,		oitava_real
+1176	136	2	negarlle a proteución que dais ó víceo?		oitava_real
+1177	136	2	Quen ó traballo honra ten cordura,		oitava_real
+1178	136	2	quen pensa doutro modo non ten xuíceo;		oitava_real
+1179	136	2	Ademais, coucearía como un mulo		oitava_real
+1180	136	2	quen xuzgase a Madrid por ver un chulo;		oitava_real
+1181	136	3	Traspasando colados e lameiras		oitava_real
+1182	136	3	polo inverno, sin medo á neve fría,		oitava_real
+1183	136	3	cunhas códeas de pan nas faltriqueiras,		oitava_real
+1184	136	3	a pasar van n'escola tod'o día,		oitava_real
+1185	136	3	dende os fillos das probes cortelleiras		oitava_real
+1186	136	3	astra o que herda facenda e fidalguía;		oitava_real
+1187	136	3	E si tanto gallego hai de proveito		oitava_real
+1188	136	3	é por ler i escribir todos afeito;		oitava_real
+1189	136	4	Nas costumes de mozo é moderado;		sétima
+1190	136	4	entusiasta é nas súas alegrías;		sétima
+1191	136	4	da muller sempre é doce namorado,		sétima
+1192	136	4	e co mesmo poder manexa o arado		sétima
+1193	136	4	qu'a moca, s'á mau vén, nas romarías;		sétima
+1194	136	4	que onde loita un gallego frente a frente		sétima
+1195	136	4	non hai naide que sea máis valente;		sétima
+1196	136	5	Ese amor ó seu lar, en donde aniña		oitava_real
+1197	136	5	xa a muller, xa chegada parentela,		oitava_real
+1198	136	5	fai que sinta as tristuras da morriña		oitava_real
+1199	136	5	cando lonxe da terra pensa nela;		oitava_real
+1200	136	5	O amor que ten ó seu ben s'adiviña		oitava_real
+1201	136	5	na propiedade, ó ver tanta parcela;		oitava_real
+1202	136	5	porque sempre a un gallego é preferente		oitava_real
+1203	136	5	ser pequeno señor, a gran sirviente;		oitava_real
+1204	136	6	Relixioso, filósofo e honrado,		oitava
+1205	136	6	temeroso da cúrea e da xusticia,		oitava
+1206	136	6	tal as fai tal as pensa, con malicia,		oitava
+1207	136	6	e por eso é mui pouco confiado;		oitava
+1208	136	6	En listeza non cede un solo grado		oitava
+1209	136	6	a calquera de fóra de Galicia ;		oitava
+1210	136	6	que hai algún paisaniño pola aldea		oitava
+1211	136	6	que lla pega ó que máis sabido sea.		oitava
+1212	137	1	Da garimosa nai no doce seo,		terceto
+1213	137	1	pró curazón que cos delores morre,		terceto
+1214	137	1	deixounos Dios a sucursal do Ceo;		terceto
+1215	137	2	El é d'amor inespugnabre torre		terceto
+1216	137	2	na cal non ten o esquecemento entrada		terceto
+1217	137	2	nin nad'hai qu'o seu cariño borre;		terceto
+1218	137	3	Ou miña nai, naiciña ben amada,		cuarteto
+1219	137	3	canto che digo é pouco pr'alabarte,		cuarteto
+1220	137	3	¡teño un corpo i unh'alma pr'adourarte		cuarteto
+1221	137	3	mais pra pagar o que che debo... nada!		cuarteto
+1222	138	1	¡Paxariño blanco		sextilla
+1223	138	1	Pasa polo campo		sextilla
+1224	138	1	Dill'a San Miguel		sextilla
+1225	138	1	Que me sequ'este papel		sextilla
+1226	138	1	Ca punta da súa espada		sextilla
+1227	138	1	Hastra que non quede nada!		sextilla
+1228	138	2	Al caracol para que se desencoja.		sextilla
+1230	139	1	─Neniña d'olliños craros,		seguidilla_composta
+1231	139	1	pomba sinxela,		seguidilla_composta
+1232	139	1	¿dásm'unha cunca d'auga?		seguidilla_composta
+1233	139	1	─Si, ven por ela.		seguidilla_composta
+1234	139	1	─Pois abr'a porta.		seguidilla_composta
+1235	139	1	─Eso non, pero hai fonte		seguidilla_composta
+1236	139	1	dentro da horta.		seguidilla_composta
+1237	139	2	─A font'está moi baixa,		seguidilla_composta
+1238	139	2	mollarme podo.		seguidilla_composta
+1239	139	2	─Pois ponte de fociños		seguidilla_composta
+1240	139	2	e beb'a modo.		seguidilla_composta
+1241	139	2	─¡Corno, contigo!		seguidilla_composta
+1242	139	2	dáma ti qu'unha sede		seguidilla_composta
+1243	139	2	teño, qu'esligo.		seguidilla_composta
+1244	139	3	─Non podo qu'estou sola.		seguidilla_composta
+1245	139	3	─Millor roxiña.		seguidilla_composta
+1246	139	3	─¡Ai, sola con un home!...		seguidilla_composta
+1247	139	3	─Baixa, abr'axiña.		seguidilla_composta
+1248	139	3	─Ben, si te colle		seguidilla_composta
+1249	139	3	meu pai, dách'unha tunda		seguidilla_composta
+1250	139	3	Bras , que te tolle.		seguidilla_composta
+1251	139	4	Bule ben, bebe, e logo		seguidilla_composta
+1252	139	4	vaite lixeiro.		seguidilla_composta
+1253	139	4	─Pois dálle ti saúde,		seguidilla_composta
+1254	139	4	bebe promeiro.		seguidilla_composta
+1255	139	4	─Sede non teño.		seguidilla_composta
+1256	139	4	─Destonces non me presta		seguidilla_composta
+1257	139	4	¡levem'o deño!		seguidilla_composta
+1258	139	5	─Xa bebín, bebe e vaite		seguidilla_composta
+1259	139	5	calad'o pico.		seguidilla_composta
+1260	139	5	─Endebén, que bebendo		seguidilla_composta
+1261	139	5	dareich'un bico.		seguidilla_composta
+1262	139	5	─Non, eso nunca...		seguidilla_composta
+1263	139	5	─A boca aquí puxeches,		seguidilla_composta
+1264	139	5	dincho... na cunca.		seguidilla_composta
+1265	139	6	¡Boite! ¡Vaia unha chiste!		seguidilla_composta
+1266	139	6	─Destonces dámo...		seguidilla_composta
+1267	139	6	─Vaite, Bras , non m'atentes,		seguidilla_composta
+1268	139	6	mira que chamo.		seguidilla_composta
+1269	139	6	─Non teño medo;		seguidilla_composta
+1270	139	6	teu pai non vén aínda		seguidilla_composta
+1271	139	6	pois é moi cedo.		seguidilla_composta
+1272	139	7	Si Bras chegou a punto		seguidilla_composta
+1273	139	7	de conseguí-lo,		seguidilla_composta
+1274	139	7	non o sei; solo entrambos		seguidilla_composta
+1275	139	7	poden decí-lo.		seguidilla_composta
+1276	139	7	El é machaca:		seguidilla_composta
+1277	139	7	e, probe que pedicha		seguidilla_composta
+1278	139	7	codelo que saca.		seguidilla_composta
+1279	140	1	—¡Valor! qu’anqu’eres como branda cera.		lira
+1280	140	1	Aquí en perigro estamos,		lira
+1281	140	1	E n’outro lado a liberta che espera,		lira
+1282	140	1	Qu’aqui ninguen che dera.		lira
+1283	140	1	—Vamos, señor, a donde queiras... ¡Vamos!		lira
+1284	140	2	—Tan nobre eres, meu ben com’ esforzada,		lira
+1285	140	2	Mais, ¡tembras coma à cerva acorralada,		lira
+1286	140	2	Ora que xuntos por ventura estamos		lira
+1287	140	2	Para fuxir, ña prenda namorada! ..		lira
+1288	140	2	—¡Pois, fuxamos... fuxamos!...		lira
+1289	140	3	—¿Tès medo, miña vida,		lira
+1290	140	3	A sères nos meus brazos sorprendida		lira
+1291	140	3	E a que xuntos, amándonos morramos?		lira
+1292	140	3	—¡Ay, non, qu’a dicha así fora cumprida...		lira
+1293	140	3	Mas, partamos... partamos...		lira
+1294	140	3	¡E adiós, paz e virtù, sempre querida!		lira
+1295	141	1	Berdusido anque un lugar		espinela
+1296	141	1	fuche sempre de proveito		espinela
+1297	141	1	Hoxe con mellor dereito		espinela
+1298	141	1	te podes deso alabar:		espinela
+1299	141	1	moito che ten que envexar		espinela
+1300	141	1	as terras de este partido,		espinela
+1301	141	1	pois un fillo tan querido		espinela
+1302	141	1	un ser tan novo che dá		espinela
+1303	141	1	que non parece que é xa		espinela
+1304	141	1	Berdusido , Berdusido		espinela
+1305	141	2	¿Canto outras terras que ves		espinela
+1306	141	2	que dan bo trigo e bo millo		espinela
+1307	141	2	darían por ter un fillo		espinela
+1308	141	2	garrido, como ti tés?		espinela
+1309	141	2	Excusas máis corrachés		espinela
+1310	141	2	e xoeles para pores,		espinela
+1311	141	2	raia entre as terras mellores		espinela
+1312	141	2	porque ningunha acharás		espinela
+1313	141	2	tan guapa que hoxe estás		espinela
+1314	141	2	con tod'os teus arredores;		espinela
+1315	141	3	Tendo, pois, por fillo un home		espinela
+1316	141	3	de tan gran merecemento		espinela
+1317	141	3	o seu nobre nacemento		espinela
+1318	141	3	basta para darche nome;		espinela
+1319	141	3	Xa ninguén na boca tome		espinela
+1320	141	3	que non es moi conocido		espinela
+1321	141	3	Lugar, pois se o teu Garrido		espinela
+1322	141	3	Fruxe do teu terrón é,		espinela
+1323	141	3	non hai razón para que		espinela
+1324	141	3	non te chames Berdusido ;		espinela
+1325	141	4	Eu vexo que ese siñor		espinela
+1326	141	4	é das vertús un tesouro		espinela
+1327	141	4	é Garrido como un ouro		espinela
+1328	141	4	é de Galicia unha fror:		espinela
+1329	141	4	tenlle ós pobres moito amor		espinela
+1330	141	4	é moi sabio entre os Doutores		espinela
+1331	141	4	é un Bispo dos mellores;		espinela
+1332	141	4	e pois no terruño teu		espinela
+1333	141	4	tal ramallete naceu		espinela
+1334	141	4	chamate xardín de frores.		espinela
+1335	142	1	Tiveron que pasar douscentos anos		cuarteto
+1336	142	1	Pra qu'en Ourense honrasen a túa hestoria;		cuarteto
+1337	142	1	¡Dous sigros pra facer xusticia á groria,		cuarteto
+1338	142	1	Que limpa ven brilar pobos estranos!		cuarteto
+1339	142	2	Naciche eiquí: os ceos soberanos		cuarteto
+1340	142	2	Deronche, pra que fose mor vitoria,		cuarteto
+1341	142	2	Fonda cencia, vertú, xenio e mamoria		cuarteto
+1342	142	2	Pra escoller as verdás entr'os enganos;		cuarteto
+1343	142	3	Teu xeneral saber dabondo proba,		terceto
+1344	142	3	Que de Dios á túa cencia recibiche,		terceto
+1345	142	3	Sendo luceiro dunha idea nova,		terceto
+1346	142	4	Adiantandote ó sigro en que viviche:		terceto
+1347	142	4	¡¡Que non teñas túas cinsas nunha cova		terceto
+1348	142	4	D'acurrunchada aldea onde naciche!!		terceto
+1349	143	1	Aqueles campos canto,		oitava
+1350	143	1	por onde o Miño de dourada area,		oitava
+1351	143	1	o Ulla pintoresco		oitava
+1352	143	1	e o cadencioso Ea		oitava
+1353	143	1	corren por un verxel frolido e fresco,		oitava
+1354	143	1	aquela terra que dobrado encanto		oitava
+1355	143	1	ten para a ialma delorida e triste		oitava
+1356	143	1	porque feitizo sin cesar reviste.		oitava
+1357	143	2	Alfombrada de verde terciopelo		oitava
+1358	143	2	de froles mil cuberto e recamado;		oitava
+1359	143	2	envolveita nun velo		oitava
+1360	143	2	que lle fai, aromoso e embalsamado,		oitava
+1361	143	2	a brisa cando leda		oitava
+1362	143	2	vai as froles bicando		oitava
+1363	143	2	amorosiña e queda		oitava
+1364	143	2	de tallo en tallo con primor brincando;		oitava
+1365	143	3	por cántigas d'amores arrulada,		oitava
+1366	143	3	qu'entonan ós seus pés mares e ríos;		oitava
+1367	143	3	de pelras coroada		oitava
+1368	143	3	qu'enamorados donanlle os recíos		oitava
+1369	143	3	que, baixando do ceo,		oitava
+1370	143	3	para aniñarse chegan ó seu seo		oitava
+1371	143	3	que respira delicia,		oitava
+1372	143	3	así está miña terra, está Galicia .		oitava
+1373	143	4	Non hei de recordar seus grandes feitos,		oitava
+1374	143	4	nin dos seus fillos a grandiosa hestoria,		oitava
+1375	143	4	qu'erguidos e direitos,		oitava
+1376	143	4	persisten xa do mundo na mamoria.		oitava
+1377	143	4	Para alcanzar eternas nombradías		oitava
+1378	143	4	abondan as súas veigas deleitosas,		oitava
+1379	143	4	as súas carballeiras, as súas rías,		oitava
+1380	143	4	o seu chan, os seus arbres, as súas rosas.		oitava
+1381	143	5	¡Qué grande foi! No seu recinto estreito		oitava
+1382	143	5	estalou aquel grito xeneroso		oitava
+1383	143	5	d'independencia santa,		oitava
+1384	143	5	batendos'animoso		oitava
+1385	143	5	coma se bate o corazón no peito,		oitava
+1386	143	5	cando da sangre ó empuxe se levanta;		oitava
+1387	143	5	e d'alí s'espallou tal sentemento		oitava
+1388	143	5	coma s'espalla o aroma polo vento.		oitava
+1389	143	6	Testigos son do seu valor ardente		oitava
+1390	143	6	cen venerados restos		oitava
+1391	143	6	polo tempo roídos e comestos,		oitava
+1392	143	6	pero grandes sin par: eternamente		oitava
+1393	143	6	será grande antre todas ela sola		oitava
+1394	143	6	a nosa grande Escola		oitava
+1395	143	6	que garda con orgullo unha bandeira		oitava
+1396	143	6	qu'espello é da nosa groria inteira.		oitava
+1397	143	7	Todo d'amores en Galicia fala:		oitava
+1398	143	7	o río caladiño que resbala		oitava
+1399	143	7	por sobr'o musgo sin mollá-lo a penas,		oitava
+1400	143	7	e pobrado de ninfas e sirenas		oitava
+1401	143	7	o finxe a fantesía		oitava
+1402	143	7	cáseque sin que marmullar s'escoite;		oitava
+1403	143	7	o sol que resprandece polo día;		oitava
+1404	143	7	a lúa que branquea pola noite.		oitava
+1405	143	8	É alí máis maino o vento,		oitava
+1406	143	8	menos duras i arnales as espiñas,		oitava
+1407	143	8	máis límpidas as augas cristaíñas		oitava
+1408	143	8	e menos torcedor o pensamento.		oitava
+1409	143	8	Ten máis nítidas pelras os recíos,		oitava
+1410	143	8	o mel máis doce «dexo»;		oitava
+1411	143	8	e o mesmo mar axuntase cos ríos		oitava
+1412	143	8	porque perdan súas augas o amarguexo.		oitava
+1413	143	9	Galicia , nobre terra		oitava
+1414	143	9	a quen teño ofercido canto encerra		oitava
+1415	143	9	a miña fantesía;		oitava
+1416	143	9	mentras dure o meu día		oitava
+1417	143	9	respire eu teu vento embalsamado;		oitava
+1418	143	9	e xunto a ti me chegue meu outono;		oitava
+1419	143	9	e no teu colo, nai, agarimado,		oitava
+1420	143	9	durma tranquilo o derradeiro sono.		oitava
+1421	144	1	Cando a fúlxida luz d‘ o sol morria,		sexteto_lira
+1422	144	1	ou cando viña a luz d‘ o novo dia,		sexteto_lira
+1423	144	1	tremborosa chegaba ô pé d‘ o altar,		sexteto_lira
+1424	144	1	pra lle pedir á virxen d‘ os Delores		sexteto_lira
+1425	144	1	q‘ o fillo qu‘ era imán d‘ os meus amores		sexteto_lira
+1426	144	1	viñeso pr‘ o seu lar.		sexteto_lira
+1427	144	2	Cando ô morrer a tarde n-as cañadas		sexteto_lira
+1428	144	2	n-os montes e n-o val as bateládas		sexteto_lira
+1429	144	2	resoaban d‘ o toque d‘ oracion,		sexteto_lira
+1430	144	2	ou n-as fogaxes d‘ a alborada, cando		sexteto_lira
+1431	144	2	soaban as campas repinicando,		sexteto_lira
+1432	144	2	por él roguei a Dios.		sexteto_lira
+1433	144	3	De rodillas n-as lousas d‘ a eremida		sexteto_lira
+1434	144	3	en supricas d‘ amor pasei a vida		sexteto_lira
+1435	144	3	chea de fé, d‘ espranzas e d‘ afan,		sexteto_lira
+1436	144	3	non viña dia que á rezar non fôra,		sexteto_lira
+1437	144	3	y-a negra noite, o lumiñar d‘ aurora		sexteto_lira
+1438	144	3	víronme sempre igual.		sexteto_lira
+1439	144	4	Diante d‘ aquela virxen delorosa,		sexteto_lira
+1440	144	4	nai a mais grande, nai a mais chorosa		sexteto_lira
+1441	144	4	q‘ o morto fillo n-o sen colo ten,		sexteto_lira
+1442	144	4	xemendo e con bagullas lle pedia,		sexteto_lira
+1443	144	4	que o fillo, miña santa idolatria,		sexteto_lira
+1444	144	4	m‘ o trouxese con ben.		sexteto_lira
+1445	144	5	¡Cántas veces, namentres n-as romaxes		sexteto_lira
+1446	144	5	postal-as mais con churrusqueiros traxes		sexteto_lira
+1447	144	5	gozaban d‘ os praceres d‘ a funcion,		sexteto_lira
+1448	144	5	eu soliña por él loito vestindo,		sexteto_lira
+1449	144	5	car‘ o sagrario camiñei sintindo		sexteto_lira
+1450	144	5	morrer o curazon!		sexteto_lira
+1451	144	6	¡Cántas â Virxen n-a solénia calma,		sexteto_lira
+1452	144	6	muda, pero falándolle n-alma		sexteto_lira
+1453	144	6	e pondo os ollos n-ela lle pedin,		sexteto_lira
+1454	144	6	que aquel filliño tan chorado agora		sexteto_lira
+1455	144	6	sano, feliz e probe como fora		sexteto_lira
+1456	144	6	volvése pr‘ onda min!		sexteto_lira
+1457	144	7	¡Mais non volveu! N-aquel país ardente		sexteto_lira
+1458	144	7	que pr‘ a gallega xuventú presente		sexteto_lira
+1459	144	7	mais atraucion q‘ a d‘ os abismos ten;		sexteto_lira
+1460	144	7	n-aquela sepultura nunca chea,		sexteto_lira
+1461	144	7	n-aquel monstro lamento, n-a siréa		sexteto_lira
+1462	144	7	d‘ o mar d‘ o noso eden;		sexteto_lira
+1463	144	8	N-aquela terra, ¡ay Dios! q‘a sangre nosa		sexteto_lira
+1464	144	8	fixo forte bellida y-abondosa,		sexteto_lira
+1465	144	8	n-as malditas Amérecas, morreu...;		sexteto_lira
+1466	144	8	como cantos pr‘ aló marchan, ¡probiño!		sexteto_lira
+1467	144	8	salús, vida, porvir, páis e cariño,		sexteto_lira
+1468	144	8	todo... tod‘ o perdeu.		sexteto_lira
+1469	144	9	Eu tamen o perdin, tamen coitada,		sexteto_lira
+1470	144	9	sin agarimo, sola esconsolada,		sexteto_lira
+1471	144	9	vella enganida, síntome morrer:		sexteto_lira
+1472	144	9	non terei unha man que compasiva		sexteto_lira
+1473	144	9	me cerre os ollos, nin quen mentras viva		sexteto_lira
+1474	144	9	faga por me sostér.		sexteto_lira
+1475	144	10	Rôla viuda son, que pol-o vento		sexteto_lira
+1476	144	10	lembrando vai ó croel esquecemento,		sexteto_lira
+1477	144	10	y-os salayos que ten n-o corazon,		sexteto_lira
+1478	144	10	alma que vive en pena n-esta vida,		sexteto_lira
+1479	144	10	nave n-as augas d‘ o delor perdida,		sexteto_lira
+1480	144	10	xardin sin froles son.		sexteto_lira
+1481	144	11	Inda parés q‘ o teño n-o meu colo		sexteto_lira
+1482	144	11	dándolle bicos en suave arrolo,		sexteto_lira
+1483	144	11	o non podo creer que xa o perdin...		sexteto_lira
+1484	144	11	¡que negra e fera foi a sorte miña!		sexteto_lira
+1485	144	11	morreu... tamen eu morro... coitadiña...		sexteto_lira
+1486	144	11	¡coitadiña de min!		sexteto_lira
+1487	145	1	Arpas dos nosos pinos,		novena
+1488	145	1	liras do carballal,		novena
+1489	145	1	gaita do verde outeiro,		novena
+1490	145	1	os vosos dozores		novena
+1491	145	1	xuntá cos do mar:		novena
+1492	145	1	Un himno de fe,		novena
+1493	145	1	un himno de paz		novena
+1494	145	1	un himno de amor		novena
+1495	145	1	cantá, cantá.		novena
+1496	145	2	Queden por hoxe mudos		novena
+1497	145	2	loitos e suspirar,		novena
+1498	145	2	dadenos voso arrolo;		novena
+1499	145	2	co son da esperanza		novena
+1500	145	2	que falla nos fai,		novena
+1501	145	2	un himno de fe,		novena
+1502	145	2	un himno de paz,		novena
+1503	145	2	un himno d'amor		novena
+1504	145	2	cantá, cantá.		novena
+1505	145	3	Cos lánguedos rumores		romancillo
+1506	145	3	qu'erguedes no serán,		romancillo
+1507	145	3	guiando noso espirto,		romancillo
+1508	145	3	presa das vaguedás,		romancillo
+1509	145	3	ó altar misterioso		romancillo
+1510	145	3	do campo estrelar,		romancillo
+1511	145	3	un himno de fe,		romancillo
+1512	145	3	un himno de paz,		romancillo
+1513	145	3	un himno d'amor		romancillo
+1514	145	3	cantá, cantá.		romancillo
+1515	145	4	Mentras qu'a Noite cocha		romancillo
+1516	145	4	do Sol a testa oural		romancillo
+1517	145	4	i o paxaril gorxeo		romancillo
+1518	145	4	seu triste adiós lle dá,		romancillo
+1519	145	4	co brando riseo		romancillo
+1520	145	4	da fonte e rial,		romancillo
+1521	145	4	un himno de fe,		romancillo
+1522	145	4	un himno de paz,		romancillo
+1523	145	4	un himno d'amor		romancillo
+1524	145	4	cantá, cantá.		romancillo
+1525	145	5	Do sospiroso peito		novena
+1526	145	5	apaciguand'os ¡ais!;		novena
+1527	145	5	espertand'a Esperanza		novena
+1528	145	5	co seu amor de nai,		novena
+1529	145	5	e co voso arrolo		novena
+1530	145	5	qu'as penas extrai, un himno de fe,		novena
+1531	145	5	un himno de paz,		novena
+1532	145	5	un himno d'amor		novena
+1533	145	5	cantá, cantá.		novena
+1534	146	1	Sempre suspirei de moza		cantar
+1535	146	1	por un guapo labrador;		cantar
+1536	146	1	¡agora tamén o teño		cantar
+1537	146	1	borrachón e xugador!		cantar
+1538	147	1	Catro ringlóns mal esquirtos		romance
+1539	147	1	Froito dun perdido tempo;		romance
+1540	147	1	Sospiros, bágoas, tremores,		romance
+1541	147	1	Anacos do pensamento;		romance
+1542	147	1	Cancións que tiveron niño		romance
+1543	147	1	No corazón do meu peito;		romance
+1544	147	1	Est'é soasmente o conxunto		romance
+1545	147	1	Deste libro que ch'ofrezo.		romance
+1546	147	2	¡Ai, si el valira unha parte		no_type
+1547	147	2	Do cariño que che teño!		no_type
+1548	148	1	Día de festa,		romancillo
+1549	148	1	día de troula,		romancillo
+1550	148	1	tocan as campas,		romancillo
+1551	148	1	os fogos sonan,		romancillo
+1552	148	1	toca o pandeiro		romancillo
+1553	148	1	e a gaita tola.		romancillo
+1554	148	1	Brincan os nenos		romancillo
+1555	148	1	cantan as mozas,		romancillo
+1556	148	1	berran os mozos		romancillo
+1557	148	1	e todos gozan.		romancillo
+1558	148	1	Eu son o triste;		romancillo
+1559	148	1	miña alma soia		romancillo
+1560	148	1	namentras ríen		romancillo
+1561	148	1	de loito chora.		romancillo
+1562	148	1	Día de festa,		romancillo
+1563	148	1	día de troula,		romancillo
+1564	148	1	día cativo,		romancillo
+1565	148	1	¡vaite e non volvas!		romancillo
+1566	149	1	Tiñate por home honrado,		quintilla
+1567	149	1	Pero a comprender cheguei		quintilla
+1568	149	1	Que soio eres un ousado,		quintilla
+1569	149	1	O birbón máis escachado		quintilla
+1570	149	1	E un treidor de mala lei.		quintilla
+1571	150	1	Dademe reiseñores que me canten,		sexteto
+1572	150	1	apertas de mulleres que m'adoren,		sexteto
+1573	150	1	viño do Rhin que m'enardeza a sangue		sexteto
+1574	150	1	i olente azahar que m'estimule ó goce,		sexteto
+1575	150	1	e xa non quero sol nin alboradas		sexteto
+1576	150	1	nin máis cobizo qu'o negror da noite.		sexteto
+1577	151	1	Canta ben, bergantiñán,		tercerilla
+1578	151	1	que os tempos na nosa terra		tercerilla
+1579	151	1	para ruadas están.		tercerilla
+1580	151	2	O tamboril e a muiñeira		tercerilla
+1581	151	2	ben nos din a sorte nosa:		tercerilla
+1582	151	2	¡non a vexa quen non queira!		tercerilla
+1583	151	3	Rapazas hai como estrelas,		tercerilla
+1584	151	3	xuventú nos peitos fortes.		tercerilla
+1585	151	3	¡Quén pensa en penas entr'elas!		tercerilla
+1586	151	4	¿Pesa o fol?... guindá-lo fóra;		tercerilla
+1587	151	4	¿a gaita rise?... pois!... rise...		tercerilla
+1588	151	4	anque somella que chora!		tercerilla
+1589	151	5	E si non ri, xa rirá,		tercerilla
+1590	151	5	que o día vén tras da noite		tercerilla
+1591	151	5	i o teu día chegará.		tercerilla
+1592	151	6	Din as historias alleas,		tercerilla
+1593	151	6	que son máis fórte-los brazos		tercerilla
+1594	151	6	dos esclavos, que as cadeas.		tercerilla
+1595	151	7	¿As armas tendes no chan?		tercerilla
+1596	151	7	ben; bailade; hai mans de ferro		tercerilla
+1597	151	7	para collé-las mañán.		tercerilla
+1598	152	1	Ó almorzo me dan peras,		cuarteta
+1599	152	1	ó xantar peras me dan,		cuarteta
+1600	152	1	á merenda me dan peras		cuarteta
+1601	152	1	e á cea peras sin pan.		cuarteta
+1602	153	1	Eu quixera, ruliña feiticeira,		silva_arromanzada
+1603	153	1	espricarche tenrezas ó oído		silva_arromanzada
+1604	153	1	e narrar os mil contos que gardados		silva_arromanzada
+1605	153	1	levo pra ti no esprito;		silva_arromanzada
+1606	153	1	eu quixera falarche de venturas		silva_arromanzada
+1607	153	1	con que soño a cotío		silva_arromanzada
+1608	153	1	pensando no teu ben qu'adouro tanto		silva_arromanzada
+1609	153	1	cal a Dios os anxiños...		silva_arromanzada
+1610	153	1	Pro ¡ai! ti seica iñoras qu'eiquí fóra		silva_arromanzada
+1611	153	1	corre un donado frío		silva_arromanzada
+1612	153	1	que me pon tremeleando como tremen		silva_arromanzada
+1613	153	1	co vento os frouxos vimbios...		silva_arromanzada
+1614	153	1	Si é que non te condoes de seguida,		silva_arromanzada
+1615	153	1	negandom'agarimo,		silva_arromanzada
+1616	153	1	xuroche, pola brisa que m'azouta...		silva_arromanzada
+1617	153	1	non falo máis contigo;		silva_arromanzada
+1618	154	1	Froieiros caciques,		octavilla
+1619	154	1	barrizo da aldea,		octavilla
+1620	154	1	vergoña dos pobos,		octavilla
+1621	154	1	carunchos da lei;		octavilla
+1622	154	1	que Dios vos afunda		octavilla
+1623	154	1	do mundo pr'albenda		octavilla
+1624	154	1	por homes vendidos,		octavilla
+1625	154	1	sin paria nin fe.		octavilla
+1626	154	2	Cas unllas molladas		octavilla
+1627	154	2	na pía da ilesia,		octavilla
+1628	154	2	gabiáde-las carnes		octavilla
+1629	154	2	dos vosos irmáns,		octavilla
+1630	154	2	tripandoll'impíos		octavilla
+1631	154	2	a #Sancta #Sanctorun		octavilla
+1632	154	2	qu'apor de mil penas		octavilla
+1633	154	2	lograron salvar.		octavilla
+1634	154	3	Ergués e guindades		octavilla
+1635	154	3	as vosas feituras		octavilla
+1636	154	3	─pois só por usura		octavilla
+1637	154	3	furtás a eleución,─		octavilla
+1638	154	3	pra darlla en cambeio		octavilla
+1639	154	3	das chaves da vida		octavilla
+1640	154	3	que os probes buceian		octavilla
+1641	154	3	no mar do delor!...		octavilla
+1642	154	4	Con ese negocio,		octavilla
+1643	154	4	dos ceos maldito,		octavilla
+1644	154	4	boiando así ides		octavilla
+1645	154	4	das bágoas no mar,		octavilla
+1646	154	4	contando co amparo		octavilla
+1647	154	4	dos donos da forza		octavilla
+1648	154	4	astra qu'unha racha		octavilla
+1649	154	4	vos diga: ─¡Namais!		octavilla
+1650	154	5	ó lobo, gallegos,		octavilla
+1651	154	5	ó lobo qu'é bravo		octavilla
+1652	154	5	e Dios é convosco:		octavilla
+1653	154	5	xuntávos de vez;		octavilla
+1654	154	5	abaixo os caciques,		octavilla
+1655	154	5	qu'as leis atropelan;		octavilla
+1656	154	5	sin eles, goberno		octavilla
+1657	154	5	pior, n'ha de haber!		octavilla
+1658	155	1	Xan foi sempre rapás aproveitado,		serventesio
+1659	155	1	o mesmo pr'escola que pró oficio,		serventesio
+1660	155	1	escravo do traballo, bo soldado		serventesio
+1661	155	1	máis tarde cand'ó rei prestou servicio;		serventesio
+1662	155	2	Volto del, agarrouse á ferramenta,		serventesio
+1663	155	2	vivindo com'un rei co seu xornal;		serventesio
+1664	155	2	mais como nunc'a sorte nos contenta,		serventesio
+1665	155	2	tampouco Xan topab'a súa cabal;		serventesio
+1666	155	3	E abofellas, súa dicha era compreta:		serventesio
+1667	155	3	ben cubertas da vid'as atinciós		serventesio
+1668	155	3	e de sobras na bolsa unha peseta,		serventesio
+1669	155	3	pr'alternar coa xente en diversiós;		serventesio
+1670	155	4	¿Qué cobizaba pois? o doc'encanto		serventesio
+1671	155	4	da mocedade cand'está solteira,		serventesio
+1672	155	4	a aliveadora eterna do quebranto,		serventesio
+1673	155	4	unha terra e amorosa compañeira;		serventesio
+1674	155	5	Ó compás do traballo cavilaba		serventesio
+1675	155	5	fundando en ter muller tod'a súa sorte		serventesio
+1676	155	5	¡Qué dita! ─prás mentras marmulaba─		serventesio
+1677	155	5	dous seres sempre unidos astr'a morte!...		serventesio
+1678	155	6	Ond'escoller ten Xan , porqu'as rapazas		serventesio
+1679	155	6	ventan ben quen é bo ou mal partido;		serventesio
+1680	155	6	mais o qu'escolle moito dáse trazas		serventesio
+1681	155	6	sempre pra levar o máis podrido;		serventesio
+1682	155	7	Con Pepa Peres Paes foi a fondo		serventesio
+1683	155	7	(que tiñ'as catro pes de regramento)		serventesio
+1684	155	7	e si ánsea de casarse tivo abondo,		serventesio
+1685	155	7	mais ánsea ten agora ó verse drento;		serventesio
+1686	155	8	Hox'anque Xan traballa, suda e gana,		serventesio
+1687	155	8	non come, bebe, fuma e anda espido,		serventesio
+1688	155	8	qu'a muller pide contas da somana,		serventesio
+1689	155	8	i ela non rinde contas ó marido;		serventesio
+1690	155	9	Co tempo, e do amor o dolce agallo,		serventesio
+1691	155	9	retoños doulle Dios de bendición,		serventesio
+1692	155	9	tantos, que xa non chega seu traballo		serventesio
+1693	155	9	ás moitas bocas que na casa son;		serventesio
+1694	155	10	¿Quén fai caso na casa dun casado		serventesio
+1695	155	10	sinón pra rezarlle o veña_a_nós?		serventesio
+1696	155	10	¡Cántos días non cata n'un bocado		serventesio
+1697	155	10	e co vento fai sòlo as colaciós!		serventesio
+1698	155	11	Logo si algún amigo paga a copa,		serventesio
+1699	155	11	e o trastorna por ter o corpo en van,		serventesio
+1700	155	11	si neste estado coa muller atopa		serventesio
+1701	155	11	perdid'o chama ou lle levanta a man;		serventesio
+1702	155	12	Xa o fogoso rapás está tan morno		serventesio
+1703	155	12	qu'ó falar de volver á cofradía		serventesio
+1704	155	12	contesta sempre adoecendo: ─¡Un corno		serventesio
+1705	155	12	(dos dous que xa m'apuntan) volvería!.		serventesio
+1706	156	1	Cruzando rápeda aceiras		redondilla
+1707	156	1	e dando catro bordadas		redondilla
+1708	156	1	van as que, por moi saladas,		redondilla
+1709	156	1	eu chamarei as saleiras;		redondilla
+1710	156	2	Cando a lús crepuscular		redondilla
+1711	156	2	puxo fin a seu texer		redondilla
+1712	156	2	podense admirar e ver		redondilla
+1713	156	2	feitas un brazo de mar;		redondilla
+1714	156	3	Pro, ¡cómo nola espeta		redondilla
+1715	156	3	no precio da súa sal!		redondilla
+1716	156	3	a uns vende a arroba a real		redondilla
+1717	156	3	e a outras lla cobr'a peseta;		redondilla
+1718	156	4	A aquel lle dá a que derrama,		redondilla
+1719	156	4	a este lle mete sal sosa,		redondilla
+1720	156	4	e ás veces é tan rumbosa		redondilla
+1721	156	4	qu'astra leva a sal á cama;		redondilla
+1722	156	5	Da sabrosa mercancía		redondilla
+1723	156	5	non dá ó que moito s'apura,		redondilla
+1724	156	5	ni ó que lla axusta na rúa,		redondilla
+1725	156	5	nin ó qu'a merca de día;		redondilla
+1726	156	6	Nin lle pracen parroquianos		redondilla
+1727	156	6	qu'inda axustando a boa fe		redondilla
+1728	156	6	sean da cachola ó pé		redondilla
+1729	156	6	os futuros soberanos;		redondilla
+1730	156	7	Segura da venda vai		redondilla
+1731	156	7	pregoando e non vendendo		redondilla
+1732	156	7	porqu'a sal vaia lambendo		redondilla
+1733	156	7	sòlo o que lavita trai;		redondilla
+1734	156	8	Si á zurda torce o fuciño		redondilla
+1735	156	8	é qu'a brusa presinteu,		redondilla
+1736	156	8	si á dereita sonrieu		redondilla
+1737	156	8	pasa alguén con máis aliño;		redondilla
+1738	156	9	E derritindo a sal toda		redondilla
+1739	156	9	á beira do capital		redondilla
+1740	156	9	chega un día en que sin sal		redondilla
+1741	156	9	astra perdeu a da voda;		redondilla
+1742	156	10	Entón vendo acongoxada		redondilla
+1743	156	10	a súa cesta baleira		redondilla
+1744	156	10	berra moi forte: «¡A saleira!»		redondilla
+1745	156	10	e a xente di: «¡desalada!»		redondilla
+1746	156	11	E ó chegar á bancarrota		redondilla
+1747	156	11	toma esta razón social:		redondilla
+1748	156	11	«Comisionada da sal;		redondilla
+1749	156	11	por segunda man s'esprota».		redondilla
+1750	157	1	Ti, de Vilar de Montes , soadora		oitava_real
+1751	157	1	e rumorosa fonte que brilando		oitava_real
+1752	157	1	da túa canle cerval, murmuradora		oitava_real
+1753	157	1	par'a salvaxe costa vas baixando		oitava_real
+1754	157	1	e da fada dos celtas que en ti mora		oitava_real
+1755	157	1	van os antigos cantos celebrando,		oitava_real
+1756	157	1	ti m'inspiras decote un son barudo		oitava_real
+1757	157	1	do ilustre Breogán no verbo rudo.		oitava_real
+1758	158	1	Trescentas libras de cera		romance
+1759	158	1	axuntou San Roque iste ano!		romance
+1760	158	1	¿Por qué sendo, pois tan rico		romance
+1761	158	1	anda, decote, descalzo?.		romance
+1762	158	1	Vaia, adiministradores,		romance
+1763	158	1	sere máis humanitáreos!		romance
+1764	158	1	Si o santo tén capital		romance
+1765	158	1	mercarlle, axiña, uns zapatos;		romance
+1766	158	1	pois non é xusto que algunhos		romance
+1767	158	1	que non teñen un ichavo		romance
+1768	158	1	estén moito ben calzadiños		romance
+1769	158	1	e San Roque ... qué...? ¡xa calo!		romance
+1770	159	1	¡De alto me miras!		pareado
+1771	159	1	¿Comer me querías?		pareado
+1772	159	2	¡De ti salirá		pareado
+1773	159	2	Quén m'a min comerá!		pareado
+1774	160	1	Non des voltas; si o rosario,		romance
+1775	160	1	che sale do corazón,		romance
+1776	160	1	non é gaita de gaiteiro,		romance
+1777	160	1	non lle fai falla roncón;		romance
+1778	160	1	pousa o rosario, si dormes;		romance
+1779	160	1	si rezas, non ronques, non.		romance
+1780	201	1	Estou, meu Dios, dun ben enamorado		no_type
+1781	201	1	que por ningures acho nin atopo;		no_type
+1782	201	1	ben polo que sospiro si desperto,		no_type
+1783	201	1	ben co que cando durmo sempre soño.		no_type
+1784	201	2	A vida inteira maxinando paso		no_type
+1785	201	2	onde buscar do corazón o dono:		no_type
+1786	201	2	eu n'o vexo nos mortos bens do mundo		no_type
+1787	201	2	qu'o ben por quen eu morro non é morto.		no_type
+1788	201	3	É un ben que é ben e vida e luz e groria:		no_type
+1789	201	3	ben que xuntos en si ten os bens todos,		no_type
+1790	201	3	e que pra encher do corazón as ansias		no_type
+1791	201	3	tan soilo el ten potestá dabondo.		no_type
+1792	201	4	Pra chegar a ese ben porque eu afano		no_type
+1793	201	4	non basta, non deixar o mundo soio,		no_type
+1794	201	4	cómpre tamén deixá-la nosa carne		no_type
+1795	201	4	e que s'aparte o espíritu do corpo.		no_type
+1796	201	5	E aló, no outro mundo feiticeiro,		no_type
+1797	201	5	onde non chega do pesar o sopro,		no_type
+1798	201	5	gozar sin fin a posesión eterna		no_type
+1799	201	5	daquel ben que é principio e fin de todos.		no_type
+1800	201	6	Por eso ¡ouh Dios! dende que a ialma miña		no_type
+1801	201	6	qu'en ti se garda a súa dicha soubo		no_type
+1802	201	6	por chegar astra ti tal se desvive		no_type
+1803	201	6	que morro. Dios de amor, porque non morro.		no_type
+1804	202	1	Querome rir e a risa de min foxe,		romance_arte_maior
+1805	202	1	Quero chorar e bágoas xa non teño		romance_arte_maior
+1806	202	1	Socedem'ó rivés dos picariños		romance_arte_maior
+1807	202	1	Que choran e que rin ao mesmo tempo		romance_arte_maior
+1808	202	1	Iñoran eles os pesares fondos		romance_arte_maior
+1809	202	1	Qu'afrixen a os que vamos indo vellos,		romance_arte_maior
+1810	202	1	E conocemos a ruindá do mundo:		romance_arte_maior
+1811	202	1	¡Quen fora sempre neno!		romance_arte_maior
+1812	202	2	¡Ai! ¡quen o fora! ¡Quen tivera avoa		romance_arte_maior
+1813	202	2	Que lle dera mazáns e caremelos!		romance_arte_maior
+1814	202	2	¡Quen poidera xogar ó trompo, ó loio,		romance_arte_maior
+1815	202	2	Á estornela, á pelota, ó palmo, ó feito!		romance_arte_maior
+1816	202	2	E os diaños dos rapaces, ¡malpecados!		romance_arte_maior
+1817	202	2	Rabean por se veren homes presto,		romance_arte_maior
+1818	202	2	Pra diciren despois, do mundo fartos:		romance_arte_maior
+1819	202	2	¡Quen fora sempre neno!		romance_arte_maior
+1820	202	3	Axiña medrarán, faránse homes,		romance_arte_maior
+1821	202	3	Amarán e faránlles xuramentos		romance_arte_maior
+1822	202	3	Que non se han de cumprir; eles estonces,		romance_arte_maior
+1823	202	3	Por mor de se vingar, farán o mesmo		romance_arte_maior
+1824	202	3	E cando se decaten que no mundo		romance_arte_maior
+1825	202	3	Non hai amor, nin nada duradeiro		romance_arte_maior
+1826	202	3	Xuro que dicirán, com'eu agora:		romance_arte_maior
+1827	202	3	¡Quen fora sempre neno!		romance_arte_maior
+1828	203	1	¡Coidado s'é bonita! Nunca podo		romance_arte_maior
+1829	203	1	refrenar a pasión cando contempro		romance_arte_maior
+1830	203	1	os seus negriños ollos, que relocen		romance_arte_maior
+1831	203	1	máis qu'o sol cand'está ben limp'o ceo;		romance_arte_maior
+1832	203	1	¿E cómo hei de poder s'os seus feitizos		romance_arte_maior
+1833	203	1	sempre vendoos estou no pensamento?		romance_arte_maior
+1834	203	1	¡Qué morena, Dios santo, qué morena!		romance_arte_maior
+1835	203	1	Eu relouco d'amor sempre qu'a vexo;		romance_arte_maior
+1836	203	1	¡Qué boquiña tan cuca, que surrisa		romance_arte_maior
+1837	203	1	tan graciosa, si quer, fai cos seus beizos!		romance_arte_maior
+1838	203	2	¡Qué garrida rapaza! ¡Qué xeitosa!		romance_arte_maior
+1839	203	2	¡Qué cintura, e qué corpo tan ben feito!		romance_arte_maior
+1840	203	3	Eu que vin tantas nenas polo mundo,		romance_arte_maior
+1841	203	3	que da mesma hermosura eran espello,		romance_arte_maior
+1842	203	3	e que xa cavilaba que fuxira		romance_arte_maior
+1843	203	3	de min o amor, contandom'entre os vellos,		romance_arte_maior
+1844	203	3	¿cál non sería a gran sorpresa miña,		romance_arte_maior
+1845	203	3	cand'á volta da mau, m'alcontro preso		romance_arte_maior
+1846	203	3	nas redes amorosas qu'os feitizos		romance_arte_maior
+1847	203	3	desta nena na miñ'alma teceron?		romance_arte_maior
+1848	203	4	Mais teño que decirllo, non hai volta;		romance_arte_maior
+1849	203	4	¿E s'ela non m'admite o parrafeo?		romance_arte_maior
+1850	203	4	Entón agachareime, e por si acaso,		romance_arte_maior
+1851	203	4	direill'ó corazón «estáte quedo»;		romance_arte_maior
+1852	203	4	¿E si ela m'escoitara por fortúa?		romance_arte_maior
+1853	203	4	Mais qué m'ha d'escoitar send'eu tan feo,		romance_arte_maior
+1854	203	4	i ela a envexa das nenas máis garridas,		romance_arte_maior
+1855	203	4	hermosura que ó sol debe dar celos,		romance_arte_maior
+1856	203	4	a morena en quen Dios puxo máis gracia,		romance_arte_maior
+1857	203	4	que por ollos ten postos dous luceiros...		romance_arte_maior
+1858	203	5	Mais, qu'estou eu falando, ¿e si m'escoita		romance_arte_maior
+1859	203	5	pra darm'unhas cabazas com'on tempro?		romance_arte_maior
+1860	203	6	A verdá é qu'os homes somos libres		romance_arte_maior
+1861	203	6	pra escoller as mulleres que quixéremos;		romance_arte_maior
+1862	203	6	pero libres tan solo n'aparenza,		romance_arte_maior
+1863	203	6	pois no fondo do asunto, non é certo;		romance_arte_maior
+1864	203	6	porque todas as nosas libertades		romance_arte_maior
+1865	203	6	máta-nas elas con non darnos creto.		romance_arte_maior
+1866	204	1	Margarida arrolando a seu fillo		seguidilla_real
+1867	204	1	Fai noites estaba		seguidilla_real
+1868	204	1	Cando nesto caíulle do berce,		seguidilla_real
+1869	204	1	Magoandose a cara;		seguidilla_real
+1870	204	2	Margarida dend'aquel istante		seguidilla_real
+1871	204	2	Máis berce non quixo,		seguidilla_real
+1872	204	2	E nos brazos, e mais no regazo,		seguidilla_real
+1873	204	2	Adorment'ó fillo.		seguidilla_real
+1874	205	1	─¿Pr'ónde vai a rapaza garrida		seguidilla_real
+1875	205	1	coa fouce i a corda?		seguidilla_real
+1876	205	1	─Cara val d' Abeleira por herba		seguidilla_real
+1877	205	1	prá vaca i a toura.		seguidilla_real
+1878	205	2	─¿E ti, Xan ? ─Eu tamén, e si xuntos		seguidilla_real
+1879	205	2	que vaiamos queres,		seguidilla_real
+1880	205	2	mentras ti colles herba pró gando		seguidilla_real
+1881	205	2	eu fagoche o feixe...		seguidilla_real
+1882	205	3	A Rosa Rosiña		romancillo
+1883	205	3	que vai car'ó prado,		romancillo
+1884	205	3	tén ollos azules		romancillo
+1885	205	3	i os dentes moi brancos,		romancillo
+1886	205	3	e fondas moi fechas		romancillo
+1887	205	3	de rizos dourados...		romancillo
+1888	205	3	Aínda é moi nova,		romancillo
+1889	205	3	terá quince anos,		romancillo
+1890	205	3	i a fala somella		romancillo
+1891	205	3	chiar de paxaros.		romancillo
+1892	205	3	Xustillo marelo		romancillo
+1893	205	3	i o dengue encarnado,		romancillo
+1894	205	3	e un pano na testa		romancillo
+1895	205	3	moi limpo e moi branco.		romancillo
+1896	205	3	Feliz, descoidada,		romancillo
+1897	205	3	surrindo e cantando,		romancillo
+1898	205	3	coa fouce que brila		romancillo
+1899	205	3	do sol polos raios,		romancillo
+1900	205	3	outono collendo		romancillo
+1901	205	3	no médeo do prado,		romancillo
+1902	205	3	parés unha corza		romancillo
+1903	205	3	na veiga triscando...		romancillo
+1904	205	4	¿Que lle pudo pasar...? Pola noite,		seguidilla_real
+1905	205	4	de volta prá casa,		seguidilla_real
+1906	205	4	mais que nunca o feixiño d'outono		seguidilla_real
+1907	205	4	na res lle pesaba!...		seguidilla_real
+1908	205	5	I o pai da Rosiña decíalle á xente:		seguidilla_real
+1909	205	5	─Deixaina que chore...		seguidilla_real
+1910	205	5	Pra segarlle ó rapaz o pescozo,		seguidilla_real
+1911	205	5	¿non tiña unha fouce?		seguidilla_real
+1912	206	1	¿Porqué, miña almiña,		soledad
+1913	206	1	Porqu’ora non queres		soledad
+1914	206	1	O qu’antes querias?		soledad
+1915	206	2	¿Porqué, pensamento,		soledad
+1916	206	2	Porqu’ora non vives		soledad
+1917	206	2	D’amantes deseyos?		soledad
+1918	206	3	¿Porqué, meu esprito.		soledad
+1919	206	3	Porqu’ora te humildas,		soledad
+1920	206	3	Cand’eras altivo?		soledad
+1921	206	4	¿Porqué, corazon,		soledad
+1922	206	4	Porqu’ora non falas		soledad
+1923	206	4	Falares d’amor?		soledad
+1924	206	5	¿Porqué xa non bates		soledad
+1925	206	5	Co doce batido		soledad
+1926	206	5	Que calma os pesares?		soledad
+1927	206	6	¿Porqué, en fin, Dios meu		soledad
+1928	206	6	A un tempo me faltan		soledad
+1929	206	6	A terra y o ceu?		soledad
+1930	206	7	¡Ou ti! roxa estrela		soledad
+1931	206	7	Que din que comigo		soledad
+1932	206	7	Naciche, poideras		soledad
+1933	206	8	Por sempre apagarte,		soledad
+1934	206	8	Xa que non pudeche		soledad
+1935	206	8	Por sempre alumarme...!		soledad
+1936	207	1	Monte-Branco, Monte-Branco,		soledad
+1937	207	1	Cando te vexo de longe,		soledad
+1938	207	1	Verto a soas triste pranto.		soledad
+1939	207	2	Pois as nosas alegrías,		romance
+1940	207	2	Ós dous nos fóno fallando;		romance
+1941	207	2	A tí, das tuas aréas,		romance
+1942	207	2	Os ventos te despoxáno;		romance
+1943	207	2	A min, tamen me fallecen,		romance
+1944	207	2	Aqueles gustos pasados:		romance
+1945	207	2	Ti negreas, y eu teño a cabeza		romance
+1946	207	2	Chéa de cábelos brancos!		romance
+1947	208	1	Para cando me case		seguidilla
+1948	208	1	xa teño un gato;		seguidilla
+1949	208	1	xa non tén que me dar		seguidilla
+1950	208	1	miña nai tanto.		seguidilla
+1951	209	1	Durme, filliño, durme		seguidilla
+1952	209	1	soña co Ceo:		seguidilla
+1953	209	1	¡quén poidera, cal durmes,		seguidilla
+1954	209	1	dormir de vello!		seguidilla
+1955	209	2	Tempo terás de abondo		seguidilla
+1956	209	2	neste desterro,		seguidilla
+1957	209	2	para sentir que as mágoas		seguidilla
+1958	209	2	bulen no peito.		seguidilla
+1959	209	3	Durme, filliño, durme,		seguidilla
+1960	209	3	durme qu'eu velo:		seguidilla
+1961	209	3	mentres ti doce durmes		seguidilla
+1962	209	3	eu choro e prego.		seguidilla
+1963	209	4	Coa sonrisa dos anxes		seguidilla
+1964	209	4	dormir te vexo:		seguidilla
+1965	209	4	cando estou polas coitas		seguidilla
+1966	209	4	chorando arreo.		seguidilla
+1967	209	5	Durme, filliño, durme,		seguidilla
+1968	209	5	durme, meu neno,		seguidilla
+1969	209	5	para que as penas sintas		seguidilla
+1970	209	5	inda é ben cedo.		seguidilla
+1971	209	6	Durme, filliño, durme,		seguidilla
+1972	209	6	eu por ti prego,		seguidilla
+1973	209	6	e dos pais as pregarias		seguidilla
+1974	209	6	oinas o Ceo.		seguidilla
+1975	209	7	Arrolando teu berce		seguidilla
+1976	209	7	de bágoas rego,		seguidilla
+1977	209	7	o camiño que inda		seguidilla
+1978	209	7	tes no comenzo.		seguidilla
+1979	209	8	Salaiando pregunto		seguidilla
+1980	209	8	¿Para o meu neno,		seguidilla
+1981	209	8	o porvir insondabre		seguidilla
+1982	209	8	que trae no seo?		seguidilla
+1983	209	9	S'ese porvir che garda		seguidilla
+1984	209	9	coitas a centos,		seguidilla
+1985	209	9	faga Dios acordares		seguidilla
+1986	209	9	alá no Ceo.		seguidilla
+1987	209	10	Que da vida o camiño		seguidilla
+1988	209	10	dende o primeiro		seguidilla
+1989	209	10	máis d'espiñas que frores,		seguidilla
+1990	209	10	verás cuberto.		seguidilla
+1991	209	11	E das loitas do mundo		seguidilla
+1992	209	11	son tal os feros,		seguidilla
+1993	209	11	que solmente se acougan		seguidilla
+1994	209	11	co soño eterno.		seguidilla
+1995	209	12	Durme, filliño, durme,		seguidilla
+1996	209	12	soña co Ceo:		seguidilla
+1997	209	12	¡queira Dios que cal hoxe		seguidilla
+1998	209	12	durmas de vello!		seguidilla
+1999	210	1	Mitida nun ataúd,		copla_real
+2000	210	1	Antre pranguidos e canto,		copla_real
+2001	210	1	A certa Doña Salú ,		copla_real
+2002	210	1	Siñora de gran vertú,		copla_real
+2003	210	1	Levaban ó Camposanto.		copla_real
+2004	210	1	I o viúdo, que choraba,		copla_real
+2005	210	1	Anqu' á morta non sintía,		copla_real
+2006	210	1	¡Por Salú todo eu o daba!		copla_real
+2007	210	1	Vertendo bágoas dicía,		copla_real
+2008	210	1	I era qu'enfermo s'achaba.		copla_real
+2009	211	1	A un vello que parolaba		copla_real
+2010	211	1	Sobre da Cencia e a Esperencia		copla_real
+2011	211	1	O maxín lle cerdeaba		copla_real
+2012	211	1	Pois que a un mozo contrariaba		copla_real
+2013	211	1	En todo o tocante á Cencia;		copla_real
+2014	211	1	Ó cabo, os dous s'anoxano		copla_real
+2015	211	1	E, cando máis se resinte,		copla_real
+2016	211	1	O rapaz largalle ufano:		copla_real
+2017	211	1	«Corre máis galgo dun ano		copla_real
+2018	211	1	Que non un mastín de vinte».		copla_real
+2019	212	1	Teste, Fuco , por dino e por honrado,		sexteto
+2020	212	1	e disme, inda que pobre,		sexteto
+2021	212	1	crerte, Fuco , felís co tal ditado:		sexteto
+2022	212	1	e por moita razón que a ti che sobre,		sexteto
+2023	212	1	vives, Fuco , mui moito trabucado,		sexteto
+2024	212	1	pois se cartos non tes, non tes estado.		sexteto
+2025	212	2	O diñeiro hoxe, Fuco , é poderoso,		sexteto_lira
+2026	212	2	e tendoo abondo, teráse o que se queira,		sexteto_lira
+2027	212	2	que ao feio fai fermoso,		sexteto_lira
+2028	212	2	e sendo ben ruín, pasa na feira		sexteto_lira
+2029	212	2	dos costumes sociales,		sexteto_lira
+2030	212	2	inda con macas, por non ter siñales.		sexteto_lira
+2031	212	3	A sabidencia, honor, delicadeza,		sexta_rima
+2032	212	3	son parolas namais é tolería;		sexta_rima
+2033	212	3	que hoxe no mundo, direicho con franqueza,		sexta_rima
+2034	212	3	a aquel que moito tén, dan máis valía.		sexta_rima
+2035	212	3	Soilo a honradés, nos tirará de apuros,		sexta_rima
+2036	212	3	se leva na compaña pesos duros.		sexta_rima
+2037	212	4	Tendo diñeiro, che terán respeto,		sexta_rima
+2038	212	4	e todos buscarán teu agarimo:		sexta_rima
+2039	212	4	canto queiras terás: n'habrá suxeto		sexta_rima
+2040	212	4	que non busque decote teu arrimo:		sexta_rima
+2041	212	4	e favores terás, terás servizos,		sexta_rima
+2042	212	4	e n'habrá pra servirche sacrifizos.		sexta_rima
+2043	212	5	Hoxe soilo o diñeiro tén potencia;		sexta_rima
+2044	212	5	pois a moitos cabazos con diñeiro		sexta_rima
+2045	212	5	todo o mundo agasalla e reverencia,		sexta_rima
+2046	212	5	que na vida o que tén éche o primeiro:		sexta_rima
+2047	212	5	non val moito saber: o valimento		sexta_rima
+2048	212	5	é ter moitos millós ¡Eso é talento!		sexta_rima
+2049	212	6	Se tes diñeiro, verás tóda-las portas		sexteto
+2050	212	6	abertas para ti, honrado ou pillo;		sexteto
+2051	212	6	mais sin os cartos, trocaran as tortas,		sexteto
+2052	212	6	que da honradés o brillo		sexteto
+2053	212	6	nada che vale: mais terán un cento,		sexteto
+2054	212	6	soilo por ricos seren, bon asento.		sexteto
+2055	212	7	Non: non importa, meu rapás, ao caso,		sexteto
+2056	212	7	que a ideia da honradés, nin de retorno,		sexteto
+2057	212	7	che cruce pola mente: o millor paso		sexteto
+2058	212	7	éche ser rico, que o demais ¡un corno!		sexteto
+2059	212	7	pois ser honrado e pobre,		sexteto
+2060	212	7	no día, neste mundo, non che cobre.		sexteto
+2061	212	8	Xuzgan tolo de vês a quen fai culto		sexta_rima
+2062	212	8	do deber consultando coa concencia,		sexta_rima
+2063	212	8	que hoxe no día chaman un estulto		sexta_rima
+2064	212	8	a quen non recoñece esta evidencia:		sexta_rima
+2065	212	8	«que val máis que cordeiro ser un lobo,		sexta_rima
+2066	212	8	pois hoxe honrado ser, é ser un bobo».		sexta_rima
+2067	212	9	Faino, meu Fuco , así e serás home:		sexteto
+2068	212	9	do outro xeito, infelís, estás perdido,		sexteto
+2069	212	9	que hoxe o pobre non come,		sexteto
+2070	212	9	se coida da honradés tirar partido;		sexteto
+2071	212	9	pois, sere honrado xa, é vicio vello,		sexteto
+2072	212	9	e senón olla, Fuco , neste espello.		sexteto
+2073	212	10	Se algún fero dolor, se algún trastorno		sexta_rima
+2074	212	10	tes, Fuco , nesta vida, n'haxa apuro		sexta_rima
+2075	212	10	se tes diñeiro, pois verás en torno		sexta_rima
+2076	212	10	mil amigos buscando teu procuro,		sexta_rima
+2077	212	10	teus males remediar, e ofrecimentos		sexta_rima
+2078	212	10	e dádivas e máis terás a centos.		sexta_rima
+2079	212	11	Se algún deudo che morre: se falleces,		sexteto
+2080	212	11	bon enterro faránvos, é seguro;		sexteto
+2081	212	11	non han faltá-los preces		sexteto
+2082	212	11	e consolos terés no trance duro,		sexteto
+2083	212	11	que a xente acudirá con grande envexo		sexteto
+2084	212	11	xa no doo a formar, xa no cortexo.		sexteto
+2085	212	12	O amo serás ti: a terra túa:		sexta_rima
+2086	212	12	pendurarás no peito mil lalalos		sexta_rima
+2087	212	12	e che darán, se a pides, asta a lúa,		sexta_rima
+2088	212	12	se ven que podes, aos que a den, pagá-los:		sexta_rima
+2089	212	12	e sendo burro, che dirán que es sabio,		sexta_rima
+2090	212	12	abrindo mái-lo peto que o teu labio.		sexta_rima
+2091	212	13	Erguido te verás nos altos cumes;		sexta_rima
+2092	212	13	todos á túas ordes, ben mandados,		sexta_rima
+2093	212	13	virán a te envolver entre os perfumes		sexta_rima
+2094	212	13	da vil adulación aos encumados,		sexta_rima
+2095	212	13	para os cales as leises non se escriben		sexta_rima
+2096	212	13	pois soilo ao seu capricho é como viven.		sexta_rima
+2097	301	1	As almas escravas,		seguidilla_xitana
+2098	301	1	D' ideas non grandes,		seguidilla_xitana
+2099	301	1	Van pensando mil cousas femíneas,		seguidilla_xitana
+2100	301	1	Molentes e infames.		seguidilla_xitana
+2101	301	2	Mil soños forjando,		seguidilla_xitana
+2102	301	2	Q' o ánimo agobian;		seguidilla_xitana
+2103	301	2	Arrastrando infamantes cadéas,		seguidilla_xitana
+2104	301	2	Cal brandos ilótas.		seguidilla_xitana
+2105	301	3	Espíritos brandos,		seguidilla_xitana
+2106	301	3	Esprítos muliebres;		seguidilla_xitana
+2107	301	3	Sedentarios, que lenta consóme,		seguidilla_xitana
+2108	301	3	E mórbida frebe.		seguidilla_xitana
+2109	301	4	Mais á alma do bardo,		no_type
+2110	301	4	Enérgica, ousada,		no_type
+2111	301	4	Q' audaz libertade,		no_type
+2112	301	4	Tan sóo soña e ama;		no_type
+2113	301	4	Vai pensando en propósitos férreos,		no_type
+2114	301	4	Q' erguéran a pátria!		no_type
+2115	302	1	A língua tivéran,		no_type
+2116	302	1	Por língua d' escravos;		no_type
+2117	302	1	Esquecéran os pátrios acentos,		no_type
+2118	302	1	Suidosos e brandos.		no_type
+2119	302	2	Dos propios acentos,		no_type
+2120	302	2	Tivéran vergonza;		no_type
+2121	302	2	De cautivos faláran palabras,		no_type
+2122	302	2	De sérvos e ilotas.		no_type
+2123	302	3	Deixáran os doces		no_type
+2124	302	3	Acentos jocundos,		no_type
+2125	302	3	Por estradas palabras de sérvos.		no_type
+2126	302	3	Ignáros e escuros.		no_type
+2127	302	4	A nai afrigida,		no_type
+2128	302	4	Da escura miseria,		no_type
+2129	302	4	Os propios tomára,		no_type
+2130	302	4	Por gente estrangeira;		no_type
+2131	302	4	E espantada escuitára dos fillos,		no_type
+2132	302	4	A plática serva.		no_type
+2133	303	1	Soñando está o bardo,		octavilla
+2134	303	1	C' un vago soñar;		octavilla
+2135	303	1	A veira do facho,		octavilla
+2136	303	1	Que vértigo dá; .		octavilla
+2137	303	1	Que s' ergue sublime,		octavilla
+2138	303	1	Por cima do mar;		octavilla
+2139	303	1	E os baixos contempra,		octavilla
+2140	303	1	Que rompendo están.		octavilla
+2141	303	2	E vénll' a memoria,		seguidilla_xitana
+2142	303	2	Con mágico afan,		seguidilla_xitana
+2143	303	2	A brancura das faldras garridas,		seguidilla_xitana
+2144	303	2	Da doce Rentar...		seguidilla_xitana
+2145	303	3	E triste e pensoso,		no_type
+2146	303	3	Suspira quezáis...		no_type
+2147	304	1	As mofas bafúas,		seguidilla_xitana
+2148	304	1	Os odios minguados;		seguidilla_xitana
+2149	304	1	E do sátiro as focas sonrisas,		seguidilla_xitana
+2150	304	1	Perecerán;		seguidilla_xitana
+2151	304	2	Mais ós viriles		seguidilla_xitana
+2152	304	2	Rítmos ousados,		seguidilla_xitana
+2153	304	2	Que ceibáran as cordas de ferro,		seguidilla_xitana
+2154	304	2	Non morrerán!		seguidilla_xitana
+2155	305	1	Da ruda pendente,		seguidilla_xitana
+2156	305	1	Soantes e altivos;		seguidilla_xitana
+2157	305	1	Eu ben sei o que din vosos vagos,		seguidilla_xitana
+2158	305	1	Monótonos rítmos.		seguidilla_xitana
+2159	305	2	Os vosos agudos,		seguidilla_xitana
+2160	305	2	Arpados arumes,		seguidilla_xitana
+2161	305	2	D' un poema as ardentes estrofas,		seguidilla_xitana
+2162	305	2	Parece que zumben.		seguidilla_xitana
+2163	305	3	Cal recios acentos,		seguidilla_xitana
+2164	305	3	D' escura sibila;		seguidilla_xitana
+2165	305	3	De pasados, futuros destinos,		seguidilla_xitana
+2166	305	3	A alma adiviña.		seguidilla_xitana
+2167	305	4	Asi como cousas,		seguidilla_xitana
+2168	305	4	Da boa Zernagóra;		seguidilla_xitana
+2169	305	4	Dos apróbios da serva Mesénia,		seguidilla_xitana
+2170	305	4	Dos parias e ilotas.		seguidilla_xitana
+2171	305	5	Dos servos da gléba,		no_type
+2172	305	5	Dos povos ignáros;		no_type
+2173	305	5	De nobres vinganzas,		no_type
+2174	305	5	Do rudo Espartaco;		no_type
+2175	305	5	Da fatal servidume da terra,		no_type
+2176	305	5	Dos eidos escravos!		no_type
+2177	306	1	Vou por unha terra extrana		cuarteta
+2178	306	1	sin saber a donde vou,		cuarteta
+2179	306	1	levando feles na ialma,		cuarteta
+2180	306	1	soedades no corazón.		cuarteta
+2181	307	6	¡Que tristes istantes os d'hoxe,		no_type
+2182	307	6	qu'eterno delor e congoxa;		no_type
+2183	307	6	sofrindo eu sin termo do mundo		no_type
+2184	307	6	e ti descansando na cova!		no_type
+2185	307	7	O ceo está encapotado;		octavilla
+2186	307	7	nas tréboas da noit'escura		octavilla
+2187	307	7	un lostrego que fulgura		octavilla
+2188	307	7	vexo dendes do balcón;		octavilla
+2189	307	7	Pro máis negro está o meu peito		octavilla
+2190	307	7	e nunca de luz un raio		octavilla
+2191	307	7	refolguexa de soslaio,		octavilla
+2192	307	7	no meu seco corazón!		octavilla
+2193	307	8	Nunha silla sentado estou mirando		copla_arte_maior
+2194	307	8	cos ollos da concencia o ben pasado,		copla_arte_maior
+2195	307	8	e vexo a #vultuntum xunt'o meu lado		copla_arte_maior
+2196	307	8	aquelas relembranzas ir chegando;		copla_arte_maior
+2197	307	8	Ensaminoas, contemproas sospirando		copla_arte_maior
+2198	307	8	e neles vexo, con delor, grabado		copla_arte_maior
+2199	307	8	aquela infancia, aquel pracer amado,		copla_arte_maior
+2200	307	8	aquel tempo de dichas venerando;		copla_arte_maior
+2201	307	9	¡Ai! Hoxe soilo miro diant'os ollos		sexteto
+2202	307	9	tristuras, sofrimentos, desenganos,		sexteto
+2203	307	9	i envexas ó meu lado traslocir;		sexteto
+2204	307	9	un camiño alfombrado con escollos,		sexteto
+2205	307	9	o cernizo cangado polos anos		sexteto
+2206	307	9	e drento un corazón para sofrir!!		sexteto
+2207	307	10	¡Chorade, mociñas,		romancillo
+2208	307	10	chorade, rapazas;		romancillo
+2209	307	10	morreu o gaiteiro		romancillo
+2210	307	10	de sona e de fama		romancillo
+2211	307	10	qu'en tod'a redonda		romancillo
+2212	307	10	millor nos tocaba!		romancillo
+2213	307	10	Do fol arrincando		romancillo
+2214	307	10	sospiros e bágoas,		romancillo
+2215	307	10	millor o facía		romancillo
+2216	307	10	qu'aquel de Penalta		romancillo
+2217	307	10	qu'un vate subrime		romancillo
+2218	307	10	nus versos retrata!		romancillo
+2219	307	10	¡Chorade, mociñas,		romancillo
+2220	307	10	chorade, rapazas:		romancillo
+2221	307	10	xa nunca ouviredes		romancillo
+2222	307	10	xamais a súa gaita!		romancillo
+2223	308	8	Metida entre cadáveres		no_type
+2224	308	8	e secos esqueletos,		no_type
+2225	308	8	moi lonxe destes déspotas,		no_type
+2226	308	8	d'afán, loucos, inquietos,		no_type
+2227	308	8	alí dormid'alcontrase		no_type
+2228	308	8	aquel querub d'amor.		no_type
+2229	308	8	Naquela focha cóncava		no_type
+2230	308	8	cavada polos anos		no_type
+2231	308	8	en ond'estes despótecos		no_type
+2232	308	8	esquecen os enganos,		no_type
+2233	308	8	do mundo este mofandose		no_type
+2234	308	8	¡ai! dorme sin delor.		no_type
+2235	308	9	Somida entre sombras de triste negrura		romance_arte_maior
+2236	308	9	no fondo d'agrestes e tétricos vals		romance_arte_maior
+2237	308	9	cinguida de pinos e grosos carballos		romance_arte_maior
+2238	308	9	soiliña, soiliña unha eirexe alí está;		romance_arte_maior
+2239	308	9	Silencio, silencio somentes s'escoita		romance_arte_maior
+2240	308	9	na focha común ond'os mortos están,		romance_arte_maior
+2241	308	9	en onde se xuntan os probes cos ricos,		romance_arte_maior
+2242	308	9	en onde son ricos e probes igoals;		romance_arte_maior
+2243	308	9	Alí non marmuran as lúbricas xentes		romance_arte_maior
+2244	308	9	con ese ruído ruín infernal;		romance_arte_maior
+2245	308	9	alí non s'escoitan d'orxías imundas		romance_arte_maior
+2246	308	9	falares horrendos do viñ'ó compás;		romance_arte_maior
+2247	308	9	Alí non se pensa en praceres livianos,		romance_arte_maior
+2248	308	9	alí soil'as aas estende a soedá,		romance_arte_maior
+2249	308	9	alí soilo calma, tan soilo ventura,		romance_arte_maior
+2250	308	9	tan soilo silencio, alí soilo paz		romance_arte_maior
+2251	308	9	os corpos que van deste mundo mintido,		romance_arte_maior
+2252	308	9	naqueles arcanos tan só van achar;		romance_arte_maior
+2253	308	9	Con pé vacilant'o probiño se chega		romance_arte_maior
+2254	308	9	ó pé dunha tomba que soilo alí está;		romance_arte_maior
+2255	308	9	no chau de xinollos se pon o coitado		romance_arte_maior
+2256	308	9	coas maus xuntadiñas en triste rezar;		romance_arte_maior
+2257	308	9	¡Ai! qué soedades a mentre lle cruzan,		romance_arte_maior
+2258	308	9	que fondas negruras pasandoll'están;		romance_arte_maior
+2259	308	9	delores prefundos lle croben o peito		romance_arte_maior
+2260	308	9	sin darlle sosego, ventura nin paz;		romance_arte_maior
+2261	308	9	De súpeto oieuse ruxindo nas tombas		romance_arte_maior
+2262	308	9	un xordo rumor con furor estralar		romance_arte_maior
+2263	308	9	qu'as mesmas paredes que cerran ós mortos		romance_arte_maior
+2264	308	9	de medo os cimentos trembaron no chau.		romance_arte_maior
+2265	308	9	A lousa ond'estaba en cen páledas llamas		romance_arte_maior
+2266	308	9	con forza tremenda fendeu á mitá,		romance_arte_maior
+2267	308	9	i ós aires rubiu unha sombra radiante		romance_arte_maior
+2268	308	9	envolta en finísimo e branco cendal;		romance_arte_maior
+2269	308	9	Quedou cal estauta cravada nos aires		romance_arte_maior
+2270	308	9	mirando de fito pró triste galán		romance_arte_maior
+2271	308	9	que tan contristado carón da súa tomba,		romance_arte_maior
+2272	308	9	rezando siguía de xiollos no chau;		romance_arte_maior
+2273	308	9	Levantase triste, medroso, abatido		romance_arte_maior
+2274	308	9	ó ver tal figura, da tomba saltar,		romance_arte_maior
+2275	308	9	e pondos'en pé, con palabras tristeiras		romance_arte_maior
+2276	308	9	así lle falou o angustiado galán;		romance_arte_maior
+2277	308	10	─De parte do Criador ¿qué vés buscar?		ovillejo
+2278	308	10	─Falar.		ovillejo
+2279	308	10	─¿Acaso tesme por teu bon amigo?		ovillejo
+2280	308	10	─Contigo.		ovillejo
+2281	308	10	─Pois ten pacencia, non estou de xeito.		ovillejo
+2282	308	10	─Cousas de porveito.		ovillejo
+2283	308	10	─Téme piedá que me firís o peito		ovillejo
+2284	308	10	co'ese falar qu'a ialma me derrumba!		ovillejo
+2285	308	10	─Corrend'á présa viñen dend'da tumba		ovillejo
+2286	308	10	falar contigo cousas de porveito.		ovillejo
+2287	308	11	─Qué fondas mágoas ó teu peito afrixen?		ovillejo
+2288	308	11	─Eu fixen...		ovillejo
+2289	308	11	─¿Pra vir eiquí premiso quén che dá?		ovillejo
+2290	308	11	─Vuluntá.		ovillejo
+2291	308	11	─¿Acaso me conoces dend'antigo?		ovillejo
+2292	308	11	─Falar contigo.		ovillejo
+2293	308	11	─¡Por Dios, sombra querida volo digo,		ovillejo
+2294	308	11	deixadem'ir que me sacás a vida!		ovillejo
+2295	308	11	─Pois por eso ond'estaba reteñida		ovillejo
+2296	308	11	eu fixen vuluntá en falar contigo.		ovillejo
+2297	308	12	─Acaso me conoces dende mozo?		ovillejo
+2298	308	12	─Conozo.		ovillejo
+2299	308	12	─¿I o nome qu'o vicario a min me deo?		ovillejo
+2300	308	12	─ Mateo.		ovillejo
+2301	308	12	─¡Sombra ti matasme con tals gunías!		ovillejo
+2302	308	12	─Hai moitos días.		ovillejo
+2303	308	12	─¡Por Dios, deixáme coas melanconías		ovillejo
+2304	308	12	que sin piedá me ron o corazón!		ovillejo
+2305	308	12	─Desque por el alento tal pasión		ovillejo
+2306	308	12	a Mateo eu conozo hai moitos días.		ovillejo
+2307	308	13	─Sombra ou demonche que todiño sabes...		ovillejo
+2308	308	13	─Sabes.		ovillejo
+2309	308	13	─Que d'ansiedá me matas ¿non cho dixen?		ovillejo
+2310	308	13	─Que sempre te quixen.		ovillejo
+2311	308	13	─¿A túa presona deste mundo é?		ovillejo
+2312	308	13	─Con fe.		ovillejo
+2313	308	13	─¡Deixame, deixame ir con tardo pé!		ovillejo
+2314	308	13	¡por Dios! ¡prá miña casa onde nacín!		ovillejo
+2315	308	13	─Por eso mesmo dende que te vin		ovillejo
+2316	308	13	sabes que sempre quixente con fe.		ovillejo
+2317	308	13	─¡Sombra qu'a fala tant'a min m'apena...!		ovillejo
+2318	308	13	─Son a nena...		ovillejo
+2319	308	13	─E qu'ó meu corazón tant'o inframa!		ovillejo
+2320	308	13	─Que t'ama.		ovillejo
+2321	308	13	─¿Serás tu aquel querub tan mimosiño?		ovillejo
+2322	308	13	─Con cariño.		ovillejo
+2323	308	13	─ Elisa , branca pomba do meu niño,		ovillejo
+2324	308	13	acaba dunha vez co'este martirio.		ovillejo
+2325	308	13	─Eu son a que t'amou con gran dilirio,		ovillejo
+2326	308	13	son a nena que t'ama con cariño.		ovillejo
+2327	308	14	─Eu son a Elisa dormida		copla_real
+2328	308	14	nesta tomba malhadada,		copla_real
+2329	308	14	son a prenda infertunada		copla_real
+2330	308	14	que te quixo nesta vida;		copla_real
+2331	308	14	eu son a muller querida,		copla_real
+2332	308	14	son o teu anxe adourado		copla_real
+2333	308	14	deste mundo xa aleixado;		copla_real
+2334	308	14	eu son o teu ben querido,		copla_real
+2335	308	14	qu'entre sombras escondido		copla_real
+2336	308	14	dorme neste adro sagrado;		copla_real
+2337	309	1	Estebo : Ou é preciso un escramento		no_type
+2338	309	1	Contigo xa facer		no_type
+2339	309	1	Ou precuras dend'hoxe levar tento		no_type
+2340	309	1	Co xenio i a muller.		no_type
+2341	309	1	Ti ben sabes, porqu'eres home listo		no_type
+2342	309	1	Qu'a Igrexa a esposa é de Jesucristo		no_type
+2343	309	1	E qu'este matrimonio ben levado		no_type
+2344	309	1	Manda Dios imitar ó bo casado.		no_type
+2345	309	1	Eu, pois, qu'a Jesucristo represento,		no_type
+2346	309	1	Conxuroch'a qu'evíte-lo escramento.		no_type
+2347	309	2	¡Ai cómo sinto a ialma arrepentida!...		terceto
+2348	309	2	¿I eu berrei coa muller?... ¡Ai qué loucura!		terceto
+2349	309	2	Xa n'o volvo a facer na miña vida.		terceto
+2350	309	3	O abade moito fala		oitava
+2351	309	3	Si el é Cristo , e coa Igrexa ben se leva,		oitava
+2352	309	3	E porqu'esa muller nunca dá creba		oitava
+2353	309	3	E ademais cand'el berra a Igrexa cala.		oitava
+2354	309	3	Bastou de paroliña		oitava
+2355	309	3	Si a Cristo o señor cura representa		oitava
+2356	309	3	Que goberne el alá a súa parenta		oitava
+2357	309	3	Qu'eu sabrei gobernar tamén a miña.		oitava
+2358	310	151	¿Para quen no meu seo me creceron		no_type
+2359	310	151	dúas fontes en dous fornos,		no_type
+2360	310	151	cheos de leite doce, que ferveron		no_type
+2361	310	151	e surrichando ós tornos?		no_type
+2362	310	151	Agora por dedentro mo beberon		no_type
+2363	310	151	os vermes que formigan brancos xornos		no_type
+2364	310	151	e vanse retorcendo, e quedan mornos,		no_type
+2365	310	151	e aboian polo sangre que podreron.		no_type
+2366	310	152	Cando vexo unha nai co seu miniño		no_type
+2367	310	152	que está a carón do peito		no_type
+2368	310	152	fitandolle amoroso o seu olliño		no_type
+2369	310	152	desperto e lume feito,		no_type
+2370	310	152	sinto que me retoña mui pasiño		no_type
+2371	310	152	meu pracer desfollado xa desfeito,		no_type
+2372	310	152	se espiña o corazón que está colleito		no_type
+2373	310	152	e sangre chora preso e caladiño.		no_type
+2374	310	153	De nada me serviu a confesión		no_type
+2375	310	153	que fixen repentida!		no_type
+2376	310	153	De nada me serviu a ausolución		no_type
+2377	310	153	para alegrar a vida!		no_type
+2378	310	153	A fertuna máis grande prometida		no_type
+2379	310	153	aquel oco da alma no'enche non		no_type
+2380	310	153	nin borra da memoria tal ferida		no_type
+2381	310	153	que vence aquí a natura a relixión.		no_type
+2382	311	38	Non dubides, ou pobo xeneroso,		no_type
+2383	311	38	non dubides que veñan os degredos		no_type
+2384	311	38	que sirvan de remedio a tantos males		no_type
+2385	311	38	en esta edá presente,		no_type
+2386	311	38	e que os xustos principios eternales		no_type
+2387	311	38	te poñan ben alegre e frorecente.		no_type
+2388	311	38	Non dubides se atreva a nova xente,		no_type
+2389	311	38	que a forza de saber e de potencia		no_type
+2390	311	38	arremeteu a igrexas e conventos,		no_type
+2391	311	38	con muito máis valor e máis alentos		no_type
+2392	311	38	a far tantas reformas de concencia.		no_type
+2393	311	38	Pubrican a evidencia		no_type
+2394	311	38	de faltas e de errores		no_type
+2395	311	38	as luces esparxidas nesta edade,		no_type
+2396	311	38	e fai falla demostren a verdade		no_type
+2397	311	38	contando ca esperencia		no_type
+2398	311	38	os que dela pretenden ser doutores.		no_type
+2399	311	39	Alenta pois, Galicia , que os albores		no_type
+2400	311	39	se ven xa relucir de novos días,		no_type
+2401	311	39	que cantarán brillantes trobadores		no_type
+2402	311	39	ca lira deleitosa de Macías :		no_type
+2403	311	39	prepara o corazón ás alegrías		no_type
+2404	311	39	que esperimentarás en tal momento		no_type
+2405	311	39	mirando o incremento		no_type
+2406	311	39	que tomen o comerzo, industria e artes,		no_type
+2407	311	39	e a madre da abundancia e da fartura,		no_type
+2408	311	39	de ingratos esquecida, a agricultura,		no_type
+2409	311	39	levando a vía ferra a todas partes		no_type
+2410	311	39	abondo de riqueza, e novas obras		no_type
+2411	311	39	producto das virtudes e talento		no_type
+2412	311	39	no berse de Feixó e de Sarmento .		no_type
+2413	311	40	Un pobo que é leal e virtudoso,		no_type
+2414	311	40	humilde e obediente á autoridade,		no_type
+2415	311	40	que ós reis probado tén fidelidade		no_type
+2416	311	40	e que máis que ningún é relixioso,		no_type
+2417	311	40	que no perigo acorre valeroso		no_type
+2418	311	40	á defensa da Patria e mais da Fe,		no_type
+2419	311	40	merece que o goberno que tal ve		no_type
+2420	311	40	non se lle amostre nunca riguroso.		no_type
+2421	311	41	Alenta pois, Galicia		no_type
+2422	311	41	na fonte da verdade e da xusticia,		no_type
+2423	311	41	a fror consoladora da esperanza		no_type
+2424	311	41	non se mucha sinón en fraca mente.		no_type
+2425	311	41	O corazón magnánimo valente		no_type
+2426	311	41	non se rende ós dolores de unha frida,		no_type
+2427	311	41	recroba no infortunio nova vida,		no_type
+2428	311	41	e ós maores riveses ponlle frente		no_type
+2429	311	41	serena, imperturbábel e sofrida.		no_type
+2430	311	41	Alenta pois, Galicia ,		no_type
+2431	311	41	na fonte da verdade e da xusticia.		no_type
+2432	311	42	O tempo que se vén, ó que despide		no_type
+2433	311	42	lle dá a súa man e soltaa de contado,		no_type
+2434	311	42	reinando o novo fado		no_type
+2435	311	42	sin contas dar a naide que non pide.		no_type
+2436	311	42	A roda da Fertuna corre e mide		no_type
+2437	311	42	ó seu antoxo tod'os bens e males,		no_type
+2438	311	42	que esparxe erguendo e derrumbando arreo		no_type
+2439	311	42	sin dar d'elo sinales,		no_type
+2440	311	42	que solo sabe Deus alá no Ceo.		no_type
+2441	311	42	Os ricos, potentados, e valentes		no_type
+2442	311	42	os Reis e Emperadores,		no_type
+2443	311	42	os pobos que se gaban frorecentes		no_type
+2444	311	42	nun ¡ai! mil sinsabores		no_type
+2445	311	42	presinten, e laxados de dolores		no_type
+2446	311	42	se ven decer de cumes eminentes.		no_type
+2447	312	1	Catro aves escollidas		no_type
+2448	312	1	son as que pasan o mar:		no_type
+2449	312	1	o cuco, e a andoriña		no_type
+2450	312	1	a rula tórtola e o paspallás.		no_type
+2451	313	1	Adiós, asta domingo,		cantar
+2452	313	1	asta domingo n'hai tanto,		cantar
+2453	313	1	estam'o corazón dicindo		cantar
+2454	313	1	que te vou deixar en branco.		cantar
+2455	314	1	─Veño andando catro leguas		cuarteta_asonantada
+2456	314	1	dend' Arteixo a Vilaboa		cuarteta_asonantada
+2457	314	1	sólo por ver unha nena		cuarteta_asonantada
+2458	314	1	que se chama María Antona .		cuarteta_asonantada
+2459	314	2	─ Maria Antona non che importa		cantar
+2460	314	2	nin che ten porqu'importar		cantar
+2461	314	2	volve por onde viñestes		cantar
+2462	314	2	que non te quero escoitar.		cantar
+2463	315	1	Antoniño , si te foras		cantar
+2464	315	1	polas penas de Lieira		cantar
+2465	315	1	mira che non leve o aire		cantar
+2466	315	1	as colonias cintas do sombreiro.		cantar
+2467	316	1	O cantar dos arrieiros		cuarteta_asonantada
+2468	316	1	é un cantariño guapo,		cuarteta_asonantada
+2469	316	1	ten unha volta no medio		cuarteta_asonantada
+2470	316	1	para dicir arre, macho ; arre, faco.		cuarteta_asonantada
+2471	317	1	Unha vella se cagou		cuarteta_asonantada
+2472	317	1	a xunta unha cortaduría,		cuarteta_asonantada
+2473	317	1	e dixoll'ó cortador		cuarteta_asonantada
+2474	317	1	pesem'esa media libra.		cuarteta_asonantada
+2475	318	1	Nuestra Señora do Darbo		cuarteta_asonantada
+2476	318	1	ten o Darbo na mantilla,		cuarteta_asonantada
+2477	318	1	que llo mandou de regalo		cuarteta_asonantada
+2478	318	1	Nuestra Señora da Guía .		cuarteta_asonantada
+2479	319	1	Vé-la aí vai, vé-la aí vai,		cuarteta_asonantada
+2480	319	1	a raposa polo millo,		cuarteta_asonantada
+2481	319	1	ela disque non fai mal		cuarteta_asonantada
+2482	319	1	pero vaino sacodindo.		cuarteta_asonantada
+2483	320	1	Vé-la aí vai, vé-la aí vai,		cuarteta_asonantada
+2484	320	1	a raposa polo prado,		cuarteta_asonantada
+2485	320	1	ela disque non fai mal,		cuarteta_asonantada
+2486	320	1	¡pero vaino levantando!		cuarteta_asonantada
+2487	321	1	Non pasaba inda das oito		copla_arte_menor
+2488	321	1	Nun destrito eleutoral,		copla_arte_menor
+2489	321	1	Cando notouse andar moito		copla_arte_menor
+2490	321	1	O reló consistorial;		copla_arte_menor
+2491	321	1	Bras se enrita e arma trefulca		copla_arte_menor
+2492	321	1	I o persidente, formal		copla_arte_menor
+2493	321	1	Respondelle «¿Quén esculca,		copla_arte_menor
+2494	321	1	De si o sol anda hoxe mal?»		copla_arte_menor
+2495	322	1	─Empresteillos ¿non sei cando!		octavilla
+2496	322	1	E vosté ¡bon caso fai!		octavilla
+2497	322	1	Sempre lle veño escoitando:		octavilla
+2498	322	1	«Neste mes non podo, Arcai »		octavilla
+2499	322	1	─Moi torto, o que dices, vai;		octavilla
+2500	322	1	Podesmo creer Fernando ;		octavilla
+2501	322	1	«¡Si unha palabra en min hai		octavilla
+2502	322	1	Non debo andá-la cambeando!»		octavilla
+2503	323	1	Camiño de Santa Baia ,		octavilla
+2504	323	1	A unha moza dixo un home:		octavilla
+2505	323	1	─Oies, ti, ¡miña tocaia!		octavilla
+2506	323	1	Ela, ¡que as falas non come!		octavilla
+2507	323	1	Di (tan roxa coma a saia)		octavilla
+2508	323	1	Tome o seu camiño, tome,		octavilla
+2509	323	1	¿Que... gana de contos! ¡Vaia?		octavilla
+2510	323	1	¡Non ll'é Bárbara o meu nome!		octavilla
+2511	324	1	Eu vin a un pesco en Muxía		copla_arte_menor
+2512	324	1	Furar coa punta dun pé		copla_arte_menor
+2513	324	1	Por entr'as mallas da re,		copla_arte_menor
+2514	324	1	Na que en coiros se envolvía:		copla_arte_menor
+2515	324	1	E no mesmo punto e hora,		copla_arte_menor
+2516	324	1	O pesco, que o pé encollía		copla_arte_menor
+2517	324	1	A présa tamén dicía		copla_arte_menor
+2518	324	1	¡Carai, que frío fai fóra!		copla_arte_menor
+2519	325	1	Non penses qu'é bouba, Adrán :		octavilla
+2520	325	1	Ó estar eu nunha ocaseón		octavilla
+2521	325	1	Na Poebla de San Xulián		octavilla
+2522	325	1	Vinlle pidir na estación		octavilla
+2523	325	1	Ó avarento don Damián		octavilla
+2524	325	1	(¡El di, que, por distraución!)		octavilla
+2525	325	1	¡Un asiento dos de can		octavilla
+2526	325	1	I as sobras dun patacón!		octavilla
+2527	326	1	─As pernas cortei a Anglada		octavilla
+2528	326	1	Dunha machetada sola		octavilla
+2529	326	1	Na guerra civil pasada;		octavilla
+2530	326	1	─Máis ben que as pernas ¡si cola!,		octavilla
+2531	326	1	Tal como o sinto, Parada ,		octavilla
+2532	326	1	Cortarall'eu a cachola;		octavilla
+2533	326	1	─Eu tamén, pero, ¡pardiola!		octavilla
+2534	326	1	Outro lla tiña cortada!		octavilla
+2535	327	1	Fala, non sei asta donde,		octavilla
+2536	327	1	Un fachenda falador;		octavilla
+2537	327	1	Mais como pra el n'abonde		octavilla
+2538	327	1	Decir pai, é de rigor		octavilla
+2539	327	1	Que diga: meu pai, o conde;		octavilla
+2540	327	1	E ¡por darse tanto honor,		octavilla
+2541	327	1	Non nota, que o dito esconde		octavilla
+2542	327	1	Ter outro pai tal señor!		octavilla
+2543	328	1	Coche, de catorce asentos:		copla_arte_menor
+2544	328	1	En el se sentan dun lado		copla_arte_menor
+2545	328	1	Sete, contando a Torrado :		copla_arte_menor
+2546	328	1	Pasados algúns momentos,		copla_arte_menor
+2547	328	1	Este, pensando ir folgado,		copla_arte_menor
+2548	328	1	Cos seis d'enfrente se mete,		copla_arte_menor
+2549	328	1	Vendo, que o lado dos sete		copla_arte_menor
+2550	328	1	Vai, por inteiro, ocupado.		copla_arte_menor
+2551	329	1	Antes do xuício oral,		copla_arte_menor
+2552	329	1	No xusgado de Padrón ,		copla_arte_menor
+2553	329	1	Ao xues, contestalle Adral :		copla_arte_menor
+2554	329	1	«En canto, a oficio, ladrón»;		copla_arte_menor
+2555	329	1	Como aquel o reconvén		copla_arte_menor
+2556	329	1	Adral di: Co'o seu perdón,		copla_arte_menor
+2557	329	1	Fóra das crebas que ten,		copla_arte_menor
+2558	329	1	¡Élle, un oficio moi bon!		copla_arte_menor
+2559	330	1	Poñense dous a falar,		no_type
+2560	330	1	E, de camiño, a beber;		no_type
+2561	330	2	─¿Vusté qu'edá vén a ter?		no_type
+2562	330	2	Oieus'a un perguntar;		no_type
+2563	330	3	─Corenta anos, ó meu ver		no_type
+2564	330	3	Ou... cincoenta ¡poida dar!		no_type
+2565	330	4	─¡É, de máis, tanto iñorar!		no_type
+2566	330	4	¡Non sei qu'eso poida ser!		no_type
+2567	330	5	─Podrei os cartos contar		octavilla
+2568	330	5	E as cousas dalgún valer,		octavilla
+2569	330	5	Por si alguén chegare a haber		octavilla
+2570	330	5	Que me quixere roubar;		octavilla
+2571	330	5	¿Pero, anos? ¡naide mos quer		octavilla
+2572	330	5	Nin mos pretende levar!		octavilla
+2573	330	5	¡A qué, pois, hei repasar		octavilla
+2574	330	5	O que engamás hei perder;		octavilla
+2575	331	45	Según veñen vindo		octavilla
+2576	331	45	dos lonxes lugares		octavilla
+2577	331	45	se paran ós pares		octavilla
+2578	331	45	bebendo licor,		octavilla
+2579	331	45	comendo rosquillas,		octavilla
+2580	331	45	auguiña botando		octavilla
+2581	331	45	i as moscas tornando		octavilla
+2582	331	45	que fai gran calor;		octavilla
+2583	331	46	As mociñas que veñen		no_type
+2584	331	46	dos mozos compañadas,		no_type
+2585	331	46	poñens'alí sentadas		no_type
+2586	331	46	pola misa a esperar,		no_type
+2587	331	46	namentras qu'os mociños		no_type
+2588	331	46	algúns retorcedillos		no_type
+2589	331	46	hoxaldras ou xucrillos		no_type
+2590	331	46	na mau lles van levar;		no_type
+2591	331	46	Xa ven vindo con un feixe		no_type
+2592	331	46	de foegos o fogueteiro		no_type
+2593	331	46	e detrás del o gaiteiro		no_type
+2594	331	46	redobrando sin parar:		no_type
+2595	331	46	as campanas xa voltean		no_type
+2596	331	46	na cima do campanáreo,		no_type
+2597	331	46	xa bota fume o incensáreo,		no_type
+2598	331	46	xa a precisión van sacar;		no_type
+2599	331	46	Os cregos i os santos saíndo		no_type
+2600	331	46	xa van pola porta da eirexe,		no_type
+2601	331	46	namentras qu'alí se remexe		no_type
+2602	331	46	a xente por vé-la pasar;		no_type
+2603	331	46	A cruz i os faroles van diante,		no_type
+2604	331	46	en rodas os cregos cantando,		no_type
+2605	331	46	a xente detrás parolando		no_type
+2606	331	46	i á gaita i ó bombo detrás.		no_type
+2607	331	46	As mociñas camiñan tapadas		no_type
+2608	331	46	con bordadas e novas mantelas;		no_type
+2609	331	46	non fan caso do sol qu'as costelas		no_type
+2610	331	46	co calor xa queimandolles vai;		no_type
+2611	331	46	De revolta na eirexe se meten,		no_type
+2612	331	46	de sudar, us xa medio abafados,		no_type
+2613	331	46	rebentand'os demais de preixados		no_type
+2614	331	46	pola xente que entra e que sai;		no_type
+2615	331	46	A misa concruíu e car'a casa		no_type
+2616	331	46	(pois de xantar, bofellas, xa é hora)		no_type
+2617	331	46	en pándegas camiñan os de fóra		no_type
+2618	331	46	us cos outros decote a parolar,		no_type
+2619	331	46	e nós que da parroquia mesma somos		no_type
+2620	331	46	de car'á casa vamos camiñando		no_type
+2621	331	46	pra a sestiña durmir i end'acabando		no_type
+2622	331	46	cos demais car'á festa camiñar;		no_type
+2623	331	47	A tardiña moi lucente		copla_de_pé_quebrado
+2624	331	47	chega xa,		copla_de_pé_quebrado
+2625	331	47	polas vredas moita xente		copla_de_pé_quebrado
+2626	331	47	conversand'alegremente		copla_de_pé_quebrado
+2627	331	47	vindo vai;		copla_de_pé_quebrado
+2628	331	47	Xa na fest'as rosquilleiras		copla_de_pé_quebrado
+2629	331	47	alí están,		copla_de_pé_quebrado
+2630	331	47	i as mociñas feiticeiras		copla_de_pé_quebrado
+2631	331	47	por beilaren muiñeiras		copla_de_pé_quebrado
+2632	331	47	rábean xa;		copla_de_pé_quebrado
+2633	331	48	Os rapaces moi contentos		copla_de_pé_quebrado
+2634	331	48	xa se ven;		copla_de_pé_quebrado
+2635	331	48	us cos outros entr'os fentos		copla_de_pé_quebrado
+2636	331	48	andan, sin perder momentos,		copla_de_pé_quebrado
+2637	331	48	a correr.		copla_de_pé_quebrado
+2638	331	48	O gaiteiro moi postiño		copla_de_pé_quebrado
+2639	331	48	inch'o fol,		copla_de_pé_quebrado
+2640	331	48	i un fandango melosiño		copla_de_pé_quebrado
+2641	331	48	toca xa con gran xeitiño,		copla_de_pé_quebrado
+2642	331	48	con primor;		copla_de_pé_quebrado
+2643	331	49	Os mociños moi finchados		copla_de_pé_quebrado
+2644	331	49	sempr'a rir		copla_de_pé_quebrado
+2645	331	49	de legría antuseasmados		copla_de_pé_quebrado
+2646	331	49	van chegando colorados		copla_de_pé_quebrado
+2647	331	49	por alí;		copla_de_pé_quebrado
+2648	332	1	Cando o arcebispo Rabiña		décima_antiga
+2649	332	1	Visitaba ós diocesanos		décima_antiga
+2650	332	1	Con toda aquela xentiña		décima_antiga
+2651	332	1	Que, no coidado da viña		décima_antiga
+2652	332	1	Ll'ofrece os consellos sanos;		décima_antiga
+2653	332	1	Por cada filigrisía		décima_antiga
+2654	332	1	Das de preto a Santa Comba		décima_antiga
+2655	332	1	Gran comitiva se vía,		décima_antiga
+2656	332	1	Dandoll'o pedáneo guía		décima_antiga
+2657	332	1	E anunciandoa cunha bomba;		décima_antiga
+2658	332	2	Pouco antes, de un arreeiro		décima_antiga
+2659	332	2	A recua viuse baixando		décima_antiga
+2660	332	2	Pola beira dun outeiro		décima_antiga
+2661	332	2	Da parroquia de Freixeiro ,		décima_antiga
+2662	332	2	I ó par, en alto axexando		décima_antiga
+2663	332	2	Da torre ó pé sobidiño		décima_antiga
+2664	332	2	O sancristán, qu'iñorando		décima_antiga
+2665	332	2	Lle desen bestas e viño		décima_antiga
+2666	332	2	Un chasco, ponse listiño		décima_antiga
+2667	332	2	As campanas repicando;		décima_antiga
+2668	332	3	Á espera do seu perlado		no_type
+2669	332	3	Toma a xente movemento,		no_type
+2670	332	3	Indo dun para outro lado,		no_type
+2671	332	3	Algún quitando apurado		no_type
+2672	332	3	O palio i o pendón ó intento,		no_type
+2673	332	3	Xa a vecindá do rueiro,		no_type
+2674	332	3	Co engaño, ast'o adro acode;		no_type
+2675	332	3	Cando o cura, rabecheiro,		no_type
+2676	332	3	Que acougo dá ó fogueteiro		no_type
+2677	332	3	E a canto coa mau el pode,		no_type
+2678	332	3	Dille, a berros, a Fandiño ,		no_type
+2679	332	3	Sancristán d'aquel lugar:		no_type
+2680	332	3	«Solta a corda, demoniño,		no_type
+2681	332	3	Pola Virxen do Corpiño ;		no_type
+2682	332	3	¡Que o que cómpre é destocar!		no_type
+2683	333	1	Nunha lancha das de Miño		décima_antiga
+2684	333	1	(Non ben chegou a atracar)		décima_antiga
+2685	333	1	De sardiñas, con modiño,		décima_antiga
+2686	333	1	Cada parte en seu lotiño		décima_antiga
+2687	333	1	Coida o Trancho de formar;		décima_antiga
+2688	333	1	Fai dous quiñós, pero Enchentas		décima_antiga
+2689	333	1	Dille ó acabar de contar:		décima_antiga
+2690	333	1	«¿Con que pra ti cincocentas?...		décima_antiga
+2691	333	1	¿Laadrón?... mentras ¡qu'eu quinientas		décima_antiga
+2692	333	1	Solasmentes vou levar!		décima_antiga
+2693	334	1	Oín, no Miño , un perfeuto		décima_antiga
+2694	334	1	Diálogo dend'a outra banda:		décima_antiga
+2695	334	1	─Este ll'é o meu conceuto;		décima_antiga
+2696	334	1	Si hei verll'ó reló o defeuto		décima_antiga
+2697	334	1	Traiamo acó, cal Dios manda;		décima_antiga
+2698	334	1	¡Nin por esas se dá prisa,		décima_antiga
+2699	334	1	I o reloxeiro é quen panda!		décima_antiga
+2700	334	1	Parés que o escoito (no é risa)		décima_antiga
+2701	334	1	─¡Meu reló nada percisa,		décima_antiga
+2702	334	1	A péndola é a que non anda.		décima_antiga
+2703	335	1	Con gran leria e estrevemento		décima_antiga
+2704	335	1	Te alabas, desde Cespón ,		décima_antiga
+2705	335	1	D'atopar faltas un cento		décima_antiga
+2706	335	1	Pra rirte delas sin tento		décima_antiga
+2707	335	1	Anque non sea ocasión.		décima_antiga
+2708	335	1	Eu ó verte tan contento		décima_antiga
+2709	335	1	Non sei si che diga Antón :		décima_antiga
+2710	335	1	«Moitas falas leva o vento		décima_antiga
+2711	335	1	¡Por non ver cánto talento		décima_antiga
+2712	335	1	Cómpre para ser bulrón!»		décima_antiga
+2713	336	1	Vexo, que estades confesos;		décima_antiga
+2714	336	1	Pero, encontro caso grave		décima_antiga
+2715	336	1	O que entrásedes tan tesos		décima_antiga
+2716	336	1	De noite e con falsa chave		décima_antiga
+2717	336	1	¡Por seis miserabres pesos!		décima_antiga
+2718	336	1	Ó oír tal di Campio Pais :		décima_antiga
+2719	336	1	Non quero que o Xués acabe		décima_antiga
+2720	336	1	De falar sobre o demais;		décima_antiga
+2721	336	1	¡Canto a pesos! Dió-lo sabe		décima_antiga
+2722	336	1	¡Doieunos n'atopar máis!		décima_antiga
+2723	337	1	─Coas catro regras ¡aburo!		décima_antiga
+2724	337	1	Pra poñerte nelas diestro		décima_antiga
+2725	337	1	Pero por máis que o percuro,		décima_antiga
+2726	337	1	Como o miolo tes duro,		décima_antiga
+2727	337	1	N'adiantas ni'un padrenuestro		décima_antiga
+2728	337	1	¡Demontre! hei ver si te curo!		décima_antiga
+2729	337	1	¡Vou darche a diestro e siniestro		décima_antiga
+2730	337	1	Non fun eu tan torda, o xuro!		décima_antiga
+2731	337	1	─¡Non foses! A ben seguro		décima_antiga
+2732	337	1	Tuvo usté mellor maiestro!		décima_antiga
+2733	338	1	Moi prácteco en certos toques,		décima_antiga
+2734	338	1	Repenica Antón d' Oural		décima_antiga
+2735	338	1	No tambor cos palitroques,		décima_antiga
+2736	338	1	E di «qu'atopou─¿formal!		décima_antiga
+2737	338	1	Par'os que sodes bodoques		décima_antiga
+2738	338	1	A pedra filosofal»		décima_antiga
+2739	338	1	─¿Dixo tal? (¡no'nos amoques!)		décima_antiga
+2740	338	1	E ¿cál é esa pedra, cál?		décima_antiga
+2741	338	1	─É... a do santo dos croques		décima_antiga
+2742	338	1	Qu'el probou na Catredal.		décima_antiga
+2743	339	1	A quen fraquear se sinta,		décima_antiga
+2744	339	1	Dice, o doutor don Xusé :		décima_antiga
+2745	339	1	De viño de boa pinta		décima_antiga
+2746	339	1	Un vasiño se consinta		décima_antiga
+2747	339	1	Que moi bon amparo é;		décima_antiga
+2748	339	1	¡Éche caroca Xacinta		décima_antiga
+2749	339	1	Eso d'amparo ¡abofé!		décima_antiga
+2750	339	1	E ¡n'habrá quen me desminta!		décima_antiga
+2751	339	1	Pois... xa bebín... máis... de trinta		décima_antiga
+2752	339	1	E... non... podo terme en pé.		décima_antiga
+2753	340	1	No Brasil un comerciante		décima_antiga
+2754	340	1	Ó ditarme en limpo a nota		décima_antiga
+2755	340	1	Dunha carta enteresante		décima_antiga
+2756	340	1	Por fero ataque de gota		décima_antiga
+2757	340	1	Quedouseme morto diante,		décima_antiga
+2758	340	1	Ó ver tal puxen tristeiro		décima_antiga
+2759	340	1	Posdata pra o dito en vante		décima_antiga
+2760	340	1	Dicindo «Amigo Barreiro :		décima_antiga
+2761	340	1	Anque firmei, neste istante		décima_antiga
+2762	340	1	Morrín, hoxe, tres, frebeiro».		décima_antiga
+2763	341	1	─Vou a perder o xuício,		décima_antiga
+2764	341	1	Cando me deito trasnoito,		décima_antiga
+2765	341	1	Teño no sangue algún vicio,		décima_antiga
+2766	341	1	Sintoo andar en rebolicio;		décima_antiga
+2767	341	1	Así, pois, mireme moito;		décima_antiga
+2768	341	1	─¡Na quietú stá o perxuício!		décima_antiga
+2769	341	1	Cavilei desque o escoito		décima_antiga
+2770	341	1	¡Seu mal ha d'estar no oficio!		décima_antiga
+2771	341	1	─¡Levolle, anos de exercicio...		décima_antiga
+2772	341	1	De carteiro uns sete ou oito!		décima_antiga
+2773	342	1	Pasmabase Xan Badía ,		décima_antiga
+2774	342	1	De que sendo o doutor Salas		décima_antiga
+2775	342	1	Letrado de gran valía,		décima_antiga
+2776	342	1	Do saber, as súas galas		décima_antiga
+2777	342	1	En causas malas locía;		décima_antiga
+2778	342	1	─Escoitame, a ver si calas,		décima_antiga
+2779	342	1	(dixolle un que tal oía)		décima_antiga
+2780	342	1	Nada máis que catro falas:		décima_antiga
+2781	342	1	¿Cómo, si as xustas perdía		décima_antiga
+2782	342	1	No'ha de collerse hora ás malas?;		décima_antiga
+2783	343	1	Unha beata de Teo ,		décima_antiga
+2784	343	1	(Delgada como unha aresta)		décima_antiga
+2785	343	1	De San Campio , según creo,		décima_antiga
+2786	343	1	Ves'ir galloufeira á festa;		décima_antiga
+2787	343	1	Lle tropeza a egua a reo,		décima_antiga
+2788	343	1	Collese ás rendas i á cesta,		décima_antiga
+2789	343	1	E arrimando as maus ó seo		décima_antiga
+2790	343	1	Dice mirando pra a besta:		décima_antiga
+2791	343	1	«Como no me tires desta		décima_antiga
+2792	343	1	Has d'ir dereitiña ó Ceo»;		décima_antiga
+2793	344	1	Certa vez que o douto Acuña ,		décima_antiga
+2794	344	1	Arcipreste da Mahía ,		décima_antiga
+2795	344	1	para misar se compuña		décima_antiga
+2796	344	1	Tamén lle a 'xudar se puña		décima_antiga
+2797	344	1	Un devoto qu'alí había;		décima_antiga
+2798	344	1	Pero, como padecía		décima_antiga
+2799	344	1	O abade, según doutores,		décima_antiga
+2800	344	1	O que chaman Perlesía		décima_antiga
+2801	344	1	O axudante no'o entendía		décima_antiga
+2802	344	1	E a ter empezou sudores;		décima_antiga
+2803	344	2	Nin que o bon cura movese,		quintilla
+2804	344	2	Dentro a boca, carambuñas,		quintilla
+2805	344	2	Tatexando o introito vese;		quintilla
+2806	344	2	¡Non sabe xa como o empese,		quintilla
+2807	344	2	Trimbillicanll'astra as uñas!		quintilla
+2808	344	3	E o máis pior qu'o axudante		quintilla
+2809	344	3	Tamén tiña a mala sorte		quintilla
+2810	344	3	Dunha delor semellante,		quintilla
+2811	344	3	Que viña sendo causante		quintilla
+2812	344	3	De que tatexara forte;		quintilla
+2813	344	4	─¡Tentannos tódo-los demos!		quintilla
+2814	344	4	Dicía o abade aquel día		quintilla
+2815	344	4	E añade facendo estremos:		quintilla
+2816	344	4	¡Nunca Dios me me dera! temos,		quintilla
+2817	344	4	¡Misiña pra pra todo o día!		quintilla

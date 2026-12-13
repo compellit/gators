@@ -1,0 +1,66 @@
+workId	poem_xml_id	author	gold	comment	pred_type	pred_subtype	pred_score	layout	gold_sonnet	pred_sonnet	sonnet_layout	excluded
+401	castro-follas-novas-00130	Rosalía de Castro	no_type		-			4-4-4-5	False	False	False	
+402	castro-follas-novas-00155	Rosalía de Castro	no_type		romance_arte_maior		1	4-4-6	False	False	False	
+403	curros-aires-00172-011	Manuel Curros Enríquez	no_type		Serie de serventesio			4-4-4-4	False	False	False	
+404	curros-aires-00187	Manuel Curros Enríquez	soneto		soneto		1	4-4-3-3	True	True	True	
+405	curros-aires-00188	Manuel Curros Enríquez	no_type		Serie de serventesio			4-4-4-4	False	False	False	
+406	curros-aires-00194	Manuel Curros Enríquez	soneto		soneto		1	4-4-3-3	True	True	True	
+407	aonpoe-00331	Francisco Añón Paz	soneto		romance_arte_maior			14	True	False	False	
+408	brcrim-00496	Juan Barcia Caballero	no_type		romance_arte_maior		1	14	False	False	False	
+409	crrrai-01235	Uxío Carré Aldao	no_type		-			8-7	False	False	False	in the stanza test sets
+410	crrrai-01236	Uxío Carré Aldao	no_type		-			4-4-4-4	False	False	False	
+411	crrrai-01237	Uxío Carré Aldao	soneto		soneto		1	4-4-3-3	True	True	True	
+412	crrrai-01242	Uxío Carré Aldao	no_type		-			4-4-4-4	False	False	False	
+413	crrrai-01244	Uxío Carré Aldao	no_type		romance_arte_maior		0.9761904761904763	4-4-4-4	False	False	False	
+414	crrrai-01247	Uxío Carré Aldao	no_type		-			4-4-4-4	False	False	False	
+415	crrrai-01253	Uxío Carré Aldao	soneto		soneto		1	4-4-3-3	True	True	True	in the stanza test sets
+416	datfol-00566	Filomena Dato Muruais	no_type		romance_arte_maior			16	False	False	False	
+417	gcifol-00613	Alberto García Ferreiro	soneto		soneto		1	4-4-3-3	True	True	True	
+418	igspgc-00704	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+419	igspgc-00728	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+420	igspgc-00733	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+421	igspgc-00741	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+422	igspgc-00742	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+423	igspgc-00743	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+424	lames1-00783	Valentín Lamas Carvajal	no_type		romance_arte_maior		0.9861111111111112	16	False	False	False	
+425	lames1-00784	Valentín Lamas Carvajal	soneto		soneto		1	4-4-3-3	True	True	True	
+426	lames1-00788	Valentín Lamas Carvajal	soneto		soneto		1	4-4-3-3	True	True	True	
+427	lames2-00803	Valentín Lamas Carvajal	soneto		soneto		1	4-4-3-3	True	True	True	
+428	lames2-00810	Valentín Lamas Carvajal	soneto		soneto		1	4-4-3-3	True	True	True	
+429	lames2-00813	Valentín Lamas Carvajal	soneto		soneto		1	4-4-3-3	True	True	True	
+430	lames2-00822	Valentín Lamas Carvajal	soneto		soneto		1	4-4-3-3	True	True	True	in the stanza test sets
+431	lvabri-04610	Manuel Lois Vázquez	soneto		soneto		1	4-4-3-3	True	True	True	
+432	lvabri-04613	Manuel Lois Vázquez	soneto		soneto		1	4-4-3-3	True	True	True	
+433	lvabri-04617	Manuel Lois Vázquez	soneto		soneto		1	4-4-3-3	True	True	True	
+434	mosmux-04660	Amador Montenegro Saavedra	no_type		romance_arte_maior		1	4-4-4-4	False	False	False	
+435	mosmux-04665	Amador Montenegro Saavedra	soneto		soneto		1	4-4-3-3	True	True	True	
+436	mtnpoe-01589	Manuel Martínez González	soneto		soneto		1	4-4-3-3	True	True	True	
+437	mtplir-04732	Evaristo Martelo Paumán	soneto		soneto		1	4-4-3-3	True	True	True	
+438	mtplir-04735	Evaristo Martelo Paumán	soneto		soneto		1	4-4-3-3	True	True	True	
+439	nunsal-04485	Manuel Núñez González	soneto		romance_arte_maior			14	True	False	False	
+440	nunsal-04487	Manuel Núñez González	no_type		Serie de quinteto			5-5-5	False	False	False	
+441	nunsal-04488	Manuel Núñez González	no_type		romance_arte_maior		1	16	False	False	False	
+442	pincon-01009	Xoán Manuel Pintos	soneto		soneto		1	4-4-3-3	True	True	True	
+443	pingai-04391-001	Xoán Manuel Pintos	soneto		soneto		1	4-4-3-3	True	True	True	
+444	pingai-04391-002	Xoán Manuel Pintos	soneto		soneto		1	4-4-3-3	True	True	True	
+445	ponine-04431	Eduardo Pondal	no_type		Serie de serventesio			4-4-4-4	False	False	False	
+446	ponine-04433	Eduardo Pondal	no_type		Serie de oitava			8-8	False	False	False	
+447	przver-01026	Xosé Pérez Ballesteros	soneto		soneto		1	4-4-3-3	True	True	True	
+448	sallen-04399	Galo Salinas Rodríguez	soneto		soneto		1	4-4-3-3	True	True	True	
+449	vaaoda-01070	Florencio Vaamonde	no_type		romance_arte_maior		0.9880952380952381	16	False	False	False	
+450	vaatra-04498	Florencio Vaamonde	soneto		soneto		0.9385964912280702	4-4-3-3	True	True	True	
+451	vaatra-04505	Florencio Vaamonde	soneto		soneto		1	4-4-3-3	True	True	True	
+452	vaatra-04506	Florencio Vaamonde	soneto		soneto		1	4-4-3-3	True	True	True	
+453	avvalb-00384	Francisco Fidalgo Saavedra	soneto		soneto		1	4-4-3-3	True	True	True	
+454	avvalb-00402	Quintín García y Calvo	soneto		soneto		1	4-4-3-3	True	True	True	
+455	avvalb-00423	Antonio María de la Iglesia	soneto		soneto		1	4-4-3-3	True	True	True	
+456	avvalb-00427	José López de la Vega	soneto		soneto		1	4-4-3-3	True	True	True	
+457	avvalb-00417	Juan María Pazos Morán	soneto	but has a missing line, subtitle is given as first line it seems (corrupted input)	-			8-3-3	True	False	False	transcription error in the source: the second line of the title is taken as a verse, and one verse is missing
+458	avvalb-00422	Antonio Santiago Somoza	soneto		soneto		1	4-4-3-3	True	True	True	
+459	avvalb-04317	Antonio Santiago Somoza	soneto		soneto		1	4-4-3-3	True	True	True	
+460	ful000-04352	[sen sinatura]	no_type		-			8-4-4	False	False	False	
+461	ful000-04359	[sen sinatura]	no_type		Serie de quinteto			5-5-5	False	False	False	
+462	ful000-04342	Ánxel Vázquez Taboada	soneto		soneto		0.9761904761904763	4-4-3-3	True	True	True	in the stanza test sets
+463	mon000-01546	Amador Montenegro Saavedra	soneto		soneto		0.9166666666666666	4-4-3-3	True	True	True	
+464	mon000-01512	R. Pesqueira Crespo	no_type		-			4-4-4-4	False	False	False	
+465	mon000-01539	Xosé Rodríguez Seoane	soneto		-			4-4-6	True	False	False	

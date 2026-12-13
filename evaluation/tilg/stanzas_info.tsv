@@ -1,0 +1,118 @@
+poem_xml_id	workId	bin	blind	score	pred_type	author	title	n_lines	pred_stanzas
+mon000-01517	101	low	False	0.747	cantar	I. B.	Á Monteira.	16	cantar:0.75 romance:0.74
+przfog-04237	102	low	False	0.713	romance	Xosé Pérez Ballesteros	AXUDANTE D'ORGANISTA	10	romance:0.71
+przca2-02826	103	low	True	0.672	romancillo	Xosé Pérez Ballesteros	6.	14	romancillo:0.67
+ful000-04323	104	low	False	0.688	quintilla	[sen sinatura]	Polo aramio d' «A Fuliada»;	23	serventesio:0.60 cantar:0.54 quintilla:0.79 quintilla:0.80 quintilla:0.71
+rdrcou-04802-013	105	low	True	0.672	romance_arte_maior	Xesús Rodríguez López	COUSAS DAS MULLERES	68	romance_arte_maior:0.67
+lvabri-04605	106	low	False	0.735	tercerilla	Manuel Lois Vázquez	Efeutos da custura	6	tercerilla:0.74 terceto:0.73
+loipel-01445	107	low	False	0.716	romance	Roxelio Lois Estévez	Pelra... antre seixos	18	octavilla:0.56 romance:0.56
+loipel-01445	161	low	False	0.716	cuarteta	Roxelio Lois Estévez	¡¡...!!	25	cuarteta:0.81 cuarteta:0.81 cuarteta:0.81 cuarteta:0.81 cuarteta:0.81 stanza:nan terceto:0.54
+ponine-04449	108	low	False	0.717	silva_arromanzada	Eduardo Pondal	Á memoria de Xan Montes .	18	silva_arromanzada:0.83 silva_arromanzada:0.77 silva_arromanzada:0.55
+pondal-queixumes-00224	109	low	True	0.669	octavilla	Eduardo Pondal	Queixumes dos Pinos	14	sextilla:0.61 octavilla:0.73
+rdrcou-04802-006	110	low	False	0.584	serventesio	Xesús Rodríguez López	COUSAS DAS MULLERES	79	silva_arromanzada:0.42 serventesio:0.75
+avvalb-00421	111	low	False	0.617	redondilla	Alberto Camino	AMORES E DOLORES	57	octavilla:0.54 serventesio:0.64 serventesio:0.64 serventesio:0.64 serventesio:0.64 cuarteta:0.61 cuarteta:0.61 cuarteta:0.61 pareado:0.57 redondilla:0.64 redondilla:0.64 redondilla:0.64 stanza:nan redondilla:0.64 pareado:0.57
+ful000-04342	112	low	False	0.67	terceto	Ánxel Vázquez Taboada	Ó MEU INOLVIDABRE AMIGO DON CARLOS POL ;	14	redondilla:0.56 cuarteto:0.62 terceto:0.75 terceto:0.75
+igsig3-01410	113	low	False	0.527	stanza	Anónimo	O TEMPO DE DEITARSE	24	romance:0.34 seguidilla_composta:0.57 stanza:nan cantar:0.67 stanza:nan
+ful000-04326	114	low	False	0.708	pareado	[sen sinatura]	MORALEXA.	8	sexteto:0.67 pareado:0.75
+aonpoe-00348	115	low	False	0.706	sextilla	Francisco Añón Paz	A leiteira	39	setina:0.75 seguidilla_composta:0.49 setina:0.75 sextilla:0.75 sextilla:0.75 sextilla:0.75
+curros-aires-00190	116	low	False	0.611	quinteto	Manuel Curros Enríquez	Alborada	29	novena:0.62 silva_arromanzada:0.33 quinteto:0.75 quinteto:0.74
+lvabri-04611	117	low	False	0.583	espinela	Manuel Lois Vázquez	Brisas gallegas. Versos	79	romance_arte_maior:0.33 espinela:0.75 espinela:0.75 espinela:0.75 romance_arte_maior:0.34
+crrrai-01253	118	low	False	0.583	cuarteto	Uxío Carré Aldao	A MORTE DE TORRIXOS E OS SEUS COMPAÑEIROS	14	cuarteto:0.75 cuarteto:0.75 terceto:0.42 terceto:0.42
+loipel-01427	119	low	True	0.602	oitava	Roxelio Lois Estévez	Pelra... antre seixos	44	romance_arte_maior:0.24 oitava:0.71 sexteto:0.64 sexteto:0.64 oitava:0.71 oitava:0.71 estrofa_sáfica:0.55
+castro-follas-novas-00161	120	low	False	0.545	cuarteto_lira	Rosalía de Castro	¿QUE LLE DIGO?	47	stanza:nan sétima_lira:0.57 cuarteto_lira:0.64 silva_arromanzada:0.24 octavilla:0.54 cuarteto_lira:0.64 quinteto:0.56 sétima:0.63
+gcivol-01340	121	low	False	0.727	sexteto	Alberto García Ferreiro	COUSAS	22	romance_arte_maior:0.29 sexteto:0.87 sexteto:0.88 sexteto:0.88
+avvalb-00375	122	low	False	0.694	novena	Francisco Fernández Anciles	PARA MIN NON HAI CONSOLO	55	octavilla:0.71 octavilla:0.71 redondilla:0.57 novena:0.71 novena:0.71 novena:0.71 octavilla:0.71
+ful000-04318	123	low	False	0.598	estrofa_sáfica	R. Ponte	CÁNTIGAS	16	silva_arromanzada:0.27 estrofa_sáfica:0.75 estrofa_sáfica:0.75 estrofa_francisco_de_la_torre:0.62
+crrrai-01235	124	low	False	0.742	copla_castelá	Uxío Carré Aldao	ASÍ É!	15	copla_castelá:0.75 sétima:0.73
+igspgc-00735	125	low	True	0.596	estrofa_francisco_de_la_torre	Antonio María de la Iglesia	Ó CÉFIRO	20	estrofa_sáfica:0.69 estrofa_sáfica:0.68 estrofa_francisco_de_la_torre:0.68 romance_arte_maior:0.25 estrofa_francisco_de_la_torre:0.68
+przca2-02652	126	mid	False	0.75	cantar	Xosé Pérez Ballesteros	3.	12	cantar:0.75 octavilla:0.75
+mon000-01501	127	mid	False	0.873	romance	S. R.	A GAITA GALLEGA	66	romance:0.89 romance:0.89 romance:0.79 romance:0.89 romance:0.89
+gcicho-01280	128	mid	False	0.786	romancillo	Alberto García Ferreiro	TOLERÍAS	60	romancillo:0.79 stanza:nan romancillo:0.79 romancillo:0.79 stanza:nan romancillo:0.79 stanza:nan romancillo:0.79 romancillo:0.79 romancillo:0.79
+loiest-00869	129	mid	True	0.752	quintilla	Roxelio Lois Estévez	Ó reiseñor gallego	41	romance_arte_maior:0.72 romance_arte_maior:0.72 quintilla:0.78 quintilla:0.78 quintilla:0.78 quintilla:0.78 quintilla:0.77 romance_arte_maior:0.72 romance_arte_maior:0.72
+ful000-04355	130	mid	False	0.877	romance_arte_maior	Albino Simán	¡MIÑA TERRA!	39	romance_arte_maior:0.95 romance_arte_maior:0.95 romance_arte_maior:0.95 romance_arte_maior:0.95 romance_arte_maior:0.95 romance_arte_maior:0.95 romance_arte_maior:0.95 terceto:0.22 romance_arte_maior:0.95 romance_arte_maior:0.95
+przca1-02014	131	mid	False	0.917	cuarteta	Xosé Pérez Ballesteros	32.	4	cuarteta:0.92
+msaris-01567	132	mid	False	0.833	silva_arromanzada	Manuel Marcos Santos	NON TE UNTES;	16	silva_arromanzada:0.88 silva_arromanzada:0.71 silva_arromanzada:0.88 silva_arromanzada:0.88
+iglmar-00657	133	mid	False	0.84	octavilla	Francisco María de la Iglesia	A BÉLICA GALLEGA.	39	octavilla:0.90 octavilla:0.90 setina:0.60 octavilla:0.90 octavilla:0.90
+igspgc-00732	134	mid	False	0.919	serventesio	Antonio María de la Iglesia	PALABRAS DE CONSOLO A C. O. Y M .	76	serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 cuarteto_lira:0.48 serventesio:0.86 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95 serventesio:0.95
+mon000-01562	135	mid	False	0.891	redondilla	Cesáreo López Pinal	UN DESAHUCIADO	36	redondilla:0.94 redondilla:0.94 redondilla:0.94 redondilla:0.94 redondilla:0.94 redondilla:0.94 redondilla:0.94 copla_castelá:0.56
+rdrpas-04821	136	mid	False	0.778	oitava_real	Xesús Rodríguez López	O GALLEGO	47	oitava:0.92 oitava_real:0.75 oitava_real:0.75 sétima:0.58 oitava_real:0.75 oitava:0.92
+pplcon-04798	137	mid	False	0.778	terceto	Heraclio Pérez Placer	¡NAI!	10	terceto:0.83 terceto:0.83 cuarteto:0.67
+igsig3-01418	138	mid	False	0.917	sextilla	Anónimo	Cuando á los niños se les moja un papel.	7	sextilla:0.92 stanza:nan
+lospoe-00903	139	mid	False	0.784	seguidilla_composta	Benito Losada Astray	A CUNCA D'AUGA	50	octavilla:0.56 seguidilla_composta:0.81 seguidilla_composta:0.81 setina:0.88 seguidilla_composta:0.81 seguidilla_composta:0.81 seguidilla_composta:0.80
+castro-follas-novas-00102	140	mid	True	0.767	quinteto	Rosalía de Castro	Follas novas	16	quinteto:0.82 quinteto:0.83 sexteto_lira:0.66
+igsig1-04388	141	mid	True	0.9	espinela	Diego Antonio Cernadas y Castro	GLOSA	40	espinela:0.90 espinela:0.90 espinela:0.90 espinela:0.90
+lames2-00822	142	mid	False	0.75	cuarteto	Valentín Lamas Carvajal	EN CASDEMIRO	14	cuarteto:0.75 cuarteto:0.75 terceto:0.75 terceto:0.75
+brcrim-00434	143	mid	False	0.801	oitava	Juan Barcia Caballero	¡MIÑA TERRA!	72	oitava:0.79 oitava:0.78 oitava:0.79 oitava:0.82 oitava:0.81 oitava:0.81 oitava:0.82 oitava:0.81 oitava:0.79
+lamas-saudades-00216	144	mid	True	0.934	sexteto	Valentín Lamas Carvajal	SALAYOS D‘UNHA NAI.	66	sexteto:0.99 sexteto:0.91 sexteto:0.91 sexteto:0.99 sexteto:0.99 sexteto:0.99 sexteto:0.99 sexteto:0.99 sexteto:0.99 sexteto_lira:0.54 sexteto:0.99
+iglmar-00673	145	mid	False	0.76	novena	Francisco María de la Iglesia	A GALLEGUIÑA.	47	novena:0.80 novena:0.80 romancillo:0.70 romancillo:0.70 novena:0.80
+przca3-03574	146	high	False	1.0	cantar	Xosé Pérez Ballesteros	34.	4	cantar:1.00
+gacorb-01262	147	high	False	1.0	romance	Fernando García Acuña	Á MIÑA NAI	10	romance:1.00 stanza:nan
+brcrim-00464	148	high	False	0.995	romancillo	Juan Barcia Caballero	Rimas	18	romancillo:1.00
+loifab-04578	149	high	False	1.0	quintilla	Roxelio Lois Estévez	Fabas e Castañas. Libro de versos en gallego y castellano	5	quintilla:1.00
+gcivol-01357	150	high	False	1.0	romance_arte_maior	Alberto García Ferreiro	Volvoretas	6	romance_arte_maior:1.00
+mtplir-04699	151	high	False	1.0	tercerilla	Evaristo Martelo Paumán	RUADA	21	tercerilla:1.00 tercerilla:1.00 tercerilla:1.00 tercerilla:1.00 tercerilla:1.00 tercerilla:1.00 tercerilla:1.00
+przca3-03514	152	high	True	1.0	cuarteta	Xosé Pérez Ballesteros	16.	4	cuarteta:1.00
+ful000-04361	153	high	False	1.0	silva_arromanzada	R. Pesqueira Crespo	POLA REIXA;	16	silva_arromanzada:1.00
+iglmar-00669	154	high	False	1.0	octavilla	Francisco María de la Iglesia	¡Ó LOBO, Ó LOBO!	40	octavilla:1.00 octavilla:1.00 octavilla:1.00 octavilla:1.00 octavilla:1.00
+ful000-04356	155	high	False	1.0	serventesio	Ánxel Vázquez Taboada	APUNTES PRA HESTORIAS;	48	serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00 serventesio:1.00
+ful000-04370	156	high	True	0.999	redondilla	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	44	redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:1.00 redondilla:0.99 redondilla:1.00
+ponine-04448	157	high	False	1.0	oitava_real	Eduardo Pondal	O verbo	8	oitava_real:1.00
+loiest-00894	158	high	True	0.997	stanza	Roxelio Lois Estévez	Estrugas. Libro de versos en gallego	12	stanza:nan stanza:nan stanza:nan romance:1.00
+igsig3-01408	159	high	False	1.0	pareado	Anónimo	A PIÑA D'UVAS E A CABRA	4	pareado:1.00 pareado:1.00
+mtplir-04724	160	high	False	1.0	sextilla	Evaristo Martelo Paumán	Líricas gallegas	6	sextilla:1.00
+brcrim-00442	201	targeted	False	1.0	romance_arte_maior	Juan Barcia Caballero	PARAFRASIS	24	romance_arte_maior:1.00 romance_arte_maior:1.00 romance_arte_maior:1.00 romance_arte_maior:1.00 romance_arte_maior:1.00 romance_arte_maior:1.00
+lossoa-00950	202	targeted	False	0.995	romance_arte_maior	Benito Losada Astray	DESINGANOS	24	romance_arte_maior:1.00 romance_arte_maior:1.00 romance_arte_maior:1.00
+rdrpas-04818	203	targeted	False	1.0	romance_arte_maior	Xesús Rodríguez López	REFREUSIÓS	38	romance_arte_maior:1.00 stanza:nan romance_arte_maior:1.00 romance_arte_maior:1.00 stanza:nan romance_arte_maior:1.00
+loipel-01430	204	targeted	False	0.997	seguidilla_real	Roxelio Lois Estévez	Pelra... antre seixos	8	seguidilla_real:0.99 seguidilla_real:1.00
+gcivol-01325	205	targeted	False	0.836	seguidilla_real	Alberto García Ferreiro	Volvoretas	38	seguidilla_real:0.90 seguidilla_real:0.90 romancillo:0.59 seguidilla_real:0.90 seguidilla_real:0.89
+castro-follas-novas-00069	206	targeted	False	0.875	soledad	Rosalía de Castro	Follas novas	24	soledad:0.90 soledad:0.90 soledad:0.90 soledad:0.90 soledad:0.90 soledad:0.73 soledad:0.90 soledad:0.90
+pondal-queixumes-00278	207	targeted	False	0.748	romance	Eduardo Pondal	Queixumes dos Pinos	11	soledad:0.75 romance:0.75
+przca3-03644	208	targeted	False	1.0	seguidilla	Xosé Pérez Ballesteros	4.	4	seguidilla:1.00
+crrrai-01259	209	targeted	False	1.0	seguidilla	Uxío Carré Aldao	AO MEU FILLO NO BERCE	48	seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00 seguidilla:1.00
+mosepi-04648-007	210	targeted	False	0.958	copla_real	Amador Montenegro Saavedra	Epigramas.	10	copla_real:0.96
+przfog-04244	211	targeted	False	1.0	copla_real	Xosé Pérez Ballesteros	CENCIA E ESPERENCIA	10	copla_real:1.00
+crrrai-01245	212	targeted	False	0.855	sexta_rima	Uxío Carré Aldao	COUSAS DO MUNDO	78	sexteto:0.99 sexteto_lira:0.52 sexta_rima:0.81 sexta_rima:0.82 sexta_rima:0.82 sexteto:0.99 sexteto:0.99 sexta_rima:0.82 sexteto:0.99 sexta_rima:0.82 sexteto:0.99 sexta_rima:0.82 sexta_rima:0.82 sexta_rima:0.82 sexta_rima:0.82 sexta_rima:0.82 sexta_rima:0.82 sexteto:0.99 sexta_rima:0.82
+pondal-queixumes-00287	301	rare	True	0.808	seguidilla_xitana	Eduardo Pondal	Queixumes dos Pinos	18	seguidilla_xitana:0.87 seguidilla_xitana:0.87 seguidilla_xitana:0.87 romancillo:0.62
+pondal-queixumes-00295	302	rare	True	0.808	seguidilla_xitana	Eduardo Pondal	Queixumes dos Pinos	18	seguidilla_xitana:0.87 seguidilla_xitana:0.87 seguidilla_xitana:0.87 romancillo:0.62
+pondal-queixumes-00302	303	rare	True	0.734	romancillo	Eduardo Pondal	Queixumes dos Pinos	14	romancillo:0.72 seguidilla_xitana:0.75 stanza:nan
+pondal-queixumes-00306	304	rare	True	0.405	romancillo	Eduardo Pondal	Queixumes dos Pinos	8	seguidilla_xitana:0.41 romancillo:0.40
+pondal-queixumes-00308	305	rare	True	0.835	seguidilla_xitana	Eduardo Pondal	Queixumes dos Pinos	22	seguidilla_xitana:0.90 seguidilla_xitana:0.90 seguidilla_xitana:0.90 seguidilla_xitana:0.90 romancillo:0.59
+brcrim-00511	306	rare	True	0.995	cuarteta_asonantada	Juan Barcia Caballero	Rimas	4	cuarteta_asonantada:1.00
+lvabri-04603	307	rare	True	0.547	sextilla	Manuel Lois Vázquez	RIMAS	42	sextilla:0.65 sextilla:0.65 sextilla:0.53 sextilla:0.65 romance_arte_maior:0.59 romance_arte_maior:0.59 octavilla:0.55 copla_arte_maior:0.55 estrofa_manriqueña:0.46 romancillo:0.54 romance_arte_maior:0.26
+lvabri-04623	308	rare	True	0.544	espinela	Manuel Lois Vázquez	O SACRETO DA TOMBA.	114	oitava_real:0.57 oitava_real:0.58 oitava_real:0.58 oitava_real:0.58 romancillo:0.26 romancillo:0.26 romancillo:0.26 romancillo:0.26 romance_arte_maior:0.52 ovillejo:0.52 ovillejo:0.52 ovillejo:0.52 romancillo:0.21 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 espinela:0.69 cuarteto:0.54 cuarteto:0.54 sexta_rima:0.52
+mtnpoe-01593	309	rare	True	0.586	copla_castelá	Manuel Martínez González	O ACORDO I O TRASACORDO	21	seguidilla_chamberga:0.43 terceto:0.67 copla_castelá:0.67
+pingai-04392	310	rare	True	0.552	terceto	Xoán Manuel Pintos	FOLIADA segunda.	24	romance:0.33 quintilla:0.60 quintilla:0.60 redondilla:0.51 redondilla:0.51 quintilla:0.60 redondilla:0.51 octavilla:0.51 quintilla:0.57 sétima_lira:0.50 quintilla:0.45 romance_arte_maior:0.20 cuarteto:0.50 quintilla:0.56 estrofa_manriqueña:0.47 romance:0.20 quintilla:0.60 serventesio:0.54 serventesio:0.54 setina:0.50 cantar:0.56 romance:0.53 serventesio:0.54 serventesio:0.54 serventesio:0.54 octavilla:0.51 octavilla:0.51 redondilla:0.51 octavilla:0.51 romance_arte_maior:0.48 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 romance:0.52 quintilla:0.60 quintilla:0.60 quintilla:0.54 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 serventesio:0.54 serventesio:0.54 serventesio:0.54 serventesio:0.54 romance_arte_maior:0.19 serventesio:0.54 serventesio:0.54 romance_arte_maior:0.19 quintilla:0.60 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 cantar:0.56 terceto:0.26 terceto:0.26 soledad:0.48 soledad:0.49 terceto:0.27 terceto:0.26 terceto:0.44 terceto:0.43 cantar:0.56 cantar:0.56 romance:0.53 romance:0.52 oitava:0.52 romance_arte_maior:0.46 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.47 terceto:0.64 terceto:0.64 terceto:0.47 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 terceto:0.64 serventesio:0.54 stanza:nan romance:0.53 romance:0.53 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 quintilla:0.60 oitava:0.49 oitava_real:0.43 romance_arte_maior:0.51 oitava_real:0.43 oitava_real:0.43 oitava_real:0.43 copla_arte_maior:0.49
+pingal-01015	311	rare	True	0.473	romance_arte_maior	Xoán Manuel Pintos	A Galicia .	65	romance_arte_maior:0.55 romance_arte_maior:0.45 romance_arte_maior:0.44 romance_arte_maior:0.43 romance_arte_maior:0.45 romance_arte_maior:0.56 romance_arte_maior:0.42 sétima:0.49 oitava:0.53 romance_arte_maior:0.43 romance_arte_maior:0.44 romance_arte_maior:0.43 romance_arte_maior:0.49 romance_arte_maior:0.44 romance_arte_maior:0.46 romance_arte_maior:0.43 novena:0.52 romance_arte_maior:0.43 novena:0.52 oitava:0.53 romance_arte_maior:0.45 romance_arte_maior:0.45 oitava:0.54 romance_arte_maior:0.44 romance_arte_maior:0.45 romance_arte_maior:0.44 romance_arte_maior:0.45 romance_arte_maior:0.45 romance_arte_maior:0.49 romance_arte_maior:0.43 romance_arte_maior:0.47 romance_arte_maior:0.58 romance_arte_maior:0.50 romance_arte_maior:0.53 romance_arte_maior:0.47 romance_arte_maior:0.44 romance_arte_maior:0.44 romance_arte_maior:0.45 romance_arte_maior:0.44 copla_arte_maior:0.51 romance_arte_maior:0.56 romance_arte_maior:0.44 romance_arte_maior:0.46 romance_arte_maior:0.43 romance_arte_maior:0.56 romance_arte_maior:0.45
+przca1-01660	312	rare	True	0.992	cuarteta_asonantada	Xosé Pérez Ballesteros	2.	4	cuarteta_asonantada:0.99
+przca2-02615	313	rare	True	0.995	cuarteta_asonantada	Xosé Pérez Ballesteros	3.	4	cuarteta_asonantada:1.00
+przca2-02657	314	rare	True	0.744	cantar	Xosé Pérez Ballesteros	8.	8	cuarteta_asonantada:0.75 cantar:0.74
+przca2-02684	315	rare	True	0.658	endecha_real	Xosé Pérez Ballesteros	8.	4	endecha_real:0.66
+przca2-02907	316	rare	True	0.995	endecha_real	Xosé Pérez Ballesteros	3.	4	endecha_real:0.99
+przca2-02923	317	rare	True	0.995	cuarteta_asonantada	Xosé Pérez Ballesteros	19.	4	cuarteta_asonantada:1.00
+przca2-03178	318	rare	True	0.995	cuarteta_asonantada	Xosé Pérez Ballesteros	12.	4	cuarteta_asonantada:1.00
+przca3-03375	319	rare	True	0.995	cuarteta_asonantada	Xosé Pérez Ballesteros	51.	4	cuarteta_asonantada:1.00
+przca3-03376	320	rare	True	0.995	cuarteta_asonantada	Xosé Pérez Ballesteros	52.	4	cuarteta_asonantada:1.00
+przfog-04207	321	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	NAS ELEUCIÓS	8	copla_arte_menor:1.00
+przfog-04218	322	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	O DEUDOR	8	copla_arte_menor:1.00
+przfog-04231	323	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	¡TEN GANA DE CONTOS!	8	copla_arte_menor:1.00
+przfog-04239	324	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	BON ABRIGO	8	copla_arte_menor:1.00
+przfog-04245	325	rare	True	0.995	copla_arte_menor	Xosé Pérez Ballesteros	AFORRADURA	8	copla_arte_menor:1.00
+przfog-04248	326	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	¡QUÉ VALENTE!	8	copla_arte_menor:1.00
+przfog-04250	327	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	MEU PAI, O CONDE	8	copla_arte_menor:1.00
+przfog-04256	328	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	SEIS MÁIS SETE	8	copla_arte_menor:1.00
+przfog-04257	329	rare	True	1.0	copla_arte_menor	Xosé Pérez Ballesteros	OFICIO SOCORRIDO	8	copla_arte_menor:1.00
+przfog-04267	330	rare	True	1.0	stanza	Xosé Pérez Ballesteros	UN SABIO DE POLAINA	16	stanza:nan stanza:nan stanza:nan stanza:nan copla_arte_menor:1.00
+lvabri-04600	331	rare	True	0.563	romancillo	Manuel Lois Vázquez	CARTAS SIN REMPOSTA	73	romancillo:0.61 romancillo:0.61 romancillo:0.58 romancillo:0.61 romancillo:0.63 romancillo:0.63 cantar:0.57 romancillo:0.63 cantar:0.57 romancillo:0.63 romancillo:0.61 romancillo:0.61 romancillo:0.61 romancillo:0.61 romancillo:0.61 romancillo:0.61 romancillo:0.61 romancillo:0.63 romancillo:0.61 romancillo:0.59 romancillo:0.59 romancillo:0.61 romancillo:0.61 romancillo:0.43 romancillo:0.43 romancillo:0.35 romancillo:0.35 romancillo:0.40 romancillo:0.35 romancillo:0.32 romancillo:0.38 quintilla:0.66 quintilla:0.66 quintilla:0.66 quintilla:0.66 quintilla:0.66 quintilla:0.66 quintilla:0.66 copla_real:0.52 romancillo:0.63 romancillo:0.28 romancillo:0.56 octavilla:0.52 octavilla:0.52 octavilla:0.52 romancillo:0.33 romancillo:0.32 copla_real:0.45 quintilla:0.62 quintilla:0.62 quintilla:0.62 quintilla:0.62 quintilla:0.62 quintilla:0.62 quintilla:0.62 quintilla:0.61 quintilla:0.62 quintilla:0.62 copla_real:0.45 quintilla:0.62 quintilla:0.62 quintilla:0.62 quintilla:0.55 romancillo:0.63
+przfog-04266	332	rare	True	0.581	romance	Xosé Pérez Ballesteros	A VISITA DIOCESANA	35	copla_real:0.66 romance:0.53 romance:0.55
+przfog-04211	333	rare	True	0.7	romance	Xosé Pérez Ballesteros	AS PARTIXAS	10	romance:0.70
+przfog-04214	334	rare	True	0.7	romance	Xosé Pérez Ballesteros	O RELOXEIRO	10	romance:0.70
+przfog-04222	335	rare	True	0.733	romance	Xosé Pérez Ballesteros	A UN BULRÓN	10	romance:0.73
+przfog-04224	336	rare	True	0.73	romance	Xosé Pérez Ballesteros	O XUÉS E OS LADRÓS	10	romance:0.73
+przfog-04230	337	rare	True	0.733	romance	Xosé Pérez Ballesteros	O ESCOLANTE	10	romance:0.73
+przfog-04233	338	rare	True	0.833	romance	Xosé Pérez Ballesteros	A PEDRA FILOSOFAL	10	romance:0.83
+przfog-04240	339	rare	True	0.729	romance	Xosé Pérez Ballesteros	O BEBEDOR	10	romance:0.73
+przfog-04246	340	rare	True	0.733	romance	Xosé Pérez Ballesteros	A POSDATA	10	romance:0.73
+przfog-04251	341	rare	True	0.733	romance	Xosé Pérez Ballesteros	DITAMEN MÉDICO	10	romance:0.73
+przfog-04253	342	rare	True	0.833	romance	Xosé Pérez Ballesteros	O AVOGADO PRÁUTECO	10	romance:0.83
+przfog-04254	343	rare	True	0.767	romance	Xosé Pérez Ballesteros	A ROMEIRA	10	romance:0.77
+przfog-04264	344	rare	True	0.74	quintilla	Xosé Pérez Ballesteros	DICINDO MISA	25	romance:0.34 quintilla:0.88 quintilla:0.88 quintilla:0.87

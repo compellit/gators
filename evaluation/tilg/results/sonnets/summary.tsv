@@ -1,0 +1,2 @@
+poems	excluded	scored	gold_sonnets	predicted_sonnets	tp	fp	fn	precision	recall	f1	gold_sonnets_4433	tp_4433	recall_4433	accuracy
+65	5	60	40	37	37	0	3	1.0000	0.9250	0.9610	37	37	1.0000	0.9500

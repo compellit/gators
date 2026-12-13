@@ -1,0 +1,947 @@
+lineID	workId	lineNbr	author	title	collection	source	lines	nbSG	gators_rhyme	stanzaNbr	task	stanzaTypeNarrow	stanzaTypeBroad	comment
+27	103	1	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	Xan d' Outeiro ten un can	8.0	a	1	stanza	no_type		
+28	103	2	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├Capitán┤,	8.0	a	1	stanza	no_type		
+29	103	3	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	tamén ten unha cadela	8.0	b	1	stanza	no_type		
+30	103	4	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├ Micaela┤.	8.0	B	1	stanza	no_type		
+31	103	5	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	tamén ten un boi	6.0	c	1	stanza	no_type		
+32	103	6	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├ Turroi┤,	7.0	c	1	stanza	no_type		
+33	103	7	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	tamén ten un galo	6.0	d	1	stanza	no_type		
+34	103	8	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├ Santiago┤,	7.0	D	1	stanza	no_type		
+35	103	9	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	tamén ten un gato	6.0	d	1	stanza	no_type		
+36	103	10	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├Escribano┤,	7.0	D	1	stanza	no_type		
+37	103	11	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	tamén ten unha galiña	8.0	e	1	stanza	no_type		
+38	103	12	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├ Mariquiña┤,	8.0	E	1	stanza	no_type		
+39	103	13	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	tamén ten unha ovella	7.0	f	1	stanza	no_type		
+40	103	14	Xosé Pérez Ballesteros	6.	Cancionero popular gallego	przca2-02826	que lle chaman ├ Cotorella┤.	8.0	F	1	stanza	no_type		
+64	105	1	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Hola, Tomasa .─Hola, Xaniño .	10.0	A	1	stanza	serventesio		
+65	105	2	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Tras moita présa, ¿pra dónde vas?	10.0	B	1	stanza	serventesio		
+66	105	3	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Teño unha pouca de gra no muíño.	10.0	A	1	stanza	serventesio		
+67	105	4	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	I eiquí parado, tamén, ¿qué fas?	10.0	B	1	stanza	serventesio		
+68	105	5	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Andaba en busca dunha navalla	10.0	C	2	stanza	serventesio		
+69	105	6	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	qu'aquí na fonte debín perder.	10.0	D	2	stanza	serventesio		
+70	105	7	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Pois outra cousa che fai máis falla	10.0	C	2	stanza	serventesio		
+71	105	8	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	buscar axiña sin te deter.	10.0	D	2	stanza	serventesio		
+72	105	9	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Muller, qu'eu sepa non perdín nada.	10.0	E	3	stanza	serventesio		
+73	105	10	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─¿Nin te decatas? ─Xuro que non.	10.0	F	3	stanza	serventesio		
+74	105	11	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─O que ti buscas pola Labrada	10.0	E	3	stanza	serventesio		
+75	105	12	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	caeuche seica, do corazón.	11.0	F	3	stanza	serventesio		
+76	105	13	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Pois non t'entendo, miña Tomasa .	10.0	G	4	stanza	serventesio		
+77	105	14	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─O que non queres é ti entender.	10.0	H	4	stanza	serventesio		
+78	105	15	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	¿Estarás triste porque se casa	10.0	G	4	stanza	serventesio		
+79	105	16	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	a que lle tiñas tanto querer?	10.0	H	4	stanza	serventesio		
+80	105	17	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─¿E quén é ela? Eu ás amigas	10.0	I	5	stanza	serventesio		
+81	105	18	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	queroas a todas por un igual.	10.0	J	5	stanza	serventesio		
+82	105	19	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Mentes, qu'a Rosa , por máis que digas,	10.0	I	5	stanza	serventesio		
+83	105	20	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	sempre a quixeches a principal.	10.0	J	5	stanza	serventesio		
+84	105	21	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─¿Casase Rosa ? ¡Mira qué boba!	10.0	K	6	stanza	serventesio		
+85	105	22	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	¿E non se pode saber con quén?	10.0	L	6	stanza	serventesio		
+86	105	23	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Casa con Roque de Casanova ,	10.0	K	6	stanza	serventesio		
+87	105	24	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	i está mui leda porque vai ben.	10.0	L	6	stanza	serventesio		
+88	105	25	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Madia che leva, vai cun herdeiro.	10.0	M	7	stanza	serventesio		
+89	105	26	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	¿E dende cándo tén relaceón?	10.0	N	7	stanza	serventesio		
+90	105	27	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Xa che fai anos; foi o pormeiro,	10.0	M	7	stanza	serventesio		
+91	105	28	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	e sempre o quixo de corazón.	10.0	N	7	stanza	serventesio		
+92	105	29	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	Por eso Rosa non che deu sorte,	10.0	Ñ	8	stanza	serventesio		
+93	105	30	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	por máis que eu sempre volvín por ti.	10.0	O	8	stanza	serventesio		
+94	105	31	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Pois moitas gracias; pero astr'a morte	10.0	Ñ	8	stanza	serventesio		
+95	105	32	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	hei de queré-la. ─¿Aínda? ─Si.	10.0	O	8	stanza	serventesio		
+96	105	33	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Serás ben burro, pois si se casa	10.0	P	9	stanza	serventesio		
+97	105	34	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	que busques outra éche millor.	10.0	Q	9	stanza	serventesio		
+98	105	35	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─O que ben quixo, miña Tomasa ,	10.0	P	9	stanza	serventesio		
+99	105	36	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	nunca s'olvida do seu amor.	10.0	Q	9	stanza	serventesio		
+100	105	37	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Non sei qué deños viches en Rosa ,	10.0	R	10	stanza	serventesio		
+101	105	38	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	que, ben mirado, non che convén,	10.0	S	10	stanza	serventesio		
+102	105	39	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	pois tén mal xenio, é preguizosa,	10.0	R	10	stanza	serventesio		
+103	105	40	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	e tés como ela, si queres, cen.	10.0	S	10	stanza	serventesio		
+104	105	41	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Pois non te canses, porqu'así e todo,	10.0	T	11	stanza	serventesio		
+105	105	42	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	nunca outra quixen nin hei querer:	10.0	U	11	stanza	serventesio		
+106	105	43	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	s'ela con Roque busca acomodo,	10.0	T	11	stanza	serventesio		
+107	105	44	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	eu solteiriño penso morrer;	10.0	U	11	stanza	serventesio		
+108	105	45	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	e d'hoxe en diante non che consinto	10.0	V	12	stanza	serventesio		
+109	105	46	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	falarme dela nin ben nin mal,	10.0	W	12	stanza	serventesio		
+110	105	47	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	pois non che digo tod'o que sinto,	10.0	V	12	stanza	serventesio		
+111	105	48	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	tén qued'a lingua que che máis val.	10.0	W	12	stanza	serventesio		
+112	105	49	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Xa que te enfadas, adiós, Xaniño .	10.0	X	13	stanza	serventesio		
+113	105	50	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Antes de irte vasm'a decir:	10.0	Y	13	stanza	serventesio		
+114	105	51	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	¿fuches á festa do San Martiño ?	10.0	X	13	stanza	serventesio		
+115	105	52	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Fun. E ti logo, ¿non poideche ir?	10.0	Y	13	stanza	serventesio		
+116	105	53	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Non, e seica houbo gran romaría.	10.0	Z	14	stanza	serventesio		
+117	105	54	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Como nunca outra podo acordar,	10.0	AA	14	stanza	serventesio		
+118	105	55	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	pois abofellas, non se podía	10.0	Z	14	stanza	serventesio		
+119	105	56	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	con tanta xente no campo andar.	10.0	AA	14	stanza	serventesio		
+120	105	57	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	Tocou a múseca d'aló da vila,	11.0	AB	15	stanza	serventesio		
+121	105	58	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	pero muiñeiras poucas tocou;	10.0	AC	15	stanza	serventesio		
+122	105	59	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	din qu'agora eso xa non se estila;	10.0	AB	15	stanza	serventesio		
+123	105	60	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	tocante á xente, pouca bailou.	10.0	AC	15	stanza	serventesio		
+124	105	61	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	Agora bailase o agarradiño,	10.0	AD	16	stanza	serventesio		
+125	105	62	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	que mesmo anoxa vé-lo beilar.	10.0	AE	16	stanza	serventesio		
+126	105	63	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	Com'a muñeira non hai, Xaniño ,	10.0	AD	16	stanza	serventesio		
+127	105	64	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	cousa qu'a ialma poida alegrar.	10.0	AE	16	stanza	serventesio		
+128	105	65	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	─Nesas costumes qu'agora rixen,	10.0	AF	17	stanza	serventesio		
+129	105	66	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	tés, Tomasiña , moita razón.	10.0	AG	17	stanza	serventesio		
+130	105	67	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	Trata de té-la no que che dixen.	10.0	AF	17	stanza	serventesio		
+131	105	68	Xesús Rodríguez López	COUSAS DAS MULLERES	Cousas das mulleres. Poema (2ª ed.)	rdrcou-04802-013	Adiós i astra outra nova ocasión.	10.0	AG	17	stanza	serventesio		
+132	106	1	Manuel Lois Vázquez	Efeutos da custura	Brisas gallegas. Versos	lvabri-04605	Ramón pergunt'á súa novia:	9.0	A	1	stanza	no_type		
+133	106	2	Manuel Lois Vázquez	Efeutos da custura	Brisas gallegas. Versos	lvabri-04605	-¿Por qué t'estás sempre páleda?	8.0	b	1	stanza	no_type		
+134	106	3	Manuel Lois Vázquez	Efeutos da custura	Brisas gallegas. Versos	lvabri-04605	¿Cicais un delor t'agobia?	8.0	a	1	stanza	no_type		
+135	106	4	Manuel Lois Vázquez	Efeutos da custura	Brisas gallegas. Versos	lvabri-04605	-É que, como son tan cáleda,	8.0	b	2	stanza	no_type		
+136	106	5	Manuel Lois Vázquez	Efeutos da custura	Brisas gallegas. Versos	lvabri-04605	en estas noites que hela	7.0	c	2	stanza	no_type		
+137	106	6	Manuel Lois Vázquez	Efeutos da custura	Brisas gallegas. Versos	lvabri-04605	non me proba ben a vela.	8.0	c	2	stanza	no_type		
+138	107	1	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	Unha devota, casada	8.0	-	1	stanza	romance		
+139	107	2	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	con un fero melitar	8.0	a	1	stanza	romance		
+140	107	3	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	que por seu xenio rabiado	8.0	-	1	stanza	romance		
+141	107	4	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	era máis malo que un can,	8.0	b	1	stanza	romance		
+142	107	5	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	a San Inacio en novena	8.0	-	1	stanza	romance		
+143	107	6	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	puxo pra lle sopricar	8.0	a	1	stanza	romance		
+144	107	7	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	que reformás'en seguida	8.0	-	1	stanza	romance		
+145	107	8	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	do seu marid'o xenial;	8.0	b	1	stanza	romance		
+146	107	9	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	Ó cabo de tres somanas	8.0	-	2	stanza	romance		
+147	107	10	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	─dun ataque pulmonar─	8.0	c	2	stanza	romance		
+148	107	11	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	o marido da devota	8.0	-	2	stanza	romance		
+149	107	12	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	enterrado estaba xa;	8.0	c	2	stanza	romance		
+150	107	13	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	e cando amigos e amigas	8.0	-	2	stanza	romance		
+151	107	14	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	o pésame ll'iban dar,	8.0	c	2	stanza	romance		
+152	107	15	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	dicíalles: «Non hai santo	8.0	-	2	stanza	romance		
+153	107	16	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	como San Inacio ... Máis	8.0	c	2	stanza	romance		
+154	107	17	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	do que lle pidía... deume...	8.0	-	2	stanza	romance		
+155	107	18	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01445	i esto... só tal Santo fai».	8.0	c	2	stanza	romance		
+200	109	1	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Das africanas prayas vecinas,	10.0	A	1	stanza	no_type		
+201	109	2	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Como costuman,	5.0	-	1	stanza	no_type		
+202	109	3	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Retornarán,	5.0	b	1	stanza	no_type		
+203	109	4	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	As amabres e doces anduriñas;	11.0	A	1	stanza	no_type		
+204	109	5	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	E pol-o bardo,	5.0	-	1	stanza	no_type		
+205	109	6	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Preguntarán.	5.0	b	1	stanza	no_type		
+206	109	7	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Mais os curutos,	5.0	-	2	stanza	no_type		
+207	109	8	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	En donde os pinos	5.0	c	2	stanza	no_type		
+208	109	9	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Queixárse sóen,	5.0	d	2	stanza	no_type		
+209	109	10	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	C'o vento soán,	5.0	b	2	stanza	no_type		
+210	109	11	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Já sabedores	5.0	d	2	stanza	no_type		
+211	109	12	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Dos seus destinos,	5.0	c	2	stanza	no_type		
+212	109	13	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Cal quen teme decir esquiva nova.	11.0	-	2	stanza	no_type		
+213	109	14	Eduardo Pondal	Queixumes dos Pinos	Queixumes dos Pinos	pondal-queixumes-00224	Nada dirán.	5.0	b	2	stanza	no_type		
+364	113	1	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Con Dios m'acosto	7.0	-	1	stanza	no_type		
+365	113	2	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Con Dios me levanto	7.0	a	1	stanza	no_type		
+366	113	3	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Coa gracia de Dios	7.0	b	1	stanza	no_type		
+367	113	4	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	E do Espíritu Santo;	7.0	a	1	stanza	no_type		
+368	113	5	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Que nos cubra co seu manto,	8.0	a	1	stanza	no_type		
+369	113	6	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Co seu manto de color	8.0	b	1	stanza	no_type		
+370	113	7	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Onde eu vivín sempre a fror	8.0	b	1	stanza	no_type		
+371	113	8	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Nesta cama me deitei	8.0	c	1	stanza	no_type		
+372	113	9	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Set'ánxeles encontrei	8.0	c	1	stanza	no_type		
+373	113	10	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Ós pés e á cabeceira,	7.0	d	1	stanza	no_type		
+374	113	11	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Nosa señora á dianteira;	8.0	d	1	stanza	no_type		
+375	113	12	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Agora nos deitamos	7.0	e	2	stanza	setina		
+376	113	13	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	A Dios nos encomendamos	8.0	e	2	stanza	setina		
+377	113	14	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	A Dios nuestro Señor	7.0	f	2	stanza	setina		
+378	113	15	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Que non houbo outro mellor	8.0	f	2	stanza	setina		
+379	113	16	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Nin o houbo nin habrá	7.0	g	2	stanza	setina		
+380	113	17	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	E bendito sea aquel	8.0	h	2	stanza	setina		
+381	113	18	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Que a vidiña nos dá.	7.0	g	2	stanza	setina		
+382	113	19	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Amén.	3.0	h	3	stanza	no_type		
+383	113	20	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Jesús sea en miña alma,	7.0	-	4	stanza	cantar		
+384	113	21	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Jesús no meu corazón,	8.0	i	4	stanza	cantar		
+385	113	22	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Si esta noite me morrere	8.0	-	4	stanza	cantar		
+386	113	23	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Sirvame de confesión.	8.0	i	4	stanza	cantar		
+387	113	24	Anónimo	O TEMPO DE DEITARSE	El idioma Gallego, su antigüedad y vida (vol. 3)	igsig3-01410	Amén.	3.0	-	5	stanza	no_type		
+557	119	1	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Ó siñor Direutor d' O Galiciano ,	11.0	A	1	stanza	no_type		
+558	119	2	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	que sempre un home foi moi campechano,	11.0	A	1	stanza	no_type		
+559	119	3	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	dirixe seu saúdo con respeto	11.0	B	1	stanza	no_type		
+560	119	4	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	un rústico, iñorante e mal paleto;	12.0	B	1	stanza	no_type		
+561	119	5	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Meu ouxeto ó esquirbirlle neste día,	11.0	C	2	stanza	oitava		
+562	119	6	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	é cumprir un deber de curtisía	11.0	C	2	stanza	oitava		
+563	119	7	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	co moi fino e defrente deputado	11.0	D	2	stanza	oitava		
+564	119	8	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	qu'ós versos do peródico pasado	11.0	D	2	stanza	oitava		
+565	119	9	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	contestou cunha carta tan ben posta,	11.0	E	2	stanza	oitava		
+566	119	10	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	que non debo deixá-la sin remposta;	11.0	E	2	stanza	oitava		
+567	119	11	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Si me fai a mercede d'insertá-la,	11.0	F	2	stanza	oitava		
+568	119	12	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	é gracia que xamais hei d'olvidá-la;	11.0	F	2	stanza	oitava		
+569	119	13	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Meu quirido siñor don Aduardo	11.0	G	3	stanza	sexteto		
+570	119	14	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	─perdoe si o apellido hoxe lle gardo:─	11.0	G	3	stanza	sexteto		
+571	119	15	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Recibín súa carta, e moi contento	11.0	H	3	stanza	sexteto		
+572	119	16	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	a contestá-la vou neste momento,	11.0	H	3	stanza	sexteto		
+573	119	17	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	porque, feitas as cousas así en quente,	11.0	I	3	stanza	sexteto		
+574	119	18	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	millor saen, falando francamente;	11.0	I	3	stanza	sexteto		
+575	119	19	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Estoulle sumamente agradecido	11.0	J	4	stanza	sexteto		
+576	119	20	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	por haberme tal carta dirixido;	11.0	J	4	stanza	sexteto		
+577	119	21	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	pois sendo, como son un iñorante,	11.0	K	4	stanza	sexteto		
+578	119	22	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	só fai eso siñor quen n'é farsante;	11.0	K	4	stanza	sexteto		
+579	119	23	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Non ten qu'agradecerme o que lle dixen	11.0	L	4	stanza	sexteto		
+580	119	24	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	porque sempre a vosté xusticia fixen;	11.0	L	4	stanza	sexteto		
+581	119	25	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	E tocante ó que me di da emigración,	12.0	M	5	stanza	oitava		
+582	119	26	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	respeto, si siñor, súa opinión:	11.0	M	5	stanza	oitava		
+583	119	27	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Rebaixa nos consumos... é probado...	11.0	N	5	stanza	oitava		
+584	119	28	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	co'esto o labrador sai ben librado;	11.0	N	5	stanza	oitava		
+585	119	29	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Qu'os foros se rediman sin tardar...	11.0	Ñ	5	stanza	oitava		
+586	119	30	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	¡ogallá se poidera eso alcanzar!...	11.0	Ñ	5	stanza	oitava		
+587	119	31	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	E podendo libre a pesca tamén ser,	13.0	O	5	stanza	oitava		
+588	119	32	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	veríase a Galicia frolecer;	11.0	O	5	stanza	oitava		
+589	119	33	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Si o desexo que ten, a cumprir chega,	11.0	P	6	stanza	oitava		
+590	119	34	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	xamais lle pagará a rexión gallega;	11.0	P	6	stanza	oitava		
+591	119	35	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Conezo seu xenial, súa pericia	11.0	Q	6	stanza	oitava		
+592	119	36	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	e sei que loitará, si, por Galicia ;	11.0	Q	6	stanza	oitava		
+593	119	37	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	e saíndo, como espero, vencedor,	11.0	R	6	stanza	oitava		
+594	119	38	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	de groria cobriráse meu siñor;	11.0	R	6	stanza	oitava		
+595	119	39	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	¡Qué día de tan gran satisfaución	11.0	R	6	stanza	oitava		
+596	119	40	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	aquil en que tal vexa esta rexión!...	11.0	R	6	stanza	oitava		
+597	119	41	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	Repitolle qu'estou agradecido	11.0	S	7	stanza	no_type		
+598	119	42	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	e perdoe por habé-lo enterrumpido,	11.0	S	7	stanza	no_type		
+599	119	43	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	quedando a tal mercé sempre deudor	11.0	R	7	stanza	no_type		
+600	119	44	Roxelio Lois Estévez	Pelra... antre seixos	Pelra... antre seixos	loipel-01427	o labrego	4.0	-	7	stanza	no_type		
+601	120	1	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—Eu volvo par’á terra,	7.0	a	1	stanza	silva		
+602	120	2	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	A tua muller Antona, ¿qué lle digo?	11.0	B	1	stanza	silva		
+603	120	3	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—Pois, pra non meter guerra,	7.0	a	2	stanza	sétima_lira		
+604	120	4	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Por que non veñan á petar conmigo,	11.0	B	2	stanza	sétima_lira		
+605	120	5	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Olvidarás que foches meu testigo.	11.0	B	2	stanza	sétima_lira		
+606	120	6	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Ó demais... boy á libertade adoito...	11.0	C	2	stanza	sétima_lira		
+607	120	7	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Xa sabes o refrán, meu compañeiro,	11.0	D	2	stanza	sétima_lira		
+608	120	8	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	A libertá primeiro,	7.0	d	2	stanza	sétima_lira		
+609	120	9	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	E mellor que alá bróa, é aquí bizcoito.	11.0	C	2	stanza	sétima_lira		
+610	120	10	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—Mais val aqui, coma quen di solteiro,	11.0	D	3	stanza	cuarteto_lira		
+611	120	11	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Que casado e con fillos	7.0	e	3	stanza	cuarteto_lira		
+612	120	12	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Andar alá, sudando aqueles millos...	11.0	E	3	stanza	cuarteto_lira		
+613	120	13	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	¡Entendo, compañeiro!	7.0	d	3	stanza	cuarteto_lira		
+614	120	14	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—Que como poida se goberne Antona,	11.0	F	4	stanza	silva		
+615	120	15	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	E anque d’ela me doyo,	7.0	g	4	stanza	silva		
+616	120	16	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Como de lonxe nada sey nin oyo...	11.0	G	4	stanza	silva		
+617	120	17	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Quen non sabe, nin ve... sempre perdona.	11.0	F	4	stanza	silva		
+618	120	18	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Cando xa vello sea,	7.0	h	4	stanza	silva		
+619	120	19	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Tornarey c’os meus ósos para á aldea,	11.0	H	4	stanza	silva		
+620	120	20	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Que algo ll’ey de levar â terra nosa:	11.0	I	4	stanza	silva		
+621	120	21	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Mais mentras mozo son, non pode sere	11.0	J	4	stanza	silva		
+622	120	22	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Por que s’é por mullere,	7.0	j	4	stanza	silva		
+623	120	23	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	S’é que Antona está ala, teño aquí á Rosa.	11.0	I	4	stanza	silva		
+624	120	24	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—Esa ch’é á nay d’o año	7.0	k	5	stanza	oitava_lira		
+625	120	25	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Bon Antón de Riaño,	7.0	k	5	stanza	oitava_lira		
+626	120	26	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Pero en verdad che digo	7.0	l	5	stanza	oitava_lira		
+627	120	27	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Que as mulleres son toda-l-o enemigo,	11.0	L	5	stanza	oitava_lira		
+628	120	28	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	E xa qu’esto asi o sea,	7.0	m	5	stanza	oitava_lira		
+629	120	29	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Antr’a nosa y á allea	7.0	m	5	stanza	oitava_lira		
+630	120	30	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Mais ou menos graciosa,	7.0	n	5	stanza	oitava_lira		
+631	120	31	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Pois... muller por muller, val mais á nosa.	11.0	N	5	stanza	oitava_lira		
+632	120	32	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—A nosa é a que nos quer e nós queremos	11.0	Ñ	6	stanza	cuarteto_lira		
+633	120	33	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Que si falta o cariño	7.0	o	6	stanza	cuarteto_lira		
+634	120	34	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Coidando que un-ha pomba tés n’o niño	11.0	O	6	stanza	cuarteto_lira		
+635	120	35	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Un-ha cróbega tés, filla d’os demos.	11.0	Ñ	6	stanza	cuarteto_lira		
+636	120	36	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—A cróbega á cabeza se ll’esmaga	11.0	P	7	stanza	lira		
+637	120	37	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	E c’o á sua vida paga.	7.0	p	7	stanza	lira		
+638	120	38	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	¿Mais d’Antona á pacencia,	7.0	q	7	stanza	lira		
+639	120	39	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Con que lle paga, dime, á tua concencia?	11.0	Q	7	stanza	lira		
+640	120	40	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	¿Que cura d’o seu dor á fonda llaga?	11.0	P	7	stanza	lira		
+641	120	41	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	—Deixate de concencias e delores	11.0	R	8	stanza	sétima_lira		
+642	120	42	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Que non teñen lugare	7.0	s	8	stanza	sétima_lira		
+643	120	43	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Tratando de mulleres e d’amores.	11.0	R	8	stanza	sétima_lira		
+644	120	44	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Qu’ela vexa, se quer, de se curare:	11.0	S	8	stanza	sétima_lira		
+645	120	45	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	E cóntalle que cando eu o tibere	11.0	T	8	stanza	sétima_lira		
+646	120	46	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Xa lle darey con que se precurare,	11.0	S	8	stanza	sétima_lira		
+647	120	47	Rosalía de Castro	¿QUE LLE DIGO?	Follas novas	castro-follas-novas-00161	Y agora, ¡adiós! ¡hastra que Dios quixere!	11.0	T	8	stanza	sétima_lira		
+725	123	1	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Teñ'o peito doído ¡miña rula!	11.0	-	1	stanza	estrofa_sáfica		pode que o autor pretendese pronuncialo como "consolamé"?
+726	123	2	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Perdín da relixón a dolce fe;	11.0	A	1	stanza	estrofa_sáfica		pode que o autor pretendese pronuncialo como "consolamé"?
+727	123	3	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Sint'un cansancio que me vai matando...	11.0	-	1	stanza	estrofa_sáfica		pode que o autor pretendese pronuncialo como "consolamé"?
+728	123	4	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Consolame;	3.0	-	1	stanza	estrofa_sáfica		pode que o autor pretendese pronuncialo como "consolamé"?
+729	123	5	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Consolame co lume dos teus ollos	11.0	-	2	stanza	estrofa_sáfica		
+730	123	6	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Derret'a neve que por min caeu;	11.0	A	2	stanza	estrofa_sáfica		
+731	123	7	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Cur'a melanconía que na ialma	11.0	-	2	stanza	estrofa_sáfica		
+732	123	8	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Se me meteu;	5.0	a	2	stanza	estrofa_sáfica		
+733	123	9	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Consolame cos bicos que pormeten	11.0	-	3	stanza	estrofa_sáfica		
+734	123	10	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Os teus beiciños roxos, de coral,	11.0	B	3	stanza	estrofa_sáfica		
+735	123	11	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Recolle, amorosiña, os meus sospiros,	11.0	-	3	stanza	estrofa_sáfica		
+736	123	12	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Calm'o meu mal;	5.0	b	3	stanza	estrofa_sáfica		
+737	123	13	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Deixa qu'a miña frente no teu seo	11.0	-	4	stanza	estrofa_francisco_de_la_torre		
+738	123	14	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	Descáns'un pouco, deixa, corazón...	11.0	C	4	stanza	estrofa_francisco_de_la_torre		
+739	123	15	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	-Señor, «#déijeme» en paz, que ferv'o pote	11.0	-	4	stanza	estrofa_francisco_de_la_torre		
+740	123	16	R. Ponte	CÁNTIGAS	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04318	i faltall'o melón.	7.0	c	4	stanza	estrofa_francisco_de_la_torre		
+756	125	1	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Doce veciño da verdeante selva,	11.0	-	1	stanza	estrofa_sáfica		
+757	125	2	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Hóspede eterno do Abril florido,	10.0	-	1	stanza	estrofa_sáfica		
+758	125	3	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Vital alento da naiciña Venus ,	11.0	-	1	stanza	estrofa_sáfica		
+759	125	4	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Céfiro brando.	5.0	-	1	stanza	estrofa_sáfica		
+760	125	5	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Se d'ansias miñá-lo amor soubeche,	10.0	-	2	stanza	estrofa_sáfica		
+761	125	6	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Ti, que as queixas de ña voz levache,	10.0	-	2	stanza	estrofa_sáfica		
+762	125	7	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Oie, non temas, dill'á Ninfa miña,	11.0	A	2	stanza	estrofa_sáfica		
+763	125	8	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Dille que morro.	5.0	-	2	stanza	estrofa_sáfica		
+764	125	9	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Filis un tempo meu delor sabía	11.0	A	3	stanza	estrofa_sáfica		
+765	125	10	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Filis un tempo meu delor choraba,	11.0	-	3	stanza	estrofa_sáfica		
+766	125	11	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Quixome un tempo; mais agora temo,	11.0	B	3	stanza	estrofa_sáfica		
+767	125	12	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Temo súas iras.	6.0	a	3	stanza	estrofa_sáfica		
+768	125	13	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Así os Dioses con amor paterno,	10.0	B	4	stanza	estrofa_sáfica		
+769	125	14	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Así os ceos con amor benigno	10.0	-	4	stanza	estrofa_sáfica		
+770	125	15	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Neguen, ó tempo que feliz voares,	10.0	-	4	stanza	estrofa_sáfica		
+771	125	16	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Neves á terra.	5.0	-	4	stanza	estrofa_sáfica		
+772	125	17	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Xamái-lo peso dunha nube parda,	11.0	C	5	stanza	estrofa_sáfica		
+773	125	18	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Cando amañece na elevada cume,	11.0	-	5	stanza	estrofa_sáfica		
+774	125	19	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Toque os teus ombros, nin seu mal granizo	11.0	-	5	stanza	estrofa_sáfica		
+775	125	20	Antonio María de la Iglesia	Ó CÉFIRO	Poesías	igspgc-00735	Fira túas alas.	6.0	c	5	stanza	estrofa_sáfica		
+776	126	1	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	.─Para alá de Cabanas	7.0	a	1	stanza	cantar		
+777	126	2	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	ás catorce semanas	7.0	a	1	stanza	cantar		
+778	126	3	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	unha porca trouxo	6.0	b	1	stanza	cantar		
+779	126	4	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	catorce marranas.	6.0	a	1	stanza	cantar		
+780	126	5	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	.─Tres porcos	3.0	b	2	stanza	octavilla		
+781	126	6	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	seis touciños,	4.0	c	2	stanza	octavilla		
+782	126	7	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	doce patas	4.0	a	2	stanza	octavilla		
+783	126	8	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	e tres fociños,	5.0	c	2	stanza	octavilla		
+784	126	9	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	seis orellas	4.0	-	2	stanza	octavilla		
+785	126	10	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	e tres rabos	4.0	d	2	stanza	octavilla		
+786	126	11	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	bicame no cu	6.0	-	2	stanza	octavilla		
+787	126	12	Xosé Pérez Ballesteros	3.	Cancionero popular gallego	przca2-02652	por moitos anos.	5.0	d	2	stanza	octavilla		
+914	129	1	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	Por máis que sexa probe a miña pruma	11.0	-	1	stanza	romance_arte_maior		
+915	129	2	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	pra honrá-la túa lembranza tan quirida,	11.0	A	1	stanza	romance_arte_maior		
+916	129	3	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	perdoa si o teu sono eterno, hoxe,	11.0	-	1	stanza	romance_arte_maior		
+917	129	4	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	enterrumpo, cantora de Galicia ;	11.0	A	1	stanza	romance_arte_maior		
+918	129	5	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	Ofercerche, de Estrugas , unha folla	11.0	-	2	stanza	romance_arte_maior		
+919	129	6	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	é soio Rosalía meu desexo...	11.0	B	2	stanza	romance_arte_maior		
+920	129	7	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	o que dá do que tén, fai xa dabondo...	11.0	-	2	stanza	romance_arte_maior		
+921	129	8	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	Eu frores con que honrarte non as teño;	11.0	B	2	stanza	romance_arte_maior		
+922	129	9	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	Pra sempre a voz se apagou,	8.0	c	3	stanza	quintilla		
+923	129	10	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	nista rexión feiticeira,	8.0	d	3	stanza	quintilla		
+924	129	11	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	da aveciña máis palreira	8.0	d	3	stanza	quintilla		
+925	129	12	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	que Dios no mundo creou	8.0	c	3	stanza	quintilla		
+926	129	13	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	pra trinar, do Sar , á beira;	8.0	d	3	stanza	quintilla		
+927	129	14	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	Por iso os campos tristeiros	8.0	e	4	stanza	quintilla		
+928	129	15	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	están e múcha-las frores...	8.0	f	4	stanza	quintilla		
+929	129	16	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	calaron os reiseñores	8.0	f	4	stanza	quintilla		
+930	129	17	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	e os labregos nos turreiros	8.0	e	4	stanza	quintilla		
+931	129	18	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	non beilan cos seus amores;	8.0	f	4	stanza	quintilla		
+932	129	19	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	A gaita, os mélidos sons	8.0	g	5	stanza	quintilla		
+933	129	20	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	trocou por tristes xemidos...	8.0	h	5	stanza	quintilla		
+934	129	21	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	chegan ós nosos ouvidos	8.0	h	5	stanza	quintilla		
+935	129	22	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	─dos galaicos curazóns─	8.0	g	5	stanza	quintilla		
+936	129	23	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	os postrimeiros laídos;	8.0	h	5	stanza	quintilla		
+937	129	24	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	Tal perda é de lamentar...	8.0	i	6	stanza	quintilla		
+938	129	25	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	pois morta, xa, Rosalía ,	8.0	j	6	stanza	quintilla		
+939	129	26	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	no ceo da Poesía	8.0	j	6	stanza	quintilla		
+940	129	27	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	deixa un astro de alumar	8.0	i	6	stanza	quintilla		
+941	129	28	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	que a moitos ecriusaría;	8.0	j	6	stanza	quintilla		
+942	129	29	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	¿Quén, de hoxe máis, as súas trobas	11.0	K	7	stanza	quintilla		
+943	129	30	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	oucirá sen saloucar	8.0	i	7	stanza	quintilla		
+944	129	31	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	nin lerá, sen esbagoar,	8.0	i	7	stanza	quintilla		
+945	129	32	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	as sintidas Follas Novas	8.0	k	7	stanza	quintilla		
+946	129	33	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	que deixou pra nos honrar?.	8.0	i	7	stanza	quintilla		
+947	129	34	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	A galaica rexión, berce de frores	11.0	-	8	stanza	romance_arte_maior		
+948	129	35	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	da que foi ispirada poetisa,	11.0	L	8	stanza	romance_arte_maior		
+949	129	36	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	xamais volverá a oucire, por desgrácea,	11.0	-	8	stanza	romance_arte_maior		
+950	129	37	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	os sobrimes acordes da súa lira;	12.0	L	8	stanza	romance_arte_maior		
+951	129	38	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	¡Descansa, Reiseñor, que a vella Soevia	12.0	-	9	stanza	romance_arte_maior		
+952	129	39	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	no'esquence os teus Cantares predileutos,	11.0	M	9	stanza	romance_arte_maior		
+953	129	40	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	e a seguranza tén, de que seus fillos	11.0	-	9	stanza	romance_arte_maior		
+954	129	41	Roxelio Lois Estévez	Ó reiseñor gallego	Estrugas. Libro de versos en gallego	loiest-00869	alaudan túa lembranza con respeto.	12.0	M	9	stanza	romance_arte_maior		
+998	132	1	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Ten Adelaid' un corpo moi garrido,	11.0	-	1	stanza	cuarteto_lira		
+999	132	2	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Corpo dun serafín;	7.0	a	1	stanza	cuarteto_lira		
+1000	132	3	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Ten un cabelo limp'e relumbrante	11.0	-	1	stanza	cuarteto_lira		
+1001	132	4	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Com'ó mesmo robí;	7.0	a	1	stanza	cuarteto_lira		
+1002	132	5	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Son os seus ollos bálsamo que cura	11.0	-	2	stanza	cuarteto_lira		
+1003	132	6	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	D'amor o frenesí;	7.0	a	2	stanza	cuarteto_lira		
+1004	132	7	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Per'as súas miradas qu'astr'escaldan...	11.0	-	2	stanza	cuarteto_lira		
+1005	132	8	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Non che son para ti;	7.0	a	2	stanza	cuarteto_lira		
+1006	132	9	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Ten unhas maus tan brancas com'a neve,	11.0	-	3	stanza	cuarteto_lira		
+1007	132	10	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Uns labios de carmín,	7.0	a	3	stanza	cuarteto_lira		
+1008	132	11	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Unhas mexillas que parecen froles,	11.0	-	3	stanza	cuarteto_lira		
+1009	132	12	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Un aire de alelí...	7.0	a	3	stanza	cuarteto_lira		
+1010	132	13	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Son dun ánxel do ceo os seus modales;	11.0	-	4	stanza	cuarteto_lira		
+1011	132	14	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Ela é unh'estrel'en fin;	7.0	a	4	stanza	cuarteto_lira		
+1012	132	15	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Pero tóda-las prendas qu'ela teña...	11.0	-	4	stanza	cuarteto_lira		
+1013	132	16	Manuel Marcos Santos	NON TE UNTES;	Risas y lágrimas. Poesías	msaris-01567	Non che son para ti.	7.0	a	4	stanza	cuarteto_lira		
+1014	133	1	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Resolla, Galicia !	6.0	-	1	stanza	octavilla		
+1015	133	2	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	que o ánxel da fama	6.0	a	1	stanza	octavilla		
+1016	133	3	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	teus fastos procrama	6.0	a	1	stanza	octavilla		
+1017	133	4	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	nos campos da honor;	6.0	b	1	stanza	octavilla		
+1018	133	5	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	empina túa testa	6.0	c	1	stanza	octavilla		
+1019	133	6	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	que a groria abrilanta.	6.0	d	1	stanza	octavilla		
+1020	133	7	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	As sombras espanta	6.0	d	1	stanza	octavilla		
+1021	133	8	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	do teu arredor.	6.0	b	1	stanza	octavilla		
+1022	133	9	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Impávidos celtas!,	6.0	c	2	stanza	octavilla		
+1023	133	10	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	s'a patria padece	6.0	e	2	stanza	octavilla		
+1024	133	11	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¿Qué fillo s'esquece	6.0	e	2	stanza	octavilla		
+1025	133	12	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	d'erguer seu valer?...	6.0	f	2	stanza	octavilla		
+1026	133	13	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Cál zoan os raios,	6.0	-	2	stanza	octavilla		
+1027	133	14	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	corred'á vitoria,	6.0	g	2	stanza	octavilla		
+1028	133	15	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	qu'esperta na groria	6.0	g	2	stanza	octavilla		
+1029	133	16	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	quen sabe morrer!...	6.0	f	2	stanza	octavilla		
+1030	133	17	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Gallegos! ¡ás armas!	6.0	-	3	stanza	setina		
+1031	133	18	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡ós campos voemos!	6.0	h	3	stanza	setina		
+1032	133	19	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	con sangue afoguemos	6.0	h	3	stanza	setina		
+1033	133	20	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	o impuro tirán.	6.0	i	3	stanza	setina		
+1034	133	21	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	Da santa Xustiza	6.0	-	3	stanza	setina		
+1035	133	22	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	o himno entonado	6.0	-	3	stanza	setina		
+1036	133	23	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	de mostros o chan.	6.0	i	3	stanza	setina		
+1037	133	24	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Erguede a bandeira	6.0	-	4	stanza	octavilla		
+1038	133	25	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	escadras de Brigo !	6.0	j	4	stanza	octavilla		
+1039	133	26	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Non conte o enemigo	6.0	j	4	stanza	octavilla		
+1040	133	27	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	quen seipa lidar!	6.0	k	4	stanza	octavilla		
+1041	133	28	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	O lume dos héroes	6.0	l	4	stanza	octavilla		
+1042	133	29	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	resgarde na mente	6.0	l	4	stanza	octavilla		
+1043	133	30	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	quen queira súa frente	6.0	l	4	stanza	octavilla		
+1044	133	31	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	cun lauro entrenzar.	6.0	k	4	stanza	octavilla		
+1045	133	32	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡Primeiro que nada	6.0	-	5	stanza	octavilla		
+1046	133	33	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	gallegos sexamos!	6.0	m	5	stanza	octavilla		
+1047	133	34	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡en pouco teñamos	6.0	m	5	stanza	octavilla		
+1048	133	35	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	a vida, por Dios!...	6.0	n	5	stanza	octavilla		
+1049	133	36	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	Si a sorte treidora	6.0	-	5	stanza	octavilla		
+1050	133	37	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	nos fose este día;	6.0	ñ	5	stanza	octavilla		
+1051	133	38	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¿Quen sofr'a estranxía?	6.0	ñ	5	stanza	octavilla		
+1052	133	39	Francisco María de la Iglesia	A BÉLICA GALLEGA.	Do mar e da terra	iglmar-00657	¡ Medúleo con nós!	6.0	n	5	stanza	octavilla		
+1129	135	1	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	O siñor Farruco Leiros ,	8.0	a	1	stanza	redondilla		
+1130	135	2	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	a San Crispín da Gorrina	8.0	b	1	stanza	redondilla		
+1131	135	3	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	foi quen mais devoción tiña	8.0	b	1	stanza	redondilla		
+1132	135	4	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	antre tod'os zapateiros;	8.0	a	1	stanza	redondilla		
+1133	135	5	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	O luns, pola mañán cedo,	8.0	c	2	stanza	redondilla		
+1134	135	6	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	vistía limp'a camisa	8.0	d	2	stanza	redondilla		
+1135	135	7	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	e marchaba ouxir a misa	8.0	d	2	stanza	redondilla		
+1136	135	8	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	ó San Baco do Penedo ;	8.0	c	2	stanza	redondilla		
+1137	135	9	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	I o tal día festexaba	8.0	e	3	stanza	redondilla		
+1138	135	10	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	con augardente d'anís,	8.0	f	3	stanza	redondilla		
+1139	135	11	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	e tamén da do País	8.0	f	3	stanza	redondilla		
+1140	135	12	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	dende que viño tomaba;	8.0	e	3	stanza	redondilla		
+1141	135	13	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	I así con grande pracer,	8.0	g	4	stanza	redondilla		
+1142	135	14	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	na compañía cicais	8.0	h	4	stanza	redondilla		
+1143	135	15	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	doutros camaradas máis,	8.0	h	4	stanza	redondilla		
+1144	135	16	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	pasaba o día en beber;	8.0	g	4	stanza	redondilla		
+1145	135	17	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	Pro, querendo celebrar	8.0	i	5	stanza	redondilla		
+1146	135	18	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	certa vez o dito santo,	8.0	j	5	stanza	redondilla		
+1147	135	19	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	contan qu'empinara tanto	8.0	j	5	stanza	redondilla		
+1148	135	20	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	qu'os boches poido abrasar;	8.0	i	5	stanza	redondilla		
+1149	135	21	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	I ó vé-lo calamucano,	8.0	k	6	stanza	redondilla		
+1150	135	22	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	case qu'os pulmós vertendo,	8.0	l	6	stanza	redondilla		
+1151	135	23	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	a muller marchou correndo	8.0	l	6	stanza	redondilla		
+1152	135	24	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	na busca do ceruxano	8.0	k	6	stanza	redondilla		
+1153	135	25	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	I o físeco de contado	8.0	m	7	stanza	redondilla		
+1154	135	26	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	qu'o veu de tal modo, dixo:	8.0	n	7	stanza	redondilla		
+1155	135	27	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	─Non hai remédeo; de fixo	8.0	n	7	stanza	redondilla		
+1156	135	28	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	que desta morre queimado.	8.0	m	7	stanza	redondilla		
+1157	135	29	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	Mais o borracho que tiña	8.0	ñ	8	stanza	copla_castelá		
+1158	135	30	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	de eisistencia algúns momentos,	8.0	o	8	stanza	copla_castelá		
+1159	135	31	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	acabandolle os alentos	8.0	o	8	stanza	copla_castelá		
+1160	135	32	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	dixolle ó médeco eixiña:	8.0	ñ	8	stanza	copla_castelá		
+1161	135	33	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	─Premitame lle decir...	8.0	p	8	stanza	copla_castelá		
+1162	135	34	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	que non me importa morrer;	8.0	q	8	stanza	copla_castelá		
+1163	135	35	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	¡O que sinto é non poder	8.0	q	8	stanza	copla_castelá		
+1164	135	36	Cesáreo López Pinal	UN DESAHUCIADO	Fábulas i epigramas	mon000-01562	xa por máis tempo vivir!	8.0	p	8	stanza	copla_castelá		
+1165	136	1	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Escritores d'afora que ó gallego	11.0	A	1	stanza	oitava		
+1166	136	2	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	como tipo de mofa presentades,	11.0	B	1	stanza	oitava		
+1167	136	3	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	e saber a verdá non precurades	11.0	B	1	stanza	oitava		
+1168	136	4	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	antes de darlle á pruma un vil emprego,	11.0	A	1	stanza	oitava		
+1169	136	5	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	vide aquí, a aprender que vos guiades	11.0	B	1	stanza	oitava		
+1170	136	6	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	por un rutinarismo falso e cego;	11.0	A	1	stanza	oitava		
+1171	136	7	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	O gallego, xa fóra, xa en Galicia ,	11.0	C	1	stanza	oitava		
+1172	136	8	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	gana honores con quen lle fai xusticia;	11.0	C	1	stanza	oitava		
+1173	136	9	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Ao burlarvos dun probe que precura	11.0	D	2	stanza	oitava_real		
+1174	136	10	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	traballar pra vivir nalgún ofíceo,	11.0	E	2	stanza	oitava_real		
+1175	136	11	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	¿ó traballo, queredes por ventura,	11.0	D	2	stanza	oitava_real		
+1176	136	12	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	negarlle a proteución que dais ó víceo?	11.0	E	2	stanza	oitava_real		
+1177	136	13	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Quen ó traballo honra ten cordura,	11.0	D	2	stanza	oitava_real		
+1178	136	14	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	quen pensa doutro modo non ten xuíceo;	11.0	E	2	stanza	oitava_real		
+1179	136	15	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Ademais, coucearía como un mulo	11.0	F	2	stanza	oitava_real		
+1180	136	16	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	quen xuzgase a Madrid por ver un chulo;	11.0	F	2	stanza	oitava_real		
+1181	136	17	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Traspasando colados e lameiras	11.0	G	3	stanza	oitava_real		
+1182	136	18	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	polo inverno, sin medo á neve fría,	11.0	H	3	stanza	oitava_real		
+1183	136	19	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	cunhas códeas de pan nas faltriqueiras,	11.0	G	3	stanza	oitava_real		
+1184	136	20	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	a pasar van n'escola tod'o día,	11.0	H	3	stanza	oitava_real		
+1185	136	21	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	dende os fillos das probes cortelleiras	11.0	G	3	stanza	oitava_real		
+1186	136	22	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	astra o que herda facenda e fidalguía;	11.0	H	3	stanza	oitava_real		
+1187	136	23	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	E si tanto gallego hai de proveito	11.0	I	3	stanza	oitava_real		
+1188	136	24	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	é por ler i escribir todos afeito;	11.0	I	3	stanza	oitava_real		
+1189	136	25	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Nas costumes de mozo é moderado;	11.0	J	4	stanza	sétima		
+1190	136	26	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	entusiasta é nas súas alegrías;	11.0	K	4	stanza	sétima		
+1191	136	27	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	da muller sempre é doce namorado,	11.0	J	4	stanza	sétima		
+1192	136	28	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	e co mesmo poder manexa o arado	11.0	J	4	stanza	sétima		
+1193	136	29	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	qu'a moca, s'á mau vén, nas romarías;	11.0	K	4	stanza	sétima		
+1194	136	30	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	que onde loita un gallego frente a frente	11.0	L	4	stanza	sétima		
+1195	136	31	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	non hai naide que sea máis valente;	11.0	L	4	stanza	sétima		
+1196	136	32	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Ese amor ó seu lar, en donde aniña	11.0	M	5	stanza	oitava_real		
+1197	136	33	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	xa a muller, xa chegada parentela,	11.0	N	5	stanza	oitava_real		
+1198	136	34	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	fai que sinta as tristuras da morriña	11.0	M	5	stanza	oitava_real		
+1199	136	35	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	cando lonxe da terra pensa nela;	11.0	N	5	stanza	oitava_real		
+1200	136	36	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	O amor que ten ó seu ben s'adiviña	11.0	M	5	stanza	oitava_real		
+1201	136	37	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	na propiedade, ó ver tanta parcela;	11.0	N	5	stanza	oitava_real		
+1202	136	38	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	porque sempre a un gallego é preferente	11.0	Ñ	5	stanza	oitava_real		
+1203	136	39	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	ser pequeno señor, a gran sirviente;	11.0	Ñ	5	stanza	oitava_real		
+1204	136	40	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	Relixioso, filósofo e honrado,	11.0	O	6	stanza	oitava		
+1205	136	41	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	temeroso da cúrea e da xusticia,	11.0	P	6	stanza	oitava		
+1206	136	42	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	tal as fai tal as pensa, con malicia,	11.0	P	6	stanza	oitava		
+1207	136	43	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	e por eso é mui pouco confiado;	11.0	O	6	stanza	oitava		
+1208	136	44	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	En listeza non cede un solo grado	11.0	O	6	stanza	oitava		
+1209	136	45	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	a calquera de fóra de Galicia ;	11.0	P	6	stanza	oitava		
+1210	136	46	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	que hai algún paisaniño pola aldea	11.0	Q	6	stanza	oitava		
+1211	136	47	Xesús Rodríguez López	O GALLEGO	Pasaxeiras. Colección de poesías gallegas	rdrpas-04821	que lla pega ó que máis sabido sea.	11.0	Q	6	stanza	oitava		
+1230	139	1	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Neniña d'olliños craros,	8.0	-	1	stanza	seguidilla_composta		
+1231	139	2	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	pomba sinxela,	5.0	a	1	stanza	seguidilla_composta		
+1232	139	3	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	¿dásm'unha cunca d'auga?	7.0	-	1	stanza	seguidilla_composta		
+1233	139	4	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Si, ven por ela.	5.0	a	1	stanza	seguidilla_composta		
+1234	139	5	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Pois abr'a porta.	5.0	b	1	stanza	seguidilla_composta		
+1235	139	6	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Eso non, pero hai fonte	7.0	-	1	stanza	seguidilla_composta		
+1236	139	7	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	dentro da horta.	5.0	b	1	stanza	seguidilla_composta		
+1237	139	8	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─A font'está moi baixa,	7.0	-	2	stanza	seguidilla_composta		
+1238	139	9	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	mollarme podo.	5.0	c	2	stanza	seguidilla_composta		
+1239	139	10	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Pois ponte de fociños	7.0	d	2	stanza	seguidilla_composta		
+1240	139	11	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	e beb'a modo.	5.0	c	2	stanza	seguidilla_composta		
+1241	139	12	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─¡Corno, contigo!	5.0	d	2	stanza	seguidilla_composta		
+1242	139	13	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	dáma ti qu'unha sede	7.0	-	2	stanza	seguidilla_composta		
+1243	139	14	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	teño, qu'esligo.	5.0	d	2	stanza	seguidilla_composta		
+1244	139	15	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Non podo qu'estou sola.	7.0	-	3	stanza	seguidilla_composta		
+1245	139	16	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Millor roxiña.	5.0	e	3	stanza	seguidilla_composta		
+1246	139	17	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─¡Ai, sola con un home!...	7.0	f	3	stanza	seguidilla_composta		
+1247	139	18	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Baixa, abr'axiña.	5.0	e	3	stanza	seguidilla_composta		
+1248	139	19	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Ben, si te colle	5.0	f	3	stanza	seguidilla_composta		
+1249	139	20	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	meu pai, dách'unha tunda	7.0	-	3	stanza	seguidilla_composta		
+1250	139	21	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	Bras , que te tolle.	5.0	f	3	stanza	seguidilla_composta		
+1251	139	22	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	Bule ben, bebe, e logo	7.0	-	4	stanza	seguidilla_composta		
+1252	139	23	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	vaite lixeiro.	5.0	g	4	stanza	seguidilla_composta		
+1253	139	24	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Pois dálle ti saúde,	7.0	-	4	stanza	seguidilla_composta		
+1254	139	25	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	bebe promeiro.	5.0	g	4	stanza	seguidilla_composta		
+1255	139	26	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Sede non teño.	5.0	g	4	stanza	seguidilla_composta		
+1256	139	27	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Destonces non me presta	7.0	-	4	stanza	seguidilla_composta		
+1257	139	28	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	¡levem'o deño!	5.0	g	4	stanza	seguidilla_composta		
+1258	139	29	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Xa bebín, bebe e vaite	7.0	-	5	stanza	seguidilla_composta		
+1259	139	30	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	calad'o pico.	5.0	h	5	stanza	seguidilla_composta		
+1260	139	31	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Endebén, que bebendo	7.0	g	5	stanza	seguidilla_composta		
+1261	139	32	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	dareich'un bico.	5.0	h	5	stanza	seguidilla_composta		
+1262	139	33	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Non, eso nunca...	5.0	i	5	stanza	seguidilla_composta		
+1263	139	34	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─A boca aquí puxeches,	7.0	j	5	stanza	seguidilla_composta		
+1264	139	35	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	dincho... na cunca.	5.0	i	5	stanza	seguidilla_composta		
+1265	139	36	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	¡Boite! ¡Vaia unha chiste!	7.0	-	6	stanza	seguidilla_composta		
+1266	139	37	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Destonces dámo...	5.0	k	6	stanza	seguidilla_composta		
+1267	139	38	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Vaite, Bras , non m'atentes,	7.0	j	6	stanza	seguidilla_composta		
+1268	139	39	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	mira que chamo.	5.0	k	6	stanza	seguidilla_composta		
+1269	139	40	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	─Non teño medo;	5.0	l	6	stanza	seguidilla_composta		
+1270	139	41	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	teu pai non vén aínda	7.0	-	6	stanza	seguidilla_composta		
+1271	139	42	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	pois é moi cedo.	5.0	l	6	stanza	seguidilla_composta		
+1272	139	43	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	Si Bras chegou a punto	7.0	-	7	stanza	seguidilla_composta		
+1273	139	44	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	de conseguí-lo,	6.0	m	7	stanza	seguidilla_composta		
+1274	139	45	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	non o sei; solo entrambos	7.0	-	7	stanza	seguidilla_composta		
+1275	139	46	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	poden decí-lo.	5.0	m	7	stanza	seguidilla_composta		
+1276	139	47	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	El é machaca:	5.0	n	7	stanza	seguidilla_composta		
+1277	139	48	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	e, probe que pedicha	7.0	-	7	stanza	seguidilla_composta		
+1278	139	49	Benito Losada Astray	A CUNCA D'AUGA	Poesías [en galego e castelán]	lospoe-00903	codelo que saca.	6.0	n	7	stanza	seguidilla_composta		
+1295	141	1	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Berdusido anque un lugar	8.0	a	1	stanza	espinela		
+1296	141	2	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	fuche sempre de proveito	8.0	b	1	stanza	espinela		
+1297	141	3	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Hoxe con mellor dereito	8.0	b	1	stanza	espinela		
+1298	141	4	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	te podes deso alabar:	8.0	a	1	stanza	espinela		
+1299	141	5	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	moito che ten que envexar	8.0	a	1	stanza	espinela		
+1300	141	6	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	as terras de este partido,	8.0	c	1	stanza	espinela		
+1301	141	7	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	pois un fillo tan querido	8.0	c	1	stanza	espinela		
+1302	141	8	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	un ser tan novo che dá	8.0	d	1	stanza	espinela		
+1303	141	9	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	que non parece que é xa	8.0	d	1	stanza	espinela		
+1304	141	10	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Berdusido , Berdusido	8.0	c	1	stanza	espinela		
+1305	141	11	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	¿Canto outras terras que ves	8.0	e	2	stanza	espinela		
+1306	141	12	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	que dan bo trigo e bo millo	8.0	f	2	stanza	espinela		
+1307	141	13	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	darían por ter un fillo	8.0	f	2	stanza	espinela		
+1308	141	14	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	garrido, como ti tés?	8.0	e	2	stanza	espinela		
+1309	141	15	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Excusas máis corrachés	8.0	e	2	stanza	espinela		
+1310	141	16	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	e xoeles para pores,	8.0	g	2	stanza	espinela		
+1311	141	17	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	raia entre as terras mellores	8.0	g	2	stanza	espinela		
+1312	141	18	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	porque ningunha acharás	8.0	h	2	stanza	espinela		
+1313	141	19	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	tan guapa que hoxe estás	8.0	h	2	stanza	espinela		
+1314	141	20	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	con tod'os teus arredores;	8.0	g	2	stanza	espinela		
+1315	141	21	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Tendo, pois, por fillo un home	8.0	i	3	stanza	espinela		
+1316	141	22	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	de tan gran merecemento	8.0	j	3	stanza	espinela		
+1317	141	23	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	o seu nobre nacemento	8.0	j	3	stanza	espinela		
+1318	141	24	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	basta para darche nome;	8.0	i	3	stanza	espinela		
+1319	141	25	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Xa ninguén na boca tome	8.0	i	3	stanza	espinela		
+1320	141	26	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	que non es moi conocido	8.0	k	3	stanza	espinela		
+1321	141	27	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Lugar, pois se o teu Garrido	8.0	k	3	stanza	espinela		
+1322	141	28	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Fruxe do teu terrón é,	8.0	l	3	stanza	espinela		
+1323	141	29	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	non hai razón para que	8.0	l	3	stanza	espinela		
+1324	141	30	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	non te chames Berdusido ;	8.0	k	3	stanza	espinela		
+1325	141	31	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	Eu vexo que ese siñor	8.0	m	4	stanza	espinela		
+1326	141	32	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	é das vertús un tesouro	8.0	n	4	stanza	espinela		
+1327	141	33	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	é Garrido como un ouro	8.0	n	4	stanza	espinela		
+1328	141	34	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	é de Galicia unha fror:	8.0	m	4	stanza	espinela		
+1329	141	35	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	tenlle ós pobres moito amor	8.0	m	4	stanza	espinela		
+1330	141	36	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	é moi sabio entre os Doutores	8.0	ñ	4	stanza	espinela		
+1331	141	37	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	é un Bispo dos mellores;	8.0	ñ	4	stanza	espinela		
+1332	141	38	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	e pois no terruño teu	8.0	o	4	stanza	espinela		
+1333	141	39	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	tal ramallete naceu	8.0	o	4	stanza	espinela		
+1334	141	40	Diego Antonio Cernadas y Castro	GLOSA	El idioma gallego, su antigüedad y vida	igsig1-04388	chamate xardín de frores.	8.0	ñ	4	stanza	espinela		
+1335	142	1	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Tiveron que pasar douscentos anos	11.0	A	1	stanza	cuarteto		
+1336	142	2	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Pra qu'en Ourense honrasen a túa hestoria;	12.0	B	1	stanza	cuarteto		
+1337	142	3	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	¡Dous sigros pra facer xusticia á groria,	11.0	B	1	stanza	cuarteto		
+1338	142	4	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Que limpa ven brilar pobos estranos!	11.0	A	1	stanza	cuarteto		
+1339	142	5	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Naciche eiquí: os ceos soberanos	11.0	A	2	stanza	cuarteto		
+1340	142	6	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Deronche, pra que fose mor vitoria,	11.0	B	2	stanza	cuarteto		
+1341	142	7	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Fonda cencia, vertú, xenio e mamoria	11.0	B	2	stanza	cuarteto		
+1342	142	8	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Pra escoller as verdás entr'os enganos;	11.0	A	2	stanza	cuarteto		
+1343	142	9	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Teu xeneral saber dabondo proba,	11.0	C	3	stanza	terceto		
+1344	142	10	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Que de Dios á túa cencia recibiche,	12.0	D	3	stanza	terceto		
+1345	142	11	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Sendo luceiro dunha idea nova,	11.0	C	3	stanza	terceto		
+1346	142	12	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	Adiantandote ó sigro en que viviche:	11.0	D	4	stanza	terceto		
+1347	142	13	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	¡¡Que non teñas túas cinsas nunha cova	12.0	C	4	stanza	terceto		
+1348	142	14	Valentín Lamas Carvajal	EN CASDEMIRO	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00822	D'acurrunchada aldea onde naciche!!	11.0	D	4	stanza	terceto		
+1534	146	1	Xosé Pérez Ballesteros	34.	Cancionero popular gallego	przca3-03574	Sempre suspirei de moza	8.0	-	1	stanza	cantar		
+1535	146	2	Xosé Pérez Ballesteros	34.	Cancionero popular gallego	przca3-03574	por un guapo labrador;	8.0	a	1	stanza	cantar		
+1536	146	3	Xosé Pérez Ballesteros	34.	Cancionero popular gallego	przca3-03574	¡agora tamén o teño	8.0	-	1	stanza	cantar		
+1537	146	4	Xosé Pérez Ballesteros	34.	Cancionero popular gallego	przca3-03574	borrachón e xugador!	8.0	a	1	stanza	cantar		
+1548	148	1	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	Día de festa,	5.0	-	1	stanza	romancillo		
+1549	148	2	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	día de troula,	5.0	a	1	stanza	romancillo		
+1550	148	3	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	tocan as campas,	5.0	-	1	stanza	romancillo		
+1551	148	4	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	os fogos sonan,	5.0	a	1	stanza	romancillo		
+1552	148	5	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	toca o pandeiro	5.0	b	1	stanza	romancillo		
+1553	148	6	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	e a gaita tola.	5.0	a	1	stanza	romancillo		
+1554	148	7	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	Brincan os nenos	5.0	b	1	stanza	romancillo		
+1555	148	8	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	cantan as mozas,	5.0	a	1	stanza	romancillo		
+1556	148	9	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	berran os mozos	5.0	-	1	stanza	romancillo		
+1557	148	10	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	e todos gozan.	5.0	a	1	stanza	romancillo		
+1558	148	11	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	Eu son o triste;	5.0	c	1	stanza	romancillo		
+1559	148	12	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	miña alma soia	5.0	a	1	stanza	romancillo		
+1560	148	13	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	namentras ríen	5.0	c	1	stanza	romancillo		
+1561	148	14	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	de loito chora.	5.0	a	1	stanza	romancillo		
+1562	148	15	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	Día de festa,	5.0	-	1	stanza	romancillo		
+1563	148	16	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	día de troula,	5.0	a	1	stanza	romancillo		
+1564	148	17	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	día cativo,	5.0	-	1	stanza	romancillo		
+1565	148	18	Juan Barcia Caballero	Rimas	Rimas	brcrim-00464	¡vaite e non volvas!	5.0	a	1	stanza	romancillo		
+1566	149	1	Roxelio Lois Estévez	Fabas e Castañas. Libro de versos en gallego y castellano	Fabas e Castañas. Libro de versos en gallego y castellano	loifab-04578	Tiñate por home honrado,	8.0	a	1	stanza	quintilla		
+1567	149	2	Roxelio Lois Estévez	Fabas e Castañas. Libro de versos en gallego y castellano	Fabas e Castañas. Libro de versos en gallego y castellano	loifab-04578	Pero a comprender cheguei	8.0	b	1	stanza	quintilla		
+1568	149	3	Roxelio Lois Estévez	Fabas e Castañas. Libro de versos en gallego y castellano	Fabas e Castañas. Libro de versos en gallego y castellano	loifab-04578	Que soio eres un ousado,	8.0	a	1	stanza	quintilla		
+1569	149	4	Roxelio Lois Estévez	Fabas e Castañas. Libro de versos en gallego y castellano	Fabas e Castañas. Libro de versos en gallego y castellano	loifab-04578	O birbón máis escachado	8.0	a	1	stanza	quintilla		
+1570	149	5	Roxelio Lois Estévez	Fabas e Castañas. Libro de versos en gallego y castellano	Fabas e Castañas. Libro de versos en gallego y castellano	loifab-04578	E un treidor de mala lei.	8.0	b	1	stanza	quintilla		
+1571	150	1	Alberto García Ferreiro	Volvoretas	Volvoretas	gcivol-01357	Dademe reiseñores que me canten,	11.0	A	1	stanza	sexteto		
+1572	150	2	Alberto García Ferreiro	Volvoretas	Volvoretas	gcivol-01357	apertas de mulleres que m'adoren,	11.0	B	1	stanza	sexteto		
+1573	150	3	Alberto García Ferreiro	Volvoretas	Volvoretas	gcivol-01357	viño do Rhin que m'enardeza a sangue	11.0	A	1	stanza	sexteto		
+1574	150	4	Alberto García Ferreiro	Volvoretas	Volvoretas	gcivol-01357	i olente azahar que m'estimule ó goce,	13.0	B	1	stanza	sexteto		
+1575	150	5	Alberto García Ferreiro	Volvoretas	Volvoretas	gcivol-01357	e xa non quero sol nin alboradas	11.0	-	1	stanza	sexteto		
+1576	150	6	Alberto García Ferreiro	Volvoretas	Volvoretas	gcivol-01357	nin máis cobizo qu'o negror da noite.	11.0	B	1	stanza	sexteto		
+1706	156	1	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Cruzando rápeda aceiras	8.0	a	1	stanza	redondilla		
+1707	156	2	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	e dando catro bordadas	8.0	b	1	stanza	redondilla		
+1708	156	3	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	van as que, por moi saladas,	8.0	b	1	stanza	redondilla		
+1709	156	4	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	eu chamarei as saleiras;	8.0	a	1	stanza	redondilla		
+1710	156	5	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Cando a lús crepuscular	8.0	c	2	stanza	redondilla		
+1711	156	6	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	puxo fin a seu texer	8.0	d	2	stanza	redondilla		
+1712	156	7	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	podense admirar e ver	8.0	d	2	stanza	redondilla		
+1713	156	8	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	feitas un brazo de mar;	8.0	c	2	stanza	redondilla		
+1714	156	9	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Pro, ¡cómo nola espeta	8.0	e	3	stanza	redondilla		
+1715	156	10	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	no precio da súa sal!	8.0	f	3	stanza	redondilla		
+1716	156	11	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	a uns vende a arroba a real	8.0	f	3	stanza	redondilla		
+1717	156	12	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	e a outras lla cobr'a peseta;	8.0	e	3	stanza	redondilla		
+1718	156	13	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	A aquel lle dá a que derrama,	8.0	g	4	stanza	redondilla		
+1719	156	14	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	a este lle mete sal sosa,	8.0	h	4	stanza	redondilla		
+1720	156	15	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	e ás veces é tan rumbosa	8.0	h	4	stanza	redondilla		
+1721	156	16	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	qu'astra leva a sal á cama;	8.0	g	4	stanza	redondilla		
+1722	156	17	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Da sabrosa mercancía	8.0	i	5	stanza	redondilla		
+1723	156	18	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	non dá ó que moito s'apura,	8.0	j	5	stanza	redondilla		
+1724	156	19	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	ni ó que lla axusta na rúa,	8.0	j	5	stanza	redondilla		
+1725	156	20	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	nin ó qu'a merca de día;	8.0	i	5	stanza	redondilla		
+1726	156	21	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Nin lle pracen parroquianos	8.0	k	6	stanza	redondilla		
+1727	156	22	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	qu'inda axustando a boa fe	8.0	l	6	stanza	redondilla		
+1728	156	23	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	sean da cachola ó pé	8.0	l	6	stanza	redondilla		
+1729	156	24	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	os futuros soberanos;	8.0	k	6	stanza	redondilla		
+1730	156	25	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Segura da venda vai	8.0	m	7	stanza	redondilla		
+1731	156	26	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	pregoando e non vendendo	8.0	n	7	stanza	redondilla		
+1732	156	27	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	porqu'a sal vaia lambendo	8.0	n	7	stanza	redondilla		
+1733	156	28	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	sòlo o que lavita trai;	8.0	m	7	stanza	redondilla		
+1734	156	29	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Si á zurda torce o fuciño	8.0	ñ	8	stanza	redondilla		
+1735	156	30	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	é qu'a brusa presinteu,	8.0	o	8	stanza	redondilla		
+1736	156	31	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	si á dereita sonrieu	8.0	o	8	stanza	redondilla		
+1737	156	32	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	pasa alguén con máis aliño;	8.0	ñ	8	stanza	redondilla		
+1738	156	33	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	E derritindo a sal toda	8.0	p	9	stanza	redondilla		
+1739	156	34	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	á beira do capital	8.0	q	9	stanza	redondilla		
+1740	156	35	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	chega un día en que sin sal	8.0	q	9	stanza	redondilla		
+1741	156	36	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	astra perdeu a da voda;	8.0	p	9	stanza	redondilla		
+1742	156	37	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	Entón vendo acongoxada	8.0	r	10	stanza	redondilla		
+1743	156	38	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	a súa cesta baleira	8.0	s	10	stanza	redondilla		
+1744	156	39	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	berra moi forte: «¡A saleira!»	9.0	S	10	stanza	redondilla		
+1745	156	40	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	e a xente di: «¡desalada!»	8.0	r	10	stanza	redondilla		
+1746	156	41	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	E ó chegar á bancarrota	8.0	t	11	stanza	redondilla		
+1747	156	42	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	toma esta razón social:	8.0	u	11	stanza	redondilla		
+1748	156	43	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	«Comisionada da sal;	8.0	u	11	stanza	redondilla		
+1749	156	44	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04370	por segunda man s'esprota».	8.0	t	11	stanza	redondilla		
+1750	157	1	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	Ti, de Vilar de Montes , soadora	11.0	A	1	stanza	oitava_real		
+1751	157	2	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	e rumorosa fonte que brilando	11.0	B	1	stanza	oitava_real		
+1752	157	3	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	da túa canle cerval, murmuradora	11.0	A	1	stanza	oitava_real		
+1753	157	4	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	par'a salvaxe costa vas baixando	11.0	B	1	stanza	oitava_real		
+1754	157	5	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	e da fada dos celtas que en ti mora	11.0	A	1	stanza	oitava_real		
+1755	157	6	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	van os antigos cantos celebrando,	11.0	B	1	stanza	oitava_real		
+1756	157	7	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	ti m'inspiras decote un son barudo	11.0	C	1	stanza	oitava_real		
+1757	157	8	Eduardo Pondal	O verbo	Poesías inéditas	ponine-04448	do ilustre Breogán no verbo rudo.	11.0	C	1	stanza	oitava_real		
+1774	160	1	Evaristo Martelo Paumán	Líricas gallegas	Líricas gallegas	mtplir-04724	Non des voltas; si o rosario,	8.0	-	1	stanza	romance		
+1775	160	2	Evaristo Martelo Paumán	Líricas gallegas	Líricas gallegas	mtplir-04724	che sale do corazón,	8.0	a	1	stanza	romance		
+1776	160	3	Evaristo Martelo Paumán	Líricas gallegas	Líricas gallegas	mtplir-04724	non é gaita de gaiteiro,	8.0	-	1	stanza	romance		
+1777	160	4	Evaristo Martelo Paumán	Líricas gallegas	Líricas gallegas	mtplir-04724	non lle fai falla roncón;	8.0	a	1	stanza	romance		
+1778	160	5	Evaristo Martelo Paumán	Líricas gallegas	Líricas gallegas	mtplir-04724	pousa o rosario, si dormes;	8.0	-	1	stanza	romance		
+1779	160	6	Evaristo Martelo Paumán	Líricas gallegas	Líricas gallegas	mtplir-04724	si rezas, non ronques, non.	8.0	a	1	stanza	romance		
+s18	402	1	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	—Anque me des viño d’o Riveiro d’Avia,	13.0	-	1	poem	none	no_type	
+s19	402	2	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	Todo-l-os almibres, e toda-l-as viandas,	12.0	A	1	poem	none	no_type	
+s20	402	3	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	D’as que os reises comen e no mundo haxa,	12.0	A	1	poem	none	no_type	
+s21	402	4	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	Na madre querida, non sey que me falta.	12.0	A	1	poem	none	no_type	
+s22	402	5	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	Anque me trayades com’un santo en palmas,	12.0	A	2	poem	none	no_type	
+s23	402	6	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	E que me poñades de toda-l-as galas,	12.0	A	2	poem	none	no_type	
+s24	402	7	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	E que me levedes a corte de España,	12.0	A	2	poem	none	no_type	
+s25	402	8	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	Ña madre querida, non sey que me falta.	12.0	A	2	poem	none	no_type	
+s26	402	9	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	E anque me des ouro, e anque me des prata	12.0	A	3	poem	none	no_type	
+s27	402	10	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	Diamantes e alxofres, pelras e esmeraldas	12.0	A	3	poem	none	no_type	
+s28	402	11	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	E canto hay n’o mundo, non me dades nada,	12.0	A	3	poem	none	no_type	
+s29	402	12	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	Por que, ña madriña, non sey que me falta.	12.0	A	3	poem	none	no_type	
+s30	402	13	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	D’a esperanza hermosa cortaronm’as alas	12.0	A	3	poem	none	no_type	
+s31	402	14	Rosalía de Castro	Follas novas	Follas novas	castro-follas-novas-00155	E n’hay alegría si n’hay esperanza.	12.0	A	3	poem	none	no_type	
+s48	404	1	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	A ira de Dios, en labarada ardente,	11.0	A	1	poem	none	soneto	
+s49	404	2	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Cinguíu d'o Vaticano a cima escura	13.0	B	1	poem	none	soneto	
+s50	404	3	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Y-endómeta, estralante, xorda, dura,	11.0	B	1	poem	none	soneto	
+s51	404	4	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Prendéu d'o falso Cristo n'aspra frente.	11.0	A	1	poem	none	soneto	
+s52	404	5	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Queimad'o altar, sin sólio en que s'asente,	11.0	A	2	poem	none	soneto	
+s53	404	6	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Rodóu por terra o ídolo d'altura,	11.0	B	2	poem	none	soneto	
+s54	404	7	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Y-a boca abrindo desdentada e impura	11.0	B	2	poem	none	soneto	
+s55	404	8	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	«Valéime aquí!» berróull'á turba crênte.	11.0	A	2	poem	none	soneto	
+s56	404	9	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Romeiros, acudí!... Sinistro e fosco,	11.0	C	3	poem	none	soneto	
+s57	404	10	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	O incendio crece q'a razon atiza;	11.0	D	3	poem	none	soneto	
+s58	404	11	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Cai o Papado, a Fe cheir'á chamosco!	11.0	C	3	poem	none	soneto	
+s59	404	12	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Acudí, pelegrinos!... que n'a liza	11.0	D	4	poem	none	soneto	
+s60	404	13	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	Que contr'a Libertade abríu con vosco,	11.0	C	4	poem	none	soneto	
+s61	404	14	Manuel Curros Enríquez	Pelegrinos, á Roma	Aires da miña terra	curros-aires-00187	A besta apocalíutica... aguniza.	11.0	D	4	poem	none	soneto	
+s92	407	1	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Mirachesme, mireiche, nos miramos;	11.0	A	1	poem	none	soneto	
+s93	407	2	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Sorricheste, sorrínme, os dous sorrimos;	11.0	B	1	poem	none	soneto	
+s94	407	3	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Nos nosos ollos nosa imaxen vimos:	11.0	B	1	poem	none	soneto	
+s95	407	4	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Ti nos meus, eu nos teus nos retratamos.	11.0	A	1	poem	none	soneto	
+s96	407	5	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Desde entonces d' amor nos abrasamos;	11.0	A	1	poem	none	soneto	
+s97	407	6	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Un mesmo gusto ou pena os dous sentimos,	11.0	B	1	poem	none	soneto	
+s98	407	7	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	E anque a paraxes diferentes imos,	11.0	B	1	poem	none	soneto	
+s99	407	8	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Decote no camiño tropezamos.	11.0	A	1	poem	none	soneto	
+s100	407	9	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Xa que do corazón libres dispomos,	11.0	C	1	poem	none	soneto	
+s101	407	10	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	ós páxaros dos bosques imitemos,	11.0	D	1	poem	none	soneto	
+s102	407	11	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Que os niños fan entre ramaxe e gomos;	11.0	C	1	poem	none	soneto	
+s103	407	12	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Nosa doce ventura apresuremos,	11.0	D	1	poem	none	soneto	
+s104	407	13	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Que a vida é curta e responsables somos	11.0	C	1	poem	none	soneto	
+s105	407	14	Francisco Añón Paz	Amor Apresurado (inédita)	Poesía en galego [in Fernando Bel Ortega (1985): Vida e obra de Francisco Añón. Tese de doutoramento]	aonpoe-00331	Do tempo tan precioso que perdemos.	11.0	D	1	poem	none	soneto	
+s135	410	1	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	Us tras dos outros, todos van caíndo	11.0	-	1	poem	none	no_type	
+s136	410	2	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	sin veren preto o termo do combate;	11.0	A	1	poem	none	no_type	
+s137	410	3	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	mais nas ringleiras nin se aniña o medo	11.0	-	1	poem	none	no_type	
+s138	410	4	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	nin importa o caer, van sempre avante.	11.0	A	1	poem	none	no_type	
+s139	410	5	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	Ninguén se arreda ni'o perigo foxe:	11.0	-	2	poem	none	no_type	
+s140	410	6	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	antes que a vida é salvá-la patria,	11.0	B	2	poem	none	no_type	
+s141	410	7	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	que de peitos fidalgos é comprido	11.0	-	2	poem	none	no_type	
+s142	410	8	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	morrer loitando non vivir cal parias.	11.0	B	2	poem	none	no_type	
+s143	410	9	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	Nin se conta o enemigo nin pon medo	11.0	C	3	poem	none	no_type	
+s144	410	10	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	que seian moitos e o combate duro:	11.0	D	3	poem	none	no_type	
+s145	410	11	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	é mais nobre morrer loitando libres,	11.0	-	3	poem	none	no_type	
+s146	410	12	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	que a fostregazos no afrentoso xugo.	11.0	D	3	poem	none	no_type	
+s147	410	13	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	E sigue a loita: e loitaráse arreo	11.0	C	4	poem	none	no_type	
+s148	410	14	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	namentres haxa escravitú nos pobos;	11.0	E	4	poem	none	no_type	
+s149	410	15	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	us tras dos outros seguirán caíndo	11.0	-	4	poem	none	no_type	
+s150	410	16	Uxío Carré Aldao	ARREO	Rayolas	crrrai-01236	e os que veñan atrás enchendo os ocos.	11.0	E	4	poem	none	no_type	
+s243	417	1	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	Casta com'a luz, com'a luz pura,	11.0	A	1	poem	none	soneto	
+s244	417	2	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	e, com'a luz tamén, esprendorosa,	11.0	B	1	poem	none	soneto	
+s245	417	3	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	inda pode que foses máis hermosa	11.0	B	1	poem	none	soneto	
+s246	417	4	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	si non tiveses xa tanta hermosura;	11.0	A	1	poem	none	soneto	
+s247	417	5	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	Non cabe, n'ollos negros, máis negrura,	11.0	A	2	poem	none	soneto	
+s248	417	6	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	e, náiade ou muller, sílfide ou diosa,	11.0	B	2	poem	none	soneto	
+s249	417	7	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	con dous pétalos soilos dunha rosa	11.0	B	2	poem	none	soneto	
+s250	417	8	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	tes pra darlle tres voltas á cintura;	11.0	A	2	poem	none	soneto	
+s251	417	9	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	Si a Pradilla quixeras ver nun brete,	11.0	C	3	poem	none	soneto	
+s252	417	10	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	e fuxir, fu facendo, com'o gato	11.0	D	3	poem	none	soneto	
+s253	417	11	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	qu'en aceite rustrido as patas mete;	11.0	C	3	poem	none	soneto	
+s254	417	12	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	encargalle que faga o teu retrato,	11.0	D	4	poem	none	soneto	
+s255	417	13	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	e verás cómo creba o cabalete,	11.0	C	4	poem	none	soneto	
+s256	417	14	Alberto García Ferreiro	TI	Follas de papel	gcifol-00613	e se queda, ó mirarte, turulato;	11.0	D	4	poem	none	soneto	
+s413	429	1	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Mainiñas cal as pombas das ribeiras,	11.0	A	1	poem	none	soneto	
+s414	429	2	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Xeitosas cal os xuncos das cañadas,	11.0	B	1	poem	none	soneto	
+s415	429	3	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Subrimes, vaporosas com' as fadas,	11.0	B	1	poem	none	soneto	
+s416	429	4	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Tal son as aureanas feiticeiras;	11.0	A	1	poem	none	soneto	
+s417	429	5	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Aluma o sol o val, doura as pradeiras,	11.0	A	2	poem	none	soneto	
+s418	429	6	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	I elas buscan nas augas sosegadas	11.0	B	2	poem	none	soneto	
+s419	429	7	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	As areas de ouro cobizadas;	11.0	B	2	poem	none	soneto	
+s420	429	8	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Mais vén a noite, e fuxen pesareiras;	11.0	A	2	poem	none	soneto	
+s421	429	9	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	O Sil é seu amor, a súa legría,	11.0	C	3	poem	none	soneto	
+s422	429	10	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Teñen nel sempre fixo o pensamento,	11.0	D	3	poem	none	soneto	
+s423	429	11	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Canto pracer seu corazón ansía;	11.0	C	3	poem	none	soneto	
+s424	429	12	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Lonxe d' alí, de triste acabamento	11.0	D	4	poem	none	soneto	
+s425	429	13	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	A garrida aureana morrería;	11.0	C	4	poem	none	soneto	
+s426	429	14	Valentín Lamas Carvajal	AS AUREANAS DO SIL	Espiñas, follas e frores. Colección de versiños gallegos. Ramiño segundo	lames2-00813	Cal morre a fror sin o arrolar do vento.	11.0	D	4	poem	none	soneto	
+s441	431	1	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	Cand'estea noutro pobo forasteiro	11.0	A	1	poem	none	soneto	
+s442	431	2	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	cumprindo co deber do meu estado	11.0	B	1	poem	none	soneto	
+s443	431	3	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	sin achar un descanso cobizado	11.0	B	1	poem	none	soneto	
+s444	431	4	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	pr'est'amor que che teño, verdadeiro;	11.0	A	1	poem	none	soneto	
+s445	431	5	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	cando mire de noite pró luceiro	11.0	A	2	poem	none	soneto	
+s446	431	6	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	qu'outras veces, xuntiños, no sobrado	11.0	B	2	poem	none	soneto	
+s447	431	7	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	sorprendeunos mainiño e sosegado	11.0	B	2	poem	none	soneto	
+s448	431	8	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	xurandonos amor impercedeiro;	11.0	A	2	poem	none	soneto	
+s449	431	9	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	volvendo car'a terra os meus olliños	11.0	C	3	poem	none	soneto	
+s450	431	10	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	cansados de verter ardentes bágoas	11.0	D	3	poem	none	soneto	
+s451	431	11	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	por nela tu quedar, rico tesouro,	11.0	E	3	poem	none	soneto	
+s452	431	12	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	Alí soilo lembrand'aquels tempiños	11.0	C	4	poem	none	soneto	
+s453	431	13	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	co celebro e co esprito cheo de mágoas	11.0	D	4	poem	none	soneto	
+s454	431	14	Manuel Lois Vázquez	SEMPRE T'ADOURO	Brisas gallegas. Versos	lvabri-04610	decot'escramarei: «¡¡Sempre t'adouro!!»	11.0	E	4	poem	none	soneto	
+s483	434	1	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Botaránme dos bes e mais da casa,	11.0	A	1	poem	none	no_type	
+s484	434	2	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Levaránme os alhaxes i os paxelos,	11.0	B	1	poem	none	no_type	
+s485	434	3	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Roubaránme a saúde e mais a vida;	11.0	C	1	poem	none	no_type	
+s486	434	4	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Mais non me levarán a fe qu'eu teño;	11.0	B	1	poem	none	no_type	
+s487	434	5	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Deixaránme despido e sin ter nada	11.0	A	2	poem	none	no_type	
+s488	434	6	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Con que cubrí-lo corpo alá no inverno,	11.0	B	2	poem	none	no_type	
+s489	434	7	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Quitaránm'os recordos da famílea;	11.0	C	2	poem	none	no_type	
+s490	434	8	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Mais non me han d'arrincar a fe do peito;	11.0	B	2	poem	none	no_type	
+s491	434	9	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Bulraránse de min ó verme probe,	11.0	-	3	poem	none	no_type	
+s492	434	10	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Sin amigos, sin casa e sin alento,	11.0	B	3	poem	none	no_type	
+s493	434	11	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Bulraránse de min, que agora altivo,	11.0	-	3	poem	none	no_type	
+s494	434	12	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Hei de ter que pidir o pan alleo;	11.0	B	3	poem	none	no_type	
+s495	434	13	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Bulraránse de min... mais hei de rirme	11.0	-	4	poem	none	no_type	
+s496	434	14	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	E tratá-los tamén hei con despréceo;	11.0	B	4	poem	none	no_type	
+s497	434	15	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Que soceda o que queira, na miñ'alma	11.0	-	4	poem	none	no_type	
+s498	434	16	Amador Montenegro Saavedra	Muxenas	Muxenas	mosmux-04660	Da dinidade o lum'hei ter alceso.	11.0	B	4	poem	none	no_type	
+s513	436	1	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Hermitiñas : non queiras home honrado,	11.0	A	1	poem	none	soneto	
+s514	436	2	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	E fai dos máis tamén por desviarte;	11.0	B	1	poem	none	soneto	
+s515	436	3	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	O pequeno filliña, ha de bourarte,	11.0	B	1	poem	none	soneto	
+s516	436	4	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	O alto, anda decote encabuxado,	11.0	A	1	poem	none	soneto	
+s517	436	5	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	O de core morena é solapado,	11.0	A	2	poem	none	soneto	
+s518	436	6	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	O roxo o seu amor c'outras comparte,	11.0	B	2	poem	none	soneto	
+s519	436	7	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	O coxo, torto ou mudo, has de lembrarte	11.0	B	2	poem	none	soneto	
+s520	436	8	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Que por bo x'o señor o ten marcado.	11.0	A	2	poem	none	soneto	
+s521	436	9	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Arroutadas ten o home habilidoso	11.0	C	3	poem	none	soneto	
+s522	436	10	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	O parvo ten a sona de burrico.	11.0	D	3	poem	none	soneto	
+s523	436	11	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Fuxe do qu'é infelís, salche tramposo,	11.0	C	3	poem	none	soneto	
+s524	436	12	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Non te fíes do pobre. Puf... ¿i o rico?...	11.0	D	4	poem	none	soneto	
+s525	436	13	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Non fíes de ningún, qu'o máis xeitoso	11.0	C	4	poem	none	soneto	
+s526	436	14	Manuel Martínez González	A Srta. Doña Hermitas Novoa e Puga	Poemas gallegos seguidos d'un tratado sobr'o modo de falar é escribir con propiedade ó dialeuto	mtnpoe-01589	Dos homes erach'eu, e máis dei mico.	11.0	D	4	poem	none	soneto	
+s527	437	1	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	Fidalgo capitán, bon compañeiro	11.0	A	1	poem	none	soneto	
+s528	437	2	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	do triste rei D. Pedro malfadado,	11.0	B	1	poem	none	soneto	
+s529	437	3	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	que antes fixera anacos seu aceiro,	11.0	A	1	poem	none	soneto	
+s530	437	4	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	que rendí-lo a Caín mal coroado.	11.0	B	1	poem	none	soneto	
+s531	437	5	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	Ti, que deixaches, fiel e cabaleiro,	11.0	A	2	poem	none	soneto	
+s532	437	6	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	teu couto señorial, teu eido amado,	11.0	B	2	poem	none	soneto	
+s533	437	7	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	pra coa sangre regar trono extranxeiro	11.0	A	2	poem	none	soneto	
+s534	437	8	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	nos brazos dunha reina asesinado.	11.0	B	2	poem	none	soneto	
+s535	437	9	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	Xan Fernandez d' Andeiro , alta figura	11.0	C	3	poem	none	soneto	
+s536	437	10	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	de grandeza, de amor, de desventura,	11.0	C	3	poem	none	soneto	
+s537	437	11	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	mártir da unión d'Iberia; a túa lousa,	11.0	D	3	poem	none	soneto	
+s538	437	12	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	qu'inda a gloria pra ti foi triste cousa,	11.0	D	4	poem	none	soneto	
+s539	437	13	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	¡qué olvidada ch'está! tan soo murmura	11.0	C	4	poem	none	soneto	
+s540	437	14	Evaristo Martelo Paumán	A ANDEIRO	Líricas gallegas	mtplir-04732	teu nome quen o herdou, na iglesia escura!	11.0	C	4	poem	none	soneto	
+s569	440	1	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Lonxe da rula dos meus amores,	10.0	A	1	poem	none	no_type	
+s570	440	2	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Triste m'alcontro, dorido e solo;	10.0	B	1	poem	none	no_type	
+s571	440	3	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Sin os seus bicos murchans'as frores,	10.0	A	1	poem	none	no_type	
+s572	440	4	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Sin os seus ollos n'hai esprendores,	10.0	A	1	poem	none	no_type	
+s573	440	5	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Nin brando leito sin o seu colo.	10.0	B	1	poem	none	no_type	
+s574	440	6	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Cego, sin rumbo, louco, perdido,	10.0	C	2	poem	none	no_type	
+s575	440	7	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Busco nos montes prácedo olvido,	10.0	C	2	poem	none	no_type	
+s576	440	8	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Busco nos soutos lángueda calma:	10.0	D	2	poem	none	no_type	
+s577	440	9	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Eiquí das follas sinto o ruxido,	10.0	C	2	poem	none	no_type	
+s578	440	10	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Alí os remorsos topo da ialma...	10.0	D	2	poem	none	no_type	
+s579	440	11	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Pomba, pombiña, ben adourado,	10.0	E	3	poem	none	no_type	
+s580	440	12	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Ven nun correndo, ven ó meu lado	10.0	E	3	poem	none	no_type	
+s581	440	13	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Calmá-las ansias deste cariño:	10.0	F	3	poem	none	no_type	
+s582	440	14	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	¡De ti cen légoas asuparado,	10.0	E	3	poem	none	no_type	
+s583	440	15	Manuel Núñez González	SOEDADES	Salaios. Versos galegos	nunsal-04487	Choro por verte, coma un meniño!	10.0	F	3	poem	none	no_type	
+s614	443	1	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	Ou Galicia , Galicia boi de palla	11.0	A	1	poem	none	soneto	
+s615	443	2	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	canta lástima tén de ti o Gaiteiro!	11.0	B	1	poem	none	soneto	
+s616	443	3	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	o aguillón que che meten é de aceiro	11.0	B	1	poem	none	soneto	
+s617	443	4	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	e con el muita forza te asoballa.	11.0	A	1	poem	none	soneto	
+s618	443	5	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	No lombo teu zorrega, bate e malla	11.0	A	2	poem	none	soneto	
+s619	443	6	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	fasta o máis monicreque ferrancheiro,	11.0	B	2	poem	none	soneto	
+s620	443	7	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	e calesquer podenco forasteiro	11.0	B	2	poem	none	soneto	
+s621	443	8	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	te bafa de vergonza sin migalla!	11.0	A	2	poem	none	soneto	
+s622	443	9	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	Agarima alleeira eses ingratos	11.0	C	3	poem	none	soneto	
+s623	443	10	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	ou víboras que postas ó teu peito	11.0	D	3	poem	none	soneto	
+s624	443	11	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	co ferrete che rompen mil buratos!	11.0	C	3	poem	none	soneto	
+s625	443	12	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	Si o sangre teu refugas do teu leito	11.0	D	4	poem	none	soneto	
+s626	443	13	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	malas novas madrasta de insensatos	11.0	C	4	poem	none	soneto	
+s627	443	14	Xoán Manuel Pintos	FOLIADA primeira	A gaita gallega	pingai-04391-001	dos fillos teus ó amor non tés direito.	11.0	D	4	poem	none	soneto	
+s658	446	1	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	Como pinal salvaxe que bruando	11.0	A	1	poem	none	no_type	
+s659	446	2	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	mil soños formosísimos evoca;	11.0	B	1	poem	none	no_type	
+s660	446	3	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	como a voz do regueiro derivando	11.0	A	1	poem	none	no_type	
+s661	446	4	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	de montesía e cóncava furoca;	11.0	B	1	poem	none	no_type	
+s662	446	5	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	tal do boo Brandomil o acento brando,	11.0	A	1	poem	none	no_type	
+s663	446	6	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	tal o discurso sai da nobre boca.	11.0	B	1	poem	none	no_type	
+s664	446	7	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	Este tenro Brandoñas aconsella	11.0	C	1	poem	none	no_type	
+s665	446	8	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	a luitar pola patria doce e bella.	11.0	C	1	poem	none	no_type	
+s666	446	9	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	Oh, Brandoñas , dos celtas tan querido,	11.0	D	2	poem	none	no_type	
+s667	446	10	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	dos teus avoos garrida semellanza;	11.0	E	2	poem	none	no_type	
+s668	446	11	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	esvelto coma piño ben seguido,	11.0	D	2	poem	none	no_type	
+s669	446	12	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	airoso no brandir a dura lanza,	11.0	E	2	poem	none	no_type	
+s670	446	13	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	lixeiro cal os corzos e garrido	11.0	D	2	poem	none	no_type	
+s671	446	14	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	coma os lirios da gandra en comparanza.	11.0	E	2	poem	none	no_type	
+s672	446	15	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	Quen ben luita, a groriosa vida corre;	11.0	F	2	poem	none	no_type	
+s673	446	16	Eduardo Pondal	Poesías inéditas	Poesías inéditas	ponine-04433	quen morre pola patria, ese non morre.	11.0	F	2	poem	none	no_type	
+s702	449	1	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Famoso artista, labrame de prata	11.0	-	1	poem	none	no_type	
+s703	449	2	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Un vaso de bon fondo e rolocente,	11.0	A	1	poem	none	no_type	
+s704	449	3	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	E gravalle por fóra unhos debuxos	11.0	-	1	poem	none	no_type	
+s705	449	4	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Que a estación das rosas representen,	11.0	A	1	poem	none	no_type	
+s706	449	5	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	E nada de cruentos sacrificios	11.0	-	1	poem	none	no_type	
+s707	449	6	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Nen sacras pompas d'estranxeiras xentes;	11.0	A	1	poem	none	no_type	
+s708	449	7	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Grava a Diosa do amor que é de himeneos	11.0	-	1	poem	none	no_type	
+s709	449	8	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	A autora máis amabre e dilixente;	11.0	A	1	poem	none	no_type	
+s710	449	9	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Ao fillo do gran Xove , o bon de Baco	11.0	-	1	poem	none	no_type	
+s711	449	10	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Como do seu licor os vasos enche;	11.0	A	1	poem	none	no_type	
+s712	449	11	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Á sombra de unha parra ben cargada	11.0	-	1	poem	none	no_type	
+s713	449	12	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	De follas e de piñas, grava inermes	11.0	A	1	poem	none	no_type	
+s714	449	13	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Cupidos, mái-las Gracias sedutoras,	11.0	-	1	poem	none	no_type	
+s715	449	14	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	E de mozos un corro, e en medio d'eles,	11.0	A	1	poem	none	no_type	
+s716	449	15	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Tamén o roxo Apolo , adivirtindose,	12.0	-	1	poem	none	no_type	
+s717	449	16	Florencio Vaamonde	Do mesmo asunto.	Odas de Anacreonte [Repr. facsimilar da 1ª edición]	vaaoda-01070	Gozando dos seus xogos e praceres.	11.0	A	1	poem	none	no_type	
+s760	453	1	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	¡Ai! ¡cómo os vates choran! dáme pena,	11.0	A	1	poem	none	soneto	
+s761	453	2	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	E a miña mor á deles acompaña	11.0	B	1	poem	none	soneto	
+s762	453	3	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	Remembrando a un home da calaña	11.0	B	1	poem	none	soneto	
+s763	453	4	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	D' Azara , en Roma loado e máis no Sena ;	11.0	A	1	poem	none	soneto	
+s764	453	5	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	¡Si virades alí con que faena	11.0	A	2	poem	none	soneto	
+s765	453	6	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	Ós Papas lles falaba en pro da España	11.0	B	2	poem	none	soneto	
+s766	453	7	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	E canto consiguiu coa súa maña	11.0	B	2	poem	none	soneto	
+s767	453	8	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	E do caletre seu, coa súa vena!	11.0	A	2	poem	none	soneto	
+s768	453	9	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	E en París , cando mozos descreídos	11.0	C	3	poem	none	soneto	
+s769	453	10	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	Botan o trono ó chao, poñendo medo	11.0	D	3	poem	none	soneto	
+s770	453	11	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	Á Europa toda, a quen declaran guerra,	11.0	E	3	poem	none	soneto	
+s771	453	12	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	Gritou Azara , e quedan aturdidos;	11.0	C	4	poem	none	soneto	
+s772	453	13	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	E o Corso paladín dixolle ledo:	11.0	D	4	poem	none	soneto	
+s773	453	14	Francisco Fidalgo Saavedra	Ó ÍNCLITO AZARA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00384	Nada é contigo nin coa túa terra;	11.0	E	4	poem	none	soneto	
+s788	455	1	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Falade sempre así, lingua gallega,	11.0	A	1	poem	none	soneto	
+s789	455	2	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Sanademe o meu peito coa alegría;	11.0	B	1	poem	none	soneto	
+s790	455	3	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	S'eu nunca vos oíse, vos morría	11.0	B	1	poem	none	soneto	
+s791	455	4	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Na terra en que esa gracia se atafega;	11.0	A	1	poem	none	soneto	
+s792	455	5	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	A soedá de vós decote rega	11.0	A	2	poem	none	soneto	
+s793	455	6	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Os ollos do que en vós súa nai vía	11.0	B	2	poem	none	soneto	
+s794	455	7	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Cariño, amor, pasión e poesía	11.0	B	2	poem	none	soneto	
+s795	455	8	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Que vén da celta, e da latina, e grega;	11.0	A	2	poem	none	soneto	
+s796	455	9	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Pro máis que ela viñera doutra xente	11.0	C	3	poem	none	soneto	
+s797	455	10	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Non de nobres avós cal voso pai,	11.0	D	3	poem	none	soneto	
+s798	455	11	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Que achadiza forás antre do millo;	11.0	E	3	poem	none	soneto	
+s799	455	12	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Escoitaravos sempre alegremente:	11.0	C	4	poem	none	soneto	
+s800	455	13	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Que o linguaxe tenriño dunha nai	11.0	D	4	poem	none	soneto	
+s801	455	14	Antonio María de la Iglesia	Á LINGUA GALLEGA	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-00423	Sempre é grato ós oídos dun bon fillo;	11.0	E	4	poem	none	soneto	
+s844	459	1	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	O xílgaro calou... Xa non cediño	11.0	A	1	poem	none	soneto	
+s845	459	2	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	A brétema crarea co'o seu canto;	11.0	B	1	poem	none	soneto	
+s846	459	3	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	Nin ledo xa o sol madruga tanto	10.0	B	1	poem	none	soneto	
+s847	459	4	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	E laiase o pinal cal un meniño;	11.0	A	1	poem	none	soneto	
+s848	459	5	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	O niño vai cachear, ti, picariño,	11.0	A	2	poem	none	soneto	
+s849	459	6	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	Que chantame no chan non sei qué espanto	11.0	B	2	poem	none	soneto	
+s850	459	7	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	¡Era, ó nacer do sol, do ceo encanto!	11.0	B	2	poem	none	soneto	
+s851	459	8	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	¡Era a groria do prado, o amoriño!	10.0	A	2	poem	none	soneto	
+s852	459	9	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	Non leves pau nin pedra, vai baleiro	11.0	C	3	poem	none	soneto	
+s853	459	10	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	E cal a picafolla pintarada	11.0	D	3	poem	none	soneto	
+s854	459	11	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	Sube agachado ben ó limoeiro...	11.0	C	3	poem	none	soneto	
+s855	459	12	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	¿Por qué choras rapaz? ¡Ai sorte airada!	11.0	D	4	poem	none	soneto	
+s856	459	13	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	─¡O xílgaro morreu! ─Noite ó rueiro,	10.0	C	4	poem	none	soneto	
+s857	459	14	Antonio Santiago Somoza	Á MEMORIA do inspirado autor do Desconsolo;	Album de la Caridad. Juegos Florales de la Coruña en 1861 seguido de un mosaico de nuestros vates gallegos contemporáneos	avvalb-04317	Inverno sempre, e brétema, e xiada;	10.0	D	4	poem	none	soneto	
+s874	461	1	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	Sabese qu'hai ratiños e rateiros:	11.0	A	1	poem	none	no_type	
+s875	461	2	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	aqueles, que no pan nos fan buracos,	11.0	B	1	poem	none	no_type	
+s876	461	3	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	o queixo desmigallan,	7.0	c	1	poem	none	no_type	
+s877	461	4	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	o úneco calzón roen arteiros	10.0	A	1	poem	none	no_type	
+s878	461	5	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	ou a fe de bautismo fan anacos;	11.0	B	1	poem	none	no_type	
+s879	461	6	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	Pro máis cobizosos os qu'afanan	10.0	C	2	poem	none	no_type	
+s880	461	7	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	fincan uñas en canto se presenta,	11.0	D	2	poem	none	no_type	
+s881	461	8	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	astra o promo aproveita	7.0	d	2	poem	none	no_type	
+s882	461	9	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	e arañando xa nunha ou noutra casa	11.0	C	2	poem	none	no_type	
+s883	461	10	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	a costa allea quer poñer imprenta;	11.0	D	2	poem	none	no_type	
+s884	461	11	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	Ollo co'el, señores impresores:	10.0	E	3	poem	none	no_type	
+s885	461	12	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	este ratón d'imprenta élles un neno	11.0	F	3	poem	none	no_type	
+s886	461	13	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	qu'en comisión coas uñas fai primores	11.0	E	3	poem	none	no_type	
+s887	461	14	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	ó qu'hai que poñer freno	7.0	f	3	poem	none	no_type	
+s888	461	15	[sen sinatura]	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	A Fuliada, ou zanfona semanal d'alegrías ou de bágoas, según qu'o pobo gallego s'adivirte, canta ou laia	ful000-04359	e saber por quen fai esos favores.	11.0	E	3	poem	none	no_type	
+s903	463	1	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	¿Que máxicos subrimes, que agoreiros	11.0	A	1	poem	none	soneto	
+s904	463	2	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	O sacreto che deron de xuntarse	11.0	B	1	poem	none	soneto	
+s905	463	3	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Ós remores que gardan os pinares	11.0	B	1	poem	none	soneto	
+s906	463	4	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	O cantar harmonioso d'os silgueiros?	11.0	A	1	poem	none	soneto	
+s907	463	5	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	¿Quén ch'ispira eses cantos feiticeiros	11.0	A	2	poem	none	soneto	
+s908	463	6	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Que ritratan tan ben nosos penares	11.0	B	2	poem	none	soneto	
+s909	463	7	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Ou qu'asomellan d'os leixanos mares	11.0	B	2	poem	none	soneto	
+s910	463	8	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Os ecos qu'hastra nós chegan tristeiros?	11.0	A	2	poem	none	soneto	
+s911	463	9	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Mais ¿á que perguntar cando conozo	11.0	C	3	poem	none	soneto	
+s912	463	10	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	O tenro amor que sempre lle mostraches	11.0	B	3	poem	none	soneto	
+s913	463	11	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Á terra en que naciches, dende mozo?	11.0	C	3	poem	none	soneto	
+s914	463	12	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Por ese amor sin trégoa traballaches	11.0	B	4	poem	none	soneto	
+s915	463	13	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	Y-o pobo que te quere ver con gozo	11.0	C	4	poem	none	soneto	
+s916	463	14	Amador Montenegro Saavedra	Ó enxebre maiestro gallego Xan Montes	Fábulas i epigramas	mon000-01546	N-a tua frente os laurés que conquistaches	11.0	B	4	poem	none	soneto	
+s933	465	1	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Fun unha vez á beira do camiño	11.0	A	1	poem	none	soneto	
+s934	465	2	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Onde as hedras co muro se abrazaban	11.0	B	1	poem	none	soneto	
+s935	465	3	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	E uns paxaros ouvindo que piaban,	11.0	B	1	poem	none	soneto	
+s936	465	4	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Mirando as follas, alcontrei un niño;	11.0	A	1	poem	none	soneto	
+s937	465	5	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Leveino á miña casa caladiño,	11.0	A	2	poem	none	soneto	
+s938	465	6	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Púxe-no á porta logo, pos chiaban,	11.0	B	2	poem	none	soneto	
+s939	465	7	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	E os pais a mesma xaula lles portaban	11.0	B	2	poem	none	soneto	
+s940	465	8	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	A comida no seu tenro piquiño;	11.0	A	2	poem	none	soneto	
+s941	465	9	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Creceron, emplumaron, libertade	11.0	C	3	poem	none	soneto	
+s942	465	10	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Dinlles do seu encerro pesaroso,	11.0	D	3	poem	none	soneto	
+s943	465	11	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	E voando, e voando en soledade,	11.0	C	3	poem	none	soneto	
+s944	465	12	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Deixaron os seus pais no calaboso	11.0	D	3	poem	none	soneto	
+s945	465	13	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	Sin lembrarse, nin terlles caridade;	11.0	C	3	poem	none	soneto	
+s946	465	14	Xosé Rodríguez Seoane	OS PAIS E OS FILLOS	Fábulas i epigramas	mon000-01539	¡Fillos que fan así tamén conoso!	11.0	D	3	poem	none	soneto	

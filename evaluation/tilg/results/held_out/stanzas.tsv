@@ -1,0 +1,446 @@
+poem_id	stanza_n	lines	gold	type	type_score	subtype	subtype_score	correct_0.0	correct_0.4	correct_0.75	set_group	set	blind
+101	1	4	cantar	cantar	0.75			1	1	1	sample	sample_low	False
+101	2	12	romance	romance	0.7436342592592593			1	1	0	sample	sample_low	False
+102	1	10	romance	décima_antiga	0.9962962962962962			0	0	0	sample	sample_low	False
+103	1	14	no_type	romance	0.6627645502645503			0	0	1	sample	sample_low	True
+104	1	4	quintilla	serventesio	0.6			0	0	0	sample	sample_low	False
+104	2	4	serventesio	romance_arte_maior	0.6			0	0	0	sample	sample_low	False
+104	3	5	quintilla	quintilla	0.7909090909090909			1	1	1	sample	sample_low	False
+104	4	5	quintilla	quintilla	0.8			1	1	1	sample	sample_low	False
+104	5	5	quintilla	quintilla	0.712962962962963			1	1	0	sample	sample_low	False
+105	1	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	2	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	3	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	4	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	5	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	6	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	7	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	8	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	9	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	10	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	11	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	12	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	13	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	14	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	15	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	16	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+105	17	4	serventesio	serventesio	1.0			1	1	1	sample	sample_low	True
+106	1	3	tercerilla	tercerilla	0.7438271604938271			1	1	0	sample	sample_low	False
+106	2	3	tercerilla	terceto	0.7253086419753085			0	0	0	sample	sample_low	False
+107	1	8	romance	octavilla	0.75			0	0	0	sample	sample_low	False
+107	2	10	romance	romance	0.75			1	1	1	sample	sample_low	False
+161	1	4	cuarteta	cuarteta	0.9166666666666669			1	1	1	sample	sample_low	False
+161	2	4	cuarteta	cuarteta	0.9166666666666669			1	1	1	sample	sample_low	False
+161	3	4	cuarteta	cuarteta	0.9166666666666669			1	1	1	sample	sample_low	False
+161	4	4	cuarteta	cuarteta	0.9166666666666669			1	1	1	sample	sample_low	False
+161	5	4	cuarteta	cuarteta	0.9166666666666669			1	1	1	sample	sample_low	False
+161	6	5	quintilla	quintilla	0.5833333333333334			1	1	0	sample	sample_low	False
+108	1	6	no_type	silva_arromanzada	0.828493265993266			0	0	0	sample	sample_low	False
+108	2	6	no_type	silva_arromanzada	0.7704124579124578			0	0	0	sample	sample_low	False
+108	3	6	no_type	silva_arromanzada	0.5532407407407407			0	0	1	sample	sample_low	False
+109	1	6	sextilla	sextilla	0.6053030303030303			1	1	0	sample	sample_low	True
+109	2	8	octavilla	octavilla	0.7329545454545454			1	1	0	sample	sample_low	True
+110	1	75	no_type	silva_arromanzada	0.4186786786786787			0	0	1	sample	sample_low	False
+110	2	4	serventesio	serventesio	0.75			1	1	1	sample	sample_low	False
+111	1	8	no_type	octavilla	0.5357142857142857			0	0	1	sample	sample_low	False
+111	2	4	serventesio	serventesio	0.6428571428571428			1	1	0	sample	sample_low	False
+111	3	4	serventesio	serventesio	0.6428571428571428			1	1	0	sample	sample_low	False
+111	4	4	serventesio	serventesio	0.6428571428571428			1	1	0	sample	sample_low	False
+111	5	4	serventesio	serventesio	0.6428571428571428			1	1	0	sample	sample_low	False
+111	6	4	no_type	cuarteta	0.6071428571428571			0	0	1	sample	sample_low	False
+111	7	4	no_type	cuarteta	0.6071428571428571			0	0	1	sample	sample_low	False
+111	8	4	no_type	cuarteta	0.6071428571428571			0	0	1	sample	sample_low	False
+111	9	2	pareado	pareado	0.5714285714285714			1	1	0	sample	sample_low	False
+111	10	4	redondilla	redondilla	0.6428571428571428			1	1	0	sample	sample_low	False
+111	11	4	redondilla	redondilla	0.6428571428571428			1	1	0	sample	sample_low	False
+111	12	4	redondilla	redondilla	0.6428571428571428			1	1	0	sample	sample_low	False
+111	14	4	redondilla	redondilla	0.6428571428571428			1	1	0	sample	sample_low	False
+111	15	2	pareado	pareado	0.5714285714285714			1	1	0	sample	sample_low	False
+112	1	4	cuarteto	redondilla	0.5568181818181819			0	0	0	sample	sample_low	False
+112	2	4	cuarteto	cuarteto	0.625			1	1	0	sample	sample_low	False
+112	3	3	terceto	terceto	0.75			1	1	1	sample	sample_low	False
+112	4	3	terceto	terceto	0.75			1	1	1	sample	sample_low	False
+113	1	11	no_type	romance	0.340530303030303			0	1	1	sample	sample_low	False
+113	2	7	no_type	setina	0.6666666666666666	seguidilla_composta	0.5733418367346939	0	0	1	sample	sample_low	False
+113	4	4	cantar	cantar	0.6666666666666666			1	1	0	sample	sample_low	False
+114	1	6	sexteto	sexteto	0.6666666666666666			1	1	0	sample	sample_low	False
+114	2	2	pareado	pareado	0.75			1	1	1	sample	sample_low	False
+115	1	7	setina	setina	0.75			1	1	1	sample	sample_low	False
+115	2	7	setina	setina	0.75	seguidilla_composta	0.4880952380952381	1	1	1	sample	sample_low	False
+115	3	7	setina	setina	0.75			1	1	1	sample	sample_low	False
+115	4	6	sextilla	sextilla	0.75			1	1	1	sample	sample_low	False
+115	5	6	sextilla	sextilla	0.75			1	1	1	sample	sample_low	False
+115	6	6	sextilla	sextilla	0.75			1	1	1	sample	sample_low	False
+116	1	9	no_type	novena	0.625			0	0	1	sample	sample_low	False
+116	2	10	no_type	décima_antiga	0.5893939393939394			0	0	1	sample	sample_low	False
+116	3	5	quinteto	quinteto	0.75			1	1	1	sample	sample_low	False
+116	4	5	quinteto	quinteto	0.7425925925925927			1	1	0	sample	sample_low	False
+117	1	18	no_type	romance_arte_maior	0.3666666666666667			0	1	1	sample	sample_low	False
+117	2	10	espinela	espinela	0.7966666666666666			1	1	1	sample	sample_low	False
+117	3	10	espinela	espinela	0.8			1	1	1	sample	sample_low	False
+117	4	10	espinela	espinela	0.8			1	1	1	sample	sample_low	False
+117	5	31	no_type	romance_arte_maior	0.3698412698412698			0	1	1	sample	sample_low	False
+118	1	4	cuarteto	cuarteto	0.75			1	1	1	sample	sample_low	False
+118	2	4	cuarteto	cuarteto	0.75			1	1	1	sample	sample_low	False
+118	3	3	terceto	terceto	0.4166666666666666			1	1	0	sample	sample_low	False
+118	4	3	terceto	terceto	0.4166666666666666			1	1	0	sample	sample_low	False
+119	1	4	no_type	romance_arte_maior	0.238095238095238			0	1	1	sample	sample_low	True
+119	2	8	no_type	oitava	0.7142857142857143			0	0	1	sample	sample_low	True
+119	3	6	no_type	sexteto	0.6428571428571428			0	0	1	sample	sample_low	True
+119	4	6	no_type	sexteto	0.6428571428571428			0	0	1	sample	sample_low	True
+119	5	8	no_type	oitava	0.7142857142857143			0	0	1	sample	sample_low	True
+119	6	8	no_type	oitava	0.7142857142857143			0	0	1	sample	sample_low	True
+119	7	4	no_type	cuarteto_lira	0.5464285714285714	estrofa_sáfica	0.5464285714285714	0	0	1	sample	sample_low	True
+120	1	2	no_type					1	1	1	sample	sample_low	False
+120	2	7	sétima_lira	sétima	0.6111111111111112	sétima_lira	0.5714285714285714	1	1	0	sample	sample_low	False
+120	3	4	cuarteto_lira	cuarteto_lira	0.6428571428571428			1	1	0	sample	sample_low	False
+120	4	10	no_type	décima_antiga	0.5333603896103896			0	0	1	sample	sample_low	False
+120	5	8	octavilla	octavilla	0.5373376623376623			1	1	0	sample	sample_low	False
+120	6	4	cuarteto_lira	cuarteto_lira	0.6428571428571428			1	1	0	sample	sample_low	False
+120	7	5	quinteto	quinteto	0.5566137566137566			1	1	0	sample	sample_low	False
+120	8	7	sétima	sétima	0.626984126984127			1	1	0	sample	sample_low	False
+121	1	4	no_type	romance_arte_maior	0.2916666666666666			0	1	1	sample	sample_low	False
+121	2	6	sexteto	sexteto	0.8657407407407407			1	1	1	sample	sample_low	False
+121	3	6	sexteto	sexteto	0.875			1	1	1	sample	sample_low	False
+121	4	6	sexteto	sexteto	0.875			1	1	1	sample	sample_low	False
+122	1	8	octavilla	octavilla	0.9285714285714286			1	1	1	sample	sample_low	False
+122	2	8	octavilla	octavilla	0.9285714285714286			1	1	1	sample	sample_low	False
+122	3	4	redondilla	redondilla	0.5714285714285714			1	1	0	sample	sample_low	False
+122	4	8	octavilla	octavilla	0.9285714285714286			1	1	1	sample	sample_low	False
+122	5	8	octavilla	octavilla	0.9285714285714286			1	1	1	sample	sample_low	False
+122	6	8	octavilla	octavilla	0.9285714285714286			1	1	1	sample	sample_low	False
+122	7	8	octavilla	octavilla	0.9285714285714286			1	1	1	sample	sample_low	False
+123	1	4	silva_arromanzada	silva_arromanzada	0.2678571428571428			1	0	0	sample	sample_low	False
+123	2	4	estrofa_sáfica	cuarteto_lira	0.875	estrofa_sáfica	0.75	1	1	1	sample	sample_low	False
+123	3	4	estrofa_sáfica	cuarteto_lira	0.875	estrofa_sáfica	0.75	1	1	1	sample	sample_low	False
+123	4	4	estrofa_francisco_de_la_torre	cuarteto_lira	0.8333333333333334	estrofa_francisco_de_la_torre	0.625	1	1	0	sample	sample_low	False
+124	1	8	no_type	octavilla	0.6477272727272727	copla_castelá	0.75	0	0	0	sample	sample_low	False
+124	2	7	sétima	sétima	0.7341269841269842			1	1	0	sample	sample_low	False
+125	1	4	estrofa_sáfica	cuarteto_lira	0.8886363636363637	estrofa_sáfica	0.6886363636363637	1	1	0	sample	sample_low	True
+125	2	4	estrofa_sáfica	cuarteto_lira	0.8772727272727273	estrofa_sáfica	0.6772727272727272	1	1	0	sample	sample_low	True
+125	3	4	estrofa_sáfica	cuarteto_lira	0.849404761904762	estrofa_francisco_de_la_torre	0.6821428571428572	0	0	0	sample	sample_low	True
+125	4	4	estrofa_sáfica	romance_arte_maior	0.2481481481481481			0	0	0	sample	sample_low	True
+125	5	4	estrofa_sáfica	cuarteto_lira	0.849404761904762	estrofa_francisco_de_la_torre	0.6821428571428572	0	0	0	sample	sample_low	True
+126	1	4	cantar	cantar	0.75			1	1	1	sample	sample_mid	False
+126	2	8	octavilla	octavilla	0.75			1	1	1	sample	sample_mid	False
+127	1	16	romance	romance	0.8940476190476191			1	1	1	sample	sample_mid	False
+127	2	16	romance	romance	0.8940476190476191			1	1	1	sample	sample_mid	False
+127	3	14	romance	romance	0.7940145502645503			1	1	1	sample	sample_mid	False
+127	4	12	romance	romance	0.888888888888889			1	1	1	sample	sample_mid	False
+127	5	8	romance	romance	0.8947916666666667			1	1	1	sample	sample_mid	False
+128	1	6	romancillo	romancillo	0.7857142857142857			1	1	1	sample	sample_mid	False
+128	2	2	no_type					1	1	1	sample	sample_mid	False
+128	3	4	romancillo	romancillo	0.7857142857142857			1	1	1	sample	sample_mid	False
+128	4	4	romancillo	romancillo	0.7857142857142857			1	1	1	sample	sample_mid	False
+128	5	2	no_type					1	1	1	sample	sample_mid	False
+128	6	18	romancillo	romancillo	0.7857142857142857			1	1	1	sample	sample_mid	False
+128	7	2	no_type					1	1	1	sample	sample_mid	False
+128	8	12	romancillo	romancillo	0.7857142857142857			1	1	1	sample	sample_mid	False
+128	9	6	romancillo	romancillo	0.7857142857142857			1	1	1	sample	sample_mid	False
+128	10	4	cantar	romancillo	0.7857142857142857			0	0	0	sample	sample_mid	False
+129	1	4	no_type	romance_arte_maior	0.7222222222222222			0	0	1	sample	sample_mid	True
+129	2	4	no_type	romance_arte_maior	0.7222222222222222			0	0	1	sample	sample_mid	True
+129	3	5	no_type	quintilla	0.7777777777777778			0	0	0	sample	sample_mid	True
+129	4	5	no_type	quintilla	0.7777777777777778			0	0	0	sample	sample_mid	True
+129	5	5	no_type	quintilla	0.7777777777777778			0	0	0	sample	sample_mid	True
+129	6	5	no_type	quintilla	0.7777777777777778			0	0	0	sample	sample_mid	True
+129	7	5	no_type	quintilla	0.7686868686868686			0	0	0	sample	sample_mid	True
+129	8	4	no_type	romance_arte_maior	0.7222222222222222			0	0	1	sample	sample_mid	True
+129	9	4	no_type	romance_arte_maior	0.7222222222222222			0	0	1	sample	sample_mid	True
+130	1	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	2	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	3	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	4	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	5	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	6	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	7	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	8	3	serventesio	terceto	0.2166666666666666			0	0	0	sample	sample_mid	False
+130	9	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+130	10	4	serventesio	romance_arte_maior	0.95			0	0	0	sample	sample_mid	False
+131	1	4	cuarteta	cuarteta	0.9166666666666669			1	1	1	sample	sample_mid	False
+132	1	4	cuarteto_lira	silva_arromanzada	0.875			0	0	0	sample	sample_mid	False
+132	2	4	cuarteto_lira	silva_arromanzada	0.7083333333333333			0	0	0	sample	sample_mid	False
+132	3	4	cuarteto_lira	silva_arromanzada	0.875			0	0	0	sample	sample_mid	False
+132	4	4	cuarteto_lira	silva_arromanzada	0.875			0	0	0	sample	sample_mid	False
+133	1	8	octavilla	octavilla	0.9			1	1	1	sample	sample_mid	False
+133	2	8	octavilla	octavilla	0.9			1	1	1	sample	sample_mid	False
+133	3	7	setina	setina	0.6			1	1	0	sample	sample_mid	False
+133	4	8	octavilla	octavilla	0.9			1	1	1	sample	sample_mid	False
+133	5	8	octavilla	octavilla	0.9			1	1	1	sample	sample_mid	False
+134	1	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	2	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	3	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	4	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	5	4	serventesio	cuarteto_lira	0.4846491228070175			0	0	0	sample	sample_mid	False
+134	6	4	serventesio	serventesio	0.8640350877192983			1	1	1	sample	sample_mid	False
+134	7	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	8	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	9	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	10	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	11	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	12	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	13	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	14	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	15	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	16	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	17	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	18	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+134	19	4	serventesio	serventesio	0.9473684210526316			1	1	1	sample	sample_mid	False
+135	1	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	2	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	3	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	4	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	5	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	6	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	7	4	redondilla	redondilla	0.9375			1	1	1	sample	sample_mid	False
+135	8	8	copla_castelá	octavilla	0.5625	copla_castelá	0.5625	1	1	0	sample	sample_mid	False
+136	1	8	oitava	oitava	0.9166666666666669			1	1	1	sample	sample_mid	False
+136	2	8	oitava_real	oitava	0.9166666666666669	oitava_real	0.75	1	1	1	sample	sample_mid	False
+136	3	8	oitava_real	oitava	0.9166666666666669	oitava_real	0.75	1	1	1	sample	sample_mid	False
+136	4	7	sétima	sétima	0.5833333333333334			1	1	0	sample	sample_mid	False
+136	5	8	oitava_real	oitava	0.9166666666666669	oitava_real	0.75	1	1	1	sample	sample_mid	False
+136	6	8	oitava	oitava	0.9166666666666669			1	1	1	sample	sample_mid	False
+137	1	3	terceto	terceto	0.8333333333333333			1	1	1	sample	sample_mid	False
+137	2	3	terceto	terceto	0.8333333333333333			1	1	1	sample	sample_mid	False
+137	3	4	cuarteto	cuarteto	0.6666666666666666			1	1	0	sample	sample_mid	False
+138	1	6	sextilla	sextilla	0.9166666666666666			1	1	1	sample	sample_mid	False
+139	1	7	seguidilla_composta	setina	1.0	seguidilla_composta	0.9241071428571428	1	1	1	sample	sample_mid	False
+139	2	7	seguidilla_composta	setina	1.0	seguidilla_composta	0.9285714285714286	1	1	1	sample	sample_mid	False
+139	3	7	seguidilla_composta	setina	1.0	seguidilla_composta	0.9285714285714286	1	1	1	sample	sample_mid	False
+139	4	7	seguidilla_composta	setina	1.0			0	0	0	sample	sample_mid	False
+139	5	7	seguidilla_composta	setina	1.0	seguidilla_composta	0.9285714285714286	1	1	1	sample	sample_mid	False
+139	6	7	seguidilla_composta	setina	1.0	seguidilla_composta	0.9285714285714286	1	1	1	sample	sample_mid	False
+139	7	7	seguidilla_composta	setina	1.0	seguidilla_composta	0.9166666666666669	1	1	1	sample	sample_mid	False
+140	1	5	lira	quinteto	0.8185185185185184			0	0	0	sample	sample_mid	True
+140	2	5	lira	quinteto	0.825925925925926			0	0	0	sample	sample_mid	True
+140	3	6	lira	sexteto	0.6435185185185185	sexteto_lira	0.6569264069264069	0	0	0	sample	sample_mid	True
+141	1	10	espinela	espinela	1.0			1	1	1	sample	sample_mid	True
+141	2	10	espinela	espinela	1.0			1	1	1	sample	sample_mid	True
+141	3	10	espinela	espinela	1.0			1	1	1	sample	sample_mid	True
+141	4	10	espinela	espinela	1.0			1	1	1	sample	sample_mid	True
+142	1	4	cuarteto	cuarteto	0.75			1	1	1	sample	sample_mid	False
+142	2	4	cuarteto	cuarteto	0.75			1	1	1	sample	sample_mid	False
+142	3	3	terceto	terceto	0.75			1	1	1	sample	sample_mid	False
+142	4	3	terceto	terceto	0.75			1	1	1	sample	sample_mid	False
+143	1	8	oitava	oitava	0.7916666666666666			1	1	1	sample	sample_mid	False
+143	2	8	oitava	oitava	0.7777777777777777			1	1	1	sample	sample_mid	False
+143	3	8	oitava	oitava	0.7916666666666666			1	1	1	sample	sample_mid	False
+143	4	8	oitava	oitava	0.8194444444444444			1	1	1	sample	sample_mid	False
+143	5	8	oitava	oitava	0.8055555555555556			1	1	1	sample	sample_mid	False
+143	6	8	oitava	oitava	0.8055555555555556			1	1	1	sample	sample_mid	False
+143	7	8	oitava	oitava	0.8194444444444444			1	1	1	sample	sample_mid	False
+143	8	8	oitava	oitava	0.8055555555555556			1	1	1	sample	sample_mid	False
+143	9	8	oitava	oitava	0.7916666666666666			1	1	1	sample	sample_mid	False
+144	1	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+144	2	6	sexteto_lira	sexteto	0.9074074074074074			0	0	0	sample	sample_mid	True
+144	3	6	sexteto_lira	sexteto	0.9074074074074074			0	0	0	sample	sample_mid	True
+144	4	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+144	5	6	sexteto_lira	sexteto	0.9861111111111112			0	0	0	sample	sample_mid	True
+144	6	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+144	7	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+144	8	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+144	9	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+144	10	6	sexteto_lira	sexteto	0.9907407407407408	sexteto_lira	0.5378787878787878	1	1	0	sample	sample_mid	True
+144	11	6	sexteto_lira	sexteto	0.9907407407407408			0	0	0	sample	sample_mid	True
+145	1	9	novena	novena	0.8			1	1	1	sample	sample_mid	False
+145	2	9	novena	novena	0.8			1	1	1	sample	sample_mid	False
+145	3	10	romancillo	romancillo	0.7			1	1	0	sample	sample_mid	False
+145	4	10	romancillo	romancillo	0.7			1	1	0	sample	sample_mid	False
+145	5	9	novena	novena	0.8			1	1	1	sample	sample_mid	False
+146	1	4	cantar	cantar	1.0			1	1	1	sample	sample_high	False
+147	1	8	romance	romance	1.0			1	1	1	sample	sample_high	False
+147	2	2	no_type					1	1	1	sample	sample_high	False
+148	1	18	no_type	romancillo	0.9953703703703703			0	0	0	sample	sample_high	False
+149	1	5	quintilla	quintilla	1.0			1	1	1	sample	sample_high	False
+150	1	6	sexteto	romance_arte_maior	1.0			0	0	0	sample	sample_high	False
+151	1	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+151	2	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+151	3	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+151	4	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+151	5	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+151	6	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+151	7	3	tercerilla	tercerilla	1.0			1	1	1	sample	sample_high	False
+152	1	4	cuarteta	cuarteta	1.0			1	1	1	sample	sample_high	True
+153	1	16	silva_arromanzada	silva_arromanzada	1.0			1	1	1	sample	sample_high	False
+154	1	8	octavilla	octavilla	1.0			1	1	1	sample	sample_high	False
+154	2	8	octavilla	octavilla	1.0			1	1	1	sample	sample_high	False
+154	3	8	octavilla	octavilla	1.0			1	1	1	sample	sample_high	False
+154	4	8	octavilla	octavilla	1.0			1	1	1	sample	sample_high	False
+154	5	8	octavilla	octavilla	1.0			1	1	1	sample	sample_high	False
+155	1	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	2	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	3	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	4	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	5	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	6	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	7	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	8	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	9	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	10	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	11	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+155	12	4	serventesio	serventesio	1.0			1	1	1	sample	sample_high	False
+156	1	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	2	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	3	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	4	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	5	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	6	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	7	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	8	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	9	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+156	10	4	redondilla	redondilla	0.9930555555555556			1	1	1	sample	sample_high	True
+156	11	4	redondilla	redondilla	1.0			1	1	1	sample	sample_high	True
+157	1	8	oitava_real	oitava	1.0	oitava_real	1.0	1	1	1	sample	sample_high	False
+158	1	12	romance	romance	0.9984567901234568			1	1	1	sample	sample_high	True
+159	1	2	pareado	pareado	1.0			1	1	1	sample	sample_high	False
+159	2	2	pareado	pareado	1.0			1	1	1	sample	sample_high	False
+160	1	6	sextilla	sextilla	1.0			1	1	1	sample	sample_high	False
+201	1	4	no_type	romance_arte_maior	1.0			0	0	0	targeted	targeted	False
+201	2	4	no_type	romance_arte_maior	1.0			0	0	0	targeted	targeted	False
+201	3	4	no_type	romance_arte_maior	1.0			0	0	0	targeted	targeted	False
+201	4	4	no_type	romance_arte_maior	1.0			0	0	0	targeted	targeted	False
+201	5	4	no_type	romance_arte_maior	1.0			0	0	0	targeted	targeted	False
+201	6	4	no_type	romance_arte_maior	1.0			0	0	0	targeted	targeted	False
+202	1	8	romance_arte_maior	romance_arte_maior	0.9953703703703703			1	1	1	targeted	targeted	False
+202	2	8	romance_arte_maior	romance_arte_maior	0.9953703703703703			1	1	1	targeted	targeted	False
+202	3	8	romance_arte_maior	romance_arte_maior	0.9953703703703703			1	1	1	targeted	targeted	False
+203	1	10	romance_arte_maior	romance_arte_maior	1.0			1	1	1	targeted	targeted	False
+203	2	2	romance_arte_maior					0	0	0	targeted	targeted	False
+203	3	8	romance_arte_maior	romance_arte_maior	1.0			1	1	1	targeted	targeted	False
+203	4	10	romance_arte_maior	romance_arte_maior	1.0			1	1	1	targeted	targeted	False
+203	5	2	romance_arte_maior					0	0	0	targeted	targeted	False
+203	6	6	romance_arte_maior	romance_arte_maior	1.0			1	1	1	targeted	targeted	False
+204	1	4	seguidilla_real	seguidilla_real	0.994318181818182			1	1	1	targeted	targeted	False
+204	2	4	seguidilla_real	seguidilla_real	1.0			1	1	1	targeted	targeted	False
+205	1	4	seguidilla_real	seguidilla_real	0.9			1	1	1	targeted	targeted	False
+205	2	4	seguidilla_real	seguidilla_real	0.9			1	1	1	targeted	targeted	False
+205	3	22	romancillo	romancillo	0.5878787878787879			1	1	0	targeted	targeted	False
+205	4	4	seguidilla_real	seguidilla_real	0.9			1	1	1	targeted	targeted	False
+205	5	4	seguidilla_real	seguidilla_real	0.8895833333333334			1	1	1	targeted	targeted	False
+206	1	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+206	2	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+206	3	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+206	4	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+206	5	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+206	6	3	soledad	soledad	0.7291666666666667			1	1	0	targeted	targeted	False
+206	7	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+206	8	3	soledad	soledad	0.8958333333333333			1	1	1	targeted	targeted	False
+207	1	3	soledad	soledad	0.75			1	1	1	targeted	targeted	False
+207	2	8	romance	romance	0.7458333333333333			1	1	0	targeted	targeted	False
+208	1	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	1	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	2	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	3	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	4	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	5	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	6	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	7	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	8	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	9	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	10	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	11	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+209	12	4	seguidilla	cantar	1.0	seguidilla	1.0	1	1	1	targeted	targeted	False
+210	1	10	copla_real	copla_real	0.9583333333333331			1	1	1	targeted	targeted	False
+211	1	10	copla_real	copla_real	1.0			1	1	1	targeted	targeted	False
+212	1	6	sexteto	sexteto	0.9907407407407408			1	1	1	targeted	targeted	False
+212	2	6	sexteto_lira	sexteto	0.9814814814814816	sexteto_lira	0.532051282051282	1	1	0	targeted	targeted	False
+212	3	6	sexta_rima	sexteto	1.0	sexta_rima	0.7669159544159544	1	1	1	targeted	targeted	False
+212	4	6	sexta_rima	sexteto	1.0	sexta_rima	0.7692307692307692	1	1	1	targeted	targeted	False
+212	5	6	sexta_rima	sexteto	1.0	sexta_rima	0.7692307692307692	1	1	1	targeted	targeted	False
+212	6	6	sexteto	sexteto	0.9907407407407408			1	1	1	targeted	targeted	False
+212	7	6	sexteto	sexteto	0.9907407407407408			1	1	1	targeted	targeted	False
+212	8	6	sexta_rima	sexteto	1.0	sexta_rima	0.7692307692307692	1	1	1	targeted	targeted	False
+212	9	6	sexteto	sexteto	0.9907407407407408			1	1	1	targeted	targeted	False
+212	10	6	sexta_rima	sexteto	1.0	sexta_rima	0.7692307692307692	1	1	1	targeted	targeted	False
+212	11	6	sexteto	sexteto	0.9907407407407408			1	1	1	targeted	targeted	False
+212	12	6	sexta_rima	sexteto	1.0	sexta_rima	0.7692307692307692	1	1	1	targeted	targeted	False
+212	13	6	sexta_rima	sexteto	1.0	sexta_rima	0.7692307692307692	1	1	1	targeted	targeted	False
+301	1	4	seguidilla_xitana	seguidilla_xitana	0.8712121212121213			1	1	1	rare	rare	True
+301	2	4	seguidilla_xitana	seguidilla_xitana	0.8712121212121213			1	1	1	rare	rare	True
+301	3	4	seguidilla_xitana	seguidilla_xitana	0.8712121212121213			1	1	1	rare	rare	True
+301	4	6	no_type	romancillo	0.6166666666666667			0	0	1	rare	rare	True
+302	1	4	no_type	seguidilla_xitana	0.8712121212121213			0	0	0	rare	rare	True
+302	2	4	no_type	seguidilla_xitana	0.8712121212121213			0	0	0	rare	rare	True
+302	3	4	no_type	seguidilla_xitana	0.8712121212121213			0	0	0	rare	rare	True
+302	4	6	no_type	romancillo	0.6166666666666667			0	0	1	rare	rare	True
+303	1	8	octavilla	romancillo	0.7222222222222223			0	0	0	rare	rare	True
+303	2	4	seguidilla_xitana	seguidilla_xitana	0.7462121212121213			1	1	0	rare	rare	True
+303	3	2	no_type					1	1	1	rare	rare	True
+304	1	4	seguidilla_xitana	seguidilla_xitana	0.4059343434343434			1	1	0	rare	rare	True
+304	2	4	seguidilla_xitana	romancillo	0.4041666666666667			0	0	0	rare	rare	True
+305	1	4	seguidilla_xitana	seguidilla_xitana	0.8962121212121212			1	1	1	rare	rare	True
+305	2	4	seguidilla_xitana	seguidilla_xitana	0.8962121212121212			1	1	1	rare	rare	True
+305	3	4	seguidilla_xitana	seguidilla_xitana	0.8962121212121212			1	1	1	rare	rare	True
+305	4	4	seguidilla_xitana	seguidilla_xitana	0.8962121212121212			1	1	1	rare	rare	True
+305	5	6	no_type	romancillo	0.5916666666666667			0	0	1	rare	rare	True
+306	1	4	cuarteta	cuarteta_asonantada	0.9953703703703703			0	0	0	rare	rare	True
+307	6	4	no_type	romance_arte_maior	0.6			0	0	1	rare	rare	True
+307	7	8	octavilla	octavilla	0.6			1	1	0	rare	rare	True
+307	8	8	copla_arte_maior	oitava	0.6	copla_arte_maior	0.6	1	1	0	rare	rare	True
+307	9	6	sexteto	sexteto	0.6			1	1	0	rare	rare	True
+307	10	16	romancillo	romancillo	0.594047619047619			1	1	0	rare	rare	True
+308	8	12	no_type	romancillo	0.2585813492063492			0	1	1	rare	rare	True
+308	9	42	romance_arte_maior	romance_arte_maior	0.5714285714285714			1	1	0	rare	rare	True
+308	10	10	ovillejo	ovillejo	0.6731240981240981			1	1	0	rare	rare	True
+308	11	10	ovillejo	ovillejo	0.6749675324675325			1	1	0	rare	rare	True
+308	12	10	ovillejo	ovillejo	0.6758008658008657			1	1	0	rare	rare	True
+308	13	20	ovillejo	silva_arromanzada	0.2216931216931216			0	0	0	rare	rare	True
+308	14	10	copla_real	espinela	0.5714285714285714			0	0	0	rare	rare	True
+309	1	10	no_type	décima_antiga	0.6240530303030303			0	0	1	rare	rare	True
+309	2	3	terceto	terceto	0.6666666666666666			1	1	0	rare	rare	True
+309	3	8	oitava	octavilla	0.5643939393939393	copla_castelá	0.6666666666666666	0	0	0	rare	rare	True
+310	151	8	no_type	oitava	0.9722222222222222	oitava_real	0.7527056277056277	0	0	0	rare	rare	True
+310	152	8	no_type	oitava	0.9722222222222222	oitava_real	0.7527056277056277	0	0	0	rare	rare	True
+310	153	8	no_type	oitava	0.9722222222222222	copla_arte_maior	0.6574074074074074	0	0	0	rare	rare	True
+311	38	17	no_type	silva_arromanzada	0.3904761904761905			0	1	1	rare	rare	True
+311	39	14	no_type	romance_arte_maior	0.3706349206349206			0	1	1	rare	rare	True
+311	40	8	no_type	oitava	0.6	copla_arte_maior	0.6	0	0	1	rare	rare	True
+311	41	11	no_type	romance_arte_maior	0.4932659932659933			0	0	1	rare	rare	True
+311	42	15	no_type	silva_arromanzada	0.3808302808302808			0	1	1	rare	rare	True
+312	1	4	no_type	cuarteta_asonantada	0.9916666666666668			0	0	0	rare	rare	True
+313	1	4	cantar	cuarteta_asonantada	0.9953703703703703			0	0	0	rare	rare	True
+314	1	4	cuarteta_asonantada	cuarteta_asonantada	0.7453703703703705			1	1	0	rare	rare	True
+314	2	4	cantar	cantar	0.7430555555555556			1	1	0	rare	rare	True
+315	1	4	cantar	endecha_real	0.6576704545454546			0	0	0	rare	rare	True
+316	1	4	cuarteta_asonantada	endecha_real	0.9947916666666669			0	0	0	rare	rare	True
+317	1	4	cuarteta_asonantada	cuarteta_asonantada	0.9953703703703703			1	1	1	rare	rare	True
+318	1	4	cuarteta_asonantada	cuarteta_asonantada	0.9953703703703703			1	1	1	rare	rare	True
+319	1	4	cuarteta_asonantada	cuarteta_asonantada	0.9953703703703703			1	1	1	rare	rare	True
+320	1	4	cuarteta_asonantada	cuarteta_asonantada	0.9953703703703703			1	1	1	rare	rare	True
+321	1	8	copla_arte_menor	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+322	1	8	octavilla	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+323	1	8	octavilla	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+324	1	8	copla_arte_menor	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+325	1	8	octavilla	octavilla	0.9861111111111112	copla_arte_menor	0.9953703703703703	1	1	1	rare	rare	True
+326	1	8	octavilla	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+327	1	8	octavilla	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+328	1	8	copla_arte_menor	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+329	1	8	copla_arte_menor	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+330	1	2	no_type					1	1	1	rare	rare	True
+330	2	2	no_type					1	1	1	rare	rare	True
+330	3	2	no_type					1	1	1	rare	rare	True
+330	4	2	no_type					1	1	1	rare	rare	True
+330	5	8	octavilla	octavilla	1.0	copla_arte_menor	1.0	1	1	1	rare	rare	True
+331	45	8	octavilla	octavilla	0.6			1	1	0	rare	rare	True
+331	46	40	no_type	romance_arte_maior	0.3152046783625731			0	1	1	rare	rare	True
+331	47	10	copla_de_pé_quebrado	décima_antiga	0.4833333333333333			0	0	0	rare	rare	True
+331	48	10	copla_de_pé_quebrado	copla_real	0.525			0	0	0	rare	rare	True
+331	49	5	copla_de_pé_quebrado	quintilla	0.5546296296296297			0	0	0	rare	rare	True
+332	1	10	décima_antiga	copla_real	0.6633333333333333			0	0	0	rare	rare	True
+332	2	10	décima_antiga	décima_antiga	0.6666666666666666			1	1	0	rare	rare	True
+332	3	15	no_type	romance	0.3809523809523809			0	1	1	rare	rare	True
+333	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+334	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+335	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+336	1	10	décima_antiga	décima_antiga	0.9962962962962962			1	1	1	rare	rare	True
+337	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+338	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+339	1	10	décima_antiga	décima_antiga	0.9958333333333332			1	1	1	rare	rare	True
+340	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+341	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+342	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+343	1	10	décima_antiga	décima_antiga	1.0			1	1	1	rare	rare	True
+344	1	10	décima_antiga	décima_antiga	0.625			1	1	0	rare	rare	True
+344	2	5	quintilla	quintilla	0.875			1	1	1	rare	rare	True
+344	3	5	quintilla	quintilla	0.875			1	1	1	rare	rare	True
+344	4	5	quintilla	quintilla	0.8675925925925927			1	1	1	rare	rare	True

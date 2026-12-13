@@ -1,4 +1,7 @@
-"""Write the test corpus as gators-verse input, with the standard column names.
+"""Write the open set as gators-verse input, with the standard column names.
+
+The open set is test_corpus.tsv. tilg/run_tilg.sh also uses this script for
+the TILG sets, which have the same columns but no gold meter.
 
 Two inputs are written to the output folder:
 

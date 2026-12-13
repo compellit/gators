@@ -11,7 +11,7 @@ letter assigned to each line literally.
 
 Stanza types were also evaluated on poems from a corpus of Galician poetry
 (the corpus as a whole cannot be redistributed); see [Corpus
-evaluation](#corpus-evaluation). The figures are for version 1.3.0.
+evaluation](#corpus-evaluation). The figures are for version 1.3.1.
 
 ## Why rhyme is evaluated pairwise
 
@@ -293,7 +293,7 @@ the rare-type poems.
 developed mainly on the targeted and rare-type poems, but some of their
 rules address errors first seen in the sample (the types `silva` and
 `oitava_lira` came from its error analysis), so the estimate for version
-1.3.0 is not independent.
+1.3.1 is not independent.
 
 The figures in parentheses are numbers of correct stanzas. The bins are
 small, so a few stanzas move their accuracy by several points: one stanza is
@@ -347,7 +347,7 @@ rhyme scheme.
 ### Results per type
 
 Results for each stanza type on the corpus sample (296 stanzas), with version
-1.3.0, the gold labels described in [Gold labels](#gold-labels) and no minimum
+1.3.1, the gold labels described in [Gold labels](#gold-labels) and no minimum
 score. The figures are numbers of stanzas, not weighted by bin. Precision is
 the share of the stanzas Gators assigns a type to that are correct; recall is
 the share of the stanzas annotated with a type that Gators gets correct.

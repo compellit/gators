@@ -77,15 +77,22 @@ A TSV with the input columns and:
 | Column | Content |
 |---|---|
 | `normalized_text` | the verse after Gama's spelling normalization (with `gama-verse` only) |
+| `metrical_syllables`, `stressed_syllables` | Gama's metrical syllable count and stressed syllables, added when `gama-verse` is installed and the input has no syllable column |
 | `transcription` | Trasgo's transcription, used for rhyme |
 | `rhyme` | rhyme letter, uppercase for lines of 9 syllables or more (arte maior) when the meter is known; `-` for unrhymed lines |
 | `rhyme_ending` | the transcribed ending, from the stressed vowel of the last word |
 | `rhyme_vowels` | its stressed and last vowels, compared for assonance |
-| `verse_type` | experimental: small subset of verse-line types defined by stress positions, when the stresses match exactly; not evaluated (note that Gama detects a full inventory of line types, independent of Gators) |
 | `stanza_rhyme_pattern` | the stanza's rhyme scheme, e.g. `abba` |
 | `stanza_expected_pattern` | the scheme of the chosen stanza type |
 | `stanza_type`, `stanza_subtype` | stanza type and subtype, also with their `_score` field |
 | `poem_type`, `poem_subtype` | poem type and subtype, also with their `_score` field |
+
+Two minor columns, not evaluated:
+
+| Column | Content |
+|---|---|
+| `refrain` | `True` when the line's text (ignoring case and punctuation) occurs more than once in the poem; used only to detect the `cosaute` poem type |
+| `verse_type` | experimental: small subset of verse-line types defined by stress positions, when the stresses match exactly (Gama detects a full inventory of line types, independent of Gators) |
 
 How the stanza and poem types are scored, and how to add or change a type, is
 described in [`docs/STANZA_AND_POEM_TYPES.md`](docs/STANZA_AND_POEM_TYPES.md).
@@ -131,18 +138,15 @@ whole corpus, Gators assigns them to 4 of 18,421 stanzas (0.02%).
 | End to end (Gama normalization and meter) | Rhyme F1, all pairs | Rhyme F1, mean per poem | Stanza type accuracy |
 |---|---|---|---|
 | Public test set | 98.24% | 96.89% | 97.25% |
-| Corpus | not evaluated | not evaluated | 86.7%* |
+| Corpus | not evaluated | not evaluated | 88.2%* |
 
-\* Estimated for the whole corpus from a sample of 61 of the 117 poems, with
-the gold labels as first annotated. During error analysis of Gators's results,
-we revised 9 of these labels, 6 of them to new types added as a result of the
-error analysis (silva or oitava lira). Only stanzas where Gators and the gold
-disagreed were reviewed, and all 9 revised labels match Gators's prediction.
-With the revised labels, the estimate is 89.0%. The changes in version 1.2.0
-were developed on the other 56 poems, chosen to cover stanza types missing
-from the sample. On the sample, run once at the end, the code before these
-changes scores 86.0% and version 1.2.0 scores 86.7% (88.2% and 89.0% with the
-revised labels).
+\* Estimated for the whole corpus from a sample of 61 of the 117 poems. The
+gold labels are those first annotated, except for 27 stanzas on which two
+annotators disagreed, which were adjudicated. Version 1.0.0, released before
+the sample was annotated, scores 86.1% on the labels as first annotated. The
+later versions were developed mainly on the other 56 poems, chosen to cover
+stanza types missing from the sample, but some of their rules address errors
+first seen in the sample, so 88.2% is not an independent estimate.
 
 Without Gama and without meter in the input, stanza type accuracy on the
 public test set falls to 32.94% (rhyme F1 94.30%).

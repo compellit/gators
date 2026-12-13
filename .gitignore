@@ -1,3 +1,6 @@
+gators-and-dev.code-workspace
+
+
 # Python bytecode, tool caches and build files
 __pycache__/
 *.egg-info/

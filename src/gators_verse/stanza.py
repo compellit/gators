@@ -4,7 +4,7 @@ Each stanza is scored against every entry of stanza_patterns.json (rhyme
 pattern, meter, rhyme type; a feature called "verse types", related to
 certain stress patterns, is also supported but no entry uses it yet). The
 best entry wins in a first round; in a second round, each candidate's result
-is averaged with how often its type won in the poem's other stanzas. See
+is averaged with how often its type won in the poem's stanzas. See
 docs/STANZA_AND_POEM_TYPES.md.
 """
 
@@ -434,12 +434,14 @@ def odd_lines_unrhymed(stanza):
 def apply_assonance_continuity(stanza_scores, outputs_by_stanza):
     """Drop entries with "continuity_max_lines" from short blocks that do not continue them.
 
-    A short block of a romance (two lines, or a quatrain of romance de arte
-    maior) is that type only as part of a series: its even-line assonance
-    must continue in a neighbouring block of the same type. Otherwise the
-    block falls to its other candidates, or gets no type. A block of fewer
-    than four lines carries only that assonance: its odd lines do not rhyme
-    (so that couplets such as ab ba ba ab do not make one another romances).
+    A short block of a romance (two or three lines, or a quatrain of romance
+    de arte maior) is that type only as part of a series: its even-line
+    assonance must continue in a neighbouring block of the same type.
+    Otherwise the block falls to its other candidates, or gets no type. A
+    block of fewer than four lines must also have unrhymed odd lines: in a
+    romance only the even lines rhyme (otherwise couplets such as ab ba ba ab,
+    whose even lines rhyme with the odd lines of a neighbouring couplet, would
+    make one another romances).
     """
     filtered = []
     for index, (stanza_n, stanza, results) in enumerate(stanza_scores):

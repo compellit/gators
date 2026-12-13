@@ -87,7 +87,7 @@ and which work was preferred where they disagree.
 | `copla_real` | 10 | 8 | 25 schemes, e.g. `aababccdcd` | consonant | refines `décima_antiga` |
 | `décima_antiga` | 10 | 8 | two quintillas, which may share rhymes (175 schemes, e.g. `abaabcbccb`) | consonant |  |
 | `espinela` | 10 | 8 | `abbaaccddc` | consonant | refines `décima_antiga` |
-| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8, 8-3-8-3-8-3-8-8-8-8 or 11-3-11-3-11-3-11-11-11-11 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` |
+| `ovillejo` | 10 | 8-4-8-4-8-4-8-8-8-8, 8-3-8-3-8-3-8-8-8-8 or 11-3-11-3-11-3-11-11-11-11 | `aabbcccddc` | consonant | refines `copla_de_pé_quebrado` (the 8-syllable entries) |
 | `seguidilla_chamberga` | 10 | 7-5-7-5-3-7-3-7-3-7 | `-a-abbccdd` | per rhyme |  |
 | `romance` | 4 or more; 2 or 3 in a series | 8 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
 | `romancillo` | 4 or more; 2 or 3 in a series | up to 7 | `-a` repeated | assonant | refines `octavilla`, `sextilla` |
@@ -126,10 +126,13 @@ for typographic stanzas within these types of romances. In itself, a romance
 is not stanzaic: its `romance`, `romancillo` or `romance_arte_maior` "stanzas"
 are the blocks the edition prints it in, such as the quatrains referred to by
 Paraíso as "romance en cuartetas". The assonance stays the same through the
-whole poem, across these blocks. Gators checks this only for blocks shorter
-than its minimum (see [Short blocks of a romance](#short-blocks-of-a-romance)):
-it scores longer blocks on their own, so quatrains whose assonance changes
-from block to block can also be output as romance stanzas.
+whole poem, across these blocks. Gators checks this for short blocks (see
+[Short blocks of a romance](#short-blocks-of-a-romance)): blocks of two or
+three lines for `romance` and `romancillo`, and also quatrains for
+`romance_arte_maior`. It scores longer blocks on their own, so longer blocks
+whose assonance changes from block to block can still be output as romance
+stanzas. Octosyllabic quatrains with their own assonance are `cantar` or
+`cuarteta_asonantada`.
 
 ## Rhyme schemes
 
@@ -180,8 +183,10 @@ block of up to `continuity_max_lines` lines gets the type only when:
 - an even line shares its assonance with a rhymed line of the previous or
   next stanza, and that stanza's first-round type (see [Two
   rounds](#two-rounds)) is the same type;
-- for blocks of fewer than four lines, the odd lines do not rhyme (so that
-  couplets such as `ab ba ba ab` do not make one another romances).
+- for blocks of fewer than four lines, the odd lines do not rhyme: in a
+  romance only the even lines rhyme (otherwise couplets such as `ab ba ba ab`,
+  whose even lines rhyme with the odd lines of a neighbouring couplet, would
+  make one another romances).
 
 Otherwise the block falls to its other candidates, or gets no type. Rhyme
 detection does not use these shorter blocks.
@@ -199,7 +204,9 @@ input, a `*` scheme...):
 - **Rhyme type**: the share of expected rhyming pairs whose rhyme is of the
   expected type, `asonante` or `consonante` (`rhyme_kind`, or `rhymes` for a
   type per letter, such as `{"a": "both", "b": "asonante"}`). Pairs expected
-  as `both` are not checked. Two lines rhyme in consonance when their whole
+  as `both` are not checked. When the scheme expects no pairs (`*` or `1`,
+  e.g. `sexteto`, `sextilla`, `silva`), it is the share of the observed
+  rhyming pairs that are of the expected type. Two lines rhyme in consonance when their whole
   rhyme endings are the same.
 - **Verse types**: No entry uses it at present (verse types are experimental).
   1 if the lines' `verse_type` values are exactly those in  `verse_types`,
@@ -211,8 +218,12 @@ Stanza types are chosen in two rounds, so that the types found in the rest of
 the poem count:
 
 1. Each stanza's best-scoring type is found.
-2. For each type, the poem score is the share of the poem's stanzas that won
-   it in the first round. For a type that won no stanza, it is
+2. Short blocks of a romance that do not continue a neighbour's assonance
+   lose that candidate (see [Short blocks of a
+   romance](#short-blocks-of-a-romance)), and the first round is recomputed.
+   Stanzas left without candidates get no type and are not counted below.
+3. For each type, the poem score is the share of the stanzas with candidates
+   that won it in the first round. For a type that won no stanza, it is
    `1 / (number of stanzas + number of candidate types for stanzas of that length)`.
    Each candidate's final score is the average of its own score and its poem
    score, and the best one is chosen.
@@ -239,8 +250,10 @@ Two keys relate an entry to a broader type:
   It is mostly, but not always, a poetic subtype. When it isn't, it reflects
   the implementation of the pattern matching algorithm.
 - `refines_type`: the entry replaces another type (one or a list). If the
-  other type wins and the refinement scores at least 0.8, the refinement is
-  output as `stanza_type`, and the other type does not appear in the output.
+  other type wins and the refinement scores at least 0.8 (its score averaged
+  with its poem score, as in the second round; subtypes are compared on their
+  own score), the refinement is output as `stanza_type`, and the other type
+  does not appear in the output.
   For example, `cantar` refines `romance`: an octosyllabic `-a-a` quatrain
   that wins as `romance` is output as `cantar`.
 
@@ -281,7 +294,8 @@ The stanza types also help rhyme detection. When the lines of a stanza can be
 grouped by assonance or by consonance, both resulting schemes are scored
 against the stanza entries (rhyme scheme, meter and rhyme type), and the
 score is part of the choice. `detection_rhyme_kind` replaces `rhyme_kind` in
-this step only.
+this step only. The hard limits of stanza typing (meter floors,
+`min_pattern_similarity`, `requires_meter`) are not applied in this step.
 
 ## Poem types
 

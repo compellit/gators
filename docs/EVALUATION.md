@@ -9,9 +9,9 @@ letter assigned to each line literally.
 `evaluation/run_all.sh` reruns the whole evaluation; see
 [Running the evaluation](#running-the-evaluation).
 
-Stanza types were also evaluated on poems from a corpus of Galician poetry that
-cannot be redistributed; see [Corpus evaluation](#corpus-evaluation). The
-figures are for version 1.2.0.
+Stanza types were also evaluated on poems from a corpus of Galician poetry
+(the corpus as a whole cannot be redistributed); see [Corpus
+evaluation](#corpus-evaluation). The figures are for version 1.3.0.
 
 ## Why rhyme is evaluated pairwise
 
@@ -159,8 +159,7 @@ stanzas.
 ### The corpus
 
 The corpus has about 155,000 lines of poetry in Galician (4,736 poems by 108
-authors, 1777-1908). It cannot be redistributed, so its annotation and the
-scripts that use it are not in this repository. An earlier version of
+authors, 1777-1908). It cannot be redistributed as a whole. An earlier version of
 Gators had tagged the whole corpus with stanza types and scores, which were
 used to choose the test poems; the results below are from the current
 version.
@@ -187,7 +186,7 @@ taken in turns over their most frequent predicted stanza type, so that
 frequent, easy types (`cantar`, `romance`) did not take up the sample, and
 there were at most two poems per author.
 
-The 61 poems cover 30 stanza types. Each stanza was annotated with its stanza
+The 61 poems cover 32 stanza types. Each stanza was annotated with its stanza
 type, or `no_type` when no type in Gators' inventory fits it.
 
 ### Targeted poems
@@ -223,31 +222,28 @@ they are left out of the corpus estimate.
 ### Annotation
 
 The annotator saw Gators' prediction for each stanza and confirmed or
-corrected it. To check whether seeing the prediction biases the annotation,
-12 of the sampled poems (5, 4 and 3 per bin) were annotated without it. On
-these, accuracy is 62.5% (45 of 72 stanzas), against 87.1% on the others
-(195 of 224). The gap comes from four poems, with 30 of the 72 blind stanzas
-(42%; 167 of 383 lines), of which Gators gets 7 right: two whose stanzas
-fit no type in the inventory, a `sexteto_lira` with five hendecasyllables and
-one heptasyllable, which Gators' rule for mixed meter rejects, and a `lira`
-with non-canonical meter. On the other 42 blind stanzas, accuracy is 90.5%
-(38 of 42). The blind sample is too small to tell anchoring apart from these
+corrected it. As a preliminary test for anchoring (whether seeing the
+prediction biases the annotation), 12 of the sampled poems (5, 4 and 3 per
+bin) were annotated without it. On these, accuracy is 76.4% (55 of 72
+stanzas), against 83.0% on the others (186 of 224). However, with only 12
+poems, the blind sample is still too small to tell anchoring apart from these
 poems' difficulty.
 
-### Gold revisions
+### Gold labels
 
-Some gold labels were changed as a result of analyzing Gators' errors, after
-Gators' results on them had been seen. The changes correct annotation errors,
-and relabel some stanzas as `silva` or `oitava_lira`, types added to the
-inventory during this work. The results below use the revised labels.
+A second annotator labeled 117 stanzas of the sample (26 poems) without
+seeing the first annotation or Gators' predictions. Cohen's kappa was 0.75
+(76.9% agreement); most disagreements were stanzas that one annotator left
+as `no_type`. The 27 disagreements were adjudicated.
 
-| Set | Stanzas | Revised after the first evaluation | Of which to `silva` or `oitava_lira` | Revised labels that Gators now predicts |
-|---|---|---|---|---|
-| Corpus sample | 296 | 9 | 6 | 9 |
-| Targeted poems | 60 | 6 (one poem) | 0 | 6 |
-| Rare-type poems | 89 | 18 | 9 | 17 |
-
-Revisions made after seeing the results can favor the system: all revised labels in the sample correspond to Gators' predictions (also with the code before version 1.2.0). With the original labels and the version 1.2.0 code, the sample accuracy (all types) would be 78.0% (231 of 296) instead of 81.1%, and the corpus estimate 86.7% instead of 89.0%. The code changes are measured separately: on the original labels, they raise the estimate from 86.0% to 86.7%.
+The gold labels are those first annotated, except for these 27 adjudicated
+stanzas; this applies to the sample, the targeted and the rare-type poems.
+The accuracy figures below do not use the labels revised during the analysis
+of Gators' errors, since they could overestimate system quality: almost all
+of them were changed to Gators' prediction. Types added
+to the inventory during the evaluation (`silva`, `oitava_lira`) therefore
+have few gold stanzas: stanzas annotated before they existed keep their
+first label, usually `no_type`.
 
 ### Scoring
 
@@ -280,59 +276,52 @@ estimate = 0.15 * accuracy_low + 0.23 * accuracy_mid + 0.62 * accuracy_high
 | Stanza type accuracy | All types | Min. score 0.4 | Min. score 0.75 |
 |---|---|---|---|
 | **Public test set** (255 stanzas) | 97.3% (248) | 97.3% (248) | 93.7% (239) |
-| **Corpus sample**, all (296 stanzas) | 81.1% (240) | 82.4% (244) | 69.9% (207) |
-| ↳ low confidence (122 stanzas) | 80.3% (98) | 83.6% (102) | 59.8% (73) |
-| ↳ mid confidence (126 stanzas) | 76.2% (96) | 76.2% (96) | 69.8% (88) |
-| ↳ high confidence (48 stanzas) | 95.8% (46) | 95.8% (46) | 95.8% (46) |
-| **Corpus estimate**, revised labels | **89.0%** | **89.4%** | **84.5%** |
-| **Corpus estimate**, original labels\*\* | **86.7%** | **87.2%** | **83.2%** |
-| **Targeted poems** (60 stanzas)\* | 100.0% (60) | 100.0% (60) | 95.0% (57) |
-| **Rare-type poems** (89 stanzas)\* | 85.4% (76) | 89.9% (80) | 71.9% (64) |
+| **Corpus sample**, all (296 stanzas) | 81.4% (241) | 82.8% (245) | 70.6% (209) |
+| ↳ low confidence (122 stanzas) | 77.9% (95) | 81.1% (99) | 58.2% (71) |
+| ↳ mid confidence (126 stanzas) | 80.2% (101) | 80.2% (101) | 73.8% (93) |
+| ↳ high confidence (48 stanzas) | 93.8% (45) | 93.8% (45) | 93.8% (45) |
+| **Corpus estimate**\*\* | **88.2%** | **88.7%** | **83.9%** |
+| **Targeted poems** (60 stanzas)\* | 90.0% (54) | 90.0% (54) | 85.0% (51) |
+| **Rare-type poems** (89 stanzas)\* | 67.4% (60) | 70.8% (63) | 57.3% (51) |
 
-\* Used to develop version 1.2.0; see [Targeted poems](#targeted-poems) and
+\* Used for development; see [Targeted poems](#targeted-poems) and
 [Rare-type poems](#rare-type-poems). The minimum score of 0.4 was chosen on
 the rare-type poems.
 
-\*\* Estimated for the whole corpus from a sample of 61 of the 117 poems, with
-the gold labels as first annotated. During error analysis of Gators' results,
-we revised 9 of these labels, 6 of them to new types added as a result of the
-error analysis (silva or oitava lira). Only stanzas where Gators and the gold
-disagreed were reviewed, and all 9 revised labels match Gators' prediction.
-With the revised labels, the estimate is 89.0%. The changes in version 1.2.0
-were developed on the other 56 poems, chosen to cover stanza types missing
-from the sample. On the sample, run once at the end, the code before these
-changes scores 86.0% and version 1.2.0 scores 86.7% (88.2% and 89.0% with the
-revised labels).
+\*\* Version 1.0.0, released before the sample was annotated, scores 86.1%
+(84.1% at 0.75) on the labels as first annotated. The later versions were
+developed mainly on the targeted and rare-type poems, but some of their
+rules address errors first seen in the sample (the types `silva` and
+`oitava_lira` came from its error analysis), so the estimate for version
+1.3.0 is not independent.
 
 The figures in parentheses are numbers of correct stanzas. The bins are
 small, so a few stanzas move their accuracy by several points: one stanza is
 0.8 points in the low and mid bins and 2.1 points in the high bin. Stanzas of
-the same poem tend to be right or wrong together; for example, the 9 stanzas
-that version 1.2.0 gets right in the mid bin, compared with the version
-before it, come from three poems.
+the same poem tend to be right or wrong together.
 
 The public test set is scored here with the corpus rules; it has no `no_type`
 stanzas, so only the minimum score changes its result.
 
 A minimum score of 0.4 turns some low-scoring errors into correct `no_type`
-predictions (4 in the sample, 4 in the rare-type poems) and drops no correct
+predictions (4 in the sample, 3 in the rare-type poems) and drops no correct
 type in any of these sets, so accuracy goes up a little.
 At 0.75 it drops many more correct types, so accuracy goes down. To keep only
 the more reliable types, filter the output on `stanza_type_score` at 0.4.
 
-All 60 stanzas of the targeted poems are right: 13 `seguidilla`, 9
-`soledad`, 7 `sexta_rima`, 6 `seguidilla_real` and 15
-`romance_arte_maior` among them. Two of the `romance_arte_maior` stanzas have
-two lines each; they are typed as part of the romance (see [Stanza and poem
-types](STANZA_AND_POEM_TYPES.md#short-blocks-of-a-romance)). Six others are a
-poem of hendecasyllabic quatrains with the same ó-o assonance in the even
-lines throughout, first annotated `no_type` and then `romance_arte_maior`,
-as a romance laid out in quatrains (see [Gold revisions](#gold-revisions)).
+In the targeted poems, Gators gets 54 of 60 stanzas right, among them 13
+`seguidilla`, 9 `soledad`, 7 `sexta_rima`, 6 `seguidilla_real` and 9
+`romance_arte_maior`. Two of the `romance_arte_maior` stanzas have two lines
+each; they are typed as part of the romance (see [Stanza and poem
+types](STANZA_AND_POEM_TYPES.md#short-blocks-of-a-romance)). The 6 errors
+are one poem of hendecasyllabic quatrains with the same ó-o assonance in the
+even lines throughout, annotated `no_type`, which Gators types as
+`romance_arte_maior` (a romance laid out in quatrains).
 
 ### Coverage
 
 Together, the public test set, the corpus sample, the targeted poems and the
-rare-type poems cover 46 of the 52 stanza types (35 with five or more
+rare-type poems cover 46 of the 52 stanza types (33 with five or more
 stanzas). The other 6 are rare in the corpus. These are the numbers of corpus
 stanzas that the current version of Gators assigns them to, run over the
 whole corpus (not gold counts: stanzas of these types that Gators misses are
@@ -358,10 +347,10 @@ rhyme scheme.
 ### Results per type
 
 Results for each stanza type on the corpus sample (296 stanzas), with version
-1.2.0, the revised labels and no minimum score. The figures are numbers of
-stanzas, not weighted by bin. Precision is the share of the stanzas Gators
-assigns a type to that are correct; recall is the share of the stanzas annotated
-with a type that Gators gets correct.
+1.3.0, the gold labels described in [Gold labels](#gold-labels) and no minimum
+score. The figures are numbers of stanzas, not weighted by bin. Precision is
+the share of the stanzas Gators assigns a type to that are correct; recall is
+the share of the stanzas annotated with a type that Gators gets correct.
 
 | Type | Gold | Predicted | Correct | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
@@ -371,37 +360,37 @@ with a type that Gators gets correct.
 | `cuarteta` | 7 | 7 | 7 | 100.0% | 100.0% | 100.0% |
 | `cuarteto` | 7 | 7 | 7 | 100.0% | 100.0% | 100.0% |
 | `cuarteto_lira` | 6 | 7 | 6 | 85.7% | 100.0% | 92.3% |
-| `décima_antiga` | 1 | 1 | 1 | 100.0% | 100.0% | 100.0% |
+| `décima_antiga` | 0 | 1 | 0 | 0.0% | – | – |
 | `espinela` | 7 | 7 | 7 | 100.0% | 100.0% | 100.0% |
 | `estrofa_francisco_de_la_torre` | 1 | 3 | 1 | 33.3% | 100.0% | 50.0% |
-| `estrofa_sáfica` | 7 | 5 | 4 | 80.0% | 57.1% | 66.7% |
-| `lira` | 3 | 1 | 1 | 100.0% | 33.3% | 50.0% |
+| `estrofa_sáfica` | 8 | 5 | 4 | 80.0% | 50.0% | 61.5% |
+| `lira` | 4 | 1 | 1 | 100.0% | 25.0% | 40.0% |
 | `novena` | 3 | 3 | 3 | 100.0% | 100.0% | 100.0% |
 | `octavilla` | 17 | 18 | 17 | 94.4% | 100.0% | 97.1% |
-| `oitava` | 11 | 14 | 11 | 78.6% | 100.0% | 88.0% |
-| `oitava_lira` | 2 | 2 | 2 | 100.0% | 100.0% | 100.0% |
+| `oitava` | 14 | 14 | 14 | 100.0% | 100.0% | 100.0% |
+| `oitava_lira` | 1 | 2 | 1 | 50.0% | 100.0% | 66.7% |
 | `oitava_real` | 4 | 4 | 4 | 100.0% | 100.0% | 100.0% |
 | `pareado` | 5 | 5 | 5 | 100.0% | 100.0% | 100.0% |
-| `quinteto` | 3 | 4 | 3 | 75.0% | 100.0% | 85.7% |
-| `quintilla` | 5 | 10 | 5 | 50.0% | 100.0% | 66.7% |
+| `quinteto` | 2 | 4 | 2 | 50.0% | 100.0% | 66.7% |
+| `quintilla` | 11 | 10 | 10 | 100.0% | 90.9% | 95.2% |
 | `redondilla` | 23 | 23 | 23 | 100.0% | 100.0% | 100.0% |
-| `romance` | 10 | 12 | 9 | 75.0% | 90.0% | 81.8% |
+| `romance` | 12 | 12 | 9 | 75.0% | 75.0% | 75.0% |
 | `romance_arte_maior` | 0 | 12 | 0 | 0.0% | – | – |
 | `romancillo` | 9 | 10 | 9 | 90.0% | 100.0% | 94.7% |
 | `seguidilla_composta`† | 7 | 6 | 6 | 100.0% | 85.7% | 92.3% |
-| `serventesio` | 65 | 54 | 54 | 100.0% | 83.1% | 90.8% |
-| `sétima` | 3 | 3 | 3 | 100.0% | 100.0% | 100.0% |
-| `sétima_lira` | 1 | 1 | 1 | 100.0% | 100.0% | 100.0% |
-| `setina` | 4 | 6 | 4 | 66.7% | 100.0% | 80.0% |
-| `sexteto` | 5 | 16 | 4 | 25.0% | 80.0% | 38.1% |
+| `serventesio` | 64 | 54 | 53 | 98.1% | 82.8% | 89.8% |
+| `sétima` | 2 | 3 | 2 | 66.7% | 100.0% | 80.0% |
+| `sétima_lira` | 2 | 1 | 1 | 100.0% | 50.0% | 66.7% |
+| `setina` | 5 | 6 | 5 | 83.3% | 100.0% | 90.9% |
+| `sexteto` | 7 | 16 | 6 | 37.5% | 85.7% | 52.2% |
 | `sexteto_lira` | 11 | 2 | 1 | 50.0% | 9.1% | 15.4% |
-| `sextilla` | 6 | 6 | 6 | 100.0% | 100.0% | 100.0% |
-| `silva` | 4 | 4 | 4 | 100.0% | 100.0% | 100.0% |
-| `silva_arromanzada` | 2 | 4 | 1 | 25.0% | 50.0% | 33.3% |
+| `sextilla` | 5 | 6 | 5 | 83.3% | 100.0% | 90.9% |
+| `silva` | 2 | 4 | 1 | 25.0% | 50.0% | 33.3% |
+| `silva_arromanzada` | 1 | 4 | 1 | 25.0% | 100.0% | 40.0% |
 | `soneto`\* | 40 | 37 | 37 | 100.0% | 92.5% | 96.1% |
 | `tercerilla` | 9 | 8 | 8 | 100.0% | 88.9% | 94.1% |
 | `terceto` | 8 | 10 | 8 | 80.0% | 100.0% | 88.9% |
-| `no_type` | 34 | 12 | 10 | 83.3% | 29.4% | 43.5% |
+| `no_type` | 26 | 12 | 9 | 75.0% | 34.6% | 47.4% |
 
 \* Poem type, counted in poems (inner stanza types not evaluated here), on 60
 corpus poems of sonnet length whose stanzas are not used elsewhere in the

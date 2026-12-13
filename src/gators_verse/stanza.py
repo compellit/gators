@@ -1,9 +1,11 @@
 """Stanza types.
 
 Each stanza is scored against every entry of stanza_patterns.json (rhyme
-pattern, meter, rhyme type, verse types). The best entry wins in a first
-round; in a second round, each candidate's result is averaged with how often
-its type won in the poem's other stanzas. See docs/STANZA_AND_POEM_TYPES.md.
+pattern, meter, rhyme type; a feature called "verse types", related to
+certain stress patterns, is also supported but no entry uses it yet). The
+best entry wins in a first round; in a second round, each candidate's result
+is averaged with how often its type won in the poem's other stanzas. See
+docs/STANZA_AND_POEM_TYPES.md.
 """
 
 from .patterns import (

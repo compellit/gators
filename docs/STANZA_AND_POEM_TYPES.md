@@ -119,16 +119,17 @@ candidates](#which-entries-are-candidates).
 | `cosaute` | 6 or more, multiple of 3 | `aab` repeated, refrain in the third line | any | either |
 
 Caparrós and Paraíso call the romance in hendecasyllables romance heroico.
-Gators uses `romance_arte_maior` (the name of its stanza type, also used by
-Rantanplan; `romance_heroico` before version 1.3.0) for romances in lines of 9
-or more syllables, which the sources do not name otherwise. A romance is not
-stanzaic: its `romance`, `romancillo` or `romance_arte_maior` stanzas are the
-blocks the edition prints it in, such as the quatrains of Paraíso's "romance
-en cuartetas". The assonance stays the same through the whole poem, across
-these blocks. Gators checks this only for blocks shorter than its minimum
-(see [Short blocks of a romance](#short-blocks-of-a-romance)): it scores
-longer blocks on their own, so quatrains whose assonance changes from block
-to block can also be output as romance stanzas.
+From v1.3.0 Gators uses instead the label `romance_arte_maior` (name also
+used by Rantanplan) for romances in lines of 9 or more syllables, which the
+sources do not name otherwise. It also uses the label `romance_arte_maior`
+for typographic stanzas within these types of romances. In itself, a romance
+is not stanzaic: its `romance`, `romancillo` or `romance_arte_maior` "stanzas"
+are the blocks the edition prints it in, such as the quatrains referred to by
+Paraíso as "romance en cuartetas". The assonance stays the same through the
+whole poem, across these blocks. Gators checks this only for blocks shorter
+than its minimum (see [Short blocks of a romance](#short-blocks-of-a-romance)):
+it scores longer blocks on their own, so quatrains whose assonance changes
+from block to block can also be output as romance stanzas.
 
 ## Rhyme schemes
 
@@ -169,7 +170,7 @@ An entry is a candidate for a stanza when:
 
 ### Short blocks of a romance
 
-A romance is often printed in blocks of two or three lines, or in quatrains.
+A romance can be printed in blocks of two or three lines, or in quatrains.
 Such a block on its own says little: two octosyllables with an assonant
 second line are not a romance. Entries with `continuity_min_verses` and
 `continuity_max_lines` (`romance`, `romancillo`, `romance_arte_maior`) accept
@@ -200,9 +201,9 @@ input, a `*` scheme...):
   type per letter, such as `{"a": "both", "b": "asonante"}`). Pairs expected
   as `both` are not checked. Two lines rhyme in consonance when their whole
   rhyme endings are the same.
-- **Verse types**: 1 if the lines' `verse_type` values are exactly those in
-  `verse_types`, otherwise 0. No entry uses it at present (verse types are
-  experimental).
+- **Verse types**: No entry uses it at present (verse types are experimental).
+  1 if the lines' `verse_type` values are exactly those in  `verse_types`,
+  otherwise 0.
 
 ### Two rounds
 

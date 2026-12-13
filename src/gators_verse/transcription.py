@@ -1,7 +1,7 @@
 """Phonetic transcription of verse lines with trasgo, for rhyme detection.
 
 Lines are transcribed word by word. Spelling normalization (gama-verse)
-modernizes the spelling and restores written accents ("dia" -> "día", "lua" ->
+modernizes some spellings and restores written accents ("dia" -> "día", "lua" ->
 "lúa", "mais" -> "máis"), without which trasgo misplaces the stress of many
 nineteenth-century spellings. For rhyme, rhyme_text() keeps a normalized line
 only where normalization just restored accents on its final word; otherwise,
@@ -168,13 +168,17 @@ def accepts_normalized_word(original, normalized):
     """Tell whether a normalized final word can be used for rhyme.
 
     Only when it differs from the original by accents alone ("dia" ->
-    "día", "corazon" -> "corazón"): normalization also modernizes spellings
-    ("Rosiña" -> "Rosina", "camino" -> "camiño"), which changes the sounds
-    the poet rhymed, and drops words after some elisions ("rezarll'ést'igrexa"
-    -> "rezarlle ést"). Added accents that are wrong in this corpus are
-    rejected too: on a final -a/-e/-o of a longer word, mostly proper nouns
-    ("Compostela" -> "compostelá", "Limia" -> "limiá"), and in words in -nte
-    ("pesante" -> "pésante", "somente" -> "sómente").
+    "día", "corazon" -> "corazón"). Added accents that are wrong in this
+    corpus are rejected too: on a final -a/-e/-o of a longer word, mostly
+    proper nouns ("Compostela" -> "compostelá", "Limia" -> "limiá"), and in
+    words in -nte ("pesante" -> "pésante", "somente" -> "sómente").
+
+    Note:
+        Normalization also modernizes some spellings ("camino" -> "camiño") and
+        (in some cases wrongly) replaces words missing from its vocabulary
+        with in-vocabulary items (e.g. "Rosiña" -> "Rosina"). In some cases,
+        this can change the sounds the poet rhymed, and drops words after some
+        elisions ("rezarll'ést'igrexa" -> "rezarlle ést").
     """
     original = original.casefold()
     normalized = normalized.casefold()
@@ -196,17 +200,18 @@ def accepts_normalized_word(original, normalized):
 def is_wrong_preterite_accent(original, normalized):
     """Tell whether normalization accented a dialectal preterite as verb + clitic.
 
-    Dialectal third-person plural preterites in -ano/-eno ("levano" =
-    "levaron", "dixeno" = "dixeron") are stressed on the a or e, and poets
-    rhyme them so ("tirano" : "levano", "notano" : "castillano"). They are
-    not in the normalizer's vocabulary, which lists verbs with enclitic
-    pronouns, so it picks one of those, one accent away ("leva" + "no" ->
-    "lévano", "nota" + "no" -> "nótano"). An added accent with two or more
-    vowels after it, on a word in -ano/-eno, is therefore not used for rhyme.
-    Real proparoxytones in -ano written without their accent ("platano",
-    "organo") would be misread, but none ends a line in the corpus. Vowels
-    are counted one by one after the accent, since the accented vowel may
-    stand in hiatus ("alumeano" -> "aluméano").
+    Note:
+        Dialectal third-person plural preterites in -ano/-eno ("levano" =
+        "levaron", "dixeno" = "dixeron") are stressed on the a or e, and poets
+        rhyme them so ("tirano" : "levano", "notano" : "castillano"). They are
+        not in the normalizer's vocabulary, which lists verbs with enclitic
+        pronouns, so it picks one of those, one accent away ("leva" + "no" ->
+        "lévano", "nota" + "no" -> "nótano"). An added accent with two or more
+        vowels after it, on a word in -ano/-eno, is therefore not used for rhyme.
+        Real proparoxytones in -ano written without their accent ("platano",
+        "organo") would be misread, but none ends a line in the corpus. Vowels
+        are counted one by one after the accent, since the accented vowel may
+        stand in hiatus ("alumeano" -> "aluméano").
     """
     if not original.endswith(("ano", "eno")) or original != strip_accents(original):
         return False

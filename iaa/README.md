@@ -1,6 +1,6 @@
 # Rhyme inter-annotator agreement
 
-The rhyme letters of the test corpus were annotated twice, independently:
+The rhyme letters of the open set (the rhyme corpus) were annotated twice, independently:
 `rhyme` in `evaluation/test_corpus.tsv` (the reference used in the evaluation)
 and `rhLtr` in `evaluation/test_corpus-pr.tsv`. The second annotator did not
 annotate poems 32, 33 and 34 (their cells are blank), so agreement is measured

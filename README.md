@@ -123,36 +123,44 @@ for input that already has its transcription.
 
 ## Evaluation
 
-Gators was evaluated on two sets of annotated poems:
+Gators was evaluated on these annotated poems:
 
-- a public test set (`evaluation/test_corpus.tsv`): 33 poems, 2,188 lines,
-  255 stanzas with a gold stanza type and gold rhyme. It covers 18 stanza
-  types, but only 11 with five or more stanzas;
-- poems from a corpus of Galician poetry (about 155,000 lines, 1777-1908; not
-  redistributable): 117 poems, 445 stanzas with a gold stanza type, covering
-  45 stanza types.
+- the rhyme corpus (`evaluation/test_corpus.tsv`), developed from openly
+  licensed sources: the 2,065 lines of Gama's scansion development corpus
+  plus an extra 123-line poem (Rosalía de Castro, "Alborada"), 33 poems and
+  2,188 lines in all. We call it the open set below. It has gold rhyme, and
+  255 stanzas with a gold stanza type, covering 18 stanza types, but only 11
+  with five or more stanzas;
+- poems from a corpus of Galician poetry based on the TILG corpus (about
+  155,000 lines, 1777-1908), in `evaluation/tilg/`: TILG sample, TILG
+  targeted and TILG rare (117 poems, 445 stanzas with a gold stanza type,
+  covering 45 stanza types), and TILG sonnets (65 poems of sonnet length,
+  to evaluate the sonnet). The source corpus cannot be redistributed as a
+  whole, but these poems are published with permission from its holders.
 
 Together they cover 46 of the 52 stanza types. The other 6 are rare: in the
 whole corpus, Gators assigns them to 4 of 18,421 stanzas (0.02%).
 
 | End to end (Gama normalization and meter) | Rhyme F1, all pairs | Rhyme F1, mean per poem | Stanza type accuracy |
 |---|---|---|---|
-| Public test set | 98.24% | 96.89% | 97.25% |
-| Corpus | not evaluated | not evaluated | 88.2%* |
+| Open set | 98.24% | 96.89% | 97.25% |
+| TILG sample (corpus estimate) | not evaluated | not evaluated | 88.2%* |
 
-\* Estimated for the whole corpus from a sample of 61 of the 117 poems. The
+\* Estimated for the whole corpus from TILG sample, 61 of the 117 poems. The
 gold labels are those first annotated, except for 27 stanzas on which two
 annotators disagreed, which were adjudicated. Version 1.0.0, released before
-the sample was annotated, scores 86.1% on the labels as first annotated. The
-later versions were developed mainly on the other 56 poems, chosen to cover
-stanza types missing from the sample, but some of their rules address errors
-first seen in the sample, so 88.2% is not an independent estimate.
+TILG sample was annotated, scores 86.1% on the labels as first annotated. The
+later versions were developed mainly on the other 56 poems (TILG targeted
+and TILG rare), chosen to cover stanza types missing from TILG sample, but
+some of their rules address errors first seen in TILG sample, so 88.2% is
+not an independent estimate.
 
 Without Gama and without meter in the input, stanza type accuracy on the
-public test set falls to 32.94% (rhyme F1 94.30%).
+open set falls to 32.94% (rhyme F1 94.30%).
 
-See [`docs/EVALUATION.md`](docs/EVALUATION.md) for the metrics, the settings,
-and how the corpus poems were chosen and scored, and
+`evaluation/run_all.sh` reproduces all these figures. See
+[`docs/EVALUATION.md`](docs/EVALUATION.md) for the metrics, the settings,
+and how the TILG poems were chosen and scored, and
 [`iaa/README.md`](iaa/README.md) for the agreement between the two rhyme
 annotators (pairwise F1 0.972 over all pairs, 0.935 per poem, on the 30 poems
 both annotated).
@@ -170,4 +178,16 @@ Anxo Alonso Pérez and Pablo Ruiz Fabo (2026). Gators: Galician Tool for Rhyme a
 
 ## License
 
-Gators is licensed under GPLv3; see [LICENSE](LICENSE).
+Gators is licensed under GPLv3; see [LICENSE](LICENSE). The evaluation data
+(`evaluation/test_corpus.tsv` and `evaluation/tilg/`) are licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); for
+the provenance of the TILG data, see
+[`evaluation/tilg/README.md`](evaluation/tilg/README.md). Of the texts of the
+open set, 19 of the 33 poems (1,497 of the 2,188 lines) come from the
+editions in Galiciana's collection *Clásicos da literatura galega* (CC BY
+4.0), also used in [gl-corpus-public](https://github.com/compellit/gl-corpus-public):
+Rosalía de Castro, *Cantares gallegos* (1863) and *Follas novas* (1880);
+Manuel Curros Enríquez, *O divino sainete* (1888); Valentín Lamas Carvajal,
+*Saudades gallegas* (1880); Eduardo Pondal, *Queixumes dos pinos* (1886).
+The `digitalSource` column of `evaluation/test_corpus.tsv` gives the source
+of some of the others.

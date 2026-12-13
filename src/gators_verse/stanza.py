@@ -214,9 +214,11 @@ def poem_score_for(key, poem_scores, stanza_length=None):
 
 def adjusted_score(score, key, poem_scores, stanza_length=None):
     poem_score = poem_score_for(key, poem_scores, stanza_length)
-    if poem_score is not None:
-        return average_available(score, poem_score)
-    return score
+    if poem_score is None:
+        return score
+    adjusted = average_available(score, poem_score)
+    assert adjusted is not None  # poem_score is not None
+    return adjusted
 
 
 def resolve_stanza_output(results, winner, poem_scores=None, adjust=False, adjust_reported=True):
@@ -377,7 +379,9 @@ def second_round_score(result, poem_scores):
         poem_scores,
         score_stanza_length(result),
     )
-    return average_available(result["score"], poem_score)
+    score = average_available(result["score"], poem_score)
+    assert score is not None  # result["score"] is never None
+    return score
 
 
 def first_round_outputs(stanza_scores):

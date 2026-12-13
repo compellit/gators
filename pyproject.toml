@@ -10,15 +10,12 @@ readme = "README.md"
 license = "GPL-3.0-only"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
-# trasgo and gama-verse are not on PyPI yet: they are installed from GitHub.
+# trasgo and gama-verse are not on PyPI yet. Their repositories are withheld
+# for anonymous review: install them first, then this package.
 dependencies = [
     "pandas",
     "regex",
-    "trasgo @ git+https://github.com/compellit/trasgo",
-]
-authors = [
-    { name = "Anxo Alonso Pérez" },
-    { name = "Pablo Ruiz Fabo" },
+    "trasgo",
 ]
 keywords = ["Galician", "poetry", "rhyme", "stanza", "meter"]
 classifiers = [
@@ -28,7 +25,7 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-gama = ["gama-verse @ git+https://github.com/compellit/gama"]
+gama = ["gama-verse"]
 test = ["pytest"]
 
 [project.scripts]

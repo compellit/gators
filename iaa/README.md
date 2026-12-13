@@ -2,7 +2,7 @@
 
 The rhyme letters of the open set (the rhyme corpus) were annotated twice, independently:
 `rhyme` in `evaluation/test_corpus.tsv` (the reference used in the evaluation)
-and `rhLtr` in `evaluation/test_corpus-pr.tsv`. The second annotator did not
+and `rhLtr` in `evaluation/test_corpus-second.tsv`. The second annotator did not
 annotate poems 32, 33 and 34 (their cells are blank), so agreement is measured
 on the other 30 poems (1,900 lines; one more line, in poem 19, is blank too):
 
@@ -20,7 +20,7 @@ From the repository root, run:
 
 ```bash
 python iaa/evaluate_inter_annotator.py \
-  evaluation/test_corpus.tsv evaluation/test_corpus-pr.tsv \
+  evaluation/test_corpus.tsv evaluation/test_corpus-second.tsv \
   --annotator-1-column rhyme \
   --annotator-2-column rhLtr \
   --pairs-path iaa/inter_annotator_disagreements.tsv \

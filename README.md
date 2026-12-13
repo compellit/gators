@@ -1,12 +1,10 @@
 # Gators
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24443054.svg)](https://doi.org/10.5281/zenodo.24443054)
-
 Galician Tool for Rhyme and Stanza · 🐊
 
 Gators finds the rhymes of Galician poems and assigns verse, stanza and poem
 types. It transcribes each line with
-[Trasgo](https://github.com/compellit/trasgo), takes the rhyme from the
+Trasgo, takes the rhyme from the
 stressed vowel of the line's last word, groups lines into assonant and
 consonant rhymes, and scores each stanza and poem against 52 stanza types and
 10 poem types, defined in `src/gators_verse/data/` and listed in
@@ -15,20 +13,21 @@ consonant rhymes, and scores each stanza and poem against 52 stanza types and
 Stanza and poem types depend on meter (an `abba` quatrain is a redondilla in
 octosyllables and a cuarteto in hendecasyllables), and rhyme detection is more
 accurate on normalized spelling. Both meter and normalization come from
-[Gama](https://github.com/compellit/gama), installed as an optional
+Gama, installed as an optional
 extra. **Without Gama and without meter in the input, stanza and poem
 types will be mostly wrong** (see [Evaluation](#evaluation)): install
 `gators-verse[gama]` if you need them.
 
 ## Installation
 
+Gators depends on `trasgo` and, optionally, `gama-verse`, which are not on
+PyPI yet. Their repositories are withheld for anonymous review; install them
+first (`pip install PATH_TO_TRASGO PATH_TO_GAMA`), then, from this folder:
+
 ```bash
-git clone https://github.com/compellit/gators
-cd gators
 pip install ".[gama]"     # or: pip install . (without gama-verse)
 gama-verse-download       # gama-verse's data files
 ```
-This installs `trasgo` and `gama-verse` from GitHub, as they are not on PyPI yet.
 
 Python 3.10 or later is required.
 
@@ -171,10 +170,6 @@ both annotated).
 pip install ".[test]"
 pytest
 ```
-
-## Citation
-
-Anxo Alonso Pérez and Pablo Ruiz Fabo (2026). Gators: Galician Tool for Rhyme and Stanza. CiTIUS, Universidade de Santiago de Compostela. https://doi.org/10.5281/zenodo.24443054
 
 ## License
 

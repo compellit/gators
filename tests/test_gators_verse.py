@@ -15,7 +15,7 @@ from gators_verse.pipeline import gama_available, read_poem_text
 from gators_verse.rhyme import rhyme_ending
 from gators_verse.transcription import rhyme_text
 
-# Two abba quatrains from the test corpus, with their gold meter: only the
+# Two abba quatrains from the open set, with their gold meter: only the
 # meter tells the redondilla (octosyllables) from the cuarteto (hendecasyllables).
 REDONDILLA = [
     ("-Ña muller, pilla esa roca", 8, "3 4 5 7"),
@@ -104,7 +104,7 @@ def test_analyze_text_with_gama_gets_meter_and_stanza_type():
 
 
 def test_assonant_lines_keep_their_letter_in_a_stanza_read_as_consonant():
-    # Test corpus poem 33, stanzas 14-16, a romance in á-o. Stanza 15 is read
+    # Open set poem 33, stanzas 14-16, a romance in á-o. Stanza 15 is read
     # as consonant (-ados); its line "bafo" only assonates, but must still
     # share the letter of "trayo" and "sanos" in stanza 14, read as assonant.
     stanzas = [

@@ -39,7 +39,7 @@ def merge_tokens(tokens):
 
 # Words stressed on the last syllable whose spelling does not show it, so
 # trasgo stresses the penultimate ("marfin" read as "márfin"). None of these
-# words, nor of WRONG_ACCENT_WORDS, occurs unaccented in the test corpus, so
+# words, nor of WRONG_ACCENT_WORDS, occurs unaccented in the open set, so
 # neither list affects the evaluation.
 # Neither normalization nor rhyme_text() adds the accent; checked in context
 # against the rhyme. Some forms stay out: "Verin" and "Crispin" in Garcia

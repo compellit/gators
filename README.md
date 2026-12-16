@@ -21,8 +21,12 @@ types will be mostly wrong** (see [Evaluation](#evaluation)): install
 ## Installation
 
 Gators depends on `trasgo` and, optionally, `gama-verse`, which are not on
-PyPI yet. Their repositories are withheld for anonymous review; install them
-first (`pip install PATH_TO_TRASGO PATH_TO_GAMA`), then, from this folder:
+PyPI yet. During the anonymous review, download them from 4open: `gama-verse`
+is the scansion repository (https://anonymous.4open.science/r/gal-met-ana-D373/),
+and a copy of `trasgo` is in the `vendor/trasgo/` folder of the reproduction
+repository (https://anonymous.4open.science/r/lc7-gal-03EE/). Install them
+from the downloaded folders (`pip install path/to/trasgo path/to/gama`), then,
+from this folder:
 
 ```bash
 pip install ".[gama]"     # or: pip install . (without gama-verse)
